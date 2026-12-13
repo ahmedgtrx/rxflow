@@ -97,6 +97,12 @@ create table if not exists public.news_items (
 );
 
 create index if not exists news_topics_semester_idx on public.news_topics (semester, position);
+alter table public.news_items add column if not exists subject_ids text[];
+alter table public.news_topics add column if not exists exam_scope text
+  check (exam_scope in ('midterm', 'final', 'both'));
+update public.news_items set subject_ids = array['sur402-1', 'gyna402']
+  where id = '402-news-incision' and subject_ids is null;
+
 create index if not exists news_items_semester_idx on public.news_items (semester, position);
 
 alter table public.news_topics enable row level security;
@@ -213,14 +219,14 @@ begin
   if not found then return; end if;
 
   insert into public.news_topics
-    (id, semester, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position)
+    (id, semester, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position, exam_scope)
     select id, p_semester, kind, subject_id, nullif(lecture_id, id), title, note, sheet_url,
-           sheet_label, audio_url, telegram_url, position
+           sheet_label, audio_url, telegram_url, position, exam_scope
       from jsonb_populate_recordset(null::public.news_topics, p_topics)
     on conflict (id) do nothing;
   insert into public.news_items
-    (id, semester, title, body, link_url, link_label, position)
-    select id, p_semester, title, body, link_url, link_label, position
+    (id, semester, title, body, link_url, link_label, position, subject_ids)
+    select id, p_semester, title, body, link_url, link_label, position, subject_ids
       from jsonb_populate_recordset(null::public.news_items, p_items)
     on conflict (id) do nothing;
 end;

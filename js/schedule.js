@@ -66,6 +66,19 @@ function getGroupsForKind(kind) {
     : currentSchedule.practicalGroups;
 }
 
+function groupKey() {
+  return accountKey(currentSchedule.semester + ":group:" + selectedKind);
+}
+
+function preferredGroup() {
+  const groups = getGroupsForKind(selectedKind);
+  try {
+    const saved = localStorage.getItem(groupKey());
+    if (groups.includes(saved)) return saved;
+  } catch {}
+  return groups[0] ?? "";
+}
+
 function createKindButton(kind, label) {
   const button = document.createElement("button");
   button.type = "button";
@@ -76,7 +89,7 @@ function createKindButton(kind, label) {
   button.classList.toggle("active", selectedKind === kind);
   button.addEventListener("click", () => {
     selectedKind = kind;
-    selectedGroup = getGroupsForKind(kind)[0] ?? "";
+    selectedGroup = preferredGroup();
     displayControls();
     scheduleControls.querySelector("[aria-pressed=true]").focus();
     displaySchedule();
@@ -123,6 +136,7 @@ function displayControls() {
   groupSelect.value = selectedGroup;
   groupSelect.addEventListener("change", () => {
     selectedGroup = groupSelect.value;
+    try { localStorage.setItem(groupKey(), selectedGroup); } catch {}
     displaySchedule();
   });
   scheduleControls.append(groupLabel, groupSelect);
@@ -330,6 +344,11 @@ function displaySchedule() {
 
   markOverflowingCards();
   displayNowLine(nowMinutes);
+  const today = calendarDays.querySelector("[aria-current]");
+  if (today && calendarScroll.clientWidth < calendarScroll.scrollWidth) {
+    calendarScroll.scrollLeft = today.getBoundingClientRect().left -
+      calendarScroll.getBoundingClientRect().left + calendarScroll.scrollLeft - timeColumnWidth;
+  }
 }
 
 // A short card that still runs out of room drops the time line rather than clipping it.
@@ -349,7 +368,9 @@ function displayNowLine(nowMinutes) {
     return;
   }
 
-  const column = calendarBody.querySelectorAll(".day-column")[getTodayIndex()];
+  const index = getTodayIndex();
+  calendarDays.children[index + 1].setAttribute("aria-current", "date");
+  const column = calendarBody.querySelectorAll(".day-column")[index];
   if (!column) {
     return;
   }
@@ -363,10 +384,14 @@ function displayNowLine(nowMinutes) {
 
 function updateNowLine() {
   const line = calendarBody.querySelector(".now-line");
-  if (!line || currentCalendarStart === null) {
+  if (calendarScroll.hidden || !line || currentCalendarStart === null) {
     return;
   }
 
+  if (!calendarDays.children[getTodayIndex() + 1]?.hasAttribute("aria-current")) {
+    displaySchedule();
+    return;
+  }
   const nowMinutes = getNowMinutes();
   const outsideRange = nowMinutes < currentCalendarStart || nowMinutes > currentCalendarEnd;
   line.hidden = outsideRange || !showsCurrentWeek();
@@ -403,7 +428,7 @@ async function openSemester(semester) {
 
     currentSchedule = schedule;
     selectedKind = "lecture";
-    selectedGroup = schedule.lectureGroups[0] ?? "";
+    selectedGroup = preferredGroup();
     displayControls();
     displaySchedule();
   } catch (error) {
@@ -415,5 +440,8 @@ async function openSemester(semester) {
 }
 
 setInterval(updateNowLine, 60000);
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) updateNowLine();
+});
 
 whenSignedIn(() => openSemester(getSelectedSemester()));

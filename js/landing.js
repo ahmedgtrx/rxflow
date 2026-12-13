@@ -10,10 +10,11 @@ rxAuthReady.then(() => {
     const name = rxProfile.full_name?.trim();
     document.getElementById("hero-session").textContent = name ? "Signed in as " + name : "You are signed in";
     startButton.textContent = rxProfile.semester ? "Continue to your dashboard" : "Finish setting up";
-    startButton.onclick = () => location.assign(dashboardUrl());
+    startButton.onclick = () => location.assign(dashboardUrl(landingDestination()));
     return;
   }
-  startButton.textContent = "Find your flow";
+  startButton.textContent = "Continue with Google";
+  startButton.classList.add("google-sign-in");
   startButton.onclick = async () => {
     startButton.disabled = true;
     try { await signInWithGoogle(); }

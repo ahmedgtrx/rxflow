@@ -1,0 +1,84 @@
+function externalLink(url, label, className) {
+  const link = document.createElement("a");
+  link.className = className;
+  try {
+    const target = new URL(url);
+    if (target.protocol !== "https:") return document.createTextNode(label);
+    link.href = target.href;
+  } catch { return document.createTextNode(label); }
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.textContent = label;
+  return link;
+}
+
+function renderBulletinTopic(topic, { id, store }, menu) {
+  const item = document.createElement("li");
+  const row = document.createElement("div");
+  const text = document.createElement("div");
+  const label = document.createElement("label");
+  const title = document.createElement("span");
+  const note = document.createElement("p");
+  const links = document.createElement("div");
+
+  item.className = "news-topic";
+  row.className = "news-topic-row";
+  text.className = "news-topic-text";
+  label.className = "news-entry-head news-topic-head";
+  title.className = "topic-title";
+  title.textContent = topic.title;
+  label.append(createLectureCompletion(id, topic.title, store), title);
+  text.append(label);
+  const exam = { midterm: "Midterm", final: "Final", both: "Midterm & final" }[topic.examScope];
+  if (topic.note || exam) {
+    note.className = "topic-note";
+    note.textContent = [exam, topic.note].filter(Boolean).join(" · ");
+    text.append(note);
+  }
+
+  links.className = "topic-links";
+  const sheetLabel = topic.sheetLabel || "Lecture";
+  if (topic.sheetUrl) links.append(externalLink(topic.sheetUrl, sheetLabel, "topic-link"));
+  if (topic.audioUrl) links.append(externalLink(topic.audioUrl, "Audio", "topic-link"));
+  if (topic.telegramUrl) links.append(externalLink(topic.telegramUrl, "Telegram", "topic-link"));
+
+  row.append(text);
+  if (links.childElementCount) row.append(links);
+  if (menu) row.append(menu);
+  item.append(row);
+  return item;
+}
+
+function renderBulletinItem(entry, newsProgress, controls) {
+  const item = document.createElement("li");
+  const label = document.createElement("label");
+  const checkbox = document.createElement("input");
+  const title = document.createElement("span");
+
+  item.className = "news-entry";
+  label.className = "news-entry-head";
+  checkbox.type = "checkbox";
+  checkbox.checked = newsProgress.ids.has(entry.id);
+  checkbox.dataset.newsId = entry.id;
+  title.className = "news-entry-title";
+  title.textContent = entry.title;
+  label.append(checkbox, title);
+  item.append(label);
+
+  if (entry.body) {
+    const body = document.createElement("p");
+    body.className = "news-entry-body";
+    body.textContent = entry.body;
+    item.append(body);
+  }
+  if (entry.linkUrl) {
+    item.append(externalLink(entry.linkUrl, entry.linkLabel ?? "Open", "news-entry-link"));
+  }
+
+  checkbox.addEventListener("change", () => {
+    newsProgress.set(entry.id, checkbox.checked);
+  });
+
+  if (controls) item.append(controls);
+  return item;
+}

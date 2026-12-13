@@ -36,7 +36,10 @@ async function startSession() {
     rxSession = data.session;
     const page = location.pathname.split("/").pop() || "index.html";
     if (!rxSession) {
-      if (!["index.html", "auth-callback.html"].includes(page)) location.replace("index.html");
+      if (!["index.html", "auth-callback.html"].includes(page)) {
+        const next = page + location.search + location.hash;
+        location.replace("index.html?next=" + encodeURIComponent(next));
+      }
       return;
     }
     const user = rxSession.user;
@@ -75,7 +78,18 @@ async function startSession() {
   }
 }
 
+// Only local study pages can be resumed. Keep the OAuth callback URL fixed.
+function studyDestination(value) {
+  return /^(home|library|lecture|news|exams|exam-practice|profile)(\.html)?([?#]|$)/.test(value)
+    ? value : "";
+}
+
+function landingDestination() {
+  return studyDestination(new URLSearchParams(location.search).get("next"));
+}
+
 async function signInWithGoogle() {
+  try { sessionStorage.setItem("rxflow:next", landingDestination()); } catch {}
   const { error } = await supabaseClient.auth.signInWithOAuth({
     provider: "google",
     options: { redirectTo: new URL("auth-callback.html", location.href).href }
@@ -112,12 +126,20 @@ async function setSemester(value) {
   finally { savingSemester = false; }
 }
 
-function dashboardUrl() {
-  return rxProfile?.semester ? "home.html?semester=" + rxProfile.semester : "onboarding.html";
+function dashboardUrl(next = "") {
+  if (rxProfile?.semester) return next || "home.html?semester=" + rxProfile.semester;
+  return next ? "onboarding.html?next=" + encodeURIComponent(next) : "onboarding.html";
 }
 
 function routeAfterSignIn() {
   if (authFailed) return;
-  if (rxSession) location.replace(dashboardUrl());
+  if (rxSession) {
+    let next = "";
+    try {
+      next = studyDestination(sessionStorage.getItem("rxflow:next"));
+      sessionStorage.removeItem("rxflow:next");
+    } catch {}
+    location.replace(dashboardUrl(next));
+  }
   else document.getElementById("callback-status").textContent = "Sign-in did not complete. Go back and try again.";
 }
