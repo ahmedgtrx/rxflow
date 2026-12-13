@@ -13,6 +13,7 @@ function topicFromRow(row) {
   return {
     id: row.id,
     kind: row.kind === "clinical" ? "clinical" : "lecture",
+    examScope: row.exam_scope ?? "",
     subjectId: row.subject_id ?? "",
     lectureId: row.lecture_id ?? "",
     title: row.title ?? "",
@@ -30,6 +31,7 @@ function topicToRow(topic, semester) {
     id: topic.id,
     semester,
     kind: topic.kind === "clinical" ? "clinical" : "lecture",
+    ...(newsTagsAvailable && { exam_scope: topic.examScope || null }),
     subject_id: topic.subjectId || null,
     lecture_id: topic.lectureId === topic.id ? null : topic.lectureId || null,
     title: String(topic.title ?? "").trim(),
@@ -48,6 +50,7 @@ function newsItemFromRow(row) {
   return {
     id: row.id,
     title: row.title ?? "",
+    subjectIds: row.subject_ids ?? (row.id === "402-news-incision" ? ["sur402-1", "gyna402"] : []),
     body: row.body ?? "",
     linkUrl: row.link_url ?? "",
     linkLabel: row.link_label ?? "",
@@ -60,6 +63,7 @@ function newsItemToRow(item, semester) {
     id: item.id,
     semester,
     title: String(item.title ?? "").trim(),
+    ...(newsTagsAvailable && { subject_ids: item.subjectIds ?? [] }),
     body: item.body || null,
     link_url: item.linkUrl || null,
     link_label: item.linkLabel || null,
@@ -71,16 +75,22 @@ function newsItemToRow(item, semester) {
 
 // Read only published fields. The marker distinguishes a deliberately empty
 // feed from a semester whose initial import has never run.
+let newsTagsAvailable = true;
 async function loadNewsFromStore(semester) {
   const [topics, items, imports] = await Promise.all([
     supabaseClient.from("news_topics")
-      .select("id, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position")
+      .select("id, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position" + (newsTagsAvailable ? ", exam_scope" : ""))
       .eq("semester", semester).eq("hidden", false).order("position").order("id"),
     supabaseClient.from("news_items")
-      .select("id, title, body, link_url, link_label, position")
+      .select("id, title, body, link_url, link_label, position" + (newsTagsAvailable ? ", subject_ids" : ""))
       .eq("semester", semester).eq("hidden", false).order("position").order("id"),
     supabaseClient.from("news_imports").select("semester").eq("semester", semester)
   ]);
+  // Keep older installations readable until the bulletin schema is updated.
+  if (newsTagsAvailable && [topics, items].some(result => result.error?.code === "42703")) {
+    newsTagsAvailable = false;
+    return loadNewsFromStore(semester);
+  }
   const missing = error => ["42P01", "PGRST205"].includes(error?.code);
   if (missing(topics.error) && missing(items.error)) return null;
   const error = topics.error || items.error || (!missing(imports.error) && imports.error);

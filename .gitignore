@@ -2,3 +2,5 @@
 /.wrangler/
 debug.log
 *.log
+
+/.local-tests/
