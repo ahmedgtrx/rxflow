@@ -12,8 +12,7 @@ function readSavedAnswers(storeKey) {
   if (!storeKey) return {};
   try {
     const raw = localStorage.getItem(answersKey(storeKey)) ??
-      localStorage.getItem(accountKey("rxflow-mcq-answers:" + storeKey)) ??
-      localStorage.getItem("rxflow-mcq-answers:" + storeKey);
+      localStorage.getItem(accountKey("rxflow-mcq-answers:" + storeKey));
     const parsed = raw ? JSON.parse(raw) : null;
     return parsed && typeof parsed === "object" ? parsed : {};
   } catch {
@@ -22,11 +21,12 @@ function readSavedAnswers(storeKey) {
 }
 
 function writeSavedAnswers(storeKey, saved) {
-  if (!storeKey) return;
+  if (!storeKey) return true;
   try {
     localStorage.setItem(answersKey(storeKey), JSON.stringify(saved));
+    return true;
   } catch {
-    // Storage full or blocked: the session still works, it just is not kept.
+    return false;
   }
 }
 
@@ -210,8 +210,7 @@ function createMixedPractice(subjects, moduleTitle, quiz, onExit, onStart, makeD
       getSelectedSemester() === "402" ? oldPromptKey(q) : questionKey(q));
     if (oldKey !== storeKey) {
       try {
-        const imported = localStorage.getItem(accountKey("rxflow-mcq-answers:" + oldKey)) ??
-          localStorage.getItem("rxflow-mcq-answers:" + storeKey);
+        const imported = localStorage.getItem(accountKey("rxflow-mcq-answers:" + oldKey));
         if (imported && !localStorage.getItem(answersKey(storeKey))) {
           localStorage.setItem(answersKey(storeKey), imported);
         }
@@ -259,8 +258,13 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
   let feedObserver = null;
   quiz.hidden = false;
 
+  const warning = createTextElement("p", "Answers could not be saved on this device. Leaving this page may lose your changes.");
+  warning.className = "quiz-save-warning";
+  warning.setAttribute("role", "alert");
+  warning.hidden = true;
+
   function remember() {
-    if (!retrying) writeSavedAnswers(storeKey, snapshotAnswers(answers));
+    if (!retrying) warning.hidden = writeSavedAnswers(storeKey, snapshotAnswers(answers));
   }
 
   function button(label, action, className = "segment-button") {
@@ -281,7 +285,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
   function openHeading(title) {
     const heading = createTextElement("h1", title);
     heading.tabIndex = -1;
-    quiz.replaceChildren(back, heading);
+    quiz.replaceChildren(back, heading, warning);
     return heading;
   }
 
@@ -336,7 +340,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     answers = new Map();
     // Retries are a separate drill. Only an explicit full restart resets the saved set.
     retrying = isRetry;
-    if (!retrying) writeSavedAnswers(storeKey, {});
+    remember();
     showFeed();
   }
 
@@ -408,6 +412,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
       }
     }
 
+    bar.append(warning);
     quiz.append(top, bar, feed, sentinel);
     renderChunk();
 

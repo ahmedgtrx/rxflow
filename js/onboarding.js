@@ -1,6 +1,6 @@
 whenSignedIn(() => {
   if (rxProfile?.semester) {
-    location.replace(`home.html?semester=${rxProfile.semester}`);
+    location.replace(dashboardUrl(landingDestination()));
     return;
   }
   renderChoices();
@@ -30,5 +30,5 @@ async function chooseSemester(value) {
     status.textContent = "Could not save that. Try again.";
     return;
   }
-  location.replace(`home.html?semester=${value}`);
+  location.replace(dashboardUrl(landingDestination()));
 }

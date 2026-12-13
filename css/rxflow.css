@@ -836,3 +836,31 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .news-app .admin-add-form { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 19px 18px; }
 .news-app .admin-add-form input { flex: 1 1 200px; width: auto; }
 .news-app .admin-add-form .admin-form-status { flex: 1 1 100%; }
+
+.module-list .module-outline > summary .outline-count {
+  width: auto;
+  min-width: 4.5ch;
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 1rem;
+  background: var(--soft);
+}
+.module-list .module-outline[open] > summary .outline-count,
+.module-list .module-outline > summary:hover .outline-count { background: var(--surface); }
+
+@media (max-width: 480px) {
+  .module-list .module-outline > summary { padding: 14px; gap: 10px; }
+  .module-list .module-outline > summary .outline-title { font-size: 1rem; }
+}
+
+.mcq-feed-bar:has(.quiz-save-warning:not([hidden])) { flex-wrap: wrap; }
+.quiz-save-warning {
+  flex-basis: 100%;
+  margin: 0;
+  padding: 8px 12px;
+  border-left: 3px solid currentColor;
+  background: var(--surface);
+  color: var(--error);
+  font-size: .9rem;
+  font-weight: 600;
+}
