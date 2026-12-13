@@ -12,6 +12,7 @@ whenSignedIn(async () => {
   const completed = progress.ids;
   const progressUpdates = [];
   let practiceRequest;
+  let moduleProgress;
 
   function groupLectures(lectures, getGroup) {
     const groups = new Map();
@@ -134,9 +135,11 @@ whenSignedIn(async () => {
     switcher.className = "segmented-control module-switch";
     switcher.setAttribute("role", "group");
     switcher.setAttribute("aria-label", `${module.title} content`);
-    const lecturesButton = createTextElement("button", `Lectures ${module.lectures.length}`);
+    const lecturesButton = createTextElement("button", "Lectures");
+    const progressButton = createTextElement("button", "Progress");
+    const progressPanel = moduleProgress(module, progressButton);
     const practiceButton = createTextElement("button", "MCQs");
-    for (const [button, icon] of [[lecturesButton, moduleViewIcons.lectures], [practiceButton, moduleViewIcons.examPractice]]) {
+    for (const [button, icon] of [[lecturesButton, moduleViewIcons.lectures], [progressButton, moduleViewIcons.progress], [practiceButton, moduleViewIcons.examPractice]]) {
       button.type = "button";
       button.className = "segment-button";
       button.insertAdjacentHTML("afterbegin", icon);
@@ -153,7 +156,7 @@ whenSignedIn(async () => {
         ? createSubjectContent(subject, returnLecture)
         : createSubject(subject, module.id, returnLecture));
     }
-    row.content.append(switcher, lecturesPanel, practicePanel);
+    row.content.append(switcher, lecturesPanel, progressPanel, practicePanel);
 
     let setupReady = false;
     const lectureIds = new Set(module.lectures.map(lecture => lecture.id));
@@ -167,7 +170,7 @@ whenSignedIn(async () => {
           ? question.moduleId === module.id
           : question.lectureIds?.some(id => lectureIds.has(id)));
         const questions = records.filter(isSessionQuestion);
-        practiceButton.lastChild.textContent = `MCQs ${questions.length}`;
+        practiceButton.setAttribute("aria-label", `MCQs (${questions.length})`);
         const subjectByLecture = new Map(module.lectures.map(lecture => [
           lecture.id,
           lecture.subject ?? { id: lecture.subjectId, title: lecture.subjectTitle }
@@ -219,39 +222,43 @@ whenSignedIn(async () => {
       }
     }
 
+    let examLink;
     function selectView(view) {
       const practice = view === "mcqs";
-      lecturesPanel.hidden = practice;
+      lecturesPanel.hidden = view !== "lectures";
+      progressPanel.hidden = view !== "progress";
       practicePanel.hidden = !practice;
-      for (const [button, active] of [[lecturesButton, !practice], [practiceButton, practice]]) {
+      if (examLink) examLink.hidden = !practice;
+      for (const [button, active] of [[lecturesButton, view === "lectures"], [progressButton, view === "progress"], [practiceButton, practice]]) {
         button.classList.toggle("active", active);
         button.setAttribute("aria-pressed", String(active));
       }
       if (practice) loadPractice();
     }
 
-    for (const [button, view] of [[lecturesButton, "lectures"], [practiceButton, "mcqs"]]) {
+    for (const [button, view] of [[lecturesButton, "lectures"], [progressButton, "progress"], [practiceButton, "mcqs"]]) {
       button.addEventListener("click", () => {
         selectView(view);
         history.replaceState(null, "", `?${new URLSearchParams({ semester, module: module.id, view })}`);
       });
     }
     if (module.lectures.some(lecture => lecture.module) && window.examModules?.[semester]?.includes(module.id)) {
-      const examLink = createTextElement("a", "Exam practice");
+      examLink = createTextElement("a", "Exam practice");
       examLink.className = "segment-button";
       examLink.href = "exam-practice.html?" + new URLSearchParams({ semester, module: module.id });
-      switcher.append(examLink);
+      practicePanel.before(examLink);
     }
 
     const requested = params.get("module") === module.id;
     row.details.open = requested || lectureIds.has(returnLecture?.id);
-    selectView(requested && params.get("view") === "mcqs" ? "mcqs" : "lectures");
+    selectView(requested && ["progress", "mcqs"].includes(params.get("view")) ? params.get("view") : "lectures");
     return row.details;
   }
 
   async function openLibrary() {
     const catalog = await loadCatalog(semester);
     const { lectures } = catalog;
+    moduleProgress = createModuleProgress(semester, lectures, progress);
     if (!lectures.length) {
       status.textContent = `No lectures for Semester ${semester} yet.`;
       return;
@@ -285,7 +292,7 @@ whenSignedIn(async () => {
   });
 
   progress.subscribe(() => {
-    for (const checkbox of moduleList.querySelectorAll("input[data-lecture-id]")) {
+    for (const checkbox of moduleList.querySelectorAll("input[data-lecture-id]:not(.module-progress input)")) {
       checkbox.checked = completed.has(checkbox.dataset.lectureId);
     }
     updateProgress();

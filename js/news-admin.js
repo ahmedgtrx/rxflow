@@ -96,6 +96,11 @@ function buildTopicForm() {
   title.required = true;
   const kind = document.createElement("select");
   kind.name = "kind";
+  const exam = document.createElement("select");
+  exam.name = "examScope";
+  exam.append(new Option("Unassigned", ""), new Option("Midterm", "midterm"),
+    new Option("Final", "final"), new Option("Midterm and final", "both"));
+  exam.disabled = !newsTagsAvailable;
   kind.append(new Option("Lecture", "lecture"), new Option("Clinical", "clinical"));
   const subject = document.createElement("select");
   subject.name = "subjectId";
@@ -117,6 +122,7 @@ function buildTopicForm() {
     heading,
     adminField("Title", title),
     adminField("Kind", kind),
+    adminField("Exam coverage", exam),
     adminField("Subject", subject),
     adminField("Lecture id (the completion tick)", lectureId),
     adminField("Note", note),
@@ -138,6 +144,7 @@ function openTopicForm(topic) {
   topicForm.reset();
   topicForm.elements.id.value = topic?.id ?? "";
   topicForm.elements.title.value = topic?.title ?? "";
+  topicForm.elements.examScope.value = topic?.examScope ?? "";
   topicForm.elements.kind.value = topic?.kind === "clinical" ? "clinical" : "lecture";
   fillSubjectSelect(topicForm.elements.subjectId, topic?.subjectId);
   topicForm.elements.lectureId.value = topic?.lectureId === topic?.id ? "" : topic?.lectureId ?? "";
@@ -187,6 +194,7 @@ async function submitTopicForm(event) {
   const topic = {
     id: existingId || newId(semester, "admin"),
     kind: form.elements.kind.value,
+    examScope: form.elements.examScope.value,
     subjectId: form.elements.subjectId.value,
     lectureId: form.elements.lectureId.value.trim(),
     title,
@@ -243,6 +251,13 @@ function buildItemForm() {
   const id = adminInput("id", "hidden");
   const title = adminInput("title", "text", "Department books are on the Drive");
   title.required = true;
+  const subjects = document.createElement("select");
+  subjects.name = "subjectIds";
+  subjects.multiple = true;
+  subjects.disabled = !newsTagsAvailable;
+  for (const subject of topicSubjects()) {
+    if (subject.id !== "general") subjects.append(new Option(subject.title, subject.id));
+  }
   const body = document.createElement("textarea");
   body.name = "body";
   body.rows = 3;
@@ -260,6 +275,7 @@ function buildItemForm() {
     id,
     heading,
     adminField("Title", title),
+    adminField("Subjects (leave empty for general news)", subjects),
     adminField("Body", body),
     adminField("Link label", linkLabel),
     adminField("Link URL", linkUrl),
@@ -279,6 +295,9 @@ function openItemForm(entry) {
   itemForm.reset();
   itemForm.elements.id.value = entry?.id ?? "";
   itemForm.elements.title.value = entry?.title ?? "";
+  for (const option of itemForm.elements.subjectIds.options) {
+    option.selected = entry?.subjectIds?.includes(option.value) ?? false;
+  }
   itemForm.elements.body.value = entry?.body ?? "";
   itemForm.elements.linkLabel.value = entry?.linkLabel ?? "";
   itemForm.elements.linkUrl.value = entry?.linkUrl ?? "";
@@ -314,6 +333,7 @@ async function submitItemForm(event) {
   const entry = {
     id: existingId || newId(semester, "news"),
     title,
+    subjectIds: Array.from(form.elements.subjectIds.selectedOptions, option => option.value),
     body: form.elements.body.value.trim(),
     linkLabel: form.elements.linkLabel.value.trim(),
     linkUrl: form.elements.linkUrl.value.trim(),

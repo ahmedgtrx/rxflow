@@ -297,6 +297,7 @@ window.newsDataBySemester["402"] = {
     },
     {
       id: "402-news-incision",
+      subjectIds: ["sur402-1", "gyna402"],
       title: "Incision Academy coursework counts for marks",
       body: "SUR 402-1 carries 3 marks and GYN 402 carries 5. Finish the required content at 70% or more, with your full four-part name and ID correct.",
       linkUrl: "https://academy.incision.care",

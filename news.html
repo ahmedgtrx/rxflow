@@ -21,9 +21,9 @@
       </div>
       <p id="news-status" class="empty-message" role="status">Loading news…</p>
 
-      <section class="rx-panel news-panel" aria-labelledby="topics-heading">
+      <section class="rx-panel news-panel" aria-labelledby="topics-heading" hidden>
         <div class="panel-heading">
-          <h2 id="topics-heading">Covered topics</h2>
+          <h2 id="topics-heading">Manage covered topics</h2>
           <span id="topics-count" class="news-count"></span>
         </div>
         <div class="topic-groups">
@@ -42,9 +42,9 @@
       </section>
 
       <section class="rx-panel news-panel" aria-labelledby="subject-news-heading">
-        <details id="news-details" class="news-details">
+        <details open id="news-details" class="news-details">
           <summary class="news-summary">
-            <h2 id="subject-news-heading">Subject news</h2>
+            <h2 id="subject-news-heading">All announcements</h2>
             <span id="items-count" class="news-count"></span>
           </summary>
           <ul id="items-list" class="news-items"></ul>
@@ -68,6 +68,7 @@
     <script src="js/search.js"></script>
     <script src="js/news-store.js"></script>
     <script src="js/news-admin.js"></script>
+    <script src="js/bulletin.js"></script>
     <script src="js/news.js"></script>
   </body>
 </html>
