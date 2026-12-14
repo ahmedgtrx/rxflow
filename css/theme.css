@@ -98,3 +98,11 @@ button, summary, select, input[type="checkbox"], input[type="radio"] { cursor: p
     transition: color .18s, background-color .18s, border-color .18s, box-shadow .18s;
   }
 }
+
+/* Native same-origin navigation keeps browser history and scroll restoration. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-group(root),
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation-duration: 180ms; }
+}

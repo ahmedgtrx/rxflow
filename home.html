@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Home | RxFlow</title>
+    <title>Schedule | RxFlow</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
     <script src="js/theme-init.js"></script>
@@ -24,7 +24,7 @@
             <h2 id="weekly-schedule">Weekly schedule</h2>
             <div id="schedule-controls" class="schedule-controls"></div>
           </div>
-            <p id="schedule-status" class="schedule-status" role="status">Loading schedule…</p>
+            <p id="schedule-status" class="schedule-status" role="status"><span class="skeleton"><span class="sr-only">Loading schedule…</span></span></p>
             <div class="calendar-scroll" tabindex="0" role="region" aria-label="Weekly timetable">
               <div id="week-calendar" class="week-calendar">
                 <div id="calendar-days" class="calendar-days"></div>
@@ -32,14 +32,6 @@
               </div>
             </div>
             <div id="exam-list" class="exam-days" hidden></div>
-        </section>
-        <section class="rx-panel assignment-panel">
-          <h2>Assignments</h2>
-          <ul id="active-assignments"></ul>
-          <details>
-            <summary>Completed ✅</summary>
-            <ul id="completed-assignments"></ul>
-          </details>
         </section>
     </main>
     <dialog id="schedule-event-details" class="schedule-event-details" aria-labelledby="schedule-event-title">
@@ -59,7 +51,6 @@
     <script src="js/exam-list.js"></script>
     <script src="js/search.js"></script>
     <script src="js/schedule-loader.js"></script>
-    <script src="js/assignments.js"></script>
-    <script src="js/schedule.js"></script>
+    <script type="module" src="js/schedule.js"></script>
   </body>
 </html>

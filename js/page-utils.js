@@ -1,3 +1,13 @@
+function showSkeleton(container, label) {
+  const placeholder = document.createElement("span");
+  placeholder.className = "skeleton";
+  const text = document.createElement("span");
+  text.className = "sr-only";
+  text.textContent = label;
+  placeholder.append(text);
+  container.replaceChildren(placeholder);
+}
+
 function loadScript(src) {
   return new Promise((resolve, reject) => {
     const script = document.createElement("script");
@@ -38,4 +48,11 @@ function createOptionButton(title, countLabel, onClick) {
   button.append(titleText, countText);
   button.addEventListener("click", () => onClick(button));
   return button;
+}
+
+// Keep the native value accurate while CSS animates just the visible fill.
+function setProgressValue(bar, value) {
+  bar.value = value;
+  bar.classList.add("animated-progress");
+  bar.style.setProperty("--progress-fill", `${bar.position * 100}%`);
 }

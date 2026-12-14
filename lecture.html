@@ -20,13 +20,10 @@
         <label id="lecture-completion" hidden></label>
       </header>
       <div id="lecture-switch" class="lecture-switch" hidden>
-        <div class="segmented-control" role="group" aria-label="Lecture view">
-          <button id="reading-button" class="segment-button active" type="button" aria-pressed="true" aria-controls="reading-panel">Lecture</button>
-          <button id="mcq-button" class="segment-button" type="button" aria-pressed="false" aria-controls="mcq-panel">MCQs</button>
-        </div>
+        <div class="segmented-control" role="group" aria-label="Lecture view"></div>
       </div>
       <div id="reading-panel">
-        <p id="lecture-status" role="status">Loading lecture…</p>
+        <p id="lecture-status" role="status"><span class="skeleton"><span class="sr-only">Loading lecture…</span></span></p>
         <article id="lecture-content" aria-labelledby="lecture-title"></article>
       </div>
       <section id="mcq-panel" aria-label="Practice questions" hidden></section>
@@ -41,6 +38,6 @@
     <script src="js/search.js"></script>
     <script src="js/library-catalog.js"></script>
     <script src="js/practice.js"></script>
-    <script src="js/lecture.js"></script>
+    <script type="module" src="js/lecture.js"></script>
   </body>
 </html>

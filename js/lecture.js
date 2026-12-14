@@ -1,3 +1,5 @@
+import { mountTabs, enterView } from "./view-tabs.js";
+
 if (new URLSearchParams(location.search).has("embed")) {
   document.addEventListener("keydown", event => {
     // "*" because a file:// page has the origin "null", which is not a valid target origin.
@@ -13,15 +15,14 @@ const lectureBack = document.getElementById("lecture-back");
 
 function setupLectureViews(semester, lectureId) {
   const viewSwitch = document.getElementById("lecture-switch");
-  const readingButton = document.getElementById("reading-button");
-  const mcqButton = document.getElementById("mcq-button");
   const readingPanel = document.getElementById("reading-panel");
   const mcqPanel = document.getElementById("mcq-panel");
 
   let request;
 
   async function displayQuestions() {
-    const status = createTextElement("p", "Loading MCQs…");
+    const status = document.createElement("p");
+    showSkeleton(status, "Loading MCQs…");
     status.setAttribute("role", "status");
     mcqPanel.replaceChildren(status);
 
@@ -41,29 +42,21 @@ function setupLectureViews(semester, lectureId) {
     }
   }
 
-  function showView(showMcqs) {
-    const mcqsAreVisible = !mcqPanel.hidden;
-    if (showMcqs === mcqsAreVisible) return;
-
+  const tabs = mountTabs(viewSwitch.querySelector(".segmented-control"), [
+    { value: "lecture", label: "Lecture", attributes: { id: "reading-button", "aria-controls": "reading-panel" } },
+    { value: "mcqs", label: "MCQs", attributes: { id: "mcq-button", "aria-controls": "mcq-panel" } }
+  ], "lecture", (value, direction) => {
+    const showMcqs = value === "mcqs";
     const wasPinned = viewSwitch.getBoundingClientRect().top <= 0;
     readingPanel.hidden = showMcqs;
     mcqPanel.hidden = !showMcqs;
-    readingButton.classList.toggle("active", !showMcqs);
-    mcqButton.classList.toggle("active", showMcqs);
-    readingButton.setAttribute("aria-pressed", String(!showMcqs));
-    mcqButton.setAttribute("aria-pressed", String(showMcqs));
-
-    if (wasPinned) lectureTitle.scrollIntoView({ block: "start" });
-  }
-
-  readingButton.addEventListener("click", () => showView(false));
-  mcqButton.addEventListener("click", () => {
-    showView(true);
-    request ??= displayQuestions();
+    if (showMcqs) request ??= displayQuestions();
+    if (direction && wasPinned) lectureTitle.scrollIntoView({ block: "start" });
+    enterView(showMcqs ? mcqPanel : readingPanel, direction);
   });
   viewSwitch.hidden = false;
   return async questionId => {
-    mcqButton.click();
+    tabs.select("mcqs");
     await request;
     const target = [...mcqPanel.querySelectorAll("[data-question-id]")]
       .find(card => card.dataset.questionId === questionId);
@@ -551,7 +544,7 @@ async function openLecture() {
   const completion = document.getElementById("lecture-completion");
   if (!document.body.classList.contains("embedded")) {
     const progress = progressStore("lecture", semester);
-    const checkbox = createLectureCompletion(lecture.id, lecture.title, progress);
+    const checkbox = createCompletionCheckbox("lecture", lecture.id, lecture.title, progress);
     const text = createTextElement("span", "");
     completion.append(checkbox, text);
     const render = () => {

@@ -111,9 +111,9 @@ function offerProgressImport() {
             const standalone = new Set(bulletin.topics.filter(t => t.lectureId === t.id).map(t => t.id));
             const topics = values.filter(id => standalone.has(id));
             if (!topics.length) continue;
-            const { error } = await supabaseClient.from("news_progress").upsert(
-              topics.map(id => ({ user_id: userId, news_id: "topic:" + id, semester })),
-              { onConflict: "user_id,news_id", ignoreDuplicates: true });
+            const { error } = await supabaseClient.from("topic_progress").upsert(
+              topics.map(id => ({ user_id: userId, topic_id: id, semester })),
+              { onConflict: "user_id,topic_id", ignoreDuplicates: true });
             if (error) throw error;
             for (const id of topics) values.splice(values.indexOf(id), 1);
           }

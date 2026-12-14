@@ -2,6 +2,7 @@
 let rxSession = null;
 let rxProfile = null;
 let authFailed = false;
+const profileKey = "rxflow:navigation-profile";
 const rxAuthReady = startSession();
 const rxOwnerReady = rxAuthReady.then(async () => {
   if (authFailed || !rxSession || !document.querySelector(".page-navigation")) return false;
@@ -18,6 +19,8 @@ function whenSignedIn(render) {
 }
 
 function showRetry(message) {
+  document.querySelectorAll(".skeleton").forEach(placeholder => placeholder.remove());
+  document.querySelector(".profile-name")?.removeAttribute("aria-busy");
   const status = document.querySelector("#hero-session, #callback-status, #onboarding-status") ||
     document.body.insertBefore(document.createElement("p"), document.body.firstChild);
   status.setAttribute("role", "alert");
@@ -28,6 +31,46 @@ function showRetry(message) {
   status.replaceChildren(message + " ", retry);
 }
 
+// Only navigation details are reusable. Session and permissions stay live.
+function navigationProfile(userId) {
+  if (!document.querySelector(".page-navigation") || document.body.classList.contains("profile-app")) return null;
+  try {
+    const cached = JSON.parse(sessionStorage.getItem(profileKey));
+    if (cached?.id === userId && cached.expires > Date.now()) return cached;
+  } catch {}
+  return null;
+}
+
+function cacheNavigationProfile(profile) {
+  try {
+    if (!profile) return sessionStorage.removeItem(profileKey);
+    const { id, semester, avatar_url } = profile;
+    const expires = Date.now() + 5 * 60 * 1000;
+    sessionStorage.setItem(profileKey, JSON.stringify({ id, semester, avatar_url, expires }));
+  } catch {}
+}
+
+async function loadProfile(user) {
+  const cached = navigationProfile(user.id);
+  if (cached) return cached;
+  const { data, error } = await supabaseClient.from("profiles")
+    .select("id, semester, full_name, avatar_url, migrated_at").eq("id", user.id).maybeSingle();
+  if (error) throw error;
+  let profile = data;
+  if (!profile) {
+    const meta = user.user_metadata ?? {};
+    const created = await supabaseClient.from("profiles").upsert({
+      id: user.id,
+      full_name: meta.full_name ?? meta.name ?? "",
+      avatar_url: meta.avatar_url ?? meta.picture ?? ""
+    }).select().single();
+    if (created.error) throw created.error;
+    profile = created.data;
+  }
+  if (rxSession?.user.id === user.id) cacheNavigationProfile(profile);
+  return profile;
+}
+
 async function startSession() {
   try {
     if (!supabaseClient) throw new Error("The sign-in service is unavailable.");
@@ -36,6 +79,7 @@ async function startSession() {
     rxSession = data.session;
     const page = location.pathname.split("/").pop() || "index.html";
     if (!rxSession) {
+      cacheNavigationProfile(null);
       if (!["index.html", "auth-callback.html"].includes(page)) {
         const next = page + location.search + location.hash;
         location.replace("index.html?next=" + encodeURIComponent(next));
@@ -45,6 +89,7 @@ async function startSession() {
     const user = rxSession.user;
     supabaseClient.auth.onAuthStateChange?.((event, session) => {
       if (event === "SIGNED_OUT" || (session && session.user.id !== user.id)) {
+        cacheNavigationProfile(null);
         rxSession = rxProfile = null;
         location.replace("index.html");
       }
@@ -54,20 +99,7 @@ async function startSession() {
       const result = await supabaseClient.auth.getSession();
       if (result.data?.session?.user.id !== user.id) location.replace("index.html");
     });
-    const profile = await supabaseClient.from("profiles")
-      .select("id, semester, full_name, avatar_url, migrated_at").eq("id", user.id).maybeSingle();
-    if (profile.error) throw profile.error;
-    rxProfile = profile.data;
-    if (!rxProfile) {
-      const meta = user.user_metadata ?? {};
-      const created = await supabaseClient.from("profiles").upsert({
-        id: user.id,
-        full_name: meta.full_name ?? meta.name ?? "",
-        avatar_url: meta.avatar_url ?? meta.picture ?? ""
-      }).select().single();
-      if (created.error) throw created.error;
-      rxProfile = created.data;
-    }
+    rxProfile = await loadProfile(user);
     if (typeof initializeNavigation === "function") initializeNavigation();
   } catch (error) {
     authFailed = true;
@@ -121,13 +153,14 @@ async function setSemester(value) {
     const { error, data } = await supabaseClient.rpc("set_my_semester", { p_semester: value });
     if (error || data !== value) return false;
     rxProfile.semester = value;
+    cacheNavigationProfile(rxProfile);
     return true;
   } catch { return false; }
   finally { savingSemester = false; }
 }
 
 function dashboardUrl(next = "") {
-  if (rxProfile?.semester) return next || "home.html?semester=" + rxProfile.semester;
+  if (rxProfile?.semester) return next || "library.html?semester=" + rxProfile.semester;
   return next ? "onboarding.html?next=" + encodeURIComponent(next) : "onboarding.html";
 }
 

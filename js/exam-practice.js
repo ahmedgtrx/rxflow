@@ -1,11 +1,11 @@
+import { mountTabs, enterView } from "./view-tabs.js";
+
 const examBack = document.getElementById("exam-back");
 const examViewSwitch = document.getElementById("exam-view-switch");
 const examModule = document.getElementById("exam-module");
 const examControls = document.getElementById("exam-controls");
-const examButtons = [...examControls.querySelectorAll("[data-exam]")];
 const highPriority = document.getElementById("exam-high-priority");
 const examPriorityControl = document.getElementById("exam-priority-control");
-const topicButton = examButtons.find(button => button.dataset.exam === "topics");
 const examStatus = document.getElementById("exam-status");
 const examTopics = document.getElementById("exam-topics");
 const examTopicBack = document.getElementById("exam-topic-back");
@@ -184,15 +184,15 @@ async function openExamPractice() {
   const hasTopicPractice = moduleQuestions.some(question => question.showInExamPractice || question.showAsWritten);
   const hasExamStages = moduleQuestions.some(question => question.examStages?.length);
   const showTopicsDirectly = !panelConfig?.stages && hasTopicPractice && !hasExamStages;
-  let selectedExam = examButtons[0];
+  let selectedExam = "midterm";
 
   function displayQuestions() {
-    const showTopics = showTopicsDirectly || selectedExam === topicButton;
+    const showTopics = showTopicsDirectly || selectedExam === "topics";
     examPriorityControl.hidden = showTopics;
     examTopics.hidden = true;
     examTopicBack.hidden = true;
     examTopicTitle.hidden = true;
-    const configuredPanels = showTopics ? panelConfig?.topics : panelConfig?.stages?.[selectedExam.dataset.exam];
+    const configuredPanels = showTopics ? panelConfig?.topics : panelConfig?.stages?.[selectedExam];
     const filterByPriority = !showTopics && highPriority.checked;
 
     function resolvePanel(panel) {
@@ -234,7 +234,7 @@ async function openExamPractice() {
         if (configuredTopicIds.has(question.id)) continue;
         if (!question.showInExamPractice && !question.showAsWritten && !question.examStages?.length) continue;
       } else {
-        if (!question.examStages?.includes(selectedExam.dataset.exam)) continue;
+        if (!question.examStages?.includes(selectedExam)) continue;
         if (highPriority.checked && question.priority !== "high") continue;
       }
       const topic = question.topic;
@@ -246,7 +246,7 @@ async function openExamPractice() {
     if (groups.size === 0 && panels.length === 0) {
       const priority = filterByPriority ? "high-priority " : "";
       examStatus.textContent = showTopics ? "No questions for this module yet." :
-        `No ${priority}${selectedExam.textContent.toLowerCase()} questions for this module yet.`;
+        `No ${priority}${selectedExam} questions for this module yet.`;
       return;
     }
 
@@ -268,19 +268,21 @@ async function openExamPractice() {
     return;
   }
 
-  topicButton.hidden = !(panelConfig?.topics || hasTopicPractice);
-  for (const button of examButtons) {
-    button.addEventListener("click", () => {
-      if (selectedExam === button) return;
-      selectedExam.classList.remove("active");
-      selectedExam.setAttribute("aria-pressed", "false");
-      selectedExam = button;
-      selectedExam.classList.add("active");
-      selectedExam.setAttribute("aria-pressed", "true");
-      displayQuestions();
-    });
+  const stages = { midterm: "Midterm", final: "Final" };
+  if (panelConfig?.topics || hasTopicPractice) stages.topics = "By topic";
+  const items = Object.entries(stages).map(([value, label]) => ({
+    value, label, attributes: { "data-exam": value, "aria-controls": value === "topics" ? "exam-topics" : "exam-questions" }
+  }));
+  function refresh(direction) {
+    displayQuestions();
+    enterView(examStatus.textContent ? examStatus : examTopics.hidden ? examQuestions : examTopics, direction);
   }
-  highPriority.addEventListener("change", displayQuestions);
+  mountTabs(examControls.querySelector(".segmented-control"), items, selectedExam, (value, direction) => {
+    if (!direction) return;
+    selectedExam = value;
+    refresh(direction);
+  });
+  highPriority.addEventListener("change", () => refresh(highPriority.checked ? 1 : -1));
   examControls.hidden = false;
   displayQuestions();
 }

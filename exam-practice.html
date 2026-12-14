@@ -21,14 +21,10 @@
       <h1>Exam Practice</h1>
       <h2 id="exam-module" hidden></h2>
       <div id="exam-controls" hidden>
-        <div class="segmented-control" role="group" aria-label="Exam">
-          <button class="segment-button active" type="button" data-exam="midterm" aria-pressed="true" aria-controls="exam-questions">Midterm</button>
-          <button class="segment-button" type="button" data-exam="final" aria-pressed="false" aria-controls="exam-questions">Final</button>
-          <button class="segment-button" type="button" data-exam="topics" aria-pressed="false" aria-controls="exam-topics" hidden>By topic</button>
-        </div>
+        <div class="segmented-control" role="group" aria-label="Exam"></div>
         <label id="exam-priority-control"><input id="exam-high-priority" type="checkbox"> High priority only</label>
       </div>
-      <p id="exam-status" class="empty-message" role="status">Loading Exam Practice…</p>
+      <p id="exam-status" class="empty-message" role="status"><span class="skeleton"><span class="sr-only">Loading Exam Practice…</span></span></p>
       <button id="exam-topic-back" class="library-back" type="button" hidden>← Back to topics</button>
       <h3 id="exam-topic-title" tabindex="-1" hidden></h3>
       <div id="exam-topics" class="library-options" hidden></div>
@@ -42,6 +38,6 @@
     <script src="js/search.js"></script>
     <script src="js/library-catalog.js"></script>
     <script src="js/practice.js"></script>
-    <script src="js/exam-practice.js"></script>
+    <script type="module" src="js/exam-practice.js"></script>
   </body>
 </html>

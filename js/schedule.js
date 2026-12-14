@@ -1,3 +1,6 @@
+import { ViewTabs, enterView } from "./view-tabs.js";
+import { createElement as h, createRoot, useLayoutEffect, useRef, useState } from "./vendor/schedule-react.js";
+
 const weekCalendar = document.getElementById("week-calendar");
 const calendarDays = document.getElementById("calendar-days");
 const calendarBody = document.getElementById("calendar-body");
@@ -25,8 +28,7 @@ const timeColumnWidth = 64;
 const minDayWidth = 128;
 
 let currentSchedule = null;
-let selectedKind = "lecture";
-let selectedGroup = "";
+const controlsRoot = createRoot(scheduleControls);
 let loadRequest = 0;
 let currentCalendarStart = null;
 let currentCalendarEnd = null;
@@ -66,83 +68,87 @@ function getGroupsForKind(kind) {
     : currentSchedule.practicalGroups;
 }
 
-function groupKey() {
-  return accountKey(currentSchedule.semester + ":group:" + selectedKind);
+function groupKey(kind) {
+  return accountKey(currentSchedule.semester + ":group:" + kind);
 }
 
-function preferredGroup() {
-  const groups = getGroupsForKind(selectedKind);
+function preferredGroup(kind) {
+  const groups = getGroupsForKind(kind);
   try {
-    const saved = localStorage.getItem(groupKey());
+    const saved = localStorage.getItem(groupKey(kind));
     if (groups.includes(saved)) return saved;
   } catch {}
   return groups[0] ?? "";
 }
 
-function createKindButton(kind, label) {
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = "segment-button";
-  button.textContent = label;
-  button.dataset.kind = kind;
-  button.setAttribute("aria-pressed", String(selectedKind === kind));
-  button.classList.toggle("active", selectedKind === kind);
-  button.addEventListener("click", () => {
-    selectedKind = kind;
-    selectedGroup = preferredGroup();
-    displayControls();
-    scheduleControls.querySelector("[aria-pressed=true]").focus();
-    displaySchedule();
+const kinds = ["lecture", "practical", "exam"];
+
+function ScheduleControls() {
+  const [{ kind, group }, setSelection] = useState(() => ({
+    kind: "lecture", group: preferredGroup("lecture")
+  }));
+  const previousKind = useRef(kind);
+  const groups = getGroupsForKind(kind);
+
+  // Keep the existing timetable and exam renderers outside the React root.
+  useLayoutEffect(() => {
+    const direction = Math.sign(kinds.indexOf(kind) - kinds.indexOf(previousKind.current));
+    previousKind.current = kind;
+    const exams = kind === "exam";
+    scheduleTitle.textContent = exams ? "Exam schedule" : "Weekly schedule";
+    calendarScroll.hidden = exams;
+    examList.hidden = !exams;
+
+    let active = true;
+    let animation;
+    if (exams) {
+      displayExams(() => active).then(() => {
+        if (active) animation = enterView(examList, direction);
+      });
+    } else {
+      displaySchedule(kind, group);
+      animation = enterView(calendarScroll, direction);
+    }
+
+    function refresh() {
+      if (!document.hidden && !exams) updateNowLine(kind, group);
+    }
+    const timer = setInterval(refresh, 60000);
+    document.addEventListener("visibilitychange", refresh);
+    return () => {
+      active = false;
+      animation?.cancel();
+      clearInterval(timer);
+      document.removeEventListener("visibilitychange", refresh);
+    };
+  }, [kind, group]);
+
+  function changeGroup(event) {
+    const group = event.target.value;
+    try { localStorage.setItem(groupKey(kind), group); } catch {}
+    setSelection({ kind, group });
+  }
+
+  const labels = { lecture: "Lectures", practical: currentSchedule.practicalLabel, exam: "Exams" };
+  const buttons = h(ViewTabs, {
+    selected: kind,
+    items: kinds.map(value => ({ value, label: labels[value], attributes: { "data-kind": value } })),
+    onSelect: value => setSelection({ kind: value, group: preferredGroup(value) })
   });
-  return button;
+  const controls = [
+    h("div", { key: "tabs", className: "segmented-control", role: "group", "aria-label": "Schedule type" }, buttons)
+  ];
+  if (groups.length) {
+    controls.push(
+      h("label", { key: "label", htmlFor: "schedule-group" }, kind === "lecture" ? "Lecture group" : "Student group"),
+      h("select", { key: "group", id: "schedule-group", value: group, onChange: changeGroup },
+        groups.map(value => h("option", { key: value, value }, value)))
+    );
+  }
+  return controls;
 }
 
-function displayControls() {
-  scheduleControls.textContent = "";
-
-  const kindControl = document.createElement("div");
-  kindControl.className = "segmented-control";
-  kindControl.setAttribute("role", "group");
-  kindControl.setAttribute("aria-label", "Schedule type");
-  kindControl.append(
-    createKindButton("lecture", "Lectures"),
-    createKindButton("practical", currentSchedule.practicalLabel),
-    createKindButton("exam", "Exams")
-  );
-  scheduleControls.append(kindControl);
-
-  const groups = getGroupsForKind(selectedKind);
-  if (groups.length === 0) {
-    return;
-  }
-
-  if (!groups.includes(selectedGroup)) {
-    selectedGroup = groups[0];
-  }
-
-  const groupLabel = document.createElement("label");
-  const groupSelect = document.createElement("select");
-  groupLabel.htmlFor = "schedule-group";
-  groupLabel.textContent = selectedKind === "lecture" ? "Lecture group" : "Student group";
-  groupSelect.id = "schedule-group";
-
-  for (const group of groups) {
-    const option = document.createElement("option");
-    option.value = group;
-    option.textContent = group;
-    groupSelect.append(option);
-  }
-
-  groupSelect.value = selectedGroup;
-  groupSelect.addEventListener("change", () => {
-    selectedGroup = groupSelect.value;
-    try { localStorage.setItem(groupKey(), selectedGroup); } catch {}
-    displaySchedule();
-  });
-  scheduleControls.append(groupLabel, groupSelect);
-}
-
-function getVisibleEntries() {
+function getVisibleEntries(selectedKind, selectedGroup) {
   const groups = getGroupsForKind(selectedKind);
   return currentSchedule.entries.filter(entry => {
     if (entry.kind !== selectedKind) {
@@ -243,17 +249,17 @@ function createEvent({ entry, start, end, lane }, calendarStart, laneCount) {
 
 // Exam dates are not weekly classes, so they get a dated list in the same
 // panel instead of a place on the week grid.
-async function displayExams() {
+async function displayExams(isActive) {
   const semester = currentSchedule.semester;
   examList.replaceChildren();
-  scheduleStatus.textContent = `Loading Semester ${semester} exams…`;
+  showSkeleton(scheduleStatus, `Loading Semester ${semester} exams…`);
   try {
     await loadExamData();
   } catch {
-    if (selectedKind === "exam") scheduleStatus.textContent = "Could not load exam dates.";
+    if (isActive()) scheduleStatus.textContent = "Could not load exam dates.";
     return;
   }
-  if (selectedKind !== "exam" || currentSchedule?.semester !== semester) return;
+  if (!isActive()) return;
   if (!renderExamList(examList, semester)) {
     scheduleStatus.textContent = `No exam dates for Semester ${semester} yet.`;
     const note = document.createElement("p");
@@ -269,17 +275,8 @@ async function displayExams() {
   scheduleStatus.textContent = "";
 }
 
-function displaySchedule() {
-  const showingExams = selectedKind === "exam";
-  scheduleTitle.textContent = showingExams ? "Exam schedule" : "Weekly schedule";
-  calendarScroll.hidden = showingExams;
-  examList.hidden = !showingExams;
-  if (showingExams) {
-    displayExams();
-    return;
-  }
-
-  const visibleEntries = getVisibleEntries();
+function displaySchedule(kind, group) {
+  const visibleEntries = getVisibleEntries(kind, group);
   const dayLayouts = days.map(day => getDayLayout(visibleEntries.filter(entry => entry.day === day)));
   const laneCounts = dayLayouts.map(blocks => Math.max(1, ...blocks.map(block => block.laneEnds.length)));
   const totalLanes = laneCounts.reduce((total, count) => total + count, 0);
@@ -382,14 +379,14 @@ function displayNowLine(nowMinutes) {
   column.append(line);
 }
 
-function updateNowLine() {
+function updateNowLine(kind, group) {
   const line = calendarBody.querySelector(".now-line");
   if (calendarScroll.hidden || !line || currentCalendarStart === null) {
     return;
   }
 
   if (!calendarDays.children[getTodayIndex() + 1]?.hasAttribute("aria-current")) {
-    displaySchedule();
+    displaySchedule(kind, group);
     return;
   }
   const nowMinutes = getNowMinutes();
@@ -403,7 +400,7 @@ function updateNowLine() {
 
 function clearSchedule() {
   currentSchedule = null;
-  scheduleControls.textContent = "";
+  controlsRoot.render(null);
   calendarDays.textContent = "";
   calendarBody.textContent = "";
   examList.replaceChildren();
@@ -415,10 +412,9 @@ async function openSemester(semester) {
   const request = ++loadRequest;
   clearSchedule();
   scheduleHeading.textContent = `Semester ${semester}`;
-  scheduleStatus.textContent = `Loading Semester ${semester}…`;
+  showSkeleton(scheduleStatus, `Loading Semester ${semester}…`);
   history.replaceState(null, "", `?semester=${semester}`);
   setNavigationSemester(semester);
-  void openAssignments(semester);
 
   try {
     const schedule = await loadScheduleData(semester);
@@ -427,10 +423,7 @@ async function openSemester(semester) {
     }
 
     currentSchedule = schedule;
-    selectedKind = "lecture";
-    selectedGroup = preferredGroup();
-    displayControls();
-    displaySchedule();
+    controlsRoot.render(h(ScheduleControls, { key: semester }));
   } catch (error) {
     if (request === loadRequest) {
       clearSchedule();
@@ -438,10 +431,5 @@ async function openSemester(semester) {
     }
   }
 }
-
-setInterval(updateNowLine, 60000);
-document.addEventListener("visibilitychange", () => {
-  if (!document.hidden) updateNowLine();
-});
 
 whenSignedIn(() => openSemester(getSelectedSemester()));

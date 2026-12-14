@@ -28,6 +28,52 @@
 .rx-app:is(.lecture-app, .exam-practice-app) main, #module-quiz { max-width: 880px; margin-inline: auto; }
 .rx-app.profile-app main { max-width: 720px; }
 
+/* The status text stays available to screen readers until the content replaces it. */
+.skeleton {
+  display: grid;
+  gap: 12px;
+  padding-block: 12px;
+}
+.skeleton::before, .skeleton::after, .profile-name[aria-busy="true"]::before {
+  content: "";
+  display: block;
+  height: 14px;
+  border-radius: 8px;
+  background: var(--line);
+}
+.skeleton::before { width: 62%; }
+.skeleton::after { width: 88%; height: 10px; }
+.profile-name[aria-busy="true"]::before { width: min(60%, 12rem); height: .8em; margin: auto; }
+#library-status .skeleton {
+  padding: 22px;
+  margin-bottom: 12px;
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+#library-status .skeleton:first-child { padding-block: 38px; }
+#schedule-status .skeleton::before, #schedule-status .skeleton::after {
+  width: 100%;
+  height: 32px;
+  --columns: linear-gradient(to right, black calc(100% - 5px), transparent 0) 0 0 / calc(100% / 6) 100%;
+  mask: var(--columns);
+}
+#schedule-status .skeleton::after {
+  height: clamp(150px, 36vh, 320px);
+  mask: var(--columns), linear-gradient(black calc(100% - 5px), transparent 0) 0 0 / 100% 25%;
+  mask-composite: intersect;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton::before, .skeleton::after, .profile-name[aria-busy="true"]::before {
+    background-image: linear-gradient(105deg, transparent 35%, var(--surface) 50%, transparent 65%);
+    background-size: 250% 100%;
+    animation: shimmer 1.6s ease-in-out infinite;
+  }
+}
+@keyframes shimmer {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
+}
+
 /* Keep the reading and quiz toolbars at the top of their own scroll views. */
 .app-header {
   position: relative;
@@ -35,9 +81,9 @@
   border-bottom: 1px solid var(--line);
   background-color: var(--surface);
 }
-@media (min-width: 1040px) {
-  .rx-app:not(.lecture-app):not(:has(#module-quiz:not([hidden]))) .app-header { position: sticky; top: 0; }
-  html:has(.rx-app) { scroll-padding-top: 84px; }
+html:has(.rx-app .app-header):not(:has(.lecture-app, .reader-header, #module-quiz:not([hidden]), .embedded)) {
+  scroll-padding-top: var(--header-clearance, 84px);
+  & .app-header { position: sticky; top: 0; }
 }
 .header-inner, .app-brand, .header-actions, .header-semester { display: flex; align-items: center; gap: 10px; }
 .header-inner { padding-block: 15px; justify-content: space-between; }
@@ -90,6 +136,17 @@ html[data-semester-owner] .header-semester { display: flex; }
   color: var(--muted);
 }
 .navigation-link::after { content: attr(aria-label); }
+.navigation-link.has-updates { position: relative; }
+.navigation-link.has-updates::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
 .navigation-link svg, .navigation-link .nav-avatar { width: 21px; height: 21px; }
 .navigation-link .nav-avatar { border-radius: 50%; object-fit: cover; }
 .navigation-link:hover { background-color: var(--inset); color: var(--text); }
@@ -114,6 +171,7 @@ html[data-semester-owner] .header-semester { display: flex; }
   .navigation-link { flex: 1; flex-direction: column; gap: 2px; padding: 6px 2px; min-height: 54px; font-size: .72rem; border-radius: 16px; }
 }
 @media (max-width: 700px) {
+  html { --header-clearance: 124px; }
   .header-inner { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; padding-block: 11px; }
   .app-brand { font-size: 1.35rem; gap: 8px; }
   .brand-mark { width: 33px; height: 33px; border-radius: 10px; }
@@ -173,13 +231,36 @@ html[data-semester-owner] .header-semester { display: flex; }
 .schedule-panel .schedule-status { margin: 6px 19px; }
 .schedule-panel .week-calendar { border-width: 1px 0 0; border-radius: 0; }
 .schedule-panel { overflow: hidden; }
-.assignment-panel { margin-top: 18px; padding: 20px clamp(14px, 2vw, 22px); }
-.assignment-panel li label { display: flex; align-items: flex-start; gap: 12px; cursor: pointer; font-size: .95rem; }
-.assignment-panel input { flex: none; width: 17px; height: 17px; margin: 3px 0; }
-.assignment-panel ul { margin-block: 12px; }
-.assignment-panel details { border-top: 1px solid var(--line); padding-top: 14px; color: var(--muted); font-size: .875rem; }
-.assignment-panel summary { width: fit-content; font-weight: 600; }
-.news-app #news-status:not(:empty), .news-item { padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.updates-filter { display: flex; width: fit-content; margin: 0 auto 18px; }
+.updates-filter .segment-button { padding-inline: clamp(8px, 3vw, 18px); }
+.updates-filter span:not(:empty) {
+  display: inline-block; min-width: 1.5em; padding: 0 4px; border-radius: 20px;
+  font-size: .8em; background: var(--soft); color: var(--accent);
+}
+.news-app .update-panel { margin-bottom: 14px; padding: 18px clamp(14px, 2vw, 22px); overflow: visible; }
+.update-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.update-heading h2 { margin: 0; font-size: 1.12rem; }
+.update-heading .admin-button { flex: none; }
+.update-panel [role=status]:empty { display: none; }
+.update-panel [role=status] { color: var(--muted); font-size: .86rem; }
+.news-app .update-panel .news-items { margin: 0; padding: 0; gap: 0; }
+.news-app .update-panel .news-entry {
+  position: relative; padding: 16px 0; gap: 4px; min-width: 0; overflow-wrap: anywhere;
+  background: transparent; border: 0; border-radius: 0;
+}
+.news-app .update-panel .news-entry + .news-entry { border-top: 1px solid var(--line); }
+.news-app .update-panel .news-entry:has(.topic-admin) { padding-right: 40px; }
+.update-panel .news-entry .topic-admin { position: absolute; right: 0; top: 12px; }
+.update-panel .update-meta { margin-left: 28px; color: var(--muted); font-size: .81rem; font-weight: 550; }
+.update-meta[data-state="Overdue"] { color: var(--error); }
+.update-meta[data-state="Due soon"] { color: light-dark(#995106, #ffc670); }
+.update-meta[data-state="Upcoming"] { color: light-dark(#127045, #73dba3); }
+.news-app .update-panel .admin-form { margin: 14px 0; grid-template-columns: minmax(0, 1fr); }
+.update-panel .admin-field > * { min-width: 0; }
+.update-panel details { border-top: 1px solid var(--line); padding-top: 14px; color: var(--muted); font-size: .875rem; }
+.update-panel summary { cursor: pointer; width: fit-content; font-weight: 600; }
+.news-app #news-status:not(:empty):not(:has(.skeleton)), .news-item { padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+#news-status:has(.skeleton) { margin: 0; }
 .news-app .news-item + .news-item { margin-top: 12px; }
 /* Let the summary and progress track share the left side of the illustration. */
 .progress-panel { display: flex; align-items: center; gap: 18px; }
@@ -732,7 +813,7 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 }
 .news-app .admin-status.is-error { color: var(--error); }
 .news-app .admin-controls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-.news-app .news-entry .admin-controls { margin-left: 28px; }
+.news-app .news-entry > .admin-controls { margin-left: 28px; }
 .news-app .admin-button {
   display: inline-flex;
   align-items: center;
@@ -877,12 +958,73 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .coverage-controls > * { flex: 1 1 100px; min-width: 0; padding: 8px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 9px; }
 .coverage-controls input { flex-basis: 160px; }
 .coverage-count { font-size: .82rem; color: var(--muted); margin: 12px 0 4px; }
+.module-progress .coverage h3 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.module-progress .news-actions:not(:empty) { margin-top: 12px; text-align: right; }
+.module-progress .admin-form { margin: 10px 0; grid-template-columns: minmax(0, 1fr); }
+.module-progress .admin-field select { min-width: 0; }
+.module-progress .admin-subjects { display: grid; gap: 6px; border: 0; padding: 0; min-width: 0; }
+.module-progress .admin-subjects label { display: flex; align-items: center; gap: 8px; }
+.module-progress .admin-subjects input { width: 18px; min-height: 18px; }
+.module-progress .admin-shared { margin: 0; color: var(--muted); }
 .module-progress .news-items { padding: 12px 0 0; }
 .module-progress [hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .topic-ring { transition: stroke-dashoffset .25s ease; }
+}
 @media (max-width: 430px) {
   .module-switch .segment-button { gap: 4px; font-size: .8rem; padding-inline: 1px; }
   .module-switch .segment-button svg { width: 16px; height: 16px; }
 }
 @media (max-width: 360px) {
-  .module-switch .segment-button svg { display: none; }
+  .module-switch .segment-button svg:not(:has(.topic-ring)) { display: none; }
+}
+
+.module-icon { display: contents; }
+
+@keyframes rx-reveal {
+  from { opacity: .25; translate: 0 -5px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rx-search {
+    from { opacity: 0; transform: translateY(-4px) scaleY(.96); }
+    to { opacity: 1; transform: none; }
+  }
+  .search-results:not([hidden]) {
+    transform-origin: top;
+    animation: rx-search 160ms ease-out;
+  }
+  #semester-dialog[open], .schedule-event-details[open],
+  .mcq-feedback:not(:empty), .module-progress :is(.subject-news, .coverage):not([hidden]) {
+    animation: rx-reveal 180ms ease-out;
+  }
+  .profile-row input { transition: background-color 180ms; }
+  .profile-row input::before, .module-outline summary::before { transition: transform 180ms ease; }
+  .mcq-question label { transition: background-color 160ms, border-color 160ms, color 160ms; }
+  @media (forced-colors: none) {
+    .rx-app progress.animated-progress {
+      background-image: linear-gradient(var(--accent), var(--accent));
+      background-size: var(--progress-fill) 100%;
+      background-repeat: no-repeat;
+      transition: background-size 220ms ease-out;
+    }
+    .rx-app progress.animated-progress::-webkit-progress-bar { background: transparent; }
+    .rx-app progress.animated-progress::-webkit-progress-value { background: transparent; }
+    .rx-app progress.animated-progress::-moz-progress-bar { background: transparent; }
+  }
+
+  @supports (interpolate-size: allow-keywords) and selector(details::details-content) {
+    .module-outline::details-content, .module-outline details::details-content {
+      interpolate-size: allow-keywords;
+      block-size: 0;
+      opacity: 0;
+      overflow: clip;
+      transition: block-size 220ms ease, opacity 160ms ease, content-visibility 220ms allow-discrete;
+    }
+    .module-outline[open]::details-content, .module-outline details[open]::details-content {
+      block-size: auto;
+      opacity: 1;
+    }
+  }
 }

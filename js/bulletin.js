@@ -12,7 +12,7 @@ function externalLink(url, label, className) {
   return link;
 }
 
-function renderBulletinTopic(topic, { id, store }, menu) {
+function renderBulletinTopic(topic, store, menu) {
   const item = document.createElement("li");
   const row = document.createElement("div");
   const text = document.createElement("div");
@@ -27,7 +27,7 @@ function renderBulletinTopic(topic, { id, store }, menu) {
   label.className = "news-entry-head news-topic-head";
   title.className = "topic-title";
   title.textContent = topic.title;
-  label.append(createLectureCompletion(id, topic.title, store), title);
+  label.append(createCompletionCheckbox("topic", topic.id, topic.title, store), title);
   text.append(label);
   const exam = { midterm: "Midterm", final: "Final", both: "Midterm & final" }[topic.examScope];
   if (topic.note || exam) {
@@ -49,7 +49,7 @@ function renderBulletinTopic(topic, { id, store }, menu) {
   return item;
 }
 
-function renderBulletinItem(entry, newsProgress, controls) {
+function renderBulletinItem(entry, store, controls, kind = "news") {
   const item = document.createElement("li");
   const label = document.createElement("label");
   const checkbox = document.createElement("input");
@@ -58,8 +58,8 @@ function renderBulletinItem(entry, newsProgress, controls) {
   item.className = "news-entry";
   label.className = "news-entry-head";
   checkbox.type = "checkbox";
-  checkbox.checked = newsProgress.ids.has(entry.id);
-  checkbox.dataset.newsId = entry.id;
+  checkbox.checked = store.ids.has(entry.id);
+  checkbox.dataset[kind + "Id"] = entry.id;
   title.className = "news-entry-title";
   title.textContent = entry.title;
   label.append(checkbox, title);
@@ -76,7 +76,14 @@ function renderBulletinItem(entry, newsProgress, controls) {
   }
 
   checkbox.addEventListener("change", () => {
-    newsProgress.set(entry.id, checkbox.checked);
+    const panel = item.closest(".update-panel");
+    const index = [...item.parentElement.children].indexOf(item);
+    const list = item.parentElement;
+    store.set(entry.id, checkbox.checked);
+    if (panel && !item.isConnected) {
+      const boxes = list.querySelectorAll("input[type=checkbox]");
+      (boxes[Math.min(index, boxes.length - 1)] || panel.querySelector("summary")).focus();
+    }
   });
 
   if (controls) item.append(controls);

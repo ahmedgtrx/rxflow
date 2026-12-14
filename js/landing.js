@@ -7,9 +7,7 @@ rxAuthReady.then(() => {
     return;
   }
   if (rxSession) {
-    const name = rxProfile.full_name?.trim();
-    document.getElementById("hero-session").textContent = name ? "Signed in as " + name : "You are signed in";
-    startButton.textContent = rxProfile.semester ? "Continue to your dashboard" : "Finish setting up";
+    startButton.textContent = rxProfile.semester ? "Open RxFlow" : "Finish setting up";
     startButton.onclick = () => location.assign(dashboardUrl(landingDestination()));
     return;
   }

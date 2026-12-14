@@ -50,6 +50,7 @@ function newsItemFromRow(row) {
   return {
     id: row.id,
     title: row.title ?? "",
+    updatedAt: row.updated_at,
     subjectIds: row.subject_ids ?? (row.id === "402-news-incision" ? ["sur402-1", "gyna402"] : []),
     body: row.body ?? "",
     linkUrl: row.link_url ?? "",
@@ -82,7 +83,7 @@ async function loadNewsFromStore(semester) {
       .select("id, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position" + (newsTagsAvailable ? ", exam_scope" : ""))
       .eq("semester", semester).eq("hidden", false).order("position").order("id"),
     supabaseClient.from("news_items")
-      .select("id, title, body, link_url, link_label, position" + (newsTagsAvailable ? ", subject_ids" : ""))
+      .select("id, title, body, link_url, link_label, updated_at, position" + (newsTagsAvailable ? ", subject_ids" : ""))
       .eq("semester", semester).eq("hidden", false).order("position").order("id"),
     supabaseClient.from("news_imports").select("semester").eq("semester", semester)
   ]);
@@ -100,6 +101,28 @@ async function loadNewsFromStore(semester) {
     legacy: missing(imports.error),
     topics: topics.data.map(topicFromRow),
     items: items.data.map(newsItemFromRow)
+  };
+}
+
+// Both pages use the same original bulletin until it has been imported.
+async function loadBulletin(semester) {
+  const stored = await loadNewsFromStore(semester);
+  const populated = stored && (stored.topics.length || stored.items.length);
+  const useOriginal = !stored || (!stored.imported && !populated);
+  let needsImport = stored && !stored.imported && !(stored.legacy && populated);
+  const original = (useOriginal || needsImport)
+    ? await loadSemesterData(semester, "news", "newsDataBySemester", "News")
+    : null;
+  return {
+    ...(useOriginal ? original : stored),
+    useOriginal,
+    writable: Boolean(stored),
+    canImport: needsImport && (original.items.length || original.topics.length),
+    async ensureStored() {
+      if (!needsImport) return;
+      await seedNewsStore(original, semester);
+      needsImport = false;
+    }
   };
 }
 

@@ -38,17 +38,17 @@ function setNavigationSemester(semester) {
 }
 
 const navigationIcons = {
-  "home.html": {
-    label: "Home",
-    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v11h13V9"/><path d="M9.5 20v-5.5h5V20"/></svg>'
-  },
   "library.html": {
     label: "Library",
     svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v16H4z"/><path d="M10 4h4v16h-4z"/><path d="M15.4 5.2 19 4.1l2.6 15.7-3.6 1.1z"/></svg>'
   },
+  "home.html": {
+    label: "Schedule",
+    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 14h2m4 0h2m-8 3h2"/></svg>'
+  },
   "news.html": {
-    label: "News",
-    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h12v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V5z"/><path d="M16 8h3a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2"/><path d="M7 9h6M7 13h6M7 17h4"/></svg>'
+    label: "Updates",
+    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 5-2 6-2 8h16c0-2-2-3-2-8ZM10 20a2.5 2.5 0 0 0 4 0"/></svg>'
   },
   "profile.html": {
     label: "Profile",
@@ -61,7 +61,7 @@ const themeIcons = {
   sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>'
 };
 const moduleViewIcons = {
-  progress: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9" opacity=".28"/><path d="M12 3a9 9 0 1 1-9 9"/></svg>',
+  progress: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9" opacity=".28"/><circle class="topic-ring" cx="12" cy="12" r="9" transform="rotate(-90 12 12)" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" stroke-linecap="butt"/></svg>',
   lectures: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5C5 4 8.5 4 12 6c3.5-2 7-2 10-.5v13C19 17 15.5 17 12 19c-3.5-2-7-2-10-.5v-13z"/><path d="M12 6v13"/></svg>',
   examPractice: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5l5 5L8 21H3v-5L14.5 4.5z"/><path d="M12.5 6.5l5 5"/></svg>'
 };
@@ -139,11 +139,29 @@ function renderShell(page) {
   setNightMode(night);
 }
 
+// Reuse the last known counts without fetching the entire bulletin on every page.
+let pendingUpdates = {};
+function showUpdatesBadge(kind, count) {
+  const link = document.querySelector('.page-navigation a[href^="news.html"]');
+  if (!link || !rxSession) return;
+  const key = `rxflow:${rxSession.user.id}:${getSelectedSemester()}:updates`;
+  if (kind) {
+    pendingUpdates[kind] = count;
+    try { sessionStorage.setItem(key, JSON.stringify(pendingUpdates)); } catch {}
+  } else {
+    try { pendingUpdates = JSON.parse(sessionStorage.getItem(key)) || {}; } catch {}
+  }
+  const total = (pendingUpdates.news || 0) + (pendingUpdates.assignments || 0);
+  link.classList.toggle("has-updates", total > 0);
+  link.title = total ? `${total} pending updates` : "Updates";
+}
+
 function initializeNavigation() {
   const select = document.getElementById("header-semester");
   if (!select) return;
   populateSemesterSelect(select, getSelectedSemester());
   setNavigationSemester(getSelectedSemester());
+  showUpdatesBadge();
   const night = document.getElementById("profile-night");
   if (night) night.checked = document.documentElement.dataset.theme === "night";
   const avatar = rxProfile.avatar_url;

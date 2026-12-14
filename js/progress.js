@@ -128,10 +128,14 @@ document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "visible") refreshProgress();
 });
 
-function createLectureCompletion(id, title, store) {
+function completionPercent(count, total) {
+  return total ? Math.round(count / total * 100) : 0;
+}
+
+function createCompletionCheckbox(kind, id, title, store) {
   const checkbox = document.createElement("input");
   checkbox.type = "checkbox";
-  checkbox.dataset.lectureId = id;
+  checkbox.dataset[kind + "Id"] = id;
   checkbox.checked = store.ids.has(id);
   checkbox.setAttribute("aria-label", "Mark " + title + " complete");
   checkbox.onchange = () => store.set(id, checkbox.checked);

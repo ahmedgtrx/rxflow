@@ -4,3 +4,4 @@ debug.log
 *.log
 
 /.local-tests/
+/supabase/.temp/

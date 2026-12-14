@@ -1,44 +1,42 @@
 // Share a single semester bulletin and the same completion stores as News.
-function createModuleProgress(semester, lectures, lectureProgress) {
+function createModuleProgress(semester, lectures) {
+  const topicProgress = progressStore("topic", semester);
   const news = progressStore("news", semester);
   const lectureIds = new Set(lectures.map(lecture => lecture.id));
   let request;
   void news.refresh();
+  void topicProgress.refresh();
 
-  async function loadBulletin() {
-    const stored = await loadNewsFromStore(semester);
-    if (stored && (stored.imported || stored.topics.length || stored.items.length)) return stored;
-    return loadSemesterData(semester, "news", "newsDataBySemester", "News");
+  const admin = rxIsSiteAdmin();
+  const panels = [];
+  let data;
+
+  async function reload() {
+    request = loadBulletin(semester);
+    try {
+      data = await request;
+      for (const update of panels) update();
+    } catch {
+      request = null;
+      throw new Error("Saved, but refresh failed. Reload the page.");
+    }
   }
 
-  function completion(topic) {
-    return lectureIds.has(topic.lectureId)
-      ? { id: topic.lectureId, store: lectureProgress }
-      : { id: "topic:" + topic.id, store: news };
-  }
-
-  return function createPanel(module, progressButton) {
+  return function createPanel(module, updateButton) {
     const panel = document.createElement("div");
     panel.className = "module-progress news-app";
-    panel.textContent = "Loading progress…";
+    showSkeleton(panel, "Loading progress…");
     const moduleLectures = new Set(module.lectures.map(lecture => lecture.id));
     const subjects = new Set(module.subjects.map(subject => subject.id));
 
     async function load() {
       try {
-        request ??= loadBulletin().catch(error => {
-          request = null;
-          throw error;
-        });
-        const data = await request;
-        // Several modules may teach the same subject. A linked lecture
-        // identifies its module more precisely than the subject alone.
-        const topics = data.topics.filter(topic => lectureIds.has(topic.lectureId)
-          ? moduleLectures.has(topic.lectureId)
-          : subjects.has(topic.subjectId));
-        const items = data.items.filter(item => item.subjectIds?.some(id => subjects.has(id)));
-        display(topics, items);
+        request ??= loadBulletin(semester);
+        const [bulletin, isAdmin] = await Promise.all([request, admin]);
+        data = bulletin;
+        display(isAdmin && data.writable);
       } catch {
+        request = null;
         const retry = createTextElement("button", "Retry");
         retry.type = "button";
         retry.className = "segment-button";
@@ -50,9 +48,9 @@ function createModuleProgress(semester, lectures, lectureProgress) {
       }
     }
 
-    function display(topics, items) {
+    function display(canEdit) {
       panel.innerHTML = `
-        <div class="progress-tabs" role="group" aria-label="Progress view">
+        <div class="progress-tabs" role="group" aria-label="Covered in uni">
           <button type="button" class="segment-button">Tracker</button>
           <button type="button" class="segment-button">Subject News</button>
         </div>
@@ -66,7 +64,7 @@ function createModuleProgress(semester, lectures, lectureProgress) {
           <p class="coverage-count" role="status"></p>
           <ul class="news-topic-list"></ul>
         </div>
-        <ul class="news-items" hidden></ul>`;
+        <div class="subject-news" hidden><div class="news-actions"></div><ul class="news-items"></ul></div>`;
       const [tracker, announcements] = panel.querySelectorAll("button");
       const coverage = panel.querySelector(".coverage");
       const [kind, exam] = panel.querySelectorAll("select");
@@ -74,11 +72,19 @@ function createModuleProgress(semester, lectures, lectureProgress) {
       const count = panel.querySelector(".coverage-count");
       const list = panel.querySelector(".news-topic-list");
       const feed = panel.querySelector(".news-items");
+      const subjectNews = panel.querySelector(".subject-news");
+      let topics, items;
       let visible = [];
+      let editor;
+      if (canEdit) {
+        editor = createBulletinEditor({ semester, module, getData: () => data, reload, statusHost: panel });
+        editor.attachTopics(coverage.querySelector("h3"), coverage.querySelector(".coverage-controls"));
+        editor.attachItems(subjectNews.querySelector(".news-actions"), feed);
+      }
 
       function select(showNews) {
         coverage.hidden = showNews;
-        feed.hidden = !showNews;
+        subjectNews.hidden = !showNews;
         for (const button of [tracker, announcements]) {
           const active = button === (showNews ? announcements : tracker);
           button.classList.toggle("active", active);
@@ -88,23 +94,37 @@ function createModuleProgress(semester, lectures, lectureProgress) {
       tracker.onclick = () => select(false);
       announcements.onclick = () => select(true);
       select(false);
-      for (const item of items) feed.append(renderBulletinItem(item, news));
-      if (!items.length) feed.append(createTextElement("li", "No subject news yet."));
+
+      function update() {
+        // A linked lecture identifies the module when several teach the same subject.
+        topics = data.topics.filter(topic => lectureIds.has(topic.lectureId)
+          ? moduleLectures.has(topic.lectureId)
+          : subjects.has(topic.subjectId));
+        items = data.items.filter(item => item.subjectIds?.some(id => subjects.has(id)));
+        feed.replaceChildren();
+        for (const item of items) {
+          const controls = newsTagsAvailable && editor?.itemControls(item);
+          feed.append(renderBulletinItem(item, news, controls));
+        }
+        if (!items.length) feed.append(createTextElement("li", "No subject news yet."));
+        filter();
+      }
 
       function refresh() {
         const unread = items.filter(item => !news.ids.has(item.id)).length;
-        for (const button of [progressButton, announcements]) {
-          button.classList.toggle("has-unread", unread > 0);
-          button.setAttribute("aria-label", button.textContent + (unread ? `, ${unread} unread` : ""));
-        }
+        const unreadLabel = unread ? `, ${unread} unread` : "";
+        announcements.classList.toggle("has-unread", unread > 0);
+        announcements.setAttribute("aria-label", "Subject News" + unreadLabel);
+        const completed = topics.filter(topic => topicProgress.ids.has(topic.id)).length;
+        const percent = completionPercent(completed, topics.length);
+        const title = topics.length ? `${completed} of ${topics.length} topics (${percent}%)` : "No covered topics yet";
+        updateButton({ unread, percent, title, attributes: { "aria-label": "Covered in uni, " + title + unreadLabel } });
         for (const box of feed.querySelectorAll("[data-news-id]")) box.checked = news.ids.has(box.dataset.newsId);
         let done = 0;
-        const boxes = list.querySelectorAll("[data-lecture-id]");
-        visible.forEach((topic, index) => {
-          const { id, store } = completion(topic);
-          boxes[index].checked = store.ids.has(id);
-          if (boxes[index].checked) done++;
-        });
+        for (const box of list.querySelectorAll("[data-topic-id]")) {
+          box.checked = topicProgress.ids.has(box.dataset.topicId);
+          if (box.checked) done++;
+        }
         count.textContent = visible.length
           ? `Your progress · ${done} of ${visible.length} done · ${visible.length - done} remaining`
           : !topics.length ? "No covered topics yet." : "No topics match these filters.";
@@ -116,13 +136,14 @@ function createModuleProgress(semester, lectures, lectureProgress) {
           (!kind.value || topic.kind === kind.value) &&
           (!exam.value || topic.examScope === exam.value || topic.examScope === "both") &&
           [topic.title, topic.note].some(text => text?.toLowerCase().includes(query)));
-        list.replaceChildren(...visible.map(topic => renderBulletinTopic(topic, completion(topic))));
+        list.replaceChildren(...visible.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic))));
         refresh();
       }
       for (const control of [kind, exam, search]) control.oninput = filter;
-      filter();
+      panels.push(update);
+      update();
       news.subscribe(refresh);
-      lectureProgress.subscribe(refresh);
+      topicProgress.subscribe(refresh);
     }
     void load();
     return panel;

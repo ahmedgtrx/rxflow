@@ -361,7 +361,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     count.className = "mcq-feed-count";
     const progress = document.createElement("progress");
     progress.max = questions.length;
-    progress.value = Math.min(answers.size, questions.length);
+    setProgressValue(progress, Math.min(answers.size, questions.length));
     progress.setAttribute("aria-label", "Questions answered");
     bar.append(count, progress);
 
@@ -379,7 +379,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
         answer: answers.get(question),
         onAnswer(value) {
           answers.set(question, value);
-          progress.value = answers.size;
+          setProgressValue(progress, answers.size);
           count.textContent = `${answers.size} of ${questions.length} answered`;
           remember();
         }

@@ -15,7 +15,7 @@
   <body class="rx-app exams-app">
     <main id="main">
       <script src="js/semester-navigation.js" data-page="home"></script>
-      <a class="lecture-back" href="home.html">← Home</a>
+      <a class="lecture-back" href="home.html">← Schedule</a>
       <div class="schedule-toolbar panorama">
         <svg class="campus" aria-hidden="true" viewBox="0 0 720 144"><use href="assets/campus.svg#scene"/></svg>
         <h1 id="exams-heading">Semester 402 exams</h1>
@@ -23,12 +23,9 @@
       <section class="rx-panel exams-panel" aria-labelledby="exams-title">
         <div class="panel-heading">
           <h2 id="exams-title">Exam schedule</h2>
-          <div class="segmented-control" role="group" aria-label="Exam type">
-            <button class="segment-button active" type="button" data-exam-type="midterm" aria-pressed="true">Midterm</button>
-            <button class="segment-button" type="button" data-exam-type="finals" aria-pressed="false">Finals</button>
-          </div>
+          <div class="segmented-control" role="group" aria-label="Exam type"></div>
         </div>
-        <p id="exams-status" class="schedule-status" role="status" aria-live="polite"></p>
+        <p id="exams-status" class="schedule-status" role="status" aria-live="polite"><span class="skeleton"><span class="sr-only">Loading exams…</span></span></p>
         <div id="exam-days" class="exam-days" aria-live="polite"></div>
       </section>
       <p class="muted small exams-footnote">Exam dates will appear here when they are added to the schedule.</p>
@@ -40,6 +37,6 @@
     <script src="js/content-utils.js"></script>
     <script src="js/exam-list.js"></script>
     <script src="js/search.js"></script>
-    <script src="js/exams.js"></script>
+    <script type="module" src="js/exams.js"></script>
   </body>
 </html>
