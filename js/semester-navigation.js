@@ -134,6 +134,17 @@ function renderShell(page) {
   if (new URLSearchParams(location.search).has("embed")) document.body.classList.add("embedded");
   const toggle = document.getElementById("night-toggle");
   toggle.addEventListener("click", () => setNightMode(toggle.getAttribute("aria-pressed") !== "true"));
+  for (const link of document.querySelectorAll(".page-navigation a")) {
+    link.addEventListener("click", event => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      document.documentElement.dataset.navigationLoading = "";
+      document.getElementById("main")?.setAttribute("aria-busy", "true");
+    });
+  }
+  window.addEventListener("pageshow", () => {
+    delete document.documentElement.dataset.navigationLoading;
+    document.getElementById("main")?.removeAttribute("aria-busy");
+  });
   let night = false;
   try { night = localStorage.getItem("rxflow-night-mode") === "true"; } catch {}
   setNightMode(night);

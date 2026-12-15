@@ -28,6 +28,13 @@ function createModuleProgress(semester, lectures) {
     showSkeleton(panel, "Loading progress…");
     const moduleLectures = new Set(module.lectures.map(lecture => lecture.id));
     const subjects = new Set(module.subjects.map(subject => subject.id));
+    const lecturesById = new Map(module.lectures.map(lecture => [lecture.id, lecture]));
+    const branchGroups = module.subjects.flatMap(subject => (subject.branches ?? []).map(branch => ({
+      key: `${subject.id}:${branch.id}`,
+      subjectId: subject.id,
+      ...branch,
+      topics: []
+    })));
 
     async function load() {
       try {
@@ -55,20 +62,13 @@ function createModuleProgress(semester, lectures) {
           <button type="button" class="segment-button">Subject News</button>
         </div>
         <div class="coverage">
-          <h3>Covered in class</h3>
-          <div class="coverage-controls">
-            <select aria-label="Topic type"><option value="">All topics</option><option value="lecture">Lectures</option><option value="clinical">Clinical</option></select>
-            <select aria-label="Exam coverage"><option value="">All exams</option><option value="midterm">Midterm</option><option value="final">Final</option></select>
-            <input type="search" placeholder="Search topics" aria-label="Search covered topics">
-          </div>
+          <div class="coverage-actions"></div>
           <p class="coverage-count" role="status"></p>
-          <ul class="news-topic-list"></ul>
+          <div class="news-topic-list"></div>
         </div>
         <div class="subject-news" hidden><div class="news-actions"></div><ul class="news-items"></ul></div>`;
       const [tracker, announcements] = panel.querySelectorAll("button");
       const coverage = panel.querySelector(".coverage");
-      const [kind, exam] = panel.querySelectorAll("select");
-      const search = panel.querySelector("input");
       const count = panel.querySelector(".coverage-count");
       const list = panel.querySelector(".news-topic-list");
       const feed = panel.querySelector(".news-items");
@@ -78,7 +78,7 @@ function createModuleProgress(semester, lectures) {
       let editor;
       if (canEdit) {
         editor = createBulletinEditor({ semester, module, getData: () => data, reload, statusHost: panel });
-        editor.attachTopics(coverage.querySelector("h3"), coverage.querySelector(".coverage-controls"));
+        editor.attachTopics(coverage.querySelector(".coverage-actions"), list);
         editor.attachItems(subjectNews.querySelector(".news-actions"), feed);
       }
 
@@ -107,7 +107,7 @@ function createModuleProgress(semester, lectures) {
           feed.append(renderBulletinItem(item, news, controls));
         }
         if (!items.length) feed.append(createTextElement("li", "No subject news yet."));
-        filter();
+        renderTopics();
       }
 
       function refresh() {
@@ -130,16 +130,45 @@ function createModuleProgress(semester, lectures) {
           : !topics.length ? "No covered topics yet." : "No topics match these filters.";
       }
 
-      function filter() {
-        const query = search.value.trim().toLowerCase();
-        visible = topics.filter(topic =>
-          (!kind.value || topic.kind === kind.value) &&
-          (!exam.value || topic.examScope === exam.value || topic.examScope === "both") &&
-          [topic.title, topic.note].some(text => text?.toLowerCase().includes(query)));
-        list.replaceChildren(...visible.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic))));
+      function renderTopics() {
+        visible = topics;
+        list.replaceChildren();
+        const groups = branchGroups.length
+          ? branchGroups.map(group => ({ ...group, topics: visible.filter(topic => {
+            const lecture = lecturesById.get(topic.lectureId);
+            const branchId = topic.branch ?? lecture?.branch;
+            return branchId === group.id && topic.subjectId === group.subjectId;
+          }) }))
+          : [{ key: "all", title: "", topics: visible }];
+        const groupedTopics = new Set(groups.flatMap(group => group.topics));
+        const ungrouped = visible.filter(topic => !groupedTopics.has(topic));
+        if (branchGroups.length) {
+          if (ungrouped.length) groups.push({ key: "other", title: "Other topics", topics: ungrouped });
+          for (const group of groups) {
+            const section = document.createElement("details");
+            section.className = "coverage-branch";
+            section.open = true;
+            if (group.title) {
+              const heading = document.createElement("summary");
+              heading.textContent = group.title;
+              section.append(heading);
+            }
+            const topicList = document.createElement("ul");
+            topicList.className = "news-topic-list";
+            topicList.append(...group.topics.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic))));
+            if (!group.topics.length) topicList.append(createTextElement("li", "No covered topics yet."));
+            section.append(topicList);
+            list.append(section);
+          }
+        } else {
+          const topicList = document.createElement("ul");
+          topicList.className = "news-topic-list";
+          topicList.append(...visible.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic))));
+          if (!visible.length) topicList.append(createTextElement("li", "No covered topics yet."));
+          list.append(topicList);
+        }
         refresh();
       }
-      for (const control of [kind, exam, search]) control.oninput = filter;
       panels.push(update);
       update();
       news.subscribe(refresh);

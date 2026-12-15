@@ -441,9 +441,9 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     list.before(itemForm);
   }
 
-  function attachTopics(heading, filters) {
-    heading.append(adminButton("Add topic", "admin-button", () => openTopicForm(null)));
-    filters.before(topicForm);
+  function attachTopics(actionsHost, list) {
+    actionsHost.append(adminButton("Add topic", "admin-button", () => openTopicForm(null)));
+    list.before(topicForm);
   }
 
   return {

@@ -227,6 +227,7 @@ window.newsDataBySemester["402"] = {
     {
       id: "402-clin-endo-acromegaly",
       kind: "clinical",
+      branch: "endocrinology",
       lectureId: "402-clin-endo-acromegaly",
       subjectId: "med402-1",
       title: "Clinical round 1: acromegaly",

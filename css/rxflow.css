@@ -81,6 +81,24 @@
   border-bottom: 1px solid var(--line);
   background-color: var(--surface);
 }
+html[data-navigation-loading] .app-header::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: auto 0 -2px;
+  height: 2px;
+  transform-origin: left;
+  background: var(--accent);
+  animation: navigation-progress 900ms ease-in-out infinite;
+}
+@keyframes navigation-progress {
+  0% { transform: scaleX(.08); opacity: .35; }
+  55% { transform: scaleX(.72); opacity: 1; }
+  100% { transform: scaleX(1); opacity: .35; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-navigation-loading] .app-header::after { animation: none; opacity: .75; }
+}
 html:has(.rx-app .app-header):not(:has(.lecture-app, .reader-header, #module-quiz:not([hidden]), .embedded)) {
   scroll-padding-top: var(--header-clearance, 84px);
   & .app-header { position: sticky; top: 0; }
@@ -953,12 +971,12 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .progress-tabs .segment-button { position: relative; font-size: .8rem; min-height: 34px; padding: 6px 14px; border-radius: 20px; }
 .progress-tabs .active { color: var(--accent); background: var(--soft); }
 .segment-button.has-unread::after { content: ""; position: absolute; top: 4px; right: 4px; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; }
-.coverage h3 { font-size: .96rem; margin: 16px 0 8px; }
-.coverage-controls { display: flex; flex-wrap: wrap; gap: 6px; }
-.coverage-controls > * { flex: 1 1 100px; min-width: 0; padding: 8px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 9px; }
-.coverage-controls input { flex-basis: 160px; }
+.coverage-actions { min-height: 0; text-align: right; }
+.coverage-branch { margin-top: 10px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.coverage-branch > summary { padding: 10px 12px; color: var(--text); font-weight: 700; cursor: pointer; }
+.coverage-branch > .news-topic-list { padding: 0 12px 10px; }
+.coverage-branch > summary::marker { color: var(--muted); }
 .coverage-count { font-size: .82rem; color: var(--muted); margin: 12px 0 4px; }
-.module-progress .coverage h3 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .module-progress .news-actions:not(:empty) { margin-top: 12px; text-align: right; }
 .module-progress .admin-form { margin: 10px 0; grid-template-columns: minmax(0, 1fr); }
 .module-progress .admin-field select { min-width: 0; }

@@ -11,7 +11,7 @@ rxAuthReady.then(() => {
     startButton.onclick = () => location.assign(dashboardUrl(landingDestination()));
     return;
   }
-  startButton.textContent = "Continue with Google";
+  startButton.textContent = "Log in";
   startButton.classList.add("google-sign-in");
   startButton.onclick = async () => {
     startButton.disabled = true;
