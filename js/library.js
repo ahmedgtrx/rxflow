@@ -148,21 +148,38 @@ whenSignedIn(async () => {
 
     const player = document.createElement("div");
     player.className = "youtube-player";
+    player.id = `youtube-player-${playlist.id}`;
     const play = createTextElement("button", `Play these ${playlist.videos.length} videos here`);
     play.type = "button";
     play.className = "segment-button youtube-play";
-    play.addEventListener("click", () => {
-      // The player loads on request, so opening the Library costs no YouTube
-      // requests and no player cookies until someone actually watches.
+    const makeFrame = (src, title) => {
       const frame = document.createElement("div");
       frame.className = "youtube-frame";
       const iframe = document.createElement("iframe");
-      iframe.src = `https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(playlist.playlistId)}`;
-      iframe.title = playlist.title;
-      iframe.allow = "accelerometer; encrypted-media; gyroscope; picture-in-picture";
+      iframe.src = `https://www.youtube-nocookie.com/embed/${src}`;
+      iframe.title = title;
+      iframe.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";
       iframe.allowFullscreen = true;
       frame.append(iframe);
-      player.replaceWith(frame);
+      return frame;
+    };
+    let activeVideoFrame = null;
+    let activeVideoItem = null;
+    const clearPlayer = () => {
+      if (activeVideoFrame) {
+        activeVideoFrame.remove();
+        activeVideoItem.style.flexWrap = "";
+        activeVideoFrame = null;
+        activeVideoItem = null;
+      }
+      player.replaceChildren(play);
+    };
+    play.addEventListener("click", () => {
+      // The player loads on request, so opening the Library costs no YouTube
+      // requests and no player cookies until someone actually watches.
+      clearPlayer();
+      const frame = makeFrame(`videoseries?list=${encodeURIComponent(playlist.playlistId)}`, playlist.title);
+      player.append(frame);
     });
     player.append(play);
 
@@ -171,9 +188,26 @@ whenSignedIn(async () => {
     for (const video of playlist.videos) {
       const item = document.createElement("li");
       const link = createTextElement("a", video.title);
-      link.href = `https://www.youtube.com/watch?v=${video.id}&list=${playlist.playlistId}`;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
+      link.href = `#${player.id}`;
+      link.setAttribute("role", "button");
+      link.setAttribute("aria-label", `Play ${video.title} inline`);
+      link.addEventListener("click", event => {
+        event.preventDefault();
+        clearPlayer();
+        const frame = makeFrame(`${encodeURIComponent(video.id)}?autoplay=1`, video.title);
+        frame.style.flex = "1 0 100%";
+        frame.style.width = "100%";
+        item.style.flexWrap = "wrap";
+        item.append(frame);
+        activeVideoFrame = frame;
+        activeVideoItem = item;
+      });
+      link.addEventListener("keydown", event => {
+        if (event.key === " ") {
+          event.preventDefault();
+          link.click();
+        }
+      });
       item.append(createCompletionCheckbox("lecture", youtubeLectureId(playlist, video), video.title, progress), link);
       list.append(item);
     }
@@ -193,9 +227,18 @@ whenSignedIn(async () => {
   function createYoutubeSection(entry) {
     const playlists = entry.playlists ?? [];
     const total = playlists.reduce((sum, playlist) => sum + playlist.videos.length, 0);
-    const row = createDisclosure(entry.title ?? "YouTube", "", `youtube-${entry.moduleId}`,
+    const row = createDisclosure("", "", `youtube-${entry.moduleId}`,
       `${playlists.length} ${playlists.length === 1 ? "playlist" : "playlists"} · ${total} videos`, true);
     row.details.className = "youtube-branch";
+    const icon = document.createElement("img");
+    icon.src = "assets/youtube-icon.png";
+    icon.alt = "YouTube";
+    icon.width = 34;
+    icon.height = 24;
+    icon.decoding = "async";
+    icon.style.display = "block";
+    icon.style.objectFit = "contain";
+    row.details.querySelector(".outline-title").append(icon);
     for (const playlist of playlists) row.content.append(createYoutubePlaylist(playlist));
     progressUpdates.push(() => {
       const count = playlists
