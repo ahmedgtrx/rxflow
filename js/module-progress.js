@@ -169,7 +169,7 @@ function createModuleProgress(semester, lectures) {
         }
         const topicList = document.createElement("ul");
         topicList.className = "news-topic-list";
-        topicList.append(...group.topics.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic))));
+        topicList.append(...group.topics.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic, topicList))));
         if (!group.topics.length) topicList.append(createTextElement("li", "No covered topics yet."));
         section.append(topicList);
         if (canEdit) section.insertBefore(editor.topicAdder(group, topicList), topicList);
@@ -184,7 +184,7 @@ function createModuleProgress(semester, lectures) {
           // add control sits above it instead of in a section heading.
           const topicList = document.createElement("ul");
           topicList.className = "news-topic-list";
-          topicList.append(...visible.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic))));
+          topicList.append(...visible.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic, topicList))));
           if (!visible.length) topicList.append(createTextElement("li", "No covered topics yet."));
           if (editor) list.append(editor.topicAdder({ subjectId: module.subjects[0]?.id, branch: null, kind: "lecture" }, topicList));
           list.append(topicList);

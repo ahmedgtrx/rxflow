@@ -83,7 +83,13 @@ function createAdminMenu(entry, controls) {
     event.stopPropagation();
     const opening = menu.hidden;
     closeTopicMenus(menu);
+    host.classList.remove("menu-up");
     menu.hidden = !opening;
+    // A row near the bottom of the screen opens its menu upward, so the
+    // controls are never below the fold.
+    if (opening && toggle.getBoundingClientRect().bottom + menu.offsetHeight + 12 > window.innerHeight) {
+      host.classList.add("menu-up");
+    }
     toggle.setAttribute("aria-expanded", String(opening));
   });
   menu.addEventListener("click", () => closeTopicMenus());
@@ -232,10 +238,10 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     }
   }
 
-  function topicControls(topic) {
+  function topicControls(topic, before) {
     const row = adminEl("div", "admin-controls");
     row.append(
-      adminButton("Edit", "admin-button", () => openTopicForm(topic)),
+      adminButton("Edit", "admin-button", () => openTopicForm(topic, null, before)),
       adminButton("Delete", "admin-button admin-button-danger", () => deleteTopic(topic))
     );
     return row;
@@ -411,7 +417,8 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
 
   return {
     attachItems, attachTopics, say, itemControls, topicAdder,
-    topicMenu: topic => createAdminMenu(topic, topicControls(topic))
+    // `before` is the row's own list, so editing opens the form where the topic sits.
+    topicMenu: (topic, before) => createAdminMenu(topic, topicControls(topic, before))
   };
 }
 
