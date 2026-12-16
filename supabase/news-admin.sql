@@ -100,6 +100,10 @@ create index if not exists news_topics_semester_idx on public.news_topics (semes
 alter table public.news_items add column if not exists subject_ids text[];
 alter table public.news_topics add column if not exists exam_scope text
   check (exam_scope in ('midterm', 'final', 'both'));
+-- The branch a topic was filed under (Neurology, Psychiatry, ...), so a topic
+-- added inside a section of the Tracker stays in that section. Null means the
+-- topic belongs to no branch, which is where the clinical rounds sit.
+alter table public.news_topics add column if not exists branch text;
 update public.news_items set subject_ids = array['sur402-1', 'gyna402']
   where id = '402-news-incision' and subject_ids is null;
 
