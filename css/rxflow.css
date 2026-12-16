@@ -974,7 +974,7 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .coverage-add { margin: 0 0 10px; }
 .coverage-branch > .coverage-add { margin: 0 12px 10px; }
 .module-progress .coverage-branch > .admin-form { margin: 0 12px 10px; }
-.coverage-branch { margin-top: 10px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.coverage-branch { margin-top: 10px; border: 1px solid var(--line); border-radius: 10px; }
 .coverage-branch > summary { padding: 10px 12px; color: var(--text); font-weight: 700; cursor: pointer; }
 .coverage-branch > .news-topic-list { padding: 0 12px 10px; }
 .coverage-branch > summary::marker { color: var(--muted); }
