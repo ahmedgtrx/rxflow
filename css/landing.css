@@ -164,7 +164,11 @@ body.landing .hero-kicker { margin-bottom: 10px; }
 .landing-home .hero-description > span[aria-hidden="true"] > span:nth-child(24) { animation-delay: 960ms; }
 .landing-home .hero-description > span[aria-hidden="true"] > span:nth-child(25) { animation-delay: 1000ms; }
 .landing-home .premium-visual {
-  width: min(100%, 330px);
+  width: min(100%, 760px);
+  height: auto;
+  max-height: min(52svh, 440px);
+  object-fit: contain;
+  object-position: center;
   margin: 0 auto 14px;
   animation: landing-rise 700ms ease-out both;
 }
