@@ -29,12 +29,20 @@ function createModuleProgress(semester, lectures) {
     const moduleLectures = new Set(module.lectures.map(lecture => lecture.id));
     const subjects = new Set(module.subjects.map(subject => subject.id));
     const lecturesById = new Map(module.lectures.map(lecture => [lecture.id, lecture]));
-    const branchGroups = module.subjects.flatMap(subject => (subject.branches ?? []).map(branch => ({
-      key: `${subject.id}:${branch.id}`,
-      subjectId: subject.id,
-      ...branch,
-      topics: []
-    })));
+    // A module divided into branches, or holding more than one subject, gets one
+    // section per part; each section files the topics added from it under its
+    // own subject, so the add control needs no subject picker.
+    const sections = module.subjects.flatMap(subject => (subject.branches ?? []).length
+      ? subject.branches.map(branch => ({
+        key: `${subject.id}:${branch.id}`,
+        title: branch.title,
+        subjectId: subject.id,
+        branch: branch.id,
+        kind: "lecture"
+      }))
+      : module.subjects.length > 1
+        ? [{ key: `${subject.id}:all`, title: subject.title, subjectId: subject.id, branch: null, kind: "lecture" }]
+        : []);
 
     async function load() {
       try {
@@ -62,7 +70,6 @@ function createModuleProgress(semester, lectures) {
           <button type="button" class="segment-button">Subject News</button>
         </div>
         <div class="coverage">
-          <div class="coverage-actions"></div>
           <p class="coverage-count" role="status"></p>
           <div class="news-topic-list"></div>
         </div>
@@ -78,7 +85,7 @@ function createModuleProgress(semester, lectures) {
       let editor;
       if (canEdit) {
         editor = createBulletinEditor({ semester, module, getData: () => data, reload, statusHost: panel });
-        editor.attachTopics(coverage.querySelector(".coverage-actions"), list);
+        editor.attachTopics(list);
         editor.attachItems(subjectNews.querySelector(".news-actions"), feed);
       }
 
@@ -130,45 +137,77 @@ function createModuleProgress(semester, lectures) {
           : !topics.length ? "No covered topics yet." : "No topics match these filters.";
       }
 
+      // Every topic belongs to the subject (and branch) it was filed under. A
+      // topic with neither is a clinical round, which keeps its own section.
+      function sectionKey(topic) {
+        const branch = topic.branch || lecturesById.get(topic.lectureId)?.branch;
+        return branch ? `${topic.subjectId}:${branch}` : `${topic.subjectId}:clinical`;
+      }
+
+      function clinicalSections() {
+        const ids = [...new Set([...module.subjects.map(subject => subject.id), ...visible.map(topic => topic.subjectId)])]
+          .filter(Boolean);
+        return ids.map(id => ({
+          key: `${id}:clinical`,
+          title: ids.length > 1
+            ? `Clinical · ${module.subjects.find(subject => subject.id === id)?.title ?? id}`
+            : "Clinical",
+          subjectId: id,
+          branch: null,
+          kind: "clinical"
+        }));
+      }
+
+      function renderSection(group, canEdit) {
+        const section = document.createElement("details");
+        section.className = "coverage-branch";
+        section.open = true;
+        if (group.title) {
+          const heading = document.createElement("summary");
+          heading.textContent = group.title;
+          section.append(heading);
+        }
+        const topicList = document.createElement("ul");
+        topicList.className = "news-topic-list";
+        topicList.append(...group.topics.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic))));
+        if (!group.topics.length) topicList.append(createTextElement("li", "No covered topics yet."));
+        section.append(topicList);
+        if (canEdit) section.insertBefore(editor.topicAdder(group, topicList), topicList);
+        return section;
+      }
+
       function renderTopics() {
         visible = topics;
         list.replaceChildren();
-        const groups = branchGroups.length
-          ? branchGroups.map(group => ({ ...group, topics: visible.filter(topic => {
-            const lecture = lecturesById.get(topic.lectureId);
-            const branchId = topic.branch ?? lecture?.branch;
-            return branchId === group.id && topic.subjectId === group.subjectId;
-          }) }))
-          : [{ key: "all", title: "", topics: visible }];
-        const groupedTopics = new Set(groups.flatMap(group => group.topics));
-        const ungrouped = visible.filter(topic => !groupedTopics.has(topic));
-        if (branchGroups.length) {
-          if (ungrouped.length) groups.push({ key: "other", title: "Other topics", topics: ungrouped });
-          for (const group of groups) {
-            const section = document.createElement("details");
-            section.className = "coverage-branch";
-            section.open = true;
-            if (group.title) {
-              const heading = document.createElement("summary");
-              heading.textContent = group.title;
-              section.append(heading);
-            }
-            const topicList = document.createElement("ul");
-            topicList.className = "news-topic-list";
-            topicList.append(...group.topics.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic))));
-            if (!group.topics.length) topicList.append(createTextElement("li", "No covered topics yet."));
-            section.append(topicList);
-            list.append(section);
-          }
-        } else {
+        if (!sections.length) {
+          // One subject with no branches: the whole list is that subject, so the
+          // add control sits above it instead of in a section heading.
           const topicList = document.createElement("ul");
           topicList.className = "news-topic-list";
           topicList.append(...visible.map(topic => renderBulletinTopic(topic, topicProgress, editor?.topicMenu(topic))));
           if (!visible.length) topicList.append(createTextElement("li", "No covered topics yet."));
+          if (editor) list.append(editor.topicAdder({ subjectId: module.subjects[0]?.id, branch: null, kind: "lecture" }, topicList));
           list.append(topicList);
+          refresh();
+          return;
+        }
+        const groups = [...sections, ...clinicalSections()].map(group => ({ ...group, topics: [] }));
+        const byKey = new Map(groups.map(group => [group.key, group]));
+        for (const topic of visible) {
+          const group = byKey.get(sectionKey(topic)) ?? byKey.get(`${topic.subjectId}:clinical`)
+            ?? groups[groups.length - 1];
+          group.topics.push(topic);
+        }
+        const canEdit = Boolean(editor);
+        for (const group of groups) {
+          // An empty clinical section is only worth a row where a round can be
+          // added to it, and then only in a module that holds a single subject.
+          if (group.kind === "clinical" && !group.topics.length && !(canEdit && module.subjects.length === 1)) continue;
+          list.append(renderSection(group, canEdit));
         }
         refresh();
       }
+
       panels.push(update);
       update();
       news.subscribe(refresh);

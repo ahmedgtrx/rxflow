@@ -15,6 +15,7 @@ function topicFromRow(row) {
     kind: row.kind === "clinical" ? "clinical" : "lecture",
     examScope: row.exam_scope ?? "",
     subjectId: row.subject_id ?? "",
+    branch: row.branch ?? "",
     lectureId: row.lecture_id ?? "",
     title: row.title ?? "",
     note: row.note ?? "",
@@ -33,6 +34,7 @@ function topicToRow(topic, semester) {
     kind: topic.kind === "clinical" ? "clinical" : "lecture",
     ...(newsTagsAvailable && { exam_scope: topic.examScope || null }),
     subject_id: topic.subjectId || null,
+    ...(newsTagsAvailable && { branch: topic.branch || null }),
     lecture_id: topic.lectureId === topic.id ? null : topic.lectureId || null,
     title: String(topic.title ?? "").trim(),
     note: topic.note || null,
@@ -75,12 +77,14 @@ function newsItemToRow(item, semester) {
 }
 
 // Read only published fields. The marker distinguishes a deliberately empty
-// feed from a semester whose initial import has never run.
+// feed from a semester whose initial import has never run. It also covers the
+// columns later schema updates added (subject tags, exam scope, branch): an
+// older database answers with 42703 and the page reloads without them.
 let newsTagsAvailable = true;
 async function loadNewsFromStore(semester) {
   const [topics, items, imports] = await Promise.all([
     supabaseClient.from("news_topics")
-      .select("id, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position" + (newsTagsAvailable ? ", exam_scope" : ""))
+      .select("id, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position" + (newsTagsAvailable ? ", exam_scope, branch" : ""))
       .eq("semester", semester).eq("hidden", false).order("position").order("id"),
     supabaseClient.from("news_items")
       .select("id, title, body, link_url, link_label, updated_at, position" + (newsTagsAvailable ? ", subject_ids" : ""))

@@ -101,6 +101,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
   adminStatus.hidden = true;
   statusHost.prepend(adminStatus);
   let otherSubjects = [];
+  let topicFormHome = null;
   const topicForm = module ? buildTopicForm() : null;
   const itemForm = buildItemForm();
 
@@ -110,45 +111,20 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     adminStatus.hidden = !text;
   }
 
-  function fillSubjectSelect(select, selectedId) {
-    select.textContent = "";
-    if (subjects.length === 0) {
-      const option = new Option("No subjects loaded", "");
-      select.append(option);
-      return;
-    }
-    for (const subject of subjects) {
-      const option = new Option(subject.title, subject.id);
-      select.append(option);
-    }
-    select.value = selectedId && subjects.some((s) => s.id === selectedId)
-      ? selectedId
-      : subjects[0].id;
-  }
-
   // ---- The topic form -------------------------------------------------------
+  // The section the form opens from decides the subject and the branch, so the
+  // form asks only what a student reads: a title, what it covers, two links.
+
+  let topicTarget = { subjectId: "", branch: null, kind: "lecture" };
+  let editingTopic = null;
 
   function buildTopicForm() {
     const form = adminEl("form", "admin-form");
     const id = adminInput("id", "hidden");
     const title = adminInput("title", "text", "Thyroid, part 1");
     title.required = true;
-    const kind = document.createElement("select");
-    kind.name = "kind";
-    const exam = document.createElement("select");
-    exam.name = "examScope";
-    exam.append(new Option("Unassigned", ""), new Option("Midterm", "midterm"),
-      new Option("Final", "final"), new Option("Midterm and final", "both"));
-    exam.disabled = !newsTagsAvailable;
-    kind.append(new Option("Lecture", "lecture"), new Option("Clinical", "clinical"));
-    const subject = document.createElement("select");
-    subject.name = "subjectId";
-    const lectureId = document.createElement("select");
-    lectureId.name = "lectureId";
     const note = adminInput("note", "text", "Surgery · lecture 1 · lecture slides");
-    const sheetLabel = adminInput("sheetLabel", "text", "Lecture");
     const sheetUrl = adminInput("sheetUrl", "url", "https://drive.google.com/...");
-    const audioUrl = adminInput("audioUrl", "url", "https://drive.google.com/...");
     const telegramUrl = adminInput("telegramUrl", "url", "https://t.me/...");
     const heading = adminEl("h3", "admin-form-title", "New topic");
     const status = adminEl("p", "admin-form-status");
@@ -161,15 +137,9 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       id,
       heading,
       adminField("Title", title),
-      adminField("Kind", kind),
-      adminField("Exam coverage", exam),
-      adminField("Subject", subject),
-      adminField("Linked lecture (optional)", lectureId),
-      adminField("Note", note),
-      adminField("Sheet label", sheetLabel),
-      adminField("Sheet URL", sheetUrl),
-      adminField("Audio URL", audioUrl),
-      adminField("Telegram URL", telegramUrl),
+      adminField("What it covers", note),
+      adminField("Drive link", sheetUrl),
+      adminField("Telegram audio link", telegramUrl),
       adminEl("div", "admin-form-actions"),
       status
     );
@@ -179,27 +149,20 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     return form;
   }
 
-  function openTopicForm(topic) {
+  // `before` is the list of the section that opened the form, so it opens
+  // where the topic will land. Editing keeps the topic's own section.
+  function openTopicForm(topic, target, before) {
+    editingTopic = topic ?? null;
+    topicTarget = topic
+      ? { subjectId: topic.subjectId, branch: topic.branch ?? null, kind: topic.kind }
+      : target ?? topicTarget;
     topicForm.reset();
     topicForm.elements.id.value = topic?.id ?? "";
     topicForm.elements.title.value = topic?.title ?? "";
-    topicForm.elements.examScope.value = topic?.examScope ?? "";
-    topicForm.elements.kind.value = topic?.kind === "clinical" ? "clinical" : "lecture";
-    fillSubjectSelect(topicForm.elements.subjectId, topic?.subjectId);
-    const links = topicForm.elements.lectureId;
-    const linkedId = topic?.lectureId === topic?.id ? "" : topic?.lectureId || "";
-    links.replaceChildren(new Option("No linked lecture", ""));
-    for (const lecture of module.lectures) links.append(new Option(lecture.title, lecture.id));
-    if (linkedId && !module.lectures.some(lecture => lecture.id === linkedId)) {
-      links.append(new Option(linkedId, linkedId));
-    }
-    links.value = linkedId;
     topicForm.elements.note.value = topic?.note ?? "";
-    topicForm.elements.sheetLabel.value = topic?.sheetLabel ?? "";
     topicForm.elements.sheetUrl.value = topic?.sheetUrl ?? "";
-    topicForm.elements.audioUrl.value = topic?.audioUrl ?? "";
     topicForm.elements.telegramUrl.value = topic?.telegramUrl ?? "";
-    topicForm.dataset.position = String(topic?.position ?? "");
+    (before ?? topicFormHome).before(topicForm);
     topicForm.querySelector(".admin-form-title").textContent = topic ? "Edit topic" : "New topic";
     formSay(topicForm, "");
     topicForm.hidden = false;
@@ -221,28 +184,23 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       formSay(form, "A topic needs a title.", true);
       return;
     }
-    if (!subjects.some(subject => subject.id === form.elements.subjectId.value)) {
-      formSay(form, "Select a subject.", true);
+    if (!subjects.some(subject => subject.id === topicTarget.subjectId)) {
+      formSay(form, "This section has no subject to file the topic under.", true);
       return;
     }
-    const existingId = form.elements.id.value;
-    const position = form.dataset.position === "" || form.dataset.position === undefined
-      ? nextPosition(getData().topics)
-      : Number(form.dataset.position);
-
+    // Everything the simple form does not ask about is kept from the topic
+    // being edited, so an edit never drops its exam scope or extra links.
     const topic = {
-      id: existingId || newId(semester, "admin"),
-      kind: form.elements.kind.value,
-      examScope: form.elements.examScope.value,
-      subjectId: form.elements.subjectId.value,
-      lectureId: form.elements.lectureId.value.trim(),
+      ...editingTopic,
+      id: editingTopic?.id ?? newId(semester, "admin"),
+      kind: topicTarget.kind,
+      subjectId: topicTarget.subjectId,
+      branch: topicTarget.branch ?? "",
       title,
       note: form.elements.note.value.trim(),
-      sheetLabel: form.elements.sheetLabel.value.trim(),
       sheetUrl: form.elements.sheetUrl.value.trim(),
-      audioUrl: form.elements.audioUrl.value.trim(),
       telegramUrl: form.elements.telegramUrl.value.trim(),
-      position
+      position: editingTopic?.position ?? nextPosition(getData().topics)
     };
 
     const save = form.querySelector("button[type=submit]");
@@ -441,13 +399,18 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     list.before(itemForm);
   }
 
-  function attachTopics(actionsHost, list) {
-    actionsHost.append(adminButton("Add topic", "admin-button", () => openTopicForm(null)));
-    list.before(topicForm);
+  // The panel mounts the form once; each section then asks for its own control.
+  function attachTopics(home) {
+    topicFormHome = home;
+    home.before(topicForm);
+  }
+
+  function topicAdder(target, before) {
+    return adminButton("Add topic", "admin-button coverage-add", () => openTopicForm(null, target, before));
   }
 
   return {
-    attachItems, attachTopics, say, itemControls,
+    attachItems, attachTopics, say, itemControls, topicAdder,
     topicMenu: topic => createAdminMenu(topic, topicControls(topic))
   };
 }
