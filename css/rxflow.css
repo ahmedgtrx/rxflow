@@ -971,7 +971,9 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .progress-tabs .segment-button { position: relative; font-size: .8rem; min-height: 34px; padding: 6px 14px; border-radius: 20px; }
 .progress-tabs .active { color: var(--accent); background: var(--soft); }
 .segment-button.has-unread::after { content: ""; position: absolute; top: 4px; right: 4px; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; }
-.coverage-actions { min-height: 0; text-align: right; }
+.coverage-add { margin: 0 0 10px; }
+.coverage-branch > .coverage-add { margin: 0 12px 10px; }
+.module-progress .coverage-branch > .admin-form { margin: 0 12px 10px; }
 .coverage-branch { margin-top: 10px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
 .coverage-branch > summary { padding: 10px 12px; color: var(--text); font-weight: 700; cursor: pointer; }
 .coverage-branch > .news-topic-list { padding: 0 12px 10px; }
