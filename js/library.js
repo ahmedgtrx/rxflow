@@ -146,12 +146,14 @@ whenSignedIn(async () => {
       });
     row.details.className = "youtube-playlist";
 
+    // A video whose owner blocks embedding cannot play in a frame. It is still
+    // listed, and it opens on YouTube in a new tab, so no row here is ever a
+    // dead player.
+    const inline = playlist.videos.filter(video => video.embed !== false);
+
     const player = document.createElement("div");
     player.className = "youtube-player";
     player.id = `youtube-player-${playlist.id}`;
-    const play = createTextElement("button", `Play these ${playlist.videos.length} videos here`);
-    play.type = "button";
-    play.className = "segment-button youtube-play";
     const makeFrame = (src, title) => {
       const frame = document.createElement("div");
       frame.className = "youtube-frame";
@@ -165,6 +167,7 @@ whenSignedIn(async () => {
     };
     let activeVideoFrame = null;
     let activeVideoItem = null;
+    let playButton = null;
     const clearPlayer = () => {
       if (activeVideoFrame) {
         activeVideoFrame.remove();
@@ -172,42 +175,67 @@ whenSignedIn(async () => {
         activeVideoFrame = null;
         activeVideoItem = null;
       }
-      player.replaceChildren(play);
+      player.replaceChildren(...(playButton ? [playButton] : []));
     };
-    play.addEventListener("click", () => {
-      // The player loads on request, so opening the Library costs no YouTube
-      // requests and no player cookies until someone actually watches.
-      clearPlayer();
-      const frame = makeFrame(`videoseries?list=${encodeURIComponent(playlist.playlistId)}`, playlist.title);
-      player.append(frame);
-    });
-    player.append(play);
+    if (inline.length === playlist.videos.length) {
+      playButton = createTextElement("button", `Play these ${playlist.videos.length} videos here`);
+      playButton.type = "button";
+      playButton.className = "segment-button youtube-play";
+      playButton.addEventListener("click", () => {
+        // The player loads on request, so opening the Library costs no YouTube
+        // requests and no player cookies until someone actually watches.
+        clearPlayer();
+        const frame = makeFrame(`videoseries?list=${encodeURIComponent(playlist.playlistId)}`, playlist.title);
+        player.append(frame);
+      });
+      player.append(playButton);
+    } else {
+      // A series with blocked videos cannot play end to end in one frame, so
+      // the whole-series action hands over to the playlist on YouTube.
+      const watchAll = createTextElement("a", inline.length
+        ? "Watch the full series on YouTube"
+        : `Watch these ${playlist.videos.length} videos on YouTube`);
+      watchAll.href = playlist.url;
+      watchAll.target = "_blank";
+      watchAll.rel = "noopener";
+      watchAll.className = "segment-button youtube-play";
+      player.append(watchAll);
+    }
 
     const list = document.createElement("ul");
     list.className = "outline-lectures youtube-lectures";
     for (const video of playlist.videos) {
       const item = document.createElement("li");
+      const blocked = video.embed === false;
       const link = createTextElement("a", video.title);
-      link.href = `#${player.id}`;
-      link.setAttribute("role", "button");
-      link.setAttribute("aria-label", `Play ${video.title} inline`);
-      link.addEventListener("click", event => {
-        event.preventDefault();
-        clearPlayer();
-        const frame = makeFrame(`${encodeURIComponent(video.id)}?autoplay=1`, video.title);
-        frame.style.flex = "1 0 100%";
-        frame.style.width = "100%";
-        item.style.flexWrap = "wrap";
-        item.append(frame);
-        activeVideoFrame = frame;
-        activeVideoItem = item;
-      });
-      link.addEventListener("keydown", event => {
-        if (event.key === " ") {
+      if (blocked) {
+        link.href = `https://www.youtube.com/watch?v=${encodeURIComponent(video.id)}`;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.title = "Opens on YouTube";
+        link.setAttribute("aria-label", `Open ${video.title} on YouTube`);
+      } else {
+        link.href = `#${player.id}`;
+        link.setAttribute("role", "button");
+        link.setAttribute("aria-label", `Play ${video.title} inline`);
+        link.addEventListener("click", event => {
           event.preventDefault();
-          link.click();
-        }
-      });
+          clearPlayer();
+          const frame = makeFrame(`${encodeURIComponent(video.id)}?autoplay=1`, video.title);
+          frame.style.flex = "1 0 100%";
+          frame.style.width = "100%";
+          item.style.flexWrap = "wrap";
+          item.append(frame);
+          activeVideoFrame = frame;
+          activeVideoItem = item;
+        });
+        link.addEventListener("keydown", event => {
+          if (event.key === " ") {
+            event.preventDefault();
+            link.click();
+          }
+        });
+      }
       item.append(createCompletionCheckbox("lecture", youtubeLectureId(playlist, video), video.title, progress), link);
       list.append(item);
     }
