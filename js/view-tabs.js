@@ -1,4 +1,4 @@
-import { createElement as h, createRoot, useLayoutEffect, useRef } from "./vendor/schedule-react.js";
+import { createElement as h, createRoot } from "./vendor/schedule-react.js";
 
 const motion = matchMedia("(prefers-reduced-motion: no-preference)");
 const running = new WeakMap();
@@ -15,15 +15,6 @@ export function enterView(element, direction) {
 }
 
 // Only the fixed SVGs in moduleViewIcons are passed here.
-function ModuleIcon({ svg, percent }) {
-  const host = useRef(null);
-  useLayoutEffect(() => {
-    const ring = host.current.querySelector(".topic-ring");
-    if (ring) ring.style.strokeDashoffset = 100 - (percent ?? 0);
-  }, [percent]);
-  return h("span", { ref: host, className: "module-icon", dangerouslySetInnerHTML: { __html: svg } });
-}
-
 export function ViewTabs({ items, selected, onSelect }) {
   return items.map(item => h("button", {
     ...item.attributes,
@@ -33,7 +24,7 @@ export function ViewTabs({ items, selected, onSelect }) {
     className: "segment-button" + (item.value === selected ? " active" : "") + (item.unread ? " has-unread" : ""),
     "aria-pressed": item.value === selected,
     onClick: () => onSelect(item.value)
-  }, item.icon && h(ModuleIcon, { svg: item.icon, percent: item.percent }), item.label,
+  }, item.icon && h("span", { className: "module-icon", dangerouslySetInnerHTML: { __html: item.icon } }), item.label,
   item.count != null && h("span", null, item.count || "")));
 }
 
