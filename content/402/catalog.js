@@ -62,93 +62,13 @@ window.libraryCatalog = {
       "reviewStatus": "needs-review"
     },
     {
-      "id": "402-ped402-ch01",
-      "title": "1. Paediatrics and child health",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 1,
-      "file": "402-ped402-ch01.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch02",
-      "title": "2. History and examination",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 2,
-      "file": "402-ped402-ch02.json",
-      "reviewStatus": "needs-review"
-    },
-    {
       "id": "402-ped402-ch03",
       "title": "3. Normal child development, hearing and vision",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 3,
+      "order": 1,
       "file": "402-ped402-ch03.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch04",
-      "title": "4. Developmental problems and the child with special needs",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 4,
-      "file": "402-ped402-ch04.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch05",
-      "title": "5. Care of the ill child and young person",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 5,
-      "file": "402-ped402-ch05.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch06",
-      "title": "6. Paediatric emergencies",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 6,
-      "file": "402-ped402-ch06.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch07",
-      "title": "7. Accidents and poisoning",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 7,
-      "file": "402-ped402-ch07.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch08",
-      "title": "8. Maltreatment of children and young people",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 8,
-      "file": "402-ped402-ch08.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch09",
-      "title": "9. Genetics",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 9,
-      "file": "402-ped402-ch09.json",
       "reviewStatus": "needs-review"
     },
     {
@@ -157,7 +77,7 @@ window.libraryCatalog = {
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 10,
+      "order": 2,
       "file": "402-ped402-ch10.json",
       "reviewStatus": "needs-review"
     },
@@ -167,7 +87,7 @@ window.libraryCatalog = {
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 11,
+      "order": 3,
       "file": "402-ped402-ch11.json",
       "reviewStatus": "needs-review"
     },
@@ -177,7 +97,7 @@ window.libraryCatalog = {
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 12,
+      "order": 4,
       "file": "402-ped402-ch12.json",
       "reviewStatus": "needs-review"
     },
@@ -187,7 +107,7 @@ window.libraryCatalog = {
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 13,
+      "order": 5,
       "file": "402-ped402-ch13.json",
       "reviewStatus": "needs-review"
     },
@@ -197,38 +117,8 @@ window.libraryCatalog = {
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 14,
+      "order": 6,
       "file": "402-ped402-ch14.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch15",
-      "title": "15. Infection and immunity",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 15,
-      "file": "402-ped402-ch15.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch16",
-      "title": "16. Allergy",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 16,
-      "file": "402-ped402-ch16.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch17",
-      "title": "17. Respiratory disorders",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 17,
-      "file": "402-ped402-ch17.json",
       "reviewStatus": "needs-review"
     },
     {
@@ -237,28 +127,8 @@ window.libraryCatalog = {
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 18,
+      "order": 7,
       "file": "402-ped402-ch18.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch19",
-      "title": "19. Kidney and urinary tract disorders",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 19,
-      "file": "402-ped402-ch19.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch20",
-      "title": "20. Genital disorders",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 20,
-      "file": "402-ped402-ch20.json",
       "reviewStatus": "needs-review"
     },
     {
@@ -267,108 +137,18 @@ window.libraryCatalog = {
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 21,
+      "order": 8,
       "file": "402-ped402-ch21.json",
       "reviewStatus": "needs-review"
     },
     {
-      "id": "402-ped402-ch22",
-      "title": "22. Malignant disease",
+      "id": "402-ped402-growth-charts",
+      "title": "Appendix: growth charts",
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 22,
-      "file": "402-ped402-ch22.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch23",
-      "title": "23. Haematological disorders",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 23,
-      "file": "402-ped402-ch23.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch24",
-      "title": "24. Child and adolescent mental health",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 24,
-      "file": "402-ped402-ch24.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch25",
-      "title": "25. Dermatological disorders",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 25,
-      "file": "402-ped402-ch25.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch26",
-      "title": "26. Diabetes mellitus and endocrinology",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 26,
-      "file": "402-ped402-ch26.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch27",
-      "title": "27. Inborn errors of metabolism",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 27,
-      "file": "402-ped402-ch27.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch28",
-      "title": "28. Musculoskeletal disorders",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 28,
-      "file": "402-ped402-ch28.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch29",
-      "title": "29. Neurological disorders",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 29,
-      "file": "402-ped402-ch29.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch30",
-      "title": "30. Adolescent medicine",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 30,
-      "file": "402-ped402-ch30.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-ped402-ch31",
-      "title": "31. Global child health",
-      "subjectId": "ped402",
-      "subjectTitle": "Pediatrics 402",
-      "branch": null,
-      "order": 31,
-      "file": "402-ped402-ch31.json",
+      "order": 9,
+      "file": "402-ped402-growth-charts.json",
       "reviewStatus": "needs-review"
     },
     {
@@ -967,7 +747,7 @@ window.libraryCatalog = {
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 33,
+      "order": 11,
       "file": "402-course-402-cairo-university-book-part-2-af42ea7db9.json",
       "reviewStatus": "needs-review"
     },
@@ -977,7 +757,7 @@ window.libraryCatalog = {
       "subjectId": "ped402",
       "subjectTitle": "Pediatrics 402",
       "branch": null,
-      "order": 32,
+      "order": 10,
       "file": "402-course-402-cairo-university-book-part-1-44990a2b01.json",
       "reviewStatus": "needs-review"
     },
@@ -1333,8 +1113,6 @@ window.libraryCatalog = {
     }
   ],
   "aliases": {
-    "402-course-402-illustrated-textbook-of-paediatrics-6th-edition-2022-1f8c8829cb": "402-ped402-ch01",
-    "402-ped402-001": "402-ped402-ch09",
     "402-ped402-002": "402-ped402-ch18",
     "402-ped402-003": "402-ped402-ch18",
     "402-ped402-004": "402-ped402-ch18",
@@ -1352,13 +1130,7 @@ window.libraryCatalog = {
     "402-ped402-016": "402-ped402-ch13",
     "402-ped402-017": "402-ped402-ch13",
     "402-ped402-018": "402-ped402-ch13",
-    "402-ped402-019": "402-ped402-ch02",
-    "402-ped402-020": "402-ped402-ch02",
-    "402-ped402-021": "402-ped402-ch02",
-    "402-ped402-022": "402-ped402-ch02",
-    "402-ped402-023": "402-ped402-ch09",
     "402-ped402-024": "402-ped402-ch13",
-    "402-ped402-025": "402-ped402-ch09",
     "402-ped402-026": "402-ped402-ch13",
     "402-sur402-1-006": "402-sur402-1-007"
   }

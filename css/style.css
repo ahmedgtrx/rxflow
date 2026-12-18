@@ -633,6 +633,22 @@ main {
     text-align: center;
 }
 
+/* A chart needs the whole reading column, not a thumbnail. On a narrow screen
+   it keeps a legible width and scrolls sideways instead of shrinking until the
+   percentile labels cannot be read. */
+#lecture-content figure.lecture-figure-wide {
+    max-width: 100%;
+}
+
+#lecture-content .lecture-figure-media {
+    overflow-x: auto;
+}
+
+#lecture-content figure.lecture-figure-wide img {
+    width: 100%;
+    min-width: 620px;
+}
+
 #lecture-content figure img {
     display: block;
     max-width: 100%;

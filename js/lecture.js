@@ -304,16 +304,25 @@ function renderBlock(block) {
       image.loading = "lazy";
       image.width = block.width;
       image.height = block.height;
+      // A chart is unreadable at thumbnail size: it takes the reading column
+      // and keeps its own width on a phone, scrolling sideways there.
+      const holder = block.wide ? document.createElement("div") : null;
+      if (holder) {
+        holder.className = "lecture-figure-media";
+        figure.classList.add("lecture-figure-wide");
+      }
+      const target = holder ?? figure;
       if (block.detailAssetPath) {
         const link = document.createElement("a");
         link.href = block.detailAssetPath;
         link.target = "_blank";
         link.rel = "noopener";
         link.append(image);
-        figure.append(link);
+        target.append(link);
       } else {
-        figure.append(image);
+        target.append(image);
       }
+      if (holder) figure.append(holder);
       if (block.caption) figure.append(lectureText("figcaption", block.caption));
       if (block.credit) {
         const credit = document.createElement("small");
