@@ -153,6 +153,7 @@ whenSignedIn(async () => {
       item.append(createCompletionCheckbox("lecture", lecture.id, lecture.title, progress), link);
       list.append(item);
     }
+    if (!list.childElementCount) list.append(createTextElement("li", "No lectures in the library for this subject yet."));
     return list;
   }
 
@@ -353,7 +354,10 @@ whenSignedIn(async () => {
   }
 
   function createModule(module, returnLecture, youtube, infographics) {
-    const row = createDisclosure(module.title, "", "modules", `${module.subjects.length} ${module.subjects.length === 1 ? "subject" : "subjects"} · ${module.lectures.length} lectures`, true);
+    // A subject the class studies can be in the library before it has a single
+    // lecture in it: its Covered in uni tracker is still the reason to open it.
+    const lectureCount = module.lectures.length ? `${module.lectures.length} lectures` : "no lectures yet";
+    const row = createDisclosure(module.title, "", "modules", `${module.subjects.length} ${module.subjects.length === 1 ? "subject" : "subjects"} · ${lectureCount}`, true);
     row.details.className = "module-outline";
     onProgress(() => paintModule(row, moduleProgress.coverage(module)));
 
@@ -514,6 +518,14 @@ whenSignedIn(async () => {
     const returnLecture = lectures.find(lecture => lecture.id === (catalog.aliases?.[returnId] ?? returnId));
 
     const modules = groups.map(group => ({ ...group, subjects: groupLectures(group.lectures, getSubject) }));
+    // The subject list, not the lecture list, decides which rows exist: a
+    // subject with no lectures yet still opens its Covered in uni tracker.
+    for (const subject of catalog.subjects ?? []) {
+      if (!modules.some(module => module.id === subject.id)) {
+        modules.push({ ...subject, lectures: [], subjects: [{ ...subject, lectures: [] }] });
+      }
+    }
+    modules.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
     onProgress(() => paintSemester(moduleProgress.coverageAll(modules)));
     for (const module of modules) moduleList.append(createModule(module, returnLecture, youtube, infographics));
     updateProgress();
