@@ -1,5 +1,5 @@
 // Share a single semester bulletin and the same completion stores as News.
-function createModuleProgress(semester, lectures) {
+function createModuleProgress(semester, lectures, aliases = {}) {
   const topicProgress = progressStore("topic", semester);
   const news = progressStore("news", semester);
   const lectureIds = new Set(lectures.map(lecture => lecture.id));
@@ -102,11 +102,19 @@ function createModuleProgress(semester, lectures) {
       announcements.onclick = () => select(true);
       select(false);
 
+      // A topic can be filed against a lecture that has since been replaced by
+      // another one (a book split into its chapters, a renamed lecture). The
+      // catalog aliases say where that id went, so the row stays in its module.
+      function topicLectureId(topic) {
+        return topic.lectureId ? (aliases[topic.lectureId] ?? topic.lectureId) : null;
+      }
+
       function update() {
         // A linked lecture identifies the module when several teach the same subject.
-        topics = data.topics.filter(topic => lectureIds.has(topic.lectureId)
-          ? moduleLectures.has(topic.lectureId)
-          : subjects.has(topic.subjectId));
+        topics = data.topics.filter(topic => {
+          const lectureId = topicLectureId(topic);
+          return lectureId ? moduleLectures.has(lectureId) : subjects.has(topic.subjectId);
+        });
         items = data.items.filter(item => item.subjectIds?.some(id => subjects.has(id)));
         feed.replaceChildren();
         for (const item of items) {
@@ -140,7 +148,7 @@ function createModuleProgress(semester, lectures) {
       // Every topic belongs to the subject (and branch) it was filed under. A
       // topic with neither is a clinical round, which keeps its own section.
       function sectionKey(topic) {
-        const branch = topic.branch || lecturesById.get(topic.lectureId)?.branch;
+        const branch = topic.branch || lecturesById.get(topicLectureId(topic))?.branch;
         return branch ? `${topic.subjectId}:${branch}` : `${topic.subjectId}:clinical`;
       }
 

@@ -395,7 +395,7 @@ whenSignedIn(async () => {
       loadSemesterData(semester, "youtube", "libraryYoutube", "YouTube playlists").catch(() => null)
     ]);
     const { lectures } = catalog;
-    moduleProgress = createModuleProgress(semester, lectures);
+    moduleProgress = createModuleProgress(semester, lectures, catalog.aliases ?? {});
     if (!lectures.length) {
       status.textContent = `No lectures for Semester ${semester} yet.`;
       return;

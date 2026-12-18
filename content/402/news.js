@@ -137,7 +137,7 @@ window.newsDataBySemester["402"] = {
     {
       id: "402-pad-2-growth-curves",
       kind: "lecture",
-      lectureId: "402-ped402-010",
+      lectureId: "402-ped402-ch12",
       subjectId: "ped402",
       title: "Normal growth & growth curves",
       note: "Pediatrics · lecture 2 · Lissauer pp 198–202, 546–555",
@@ -177,7 +177,7 @@ window.newsDataBySemester["402"] = {
     {
       id: "402-pad-6-rickets",
       kind: "lecture",
-      lectureId: "402-ped402-018",
+      lectureId: "402-ped402-ch13",
       subjectId: "ped402",
       title: "Rickets",
       note: "Pediatrics · lecture 6 · Lissauer",
