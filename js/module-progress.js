@@ -14,7 +14,7 @@ function createModuleProgress(semester, lectures, aliases = {}) {
   void news.refresh();
   const storesReady = topicProgress.refresh();
 
-  const admin = rxIsSiteAdmin();
+  const admin = rxIsSemesterAdmin(semester);
 
   function notifyCoverage() {
     for (const update of coverageListeners) update();

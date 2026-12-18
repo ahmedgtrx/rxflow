@@ -954,7 +954,20 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .news-app .admin-owner-tag { flex: none; padding: 2px 9px; border-radius: 999px; background: var(--soft); color: var(--accent); font-size: .75rem; font-weight: 700; }
 .news-app .admin-add-form { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 19px 18px; }
 .news-app .admin-add-form input { flex: 1 1 200px; width: auto; }
+.news-app .admin-add-form select {
+  flex: 0 0 auto;
+  width: auto;
+  min-height: 38px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: .9375rem;
+}
 .news-app .admin-add-form .admin-form-status { flex: 1 1 100%; }
+.news-app .admin-scope { flex: none; color: var(--muted); font-size: .8125rem; }
 
 .module-list .module-outline > summary .outline-count {
   width: auto;

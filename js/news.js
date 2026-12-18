@@ -89,7 +89,7 @@ const feeds = mountTabs(document.querySelector(".updates-filter"), [
 whenSignedIn(async () => {
   newsSemester = getSelectedSemester();
   newsHeading.textContent = "Semester " + newsSemester + " Updates";
-  adminReady = rxIsSiteAdmin();
+  adminReady = rxIsSemesterAdmin(newsSemester);
   newsProgress = progressStore("news", newsSemester);
   newsProgress.subscribe(displayAnnouncements);
   await Promise.all([openAssignments(newsSemester, adminReady, setUpdateCount), openNews(), newsProgress.refresh()]);

@@ -2,9 +2,11 @@ function rxAccountEmail() {
   return String(rxSession?.user.email ?? "").trim().toLowerCase();
 }
 
-async function rxIsSiteAdmin() {
+// The database owns the rule: the owner may edit every semester, an admin only
+// the semesters on their row. Each page asks about the semester it is showing.
+async function rxIsSemesterAdmin(semester) {
   try {
-    const { data, error } = await supabaseClient.rpc("is_site_admin");
+    const { data, error } = await supabaseClient.rpc("is_semester_admin", { p_semester: semester });
     return !error && data === true;
   } catch { return false; }
 }
@@ -174,20 +176,22 @@ async function hideNewsItem(id) {
 async function listSiteAdmins() {
   const { data, error } = await supabaseClient
     .from("site_admins")
-    .select("email, created_at")
+    .select("email, semesters, created_at")
     .order("email", { ascending: true });
   if (error) throw new Error(`The admin list could not be read: ${error.message}`);
-  return data ?? [];
+  // semesters is null for an admin who may edit every semester.
+  return (data ?? []).map(row => ({ email: row.email, semesters: row.semesters ?? null }));
 }
 
-async function addSiteAdmin(email) {
+async function addSiteAdmin(email, semesters) {
   const clean = String(email ?? "").trim().toLowerCase();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean)) {
     throw new Error("That is not an email address.");
   }
+  const scope = Array.isArray(semesters) && semesters.length ? semesters : null;
   const { error } = await supabaseClient
     .from("site_admins")
-    .insert({ email: clean, added_by: rxAccountEmail() });
+    .insert({ email: clean, semesters: scope, added_by: rxAccountEmail() });
   if (error) {
     if (error.code === "23505") throw new Error("That email is already an admin.");
     throw new Error(`That email was not added: ${error.message}`);

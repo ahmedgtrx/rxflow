@@ -424,6 +424,11 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
 
 // ---- The owner's admin list ----------------------------------------------
 
+// Null means the account may edit every semester.
+function scopeLabel(semesters) {
+  return semesters?.length ? "Semester " + semesters.join(", ") : "Every semester";
+}
+
 async function refreshAdmins(panel, say) {
   const list = panel.querySelector(".admin-list");
   const status = panel.querySelector(".admin-form-status");
@@ -433,6 +438,7 @@ async function refreshAdmins(panel, say) {
     for (const row of admins) {
       const item = adminEl("li", "admin-row");
       item.append(adminEl("span", "admin-email", row.email));
+      item.append(adminEl("span", "admin-scope", scopeLabel(row.semesters)));
       if (row.email === rxAccountEmail()) {
         item.append(adminEl("span", "admin-owner-tag", "Owner"));
       } else {
@@ -475,28 +481,33 @@ function buildAdminsPanel(say) {
   const count = adminEl("span", "news-count");
   summary.append(heading, count);
 
-  const hint = adminEl("p", "admin-hint", "Only these Google accounts can add, edit or delete news. The owner is always an admin and cannot be removed.");
+  const hint = adminEl("p", "admin-hint", "Only these Google accounts can add, edit or delete news, and only in the semesters beside them. The owner is always an admin and cannot be removed.");
   const list = adminEl("ul", "admin-list");
 
   const form = adminEl("form", "admin-add-form");
   const email = adminInput("email", "email", "name@gmail.com");
   email.required = true;
   email.setAttribute("aria-label", "New admin email");
+  const scope = adminEl("select");
+  scope.setAttribute("aria-label", "Semesters the new admin may edit");
+  scope.append(new Option("Every semester", ""));
+  for (const code of websiteSemesters) scope.append(new Option("Semester " + code, code));
+  scope.value = getSelectedSemester();
   const add = adminEl("button", "primary-button", "Add admin");
   add.type = "submit";
   const status = adminEl("p", "admin-form-status");
   status.setAttribute("role", "status");
-  form.append(email, add, status);
+  form.append(email, scope, add, status);
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
     add.disabled = true;
     status.textContent = "Saving...";
     status.classList.remove("is-error");
     try {
-      const clean = await addSiteAdmin(email.value);
+      const clean = await addSiteAdmin(email.value, scope.value ? [scope.value] : null);
       email.value = "";
       await refreshAdmins(panel, say);
-      say(`${clean} can now add and edit news.`);
+      say(`${clean} can now add and edit news in ${scope.value ? "semester " + scope.value : "every semester"}.`);
     } catch (error) {
       status.textContent = error.message;
       status.classList.add("is-error");
