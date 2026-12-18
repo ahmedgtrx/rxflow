@@ -395,10 +395,11 @@ html[data-semester-owner] .header-semester { display: flex; }
 .mixed-count { color: var(--muted); font-size: 14px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .mixed-form .primary-button { margin-top: 12px; width: 100%; }
 .mixed-form .study-hint { min-height: 20px; margin: 8px 0 0; }
-.module-switch { display: flex; gap: 4px; margin: 11px 0 7px; background: var(--bg); }
+.module-switch { display: flex; gap: 4px; margin: 11px 0 7px; background: var(--bg); overflow: visible; }
 /* Size each tab to its own label before sharing the leftover width: four
-   labels at equal widths would squeeze "Covered in uni" into two lines. */
-.module-switch > button { flex: 1 1 auto; padding-inline: 5px; }
+   labels at equal widths would squeeze "Covered in uni" into two lines. A
+   label never wraps, so the row can only ever stay on one line. */
+.module-switch > button { flex: 1 1 auto; padding-inline: 5px; white-space: nowrap; }
 .practice-setup { padding: 13px 0; }
 .practice-setup h3, .practice-setup p { margin: 0 0 8px; }
 .quiz-fields { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 12px; margin: 15px 0; }
@@ -1013,10 +1014,18 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .infographics-panel .topic-links { margin-left: 0; }
 .infographics-panel .infographic-file { margin: 2px 0 0; color: var(--muted); font-size: .8125rem; }
 .infographic-empty { margin: 6px 0; color: var(--muted); }
-@media (max-width: 430px) {
-  /* Four tabs have to fit one line on a phone, so the marks step aside. */
-  .module-switch .segment-button { gap: 0; font-size: .78rem; padding-inline: 1px; white-space: nowrap; }
+/* The marks step aside at 560, not 430: below that the four labels and their
+   icons no longer share a line, and a wrapped label is worse than no icon.
+   From there the type steps down instead, so no tab is ever pushed off the row
+   or hidden behind a sideways scroll. */
+@media (max-width: 560px) {
+  .module-switch { gap: 2px; }
+  .module-switch .segment-button { gap: 0; font-size: .78rem; padding-inline: 2px; }
   .module-switch .segment-button svg { display: none; }
+}
+@media (max-width: 340px) {
+  .module-switch { gap: 0; padding-inline: 3px; }
+  .module-switch .segment-button { padding-inline: 1px; font-size: .74rem; }
 }
 
 .module-icon { display: contents; }
