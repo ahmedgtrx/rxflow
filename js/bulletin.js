@@ -81,10 +81,20 @@ function renderBulletinTopic(topic, store, menu) {
     text.append(note);
   }
 
+  // A topic carries the three places its material lives, in the order a student
+  // reaches for them: the written lecture, that lecture's recording, then the
+  // Telegram post. The audio chip opens the same in-page player as a Drive file,
+  // so it plays here and its dialog is the way out to Drive.
   links.className = "topic-links";
   const sheetLabel = topic.sheetLabel || "Lecture";
   if (topic.sheetUrl) links.append(sourceLink(topic.sheetUrl, sheetLabel, "topic-link", "drive"));
-  if (topic.audioUrl) links.append(sourceLink(topic.audioUrl, "Audio", "topic-link"));
+  if (topic.audioUrl) {
+    const audio = sourceLink(topic.audioUrl, "Audio", "topic-link topic-link-audio", "drive");
+    if (audio instanceof HTMLAnchorElement) {
+      audio.setAttribute("aria-label", `Play the ${topic.title} recording`);
+    }
+    links.append(audio);
+  }
   if (topic.telegramUrl) links.append(sourceLink(topic.telegramUrl, "Telegram", "topic-link", "telegram"));
 
   row.append(text);

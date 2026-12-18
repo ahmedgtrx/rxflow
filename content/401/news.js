@@ -11,9 +11,16 @@
 // `branch` is the division the class folder puts the topic under, so Medicine
 // 401 files a topic under Cardiology or Chest instead of a generic section.
 // `kind: "clinical"` is the OSCE taken that week. Page numbers are the ones the
-// weekly reports gave, kept in the note so a student can find the reading. This
-// is plain data: the admin screen writes the same shape into the news_topics
-// table.
+// weekly reports gave, kept in the note so a student can find the reading.
+//
+// `audioUrl` is that lecture's recording in the class Drive: the file whose
+// number and title match the topic, so a topic row plays its own lecture instead
+// of carrying a second list of every recording in the subject. A topic with no
+// recording of its own has no `audioUrl` and shows only the links it does have.
+//
+// This is plain data: the admin screen writes the same shape into the
+// news_topics table, and supabase/401-topic-audio-links.sql set the same audio
+// links on the rows already in the database.
 
 window.newsDataBySemester ??= {};
 window.newsDataBySemester["401"] = {
@@ -32,7 +39,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "cardiology",
       title: "Symptomatology of heart disease",
-      note: "Week 1 · Cardiology · the lecture was an introduction with no reading source"
+      note: "Week 1 · Cardiology · the lecture was an introduction with no reading source",
+      audioUrl: "https://drive.google.com/file/d/135ze5tGFhsveQyisyj-l_oiFDd-wS0nw/view",
     },
     {
       id: "401-cardio-w2-ischemic-heart-diseases",
@@ -41,7 +49,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "cardiology",
       title: "Ischemic heart diseases",
-      note: "Week 2 · Cardiology · the lecture stopped at slide 47"
+      note: "Week 2 · Cardiology · the lecture stopped at slide 47",
+      audioUrl: "https://drive.google.com/file/d/1J-6FisqEmm3y_5BNF7qcrOL8nYrC2kUm/view",
     },
     {
       id: "401-cardio-w3-acute-coronary-syndrome",
@@ -50,7 +59,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "cardiology",
       title: "Acute coronary syndrome (unstable angina, STEMI, NSTEMI)",
-      note: "Week 3 · Cardiology"
+      note: "Week 3 · Cardiology",
+      audioUrl: "https://drive.google.com/file/d/18Xa2wO5TYYoSSfv0OGum6J7HZCll08Td/view",
     },
     {
       id: "401-cardio-w4-pulmonary-embolism",
@@ -59,7 +69,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "cardiology",
       title: "Pulmonary embolism",
-      note: "Week 4 · Cardiology"
+      note: "Week 4 · Cardiology",
+      audioUrl: "https://drive.google.com/file/d/1AvilFnMAcgv-x8GVfvI7yzRX5-S-UygX/view",
     },
     {
       id: "401-chest-w1-symptomatology-and-cough",
@@ -68,7 +79,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "chest",
       title: "Symptomatology and cough",
-      note: "Week 1 · Chest"
+      note: "Week 1 · Chest",
+      audioUrl: "https://drive.google.com/file/d/1ElAK-uCSlgmRKPLxP0N9or8owTp5dP99/view",
     },
     {
       id: "401-chest-w2-pulmonary-function-tests",
@@ -77,7 +89,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "chest",
       title: "Pulmonary function tests",
-      note: "Week 2 · Chest"
+      note: "Week 2 · Chest",
+      audioUrl: "https://drive.google.com/file/d/1Xo1Tj3bZT_I0YOQ64IiKPwwOTbZ0ZTos/view",
     },
     {
       id: "401-chest-w3-bronchial-asthma-and-airway-disease",
@@ -86,7 +99,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "chest",
       title: "Bronchial asthma, subglottic stenosis and vocal cord dysfunction syndrome",
-      note: "Week 3 · Chest · the lecture stopped at slide 29"
+      note: "Week 3 · Chest · the lecture stopped at slide 29",
+      audioUrl: "https://drive.google.com/file/d/1SdDyB_jc_lMjs9PCSjMMGpyY3_chuK_g/view",
     },
     {
       id: "401-chest-w4-bronchial-asthma-part-2",
@@ -95,7 +109,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "chest",
       title: "Bronchial asthma, part 2",
-      note: "Week 4 · Chest"
+      note: "Week 4 · Chest",
+      audioUrl: "https://drive.google.com/file/d/1UUx2pNWLnRfnyn3jTu73fxzc4fv09fKW/view",
     },
     {
       id: "401-chest-w4-copd",
@@ -104,7 +119,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "chest",
       title: "COPD",
-      note: "Week 4 · Chest"
+      note: "Week 4 · Chest",
+      audioUrl: "https://drive.google.com/file/d/1UUx2pNWLnRfnyn3jTu73fxzc4fv09fKW/view",
     },
     {
       id: "401-sur-w2-burns",
@@ -112,7 +128,8 @@ window.newsDataBySemester["401"] = {
       lectureId: "401-sur-w2-burns",
       subjectId: "sur401",
       title: "Burns",
-      note: "Week 2 · Surgery"
+      note: "Week 2 · Surgery",
+      audioUrl: "https://drive.google.com/file/d/1wrpkaxP2gXluuVfKhf3zgVN4kZxhjoiE/view",
     },
     {
       id: "401-sur-w3-shock",
@@ -120,7 +137,8 @@ window.newsDataBySemester["401"] = {
       lectureId: "401-sur-w3-shock",
       subjectId: "sur401",
       title: "Shock",
-      note: "Week 3 · Surgery"
+      note: "Week 3 · Surgery",
+      audioUrl: "https://drive.google.com/file/d/1POE2TP7Lj0ksWw3hoEOu8RE18NzGgrFG/view",
     },
     {
       id: "401-sur-w4-metabolic-response-to-trauma",
@@ -128,7 +146,8 @@ window.newsDataBySemester["401"] = {
       lectureId: "401-sur-w4-metabolic-response-to-trauma",
       subjectId: "sur401",
       title: "Metabolic response to trauma and injuries",
-      note: "Week 4 · Surgery"
+      note: "Week 4 · Surgery",
+      audioUrl: "https://drive.google.com/file/d/1CiK9OKaMONnW1N65e4J2xUgVp8QGGiee/view",
     },
     {
       id: "401-obg-w1-anatomy-of-pelvic-floor-and-fgt",
@@ -138,7 +157,8 @@ window.newsDataBySemester["401"] = {
       title: "Anatomy of the pelvic floor and female genital tract",
       note: "Week 1 · Obstetrics & Gynecology · Kasr Al-Ainy book pp. 1-12",
       sheetUrl: "https://drive.google.com/file/d/1dNTkLA1Dvg-ACaztimZk-UkTJrg5mgg2/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1uRsijJUN7gEUu28DmSLzTL5lPvdidUy3/view",
     },
     {
       id: "401-obg-w1-bleeding-in-early-pregnancy",
@@ -148,7 +168,8 @@ window.newsDataBySemester["401"] = {
       title: "Bleeding in early pregnancy and abortion",
       note: "Week 1 · Obstetrics & Gynecology · Kasr Al-Ainy book pp. 21-28",
       sheetUrl: "https://drive.google.com/file/d/1VAYMBX-jxGG-dRkR0dWSBNzuo7plDfz-/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1R8GsvybpPvqNO_h8YtN-5JZ7eMLy9Rvn/view",
     },
     {
       id: "401-obg-w2-ectopic-pregnancy",
@@ -158,7 +179,8 @@ window.newsDataBySemester["401"] = {
       title: "Ectopic pregnancy",
       note: "Week 2 · Obstetrics & Gynecology · Kasr Al-Ainy book pp. 28-33",
       sheetUrl: "https://drive.google.com/file/d/1SQTqIPVhfztS_j5VCmHlEGvXkwAt-DGN/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1th2Zu_MTzaYSG7HMGKXssGiKYaKA8Rx9/view",
     },
     {
       id: "401-obg-w2-gestational-trophoblastic-disease",
@@ -168,7 +190,8 @@ window.newsDataBySemester["401"] = {
       title: "Gestational trophoblastic diseases",
       note: "Week 2 · Obstetrics & Gynecology · Kasr Al-Ainy book pp. 33-40",
       sheetUrl: "https://drive.google.com/file/d/1HqJwEXt2hVWvLN5pvVHDUL-eXE5iXklE/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1z4u7iUqzJ0NgnTHpyobBa1-68Usy-Yya/view",
     },
     {
       id: "401-obg-w3-antepartum-haemorrhage",
@@ -178,7 +201,8 @@ window.newsDataBySemester["401"] = {
       title: "Antepartum haemorrhage (APH)",
       note: "Week 3 · Obstetrics & Gynecology · Kasr Al-Ainy book pp. 40-49",
       sheetUrl: "https://drive.google.com/file/d/1JmVDhKV3jfzKpJF-n_0pjyX1JVZP3O2S/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1ck4IwfELSghbaU-r1SkU1z73ehIueZ2X/view",
     },
     {
       id: "401-obg-w3-amenorrhoea",
@@ -188,7 +212,8 @@ window.newsDataBySemester["401"] = {
       title: "Amenorrhoea",
       note: "Week 3 · Obstetrics & Gynecology · Kasr Al-Ainy book pp. 27-34",
       sheetUrl: "https://drive.google.com/file/d/10v_nGZg7G3WYB-iOEoXvnWBJdu4geCJk/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/15BZ7uO4bdhhWnIt-izy3qfGgSQ6xGmBP/view",
     },
     {
       id: "401-obg-w4-embryology-and-menstrual-cycle",
@@ -198,7 +223,8 @@ window.newsDataBySemester["401"] = {
       title: "Embryology of the female genital tract and the menstrual cycle",
       note: "Week 4 · Obstetrics & Gynecology · Kasr Al-Ainy gynaecology part pp. 9-18",
       sheetUrl: "https://drive.google.com/file/d/1mN31ygwPE0mphEApXw21V2e_i-NbbZcy/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1MtuoOs_QBXBRZH509MQJYunF3vd8ABr_/view",
     },
     {
       id: "401-obg-w4-dysmenorrhoea",
@@ -218,7 +244,8 @@ window.newsDataBySemester["401"] = {
       title: "Abnormal uterine bleeding",
       note: "Week 4 · Obstetrics & Gynecology · Kasr Al-Ainy gynaecology part pp. 111-116",
       sheetUrl: "https://drive.google.com/file/d/1A8TO7qKCLvOT_14StYo3JZ0ykRTeb_ka/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1lsVDVkYjlCIHeiioKQo-EyL_EefwTuzH/view",
     },
     {
       id: "401-ped-w1-child-development-hearing-and-vision",
@@ -228,7 +255,8 @@ window.newsDataBySemester["401"] = {
       title: "Normal child development, hearing and vision",
       note: "Week 1 · Pediatrics · Lissauer pp. 37-46",
       sheetUrl: "https://drive.google.com/file/d/1kJZ8snCwyzFJax2pyPpLwdRK_fXquhTN/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1LlIU4HDAMyP7Kad6qoAGMXLldz2c7hrG/view",
     },
     {
       id: "401-ped-w1-growth-and-development",
@@ -238,7 +266,8 @@ window.newsDataBySemester["401"] = {
       title: "Growth and development",
       note: "Week 1 · Pediatrics · Lissauer pp. 198-202",
       sheetUrl: "https://drive.google.com/file/d/136SqaUc3ZCR41upwPsgf8FCpWkIB0kR9/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1HZosLtz-BkygQdCS7CsejJVtYJVJOkly/view",
     },
     {
       id: "401-ped-w2-growth-abnormalities",
@@ -268,7 +297,8 @@ window.newsDataBySemester["401"] = {
       title: "Nutrition and feeding",
       note: "Week 3 · Pediatrics · Lissauer pp. 216-220",
       sheetUrl: "https://drive.google.com/file/d/1z4W9khMufXDj9FSxcW3nv02UnT4xmI8-/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1fbNuEhUpS8ntaKoEgg2q3O7q7G-f93tL/view",
     },
     {
       id: "401-ped-w3-rickets",
@@ -278,7 +308,8 @@ window.newsDataBySemester["401"] = {
       title: "Rickets",
       note: "Week 3 · Pediatrics · Lissauer pp. 226-227",
       sheetUrl: "https://drive.google.com/file/d/1RE5vYkWSDiz_ewafTogW6ZNcauEpNLEw/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/12BN_s6of_kBWGl2CmXH_6Y5QEC51pClx/view",
     },
     {
       id: "401-ped-w4-congenital-heart-disease-and-heart-failure",
@@ -288,7 +319,8 @@ window.newsDataBySemester["401"] = {
       title: "Congenital heart disease and heart failure",
       note: "Week 4 · Pediatrics · Lissauer pp. 323-326",
       sheetUrl: "https://drive.google.com/file/d/1jpkpeIJ3anlVMI8qtolhcOJpp9gTMJ94/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      audioUrl: "https://drive.google.com/file/d/1cF8T23bmCqHE6D5f2UVXq_KWgfJOWzZt/view",
     },
     {
       id: "401-ped-w4-left-to-right-shunts",
@@ -307,7 +339,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "cardiology",
       title: "History taking",
-      note: "Week 2 · Cardiology OSCE"
+      note: "Week 2 · Cardiology OSCE",
+      audioUrl: "https://drive.google.com/file/d/13Zkbjg4BVQKNkS1iju0IdG1L202ZkX6V/view",
     },
     {
       id: "401-cardio-osce-w2-symptomatology",
@@ -316,7 +349,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "cardiology",
       title: "Symptomatology of cardiac diseases",
-      note: "Week 2 · Cardiology OSCE"
+      note: "Week 2 · Cardiology OSCE",
+      audioUrl: "https://drive.google.com/file/d/13Zkbjg4BVQKNkS1iju0IdG1L202ZkX6V/view",
     },
     {
       id: "401-chest-osce-w2-history-taking",
@@ -325,7 +359,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "chest",
       title: "History taking",
-      note: "Week 2 · Chest OSCE"
+      note: "Week 2 · Chest OSCE",
+      audioUrl: "https://drive.google.com/file/d/1r_zF8jBkUkmUbl7JMyBxysAiOdSGLabY/view",
     },
     {
       id: "401-chest-osce-w2-symptomatology",
@@ -334,7 +369,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "chest",
       title: "Symptomatology of chest diseases",
-      note: "Week 2 · Chest OSCE"
+      note: "Week 2 · Chest OSCE",
+      audioUrl: "https://drive.google.com/file/d/1r_zF8jBkUkmUbl7JMyBxysAiOdSGLabY/view",
     },
     {
       id: "401-sur-osce-w2-history-taking",
@@ -342,7 +378,8 @@ window.newsDataBySemester["401"] = {
       lectureId: "401-sur-osce-w2-history-taking",
       subjectId: "sur401",
       title: "History taking of surgery",
-      note: "Week 2 · Surgery OSCE"
+      note: "Week 2 · Surgery OSCE",
+      audioUrl: "https://drive.google.com/file/d/1HZaJ8gdqyjSu_tLjPRhCbJ8huZOeYxES/view",
     },
     {
       id: "401-obg-osce-w2-history-taking",
@@ -350,7 +387,8 @@ window.newsDataBySemester["401"] = {
       lectureId: "401-obg-osce-w2-history-taking",
       subjectId: "obg401",
       title: "History taking in obstetrics",
-      note: "Week 2 · OBG OSCE"
+      note: "Week 2 · OBG OSCE",
+      audioUrl: "https://drive.google.com/file/d/1H9SrDRzlr2_OQNB2mJgYiTePjKSTBr15/view",
     },
     {
       id: "401-ped-osce-w2-history-taking",
@@ -358,7 +396,8 @@ window.newsDataBySemester["401"] = {
       lectureId: "401-ped-osce-w2-history-taking",
       subjectId: "pead401",
       title: "Pediatric history taking",
-      note: "Week 2 · Pediatrics OSCE"
+      note: "Week 2 · Pediatrics OSCE",
+      audioUrl: "https://drive.google.com/file/d/1MUZ0OBju8kUpXG8w1Gu3fVfIxgIqENv8/view",
     },
     {
       id: "401-cardio-osce-w3-pulse",
@@ -367,7 +406,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "cardiology",
       title: "Pulse",
-      note: "Week 3 · Cardiology OSCE"
+      note: "Week 3 · Cardiology OSCE",
+      audioUrl: "https://drive.google.com/file/d/1Q0disgNnbFynF8AGDPZMqULn2Z3AcOSd/view",
     },
     {
       id: "401-chest-osce-w3-pulse",
@@ -384,7 +424,8 @@ window.newsDataBySemester["401"] = {
       lectureId: "401-sur-osce-w3-swellings",
       subjectId: "sur401",
       title: "Swellings",
-      note: "Week 3 · Surgery OSCE"
+      note: "Week 3 · Surgery OSCE",
+      audioUrl: "https://drive.google.com/file/d/18P5g4knc4HtF7NbKnZTGnBgt7b1ypbfk/view",
     },
     {
       id: "401-obg-osce-w3-fertilization-and-implantation",
@@ -392,7 +433,8 @@ window.newsDataBySemester["401"] = {
       lectureId: "401-obg-osce-w3-fertilization-and-implantation",
       subjectId: "obg401",
       title: "Fertilization and implantation",
-      note: "Week 3 · OBG OSCE"
+      note: "Week 3 · OBG OSCE",
+      audioUrl: "https://drive.google.com/file/d/1C1SE3N1EXmnSRFsBVaU5V7bUNOpinfh_/view",
     },
     {
       id: "401-ped-osce-w3-rickets",
@@ -409,7 +451,8 @@ window.newsDataBySemester["401"] = {
       subjectId: "med401",
       branch: "cardiology",
       title: "General examination, pulse, peripheral pulsations and blood pressure",
-      note: "Week 4 · Cardiology OSCE"
+      note: "Week 4 · Cardiology OSCE",
+      audioUrl: "https://drive.google.com/file/d/1DOXP79bVs7afYVTr6rNd6pYodxDUUDW3/view",
     },
     {
       id: "401-cardio-osce-w4-angina-and-heart-failure-case",
@@ -461,7 +504,8 @@ window.newsDataBySemester["401"] = {
       lectureId: "401-obg-osce-w4-diagnosis-of-pregnancy",
       subjectId: "obg401",
       title: "Diagnosis of pregnancy",
-      note: "Week 4 · OBG OSCE · Kasr Al-Ainy obstetrics part pp. 10-15"
+      note: "Week 4 · OBG OSCE · Kasr Al-Ainy obstetrics part pp. 10-15",
+      audioUrl: "https://drive.google.com/file/d/1_hKtD_ww93gsz41qwzRZfW1BEqeHkAvr/view",
     },
     {
       id: "401-ped-osce-w4-local-cardiac-examination",
@@ -469,7 +513,8 @@ window.newsDataBySemester["401"] = {
       lectureId: "401-ped-osce-w4-local-cardiac-examination",
       subjectId: "pead401",
       title: "Local cardiac examination",
-      note: "Week 4 · Pediatrics OSCE"
+      note: "Week 4 · Pediatrics OSCE",
+      audioUrl: "https://drive.google.com/file/d/1-7dQ9jfNiHVuVgpcTa0dt_4TFk9pFVdF/view",
     },
     {
       id: "401-ped-osce-w4-vsd-case",

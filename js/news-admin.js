@@ -119,7 +119,8 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
 
   // ---- The topic form -------------------------------------------------------
   // The section the form opens from decides the subject and the branch, so the
-  // form asks only what a student reads: a title, what it covers, two links.
+  // form asks only what a student reads: a title, what it covers, and the three
+  // links a topic carries - its written lecture, its recording, its Telegram post.
 
   let topicTarget = { subjectId: "", branch: null, kind: "lecture" };
   let editingTopic = null;
@@ -131,6 +132,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     title.required = true;
     const note = adminInput("note", "text", "Surgery · lecture 1 · lecture slides");
     const sheetUrl = adminInput("sheetUrl", "url", "https://drive.google.com/...");
+    const audioUrl = adminInput("audioUrl", "url", "https://drive.google.com/...");
     const telegramUrl = adminInput("telegramUrl", "url", "https://t.me/...");
     const heading = adminEl("h3", "admin-form-title", "New topic");
     const status = adminEl("p", "admin-form-status");
@@ -145,6 +147,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       adminField("Title", title),
       adminField("What it covers", note),
       adminField("Drive link", sheetUrl),
+      adminField("Audio Drive link", audioUrl),
       adminField("Telegram audio link", telegramUrl),
       adminEl("div", "admin-form-actions"),
       status
@@ -167,6 +170,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     topicForm.elements.title.value = topic?.title ?? "";
     topicForm.elements.note.value = topic?.note ?? "";
     topicForm.elements.sheetUrl.value = topic?.sheetUrl ?? "";
+    topicForm.elements.audioUrl.value = topic?.audioUrl ?? "";
     topicForm.elements.telegramUrl.value = topic?.telegramUrl ?? "";
     (before ?? topicFormHome).before(topicForm);
     topicForm.querySelector(".admin-form-title").textContent = topic ? "Edit topic" : "New topic";
@@ -205,6 +209,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       title,
       note: form.elements.note.value.trim(),
       sheetUrl: form.elements.sheetUrl.value.trim(),
+      audioUrl: form.elements.audioUrl.value.trim(),
       telegramUrl: form.elements.telegramUrl.value.trim(),
       position: editingTopic?.position ?? nextPosition(getData().topics)
     };
