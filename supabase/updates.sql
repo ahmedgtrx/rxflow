@@ -1,4 +1,6 @@
 -- Run after news-admin.sql. Existing student progress stays keyed by assignment ID.
+-- The seed_news() below is replaced by supabase/admin-semester-scope.sql, which
+-- checks the semester instead of "admin anywhere"; run that file after this one.
 begin;
 create table if not exists public.assignments (
   id text primary key,

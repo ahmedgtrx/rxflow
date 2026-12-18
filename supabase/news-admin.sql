@@ -3,6 +3,10 @@
 --
 -- Apply after schema.sql and news-progress.sql. Can be run again.
 --
+-- The allowlist is per semester since supabase/admin-semester-scope.sql. Run
+-- that file after this one: it replaces is_site_admin() and the four content
+-- policies below with their semester-scoped versions.
+--
 -- The allowlist is the whole permission system. The owner is always an admin
 -- and is the only account that can change the list; everyone else on it can
 -- add, edit and delete news content and nothing else.
