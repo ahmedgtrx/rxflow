@@ -146,10 +146,15 @@ function createModuleProgress(semester, lectures, aliases = {}) {
       }
 
       // Every topic belongs to the subject (and branch) it was filed under. A
-      // topic with neither is a clinical round, which keeps its own section.
+      // topic with neither is a clinical round, which keeps its own section -
+      // but only where the catalog splits that subject into branches. A subject
+      // with no branches is one list, and its topics belong in it, not in a
+      // second "Clinical" section beside it.
       function sectionKey(topic) {
         const branch = topic.branch || lecturesById.get(topicLectureId(topic))?.branch;
-        return branch ? `${topic.subjectId}:${branch}` : `${topic.subjectId}:clinical`;
+        if (branch) return `${topic.subjectId}:${branch}`;
+        const subject = module.subjects.find(entry => entry.id === topic.subjectId);
+        return (subject?.branches ?? []).length ? `${topic.subjectId}:clinical` : `${topic.subjectId}:all`;
       }
 
       function clinicalSections() {

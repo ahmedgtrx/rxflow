@@ -35,7 +35,8 @@ window.newsDataBySemester["501"] = {
       title: "Osteoarthritis",
       note: "Week 1 · Rheumatology",
       sheetUrl: "https://drive.google.com/file/d/1OAEOEhId4a958VmC206fPn2Po_ee4o9f/view",
-      sheetLabel: "Lecture"
+      sheetLabel: "Lecture",
+      telegramUrl: "https://t.me/c/1815963794/2123"
     },
     {
       id: "501-rheum-w1-gout",
@@ -45,7 +46,8 @@ window.newsDataBySemester["501"] = {
       title: "Gout",
       note: "Week 1 · Rheumatology",
       sheetUrl: "https://drive.google.com/file/d/1jqmgSoC4lMN75Aej2G_8MsE5cModu7hB/view",
-      sheetLabel: "Lecture"
+      sheetLabel: "Lecture",
+      telegramUrl: "https://t.me/c/1815963794/2123"
     },
     {
       id: "501-gen-w1-chromosomal-abnormalities",
@@ -65,7 +67,8 @@ window.newsDataBySemester["501"] = {
       title: "Menopause",
       note: "Week 1 · Obstetrics & Gynecology",
       sheetUrl: "https://drive.google.com/file/d/1yA9AAyHWL2A1mvTYCRztDqF3IYkHbnBQ/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      telegramUrl: "https://t.me/c/1815963794/2110"
     },
     {
       id: "501-gyn-w1-pre-eclampsia-eclampsia",
@@ -75,7 +78,8 @@ window.newsDataBySemester["501"] = {
       title: "Pre-eclampsia and eclampsia",
       note: "Week 1 · Obstetrics & Gynecology",
       sheetUrl: "https://drive.google.com/file/d/1G4d-Tz5687w4Ej06I7CSYGY_II7aMBCu/view",
-      sheetLabel: "Lecture"
+      sheetLabel: "Lecture",
+      telegramUrl: "https://t.me/c/1815963794/2114"
     },
     {
       id: "501-pad-w1-cerebral-palsy",
@@ -155,7 +159,8 @@ window.newsDataBySemester["501"] = {
       title: "Rheumatoid arthritis and adult-onset Still disease",
       note: "Week 2 · Rheumatology",
       sheetUrl: "https://drive.google.com/drive/folders/1qjjvc-TiVHmDfo7t9aonCJsFYVCKaZlT",
-      sheetLabel: "Folder"
+      sheetLabel: "Folder",
+      telegramUrl: "https://t.me/c/1815963794/2125"
     },
     {
       id: "501-gen-w2-patterns-of-inheritance",
@@ -185,7 +190,8 @@ window.newsDataBySemester["501"] = {
       title: "Infertility",
       note: "Week 2 · Obstetrics & Gynecology",
       sheetUrl: "https://drive.google.com/file/d/1G0QBbnESj7kgGvYwW5WpYuLmTP7q0F0D/view",
-      sheetLabel: "Lecture"
+      sheetLabel: "Lecture",
+      telegramUrl: "https://t.me/c/1815963794/2118"
     },
     {
       id: "501-gyn-w2-malpresentation-occipito-posterior",
@@ -273,7 +279,8 @@ window.newsDataBySemester["501"] = {
       title: "Systemic lupus erythematosus (SLE)",
       note: "Week 3 · Rheumatology",
       sheetUrl: "https://drive.google.com/file/d/1ShQqqGBDh7UF1GgW3BRUebR-PI65XfNM/view",
-      sheetLabel: "Lecture"
+      sheetLabel: "Lecture",
+      telegramUrl: "https://t.me/c/1815963794/2132"
     },
     {
       id: "501-rheum-w3-aps",
@@ -283,7 +290,8 @@ window.newsDataBySemester["501"] = {
       title: "Antiphospholipid syndrome (APS)",
       note: "Week 3 · Rheumatology",
       sheetUrl: "https://drive.google.com/file/d/1-8N06faS4kQDQXPTMpc07tTp3DTgonzH/view",
-      sheetLabel: "Lecture"
+      sheetLabel: "Lecture",
+      telegramUrl: "https://t.me/c/1815963794/2132"
     },
     {
       id: "501-gen-w3-multifactorial-polygenic",
@@ -333,7 +341,8 @@ window.newsDataBySemester["501"] = {
       title: "Abnormal puerperium and postpartum hemorrhage",
       note: "Week 3 · Obstetrics & Gynecology · Obs 2025 pp. 155-158 / 124-128 · Obs 2026 pp. 133-136 / 109-113",
       sheetUrl: "https://drive.google.com/file/d/1xJc1DIyLLBkHu2M9IE8zYpNMuCA5_Ffu/view",
-      sheetLabel: "Lecture"
+      sheetLabel: "Lecture",
+      telegramUrl: "https://t.me/c/1815963794/2128"
     },
     {
       id: "501-gyn-w3-abnormal-labour",
@@ -343,7 +352,8 @@ window.newsDataBySemester["501"] = {
       title: "Abnormal labour (abnormal uterine action)",
       note: "Week 3 · Obstetrics & Gynecology · Obs 2025 pp. 111-116 · Obs 2026 pp. 97-102",
       sheetUrl: "https://drive.google.com/file/d/1IWDv73OzbaSq40powGNm10QIM88gsu2g/view",
-      sheetLabel: "Lecture"
+      sheetLabel: "Lecture",
+      telegramUrl: "https://t.me/c/1815963794/2131"
     },
     {
       id: "501-gyn-w3-breech-presentation",
@@ -441,7 +451,8 @@ window.newsDataBySemester["501"] = {
       title: "Obstetric trauma",
       note: "Week 4 · Obstetrics & Gynecology",
       sheetUrl: "https://drive.google.com/file/d/1FEPYpG4UgT5L9yyrjxP1--ckd17oewMC/view",
-      sheetLabel: "Book"
+      sheetLabel: "Book",
+      telegramUrl: "https://t.me/c/1815963794/2135"
     },
     {
       id: "501-gyn-w4-third-stage-complications",
@@ -569,7 +580,8 @@ window.newsDataBySemester["501"] = {
       lectureId: "501-reh501-rehabilitation-in-sle-45tzmb",
       subjectId: "rehabilitation",
       title: "SLE (rehabilitation)",
-      note: "Week 4 · Rehabilitation"
+      note: "Week 4 · Rehabilitation",
+      telegramUrl: "https://t.me/c/1815963794/2139"
     },
   ],
   items: []
