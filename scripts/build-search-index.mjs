@@ -86,6 +86,13 @@ function buildSemester(semester, vocabulary) {
         counts.set(word, (counts.get(word) ?? 0) + 1);
       }
     }
+    // Audio-only lectures have no prose blocks. Index their catalog title so
+    // students can still find the recording in the site search.
+    if (!counts.size && entry.audioOnly) {
+      for (const word of searchWords(entry.title || "")) {
+        counts.set(word, (counts.get(word) ?? 0) + 1);
+      }
+    }
     if (!counts.size) continue;
 
     const index = lectures.length;
@@ -98,6 +105,7 @@ function buildSemester(semester, vocabulary) {
       words: [...counts.values()].reduce((a, b) => a + b, 0),
       // Only the lectures whose PDF font replaced letters carry this.
       glyphs: glyphs.size ? [...glyphs].map(([glyph, letter]) => [glyph.codePointAt(0), letter]) : undefined,
+      audioOnly: entry.audioOnly || undefined,
     });
     for (const [word, count] of counts) {
       if (!postings.has(word)) postings.set(word, []);

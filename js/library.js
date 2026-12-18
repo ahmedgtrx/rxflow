@@ -176,6 +176,81 @@ whenSignedIn(async () => {
     return host;
   }
 
+  function createRecordingGroup(title, recordings) {
+    if (!recordings?.length) return null;
+    const section = document.createElement("section");
+    section.className = "recording-group";
+    section.append(createTextElement("h3", title));
+    const list = document.createElement("ul");
+    list.className = "recording-list";
+    let activeSection = "";
+    for (const recording of recordings) {
+      if (recording.section && recording.section !== activeSection) {
+        activeSection = recording.section;
+        const label = createTextElement("li", activeSection);
+        label.className = "recording-section-label";
+        list.append(label);
+      }
+      const item = document.createElement("li");
+      const copy = document.createElement("div");
+      copy.className = "recording-copy";
+      if (recording.lectureId) {
+        const lectureLink = createTextElement("a", recording.title);
+        lectureLink.href = `lecture.html?id=${encodeURIComponent(recording.lectureId)}&semester=${encodeURIComponent(semester)}`;
+        copy.append(lectureLink);
+      } else {
+        copy.append(createTextElement("span", recording.title));
+      }
+      if (recording.context) {
+        copy.append(createTextElement("small", recording.context));
+      }
+      const play = createTextElement("button", "Play");
+      play.type = "button";
+      play.className = "recording-play-button";
+      play.setAttribute("aria-label", `Play ${recording.title} inside the site`);
+      play.addEventListener("click", () => {
+        if (!/^[A-Za-z0-9_-]{10,}$/.test(recording.driveId ?? "")) return;
+        openSourcePreview(`https://drive.google.com/file/d/${encodeURIComponent(recording.driveId)}/view`, recording.title);
+      });
+      item.append(copy, play);
+      list.append(item);
+    }
+    section.append(list);
+    return section;
+  }
+
+  function createRecordingsPanel(module, recordings) {
+    const entries = module.subjects
+      .map(subject => ({ subject, recordings: recordings?.subjects?.[subject.id] }))
+      .filter(entry => entry.recordings);
+    if (!entries.length) return null;
+    const panel = document.createElement("div");
+    panel.className = "recordings-panel";
+    for (const { subject, recordings: entry } of entries) {
+      const folderLink = document.createElement("a");
+      folderLink.href = entry.folderUrl;
+      folderLink.target = "_blank";
+      folderLink.rel = "noopener";
+      folderLink.className = "recordings-folder-link";
+      folderLink.textContent = entries.length === 1 ? "Open Drive records folder" : `Open ${subject.title} Drive folder`;
+      panel.append(folderLink);
+
+      const lectureCount = entry.lectures?.length ?? 0;
+      const practicalCount = entry.practical?.length ?? 0;
+      const total = lectureCount + practicalCount;
+      const row = createDisclosure("Recordings", `${total} files`, `recordings-${subject.id}`,
+        `${lectureCount} lecture audio · ${practicalCount} practical / rounds`);
+      row.details.classList.add("recordings-disclosure");
+      row.content.classList.add("recordings-content");
+      const lectures = createRecordingGroup("Lecture recordings", entry.lectures);
+      const practical = createRecordingGroup("Practical / rounds", entry.practical);
+      if (lectures) row.content.append(lectures);
+      if (practical) row.content.append(practical);
+      panel.append(row.details);
+    }
+    return panel;
+  }
+
   function createSubject(module, subject, returnLecture) {
     const row = createDisclosure(subject.title, "", `subjects-${module.id}`);
     row.details.open = subject.lectures.some(lecture => lecture.id === returnLecture?.id);
@@ -353,7 +428,7 @@ whenSignedIn(async () => {
     return practiceRequest;
   }
 
-  function createModule(module, returnLecture, youtube, infographics) {
+  function createModule(module, returnLecture, youtube, infographics, recordings) {
     // A subject the class studies can be in the library before it has a single
     // lecture in it: its Covered in uni tracker is still the reason to open it.
     const lectureCount = module.lectures.length ? `${module.lectures.length} lectures` : "no lectures yet";
@@ -389,6 +464,8 @@ whenSignedIn(async () => {
     const progressPanel = moduleProgress.panel(module, changes => tabs.update("progress", changes));
     const infographicsPanel = createInfographicsPanel(infographicFiles);
     const lecturesPanel = document.createElement("div");
+    const recordingsPanel = createRecordingsPanel(module, recordings);
+    if (recordingsPanel) lecturesPanel.append(recordingsPanel);
     const practicePanel = document.createElement("div");
     practicePanel.className = "practice-setup";
     for (const subject of module.subjects) {
@@ -494,12 +571,12 @@ whenSignedIn(async () => {
   }
 
   async function openLibrary() {
-    const [catalog, youtube, infographics] = await Promise.all([
+    const [catalog, youtube, infographics, recordings] = await Promise.all([
       loadCatalog(semester),
-      // Playlists and infographics are optional: a semester without them opens
-      // as before, with an empty tab.
+      // Playlists, infographics and recordings are optional: a semester without them opens as before.
       loadSemesterData(semester, "youtube", "libraryYoutube", "YouTube playlists").catch(() => null),
-      loadSemesterData(semester, "infographics", "libraryInfographics", "Infographics").catch(() => null)
+      loadSemesterData(semester, "infographics", "libraryInfographics", "Infographics").catch(() => null),
+      loadSemesterData(semester, "recordings", "libraryRecordings", "Recordings").catch(() => null)
     ]);
     const { lectures } = catalog;
     moduleProgress = createModuleProgress(semester, lectures, catalog.aliases ?? {});
@@ -527,7 +604,7 @@ whenSignedIn(async () => {
     }
     modules.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
     onProgress(() => paintSemester(moduleProgress.coverageAll(modules)));
-    for (const module of modules) moduleList.append(createModule(module, returnLecture, youtube, infographics));
+    for (const module of modules) moduleList.append(createModule(module, returnLecture, youtube, infographics, recordings));
     updateProgress();
     status.replaceChildren();
     status.hidden = true;

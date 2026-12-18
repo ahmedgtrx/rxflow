@@ -220,6 +220,7 @@ function resultLink(result) {
 
 function resultLabel(result) {
   if (result.kind === "mcq") return result.written ? "Written" : "MCQ";
+  if (result.lecture?.audioOnly) return "Audio";
   const heading = result.block?.type === "heading";
   return heading ? "Topic" : "Passage";
 }

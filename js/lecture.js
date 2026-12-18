@@ -396,6 +396,26 @@ function markWords(root, query) {
   }
 }
 
+function createLectureAudioPlayer(lecture) {
+  const fileId = String(lecture.audioDriveId ?? "");
+  if (!/^[A-Za-z0-9_-]{10,}$/.test(fileId)) return null;
+  const section = document.createElement("section");
+  section.className = "lecture-audio";
+  section.append(createTextElement("h2", "Lecture recording"));
+  const frame = document.createElement("iframe");
+  frame.className = "lecture-audio-frame";
+  frame.src = `https://drive.google.com/file/d/${encodeURIComponent(fileId)}/preview`;
+  frame.title = `${lecture.title} audio player`;
+  frame.loading = "eager";
+  section.append(frame);
+  const open = createTextElement("a", "Open in Drive");
+  open.href = `https://drive.google.com/file/d/${encodeURIComponent(fileId)}/view`;
+  open.target = "_blank";
+  open.rel = "noopener";
+  section.append(open);
+  return section;
+}
+
 async function showLecture(lecture, semester) {
   lectureTitle.textContent = lecture.title;
   document.title = `${lecture.title} | RxFlow`;
@@ -412,6 +432,10 @@ async function showLecture(lecture, semester) {
     const sourceBlockIndexes = [];
     const renderedBlocks = [];
     let bodyBlocks = 0;
+    if (lecture.audioDriveId) {
+      const player = createLectureAudioPlayer(lecture);
+      if (player) content.append(player);
+    }
     for (const [index, block] of data.blocks.entries()) {
       const resolved = resolveSourceBlock(block);
       if (resolved?.note) {
@@ -454,7 +478,8 @@ async function showLecture(lecture, semester) {
       // The words from the search that led here.
       markWords(target, (params.get("q") || "").split(/\s+/).filter(Boolean));
     }
-    lectureStatus.textContent = lecture.reviewStatus === "needs-review" ? "Content needs review." : "";
+    lectureStatus.textContent = lecture.audioOnly ? "Audio recording only. No written notes."
+      : lecture.reviewStatus === "needs-review" ? "Content needs review." : "";
     lectureStatus.hidden = !lectureStatus.textContent;
   } catch {
     lectureStatus.textContent = "Lecture content could not be loaded.";
