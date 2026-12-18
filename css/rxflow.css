@@ -1067,3 +1067,53 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .youtube-branch > summary::before,
 .youtube-playlist > summary::before { margin-top: 7px; }
 .youtube-playlist > summary .outline-copy small { margin-top: 3px; }
+
+/* Drive preview: a topic's file reads inside the page, with one way out to Drive. */
+.source-preview {
+  width: min(1100px, 94vw);
+  height: min(88vh, 900px);
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface);
+  color: var(--text);
+}
+.source-preview::backdrop { background: rgba(12, 14, 20, .62); }
+.source-preview-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+.source-preview-title {
+  flex: 1;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.source-preview-open {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: .85rem;
+  text-decoration: none;
+}
+.source-preview-close {
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.source-preview-frame {
+  display: block;
+  width: 100%;
+  height: calc(100% - 49px);
+  border: 0;
+}
+@media (max-width: 600px) {
+  .source-preview { width: 100vw; height: 100vh; border-radius: 0; }
+}

@@ -12,6 +12,19 @@ function externalLink(url, label, className) {
   return link;
 }
 
+// A Drive file opens in the preview dialog; anything else (a folder, a Telegram
+// post) keeps the plain new-tab link.
+function sourceLink(url, label, className) {
+  const link = externalLink(url, label, className);
+  if (!(link instanceof HTMLAnchorElement) || !driveFileId(url)) return link;
+  link.addEventListener("click", event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    openSourcePreview(url, label);
+  });
+  return link;
+}
+
 function renderBulletinTopic(topic, store, menu) {
   const item = document.createElement("li");
   const row = document.createElement("div");
@@ -38,9 +51,9 @@ function renderBulletinTopic(topic, store, menu) {
 
   links.className = "topic-links";
   const sheetLabel = topic.sheetLabel || "Lecture";
-  if (topic.sheetUrl) links.append(externalLink(topic.sheetUrl, sheetLabel, "topic-link"));
-  if (topic.audioUrl) links.append(externalLink(topic.audioUrl, "Audio", "topic-link"));
-  if (topic.telegramUrl) links.append(externalLink(topic.telegramUrl, "Telegram", "topic-link"));
+  if (topic.sheetUrl) links.append(sourceLink(topic.sheetUrl, sheetLabel, "topic-link"));
+  if (topic.audioUrl) links.append(sourceLink(topic.audioUrl, "Audio", "topic-link"));
+  if (topic.telegramUrl) links.append(sourceLink(topic.telegramUrl, "Telegram", "topic-link"));
 
   row.append(text);
   if (links.childElementCount) row.append(links);
