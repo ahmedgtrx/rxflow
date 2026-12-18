@@ -1157,20 +1157,8 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   border: 0;
 }
 .recordings-panel { padding: 6px 0 12px; }
-.recordings-folder-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 36px;
-  margin: 0 0 9px;
-  padding: 5px 12px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--text);
-  text-decoration: none;
-  font-size: .875rem;
-}
-.recordings-folder-link:hover { background: var(--soft); border-color: var(--accent); }
+.recordings-folder-link { margin: 0 0 9px; }
+.recordings-subject { margin: 4px 0 7px; color: var(--muted); font-size: .9rem; font-weight: 650; }
 .recordings-disclosure { margin: 0 0 12px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
 .recordings-disclosure > summary { min-height: 56px; }
 .recordings-disclosure > .recordings-content { padding: 0 12px 12px; }

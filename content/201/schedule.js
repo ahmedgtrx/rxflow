@@ -30,7 +30,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "(HIM) PARA",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g1-sun-1200",
@@ -40,7 +41,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "(RES) PARA",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g1-sun-1300",
@@ -50,7 +52,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "(RES) HSTL",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g1-sun-1400",
@@ -60,7 +63,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "(HIM) HSTL",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g1-sun-1500",
@@ -70,7 +74,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "(RES) PHRM",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g1-sun-1600",
@@ -80,7 +85,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "(CVS) PHRM",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g1-sun-1700",
@@ -90,7 +96,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "HMD E / HMN E",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g1-sun-1800",
@@ -100,7 +107,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "20:00",
       "subject": "Early Clinical Exposure",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g1-tue-1100",
@@ -110,7 +118,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "(CVS) MICRO",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g1-tue-1200",
@@ -120,7 +129,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "(HIM) MICRO",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g1-tue-1300",
@@ -130,7 +140,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "(RES) HPHY",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g1-tue-1400",
@@ -140,7 +151,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "16:00",
       "subject": "MET",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "met"
     },
     {
       "id": "must-201-lec-g1-tue-1600",
@@ -150,7 +162,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "(HIM) PHRM",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g1-tue-1700",
@@ -160,7 +173,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "SPN E / ICO E / COSK E / ELM E / LDS E",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g1-tue-1800",
@@ -170,7 +184,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "20:00",
       "subject": "Early Clinical Exposure",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g1-wed-1100",
@@ -180,7 +195,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "13:00",
       "subject": "(CVS) HPHY",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g1-wed-1300",
@@ -190,7 +206,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "(CVS) PATH",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g1-wed-1400",
@@ -200,7 +217,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "(HIM) PATH",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g1-wed-1500",
@@ -210,7 +228,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "(CVS) ANAT",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g1-wed-1600",
@@ -220,7 +239,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "(RES) ANAT",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g1-wed-1800",
@@ -230,7 +250,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "20:00",
       "subject": "Early Clinical Exposure",
-      "location": "260 TH MC"
+      "location": "260 TH MC",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g2-sun-1100",
@@ -240,7 +261,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "(RES) HSTL",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g2-sun-1200",
@@ -250,7 +272,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "(HIM) HSTL",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g2-sun-1300",
@@ -260,7 +283,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "(HIM) PARA",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g2-sun-1400",
@@ -270,7 +294,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "(RES) PARA",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g2-sun-1500",
@@ -280,7 +305,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "(CVS) MICRO",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g2-sun-1600",
@@ -290,7 +316,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "(HIM) MICRO",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g2-sun-1700",
@@ -300,7 +327,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "HMD E / HMN E",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g2-sun-1800",
@@ -310,7 +338,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "20:00",
       "subject": "Early Clinical Exposure",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g2-tue-1100",
@@ -320,7 +349,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "13:00",
       "subject": "MET",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "met"
     },
     {
       "id": "must-201-lec-g2-tue-1300",
@@ -330,7 +360,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "(RES) PHRM",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g2-tue-1400",
@@ -340,7 +371,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "(CVS) PHRM",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g2-tue-1500",
@@ -350,7 +382,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "(HIM) PHRM",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g2-tue-1600",
@@ -360,7 +393,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "(RES) HPHY",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g2-tue-1700",
@@ -370,7 +404,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "SPN E / ICO E / COSK E / ELM E / LDS E",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g2-tue-1800",
@@ -380,7 +415,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "20:00",
       "subject": "Early Clinical Exposure",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g2-wed-1100",
@@ -390,7 +426,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "(CVS) PATH",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g2-wed-1200",
@@ -400,7 +437,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "(HIM) PATH",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g2-wed-1300",
@@ -410,7 +448,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "(CVS) ANAT",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g2-wed-1400",
@@ -420,7 +459,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "(RES) ANAT",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g2-wed-1500",
@@ -430,7 +470,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "17:00",
       "subject": "(CVS) HPHY",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g2-wed-1700",
@@ -440,7 +481,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "20:00",
       "subject": "Early Clinical Exposure",
-      "location": "Must knowledge centre 1"
+      "location": "Must knowledge centre 1",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g3-sun-1100",
@@ -450,7 +492,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "(CVS) MICRO",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g3-sun-1200",
@@ -460,7 +503,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "(HIM) MICRO",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g3-sun-1300",
@@ -470,7 +514,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "(HIM) PATH",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g3-sun-1400",
@@ -480,7 +525,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "(CVS) PATH",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g3-sun-1500",
@@ -490,7 +536,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "(RES) HSTL",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g3-sun-1600",
@@ -500,7 +547,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "(HIM) HSTL",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g3-sun-1700",
@@ -510,7 +558,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "HMD E / HMN E",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g3-sun-1800",
@@ -520,7 +569,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "20:00",
       "subject": "Early Clinical Exposure",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g3-tue-1100",
@@ -530,7 +580,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "(RES) PHRM",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g3-tue-1200",
@@ -540,7 +591,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "(CVS) PHRM",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g3-tue-1300",
@@ -550,7 +602,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "(HIM) PHRM",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g3-tue-1400",
@@ -560,7 +613,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "(RES) HPHY",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g3-tue-1500",
@@ -570,7 +624,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "(RES) PARA",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g3-tue-1600",
@@ -580,7 +635,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "(HIM) PARA",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "him"
     },
     {
       "id": "must-201-lec-g3-tue-1700",
@@ -590,7 +646,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "SPN E / ICO E / COSK E / ELM E / LDS E",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g3-tue-1800",
@@ -600,7 +657,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "20:00",
       "subject": "Early Clinical Exposure",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": null
     },
     {
       "id": "must-201-lec-g3-wed-1100",
@@ -610,7 +668,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "(CVS) ANAT",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g3-wed-1200",
@@ -620,7 +679,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "(RES) ANAT",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "res"
     },
     {
       "id": "must-201-lec-g3-wed-1300",
@@ -630,7 +690,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "15:00",
       "subject": "(CVS) HPHY",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "cvs"
     },
     {
       "id": "must-201-lec-g3-wed-1500",
@@ -640,7 +701,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "17:00",
       "subject": "MET",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": "met"
     },
     {
       "id": "must-201-lec-g3-wed-1700",
@@ -650,7 +712,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "20:00",
       "subject": "Early Clinical Exposure",
-      "location": "219 A TH SS"
+      "location": "219 A TH SS",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-a-sat-0900",
@@ -660,7 +723,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "10:00",
       "subject": "Anat A (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-a-sat-1000",
@@ -670,7 +734,8 @@ window.scheduleData = {
       "start": "10:00",
       "end": "11:00",
       "subject": "Hphy A (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-a-sat-1100",
@@ -680,7 +745,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Hist A (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-a-sat-1200",
@@ -690,7 +756,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Path A (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-a-sat-1300",
@@ -700,7 +767,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Micro A (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-a-sat-1400",
@@ -710,7 +778,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Para A (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-a-sat-1500",
@@ -720,7 +789,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "Pharm A (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-a-thu-1300",
@@ -730,7 +800,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "15:00",
       "subject": "MET A",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-b-sat-0900",
@@ -740,7 +811,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "10:00",
       "subject": "Hphy B (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-b-sat-1000",
@@ -750,7 +822,8 @@ window.scheduleData = {
       "start": "10:00",
       "end": "11:00",
       "subject": "Anat B (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-b-sat-1100",
@@ -760,7 +833,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Path B (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-b-sat-1200",
@@ -770,7 +844,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Hist B (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-b-sat-1300",
@@ -780,7 +855,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Para B (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-b-sat-1400",
@@ -790,7 +866,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Micro B (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-b-mon-1600",
@@ -800,7 +877,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "Pharm B (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-b-mon-1700",
@@ -810,7 +888,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "19:00",
       "subject": "MET B",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-c-sat-1300",
@@ -820,7 +899,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "15:00",
       "subject": "MET C",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-c-sat-1500",
@@ -830,7 +910,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "Anat C (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-c-sat-1600",
@@ -840,7 +921,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "Hphy C (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-c-mon-0900",
@@ -850,7 +932,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "10:00",
       "subject": "Hist C (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-c-mon-1000",
@@ -860,7 +943,8 @@ window.scheduleData = {
       "start": "10:00",
       "end": "11:00",
       "subject": "Path C (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-c-mon-1300",
@@ -870,7 +954,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Micro C (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-c-mon-1400",
@@ -880,7 +965,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Para C (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-c-mon-1500",
@@ -890,7 +976,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "Pharm C (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-d-sat-1500",
@@ -900,7 +987,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "Hphy D (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-d-sat-1600",
@@ -910,7 +998,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "Anat D (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-d-sat-1700",
@@ -920,7 +1009,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "Pharm D (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-d-mon-0900",
@@ -930,7 +1020,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "10:00",
       "subject": "Path D (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-d-mon-1000",
@@ -940,7 +1031,8 @@ window.scheduleData = {
       "start": "10:00",
       "end": "11:00",
       "subject": "Hist D (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-d-mon-1300",
@@ -950,7 +1042,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Para D (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-d-mon-1400",
@@ -960,7 +1053,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Micro D (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-d-mon-1500",
@@ -970,7 +1064,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "17:00",
       "subject": "MET D",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-e-sat-0900",
@@ -980,7 +1075,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "10:00",
       "subject": "Pharm E (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-e-sat-1200",
@@ -990,7 +1086,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Hphy E (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-e-sat-1500",
@@ -1000,7 +1097,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "Micro E (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-e-mon-1100",
@@ -1010,7 +1108,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Hist E (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-e-mon-1200",
@@ -1020,7 +1119,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Path E (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-e-mon-1500",
@@ -1030,7 +1130,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "Anat E (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-e-mon-1800",
@@ -1040,7 +1141,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "19:00",
       "subject": "Para E (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-e-thu-0900",
@@ -1050,7 +1152,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "11:00",
       "subject": "MET E",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-f-sat-1000",
@@ -1060,7 +1163,8 @@ window.scheduleData = {
       "start": "10:00",
       "end": "11:00",
       "subject": "Pharm F (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-f-sat-1100",
@@ -1070,7 +1174,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Hphy F (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-f-sat-1600",
@@ -1080,7 +1185,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "Micro F (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-f-mon-0900",
@@ -1090,7 +1196,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "11:00",
       "subject": "MET F",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-f-mon-1100",
@@ -1100,7 +1207,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Path F (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-f-mon-1200",
@@ -1110,7 +1218,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Hist F (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-f-mon-1600",
@@ -1120,7 +1229,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "Anat F (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-f-mon-1700",
@@ -1130,7 +1240,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "Para F (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-g-sat-1600",
@@ -1140,7 +1251,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "Pharm G (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-g-sat-1700",
@@ -1150,7 +1262,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "Anat G (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-g-sat-1800",
@@ -1160,7 +1273,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "19:00",
       "subject": "Hphy G (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-g-mon-1300",
@@ -1170,7 +1284,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "15:00",
       "subject": "MET G",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-g-mon-1700",
@@ -1180,7 +1295,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "Hist G (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-g-mon-1800",
@@ -1190,7 +1306,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "19:00",
       "subject": "Path G (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-g-thu-1100",
@@ -1200,7 +1317,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Micro G (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-g-thu-1200",
@@ -1210,7 +1328,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Para G (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-h-sat-1700",
@@ -1220,7 +1339,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "Hphy H (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-h-sat-1800",
@@ -1230,7 +1350,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "19:00",
       "subject": "Anat H (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-h-mon-1100",
@@ -1240,7 +1361,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "13:00",
       "subject": "MET H",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-h-mon-1700",
@@ -1250,7 +1372,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "18:00",
       "subject": "Path H (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-h-mon-1800",
@@ -1260,7 +1383,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "19:00",
       "subject": "Hist H (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-h-thu-1100",
@@ -1270,7 +1394,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Para H (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-h-thu-1200",
@@ -1280,7 +1405,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Micro H (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-h-thu-1300",
@@ -1290,7 +1416,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Pharm H (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-i-sat-1400",
@@ -1300,7 +1427,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Hphy I (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-i-sat-1500",
@@ -1310,7 +1438,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "17:00",
       "subject": "MET I",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-i-sat-1800",
@@ -1320,7 +1449,8 @@ window.scheduleData = {
       "start": "18:00",
       "end": "19:00",
       "subject": "Pharm I (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-i-mon-0900",
@@ -1330,7 +1460,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "10:00",
       "subject": "Micro I (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-i-mon-1000",
@@ -1340,7 +1471,8 @@ window.scheduleData = {
       "start": "10:00",
       "end": "11:00",
       "subject": "Para I (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-i-mon-1300",
@@ -1350,7 +1482,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Hist I (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-i-mon-1400",
@@ -1360,7 +1493,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Path I (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-i-thu-0900",
@@ -1370,7 +1504,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "10:00",
       "subject": "Anat I (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-j-sat-1100",
@@ -1380,7 +1515,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "13:00",
       "subject": "MET J",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-j-sat-1300",
@@ -1390,7 +1526,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Hphy J (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-j-mon-0900",
@@ -1400,7 +1537,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "10:00",
       "subject": "Para J (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-j-mon-1000",
@@ -1410,7 +1548,8 @@ window.scheduleData = {
       "start": "10:00",
       "end": "11:00",
       "subject": "Micro J (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-j-mon-1300",
@@ -1420,7 +1559,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Path J (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-j-mon-1400",
@@ -1430,7 +1570,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Hist J (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-j-thu-1000",
@@ -1440,7 +1581,8 @@ window.scheduleData = {
       "start": "10:00",
       "end": "11:00",
       "subject": "Anat J (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-j-thu-1400",
@@ -1450,7 +1592,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Pharm J (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-k-sat-1300",
@@ -1460,7 +1603,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Hist K (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-k-sat-1400",
@@ -1470,7 +1614,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Path K (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-k-sat-1700",
@@ -1480,7 +1625,8 @@ window.scheduleData = {
       "start": "17:00",
       "end": "19:00",
       "subject": "MET K",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-k-mon-1100",
@@ -1490,7 +1636,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Micro K (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-k-mon-1200",
@@ -1500,7 +1647,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Para K (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-k-thu-1100",
@@ -1510,7 +1658,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Pharm K (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-k-thu-1300",
@@ -1520,7 +1669,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Anat K (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-k-thu-1400",
@@ -1530,7 +1680,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Hphy K (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-l-sat-1300",
@@ -1540,7 +1691,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Path L (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-l-sat-1400",
@@ -1550,7 +1702,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Hist L (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-l-mon-1100",
@@ -1560,7 +1713,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Para L (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-l-mon-1200",
@@ -1570,7 +1724,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Micro L (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-l-thu-0900",
@@ -1580,7 +1735,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "10:00",
       "subject": "Pharm L (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-l-thu-1100",
@@ -1590,7 +1746,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "13:00",
       "subject": "MET L",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-l-thu-1300",
@@ -1600,7 +1757,8 @@ window.scheduleData = {
       "start": "13:00",
       "end": "14:00",
       "subject": "Hphy L (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-l-thu-1400",
@@ -1610,7 +1768,8 @@ window.scheduleData = {
       "start": "14:00",
       "end": "15:00",
       "subject": "Anat L (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-m-sat-0900",
@@ -1620,7 +1779,8 @@ window.scheduleData = {
       "start": "09:00",
       "end": "11:00",
       "subject": "MET M",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-m-sat-1100",
@@ -1630,7 +1790,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Micro M (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-m-sat-1200",
@@ -1640,7 +1801,8 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Para M (HIM)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-m-mon-1500",
@@ -1650,7 +1812,8 @@ window.scheduleData = {
       "start": "15:00",
       "end": "16:00",
       "subject": "Hist M (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-m-mon-1600",
@@ -1660,7 +1823,8 @@ window.scheduleData = {
       "start": "16:00",
       "end": "17:00",
       "subject": "Path M (RES)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-m-thu-1000",
@@ -1670,7 +1834,8 @@ window.scheduleData = {
       "start": "10:00",
       "end": "11:00",
       "subject": "Pharm M (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-m-thu-1100",
@@ -1680,7 +1845,8 @@ window.scheduleData = {
       "start": "11:00",
       "end": "12:00",
       "subject": "Anat M (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
     },
     {
       "id": "must-201-prac-m-thu-1200",
@@ -1690,7 +1856,30 @@ window.scheduleData = {
       "start": "12:00",
       "end": "13:00",
       "subject": "Hphy M (CVS)",
-      "location": ""
+      "location": "",
+      "subjectId": null
+    },
+    {
+      "id": "class-week-201-mon-1300",
+      "kind": "lecture",
+      "group": "common",
+      "day": "Monday",
+      "start": "13:00",
+      "end": "15:00",
+      "subject": "Haematopoietic System & Immunity",
+      "location": "",
+      "subjectId": "him"
+    },
+    {
+      "id": "class-week-201-mon-1500",
+      "kind": "lecture",
+      "group": "common",
+      "day": "Monday",
+      "start": "15:00",
+      "end": "17:00",
+      "subject": "English Language II",
+      "location": "",
+      "subjectId": null
     }
   ]
 };

@@ -11,6 +11,7 @@ const eventDetails = document.getElementById("schedule-event-details");
 const eventTitle = document.getElementById("schedule-event-title");
 const eventTime = document.getElementById("schedule-event-time");
 const eventLocation = document.getElementById("schedule-event-location");
+const eventModule = document.getElementById("schedule-event-module");
 const calendarScroll = document.querySelector(".calendar-scroll");
 const examList = document.getElementById("exam-list");
 const scheduleTitle = document.getElementById("weekly-schedule");
@@ -206,6 +207,18 @@ function getDayLayout(entries) {
   return blocks;
 }
 
+function showEventModule(entry) {
+  if (!eventModule) return;
+  const semester = currentSchedule?.semester;
+  eventModule.replaceChildren();
+  eventModule.hidden = !(entry.subjectId && semester);
+  if (eventModule.hidden) return;
+  const link = document.createElement("a");
+  link.href = `library.html?semester=${encodeURIComponent(semester)}&module=${encodeURIComponent(entry.subjectId)}`;
+  link.textContent = "Open this module in the library";
+  eventModule.append(link);
+}
+
 function createEvent({ entry, start, end, lane }, calendarStart, laneCount) {
   const event = document.createElement("button");
   const title = document.createElement("strong");
@@ -214,6 +227,7 @@ function createEvent({ entry, start, end, lane }, calendarStart, laneCount) {
 
   event.type = "button";
   event.className = `calendar-event ${entry.kind}`;
+  if (entry.subjectId) event.dataset.subjectId = entry.subjectId;
   event.classList.toggle("compact", end - start <= 60);
   event.setAttribute("aria-haspopup", "dialog");
   event.style.top = `${(start - calendarStart) * pixelsPerMinute}px`;
@@ -241,6 +255,7 @@ function createEvent({ entry, start, end, lane }, calendarStart, laneCount) {
     eventTime.textContent = `${entry.day}, ${formatRange(start, end)}`;
     eventLocation.textContent = entry.location;
     eventLocation.hidden = !entry.location;
+    showEventModule(entry);
     eventDetails.showModal();
   });
 

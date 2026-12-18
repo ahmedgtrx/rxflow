@@ -225,14 +225,24 @@ whenSignedIn(async () => {
       .filter(entry => entry.recordings);
     if (!entries.length) return null;
     const panel = document.createElement("div");
-    panel.className = "recordings-panel";
+    // news-app brings the library's own Drive chip styling with it.
+    panel.className = "recordings-panel news-app";
     for (const { subject, recordings: entry } of entries) {
+      // One subject per module needs no second heading: the module row already
+      // names it. A module holding several keeps each subject labelled.
+      if (entries.length > 1) {
+        const heading = document.createElement("h3");
+        heading.className = "recordings-subject";
+        heading.textContent = subject.title;
+        panel.append(heading);
+      }
       const folderLink = document.createElement("a");
       folderLink.href = entry.folderUrl;
       folderLink.target = "_blank";
       folderLink.rel = "noopener";
-      folderLink.className = "recordings-folder-link";
-      folderLink.textContent = entries.length === 1 ? "Open Drive records folder" : `Open ${subject.title} Drive folder`;
+      folderLink.className = "topic-link recordings-folder-link";
+      folderLink.setAttribute("aria-label", `Open ${subject.title} records folder in Drive`);
+      folderLink.append(topicIcon("drive"), document.createTextNode("Records folder"));
       panel.append(folderLink);
 
       const lectureCount = entry.lectures?.length ?? 0;
@@ -464,8 +474,15 @@ whenSignedIn(async () => {
     const progressPanel = moduleProgress.panel(module, changes => tabs.update("progress", changes));
     const infographicsPanel = createInfographicsPanel(infographicFiles);
     const lecturesPanel = document.createElement("div");
+    // Recordings open the module's tracker tab: the Drive folder and the audio
+    // are what a student reaches for between lectures. The tracker panel redraws
+    // its own contents, so it gets a wrapper instead of the audio being appended
+    // inside it.
+    const coveredPanel = document.createElement("div");
+    coveredPanel.className = "covered-panel";
     const recordingsPanel = createRecordingsPanel(module, recordings);
-    if (recordingsPanel) lecturesPanel.append(recordingsPanel);
+    if (recordingsPanel) coveredPanel.append(recordingsPanel);
+    coveredPanel.append(progressPanel);
     const practicePanel = document.createElement("div");
     practicePanel.className = "practice-setup";
     for (const subject of module.subjects) {
@@ -477,9 +494,9 @@ whenSignedIn(async () => {
     }
     const youtubeEntry = youtube?.modules?.find(entry => entry.moduleId === module.id && entry.playlists?.length);
     if (youtubeEntry) lecturesPanel.append(createYoutubeSection(youtubeEntry));
-    row.content.append(switcher, progressPanel, infographicsPanel, lecturesPanel, practicePanel);
+    row.content.append(switcher, coveredPanel, infographicsPanel, lecturesPanel, practicePanel);
     const panels = {
-      progress: progressPanel,
+      progress: coveredPanel,
       infographics: infographicsPanel,
       lectures: lecturesPanel,
       mcqs: practicePanel

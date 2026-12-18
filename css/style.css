@@ -249,6 +249,16 @@ a.segment-button {
     background: rgb(6 17 31 / 60%);
 }
 
+.schedule-event-module {
+    margin: 0.75rem 0 0;
+    font-size: 0.9375rem;
+}
+
+.schedule-event-module a {
+    color: var(--accent);
+    font-weight: 600;
+}
+
 .calendar-event.compact .event-location {
     display: none;
 }
