@@ -26,16 +26,77 @@ whenSignedIn(async () => {
     return [...groups.values()].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   }
 
-  function countCompleted(lectures) {
-    return lectures.filter(lecture => completed.has(lecture.id)).length;
-  }
-
-  function recordProgress(lectures, write) {
-    progressUpdates.push(() => write(countCompleted(lectures), lectures.length));
+  // Every number on the page is covered-topic coverage from module-progress.js,
+  // so a row can never disagree with the panel.
+  function onProgress(write) {
+    progressUpdates.push(write);
   }
 
   function updateProgress() {
     for (const update of progressUpdates) update();
+  }
+
+  // A covered count is loading, unavailable, or empty; none of those may read
+  // as a failing zero.
+  function paintCount(counter, coverage) {
+    if (coverage.state === "ready") {
+      counter.textContent = `${coverage.done}/${coverage.total}`;
+      counter.title = `${coverage.done} of ${coverage.total} covered topics done`;
+      return;
+    }
+    counter.removeAttribute("title");
+    counter.textContent = coverage.state === "loading" ? "…" : coverage.state === "empty" ? "none" : "—";
+    if (coverage.state === "error") counter.title = "Covered topics could not be loaded";
+    if (coverage.state === "empty") counter.title = "No covered topics yet";
+  }
+
+  function paintModule(row, coverage) {
+    const ready = coverage.state === "ready";
+    row.counter.textContent = ready ? `${coverage.percent}%`
+      : coverage.state === "loading" ? "…" : coverage.state === "empty" ? "none" : "—";
+    row.counter.title = ready
+      ? `${coverage.done} of ${coverage.total} covered topics done`
+      : coverage.state === "error" ? "Covered topics could not be loaded"
+        : coverage.state === "empty" ? "No covered topics yet" : "Loading covered topics";
+    row.bar.hidden = !ready;
+    row.bar.max = ready ? coverage.total : 1;
+    if (ready) setProgressValue(row.bar, coverage.done);
+    else row.bar.value = 0;
+  }
+
+  let semesterRetry;
+  function paintSemester(coverage) {
+    const ready = coverage.state === "ready";
+    progressBar.hidden = !ready;
+    progressPercent.textContent = ready ? `${coverage.percent}%` : "";
+    if (ready) {
+      progressText.textContent = `${coverage.done} of ${coverage.total} covered topics done`;
+      progressBar.max = coverage.total;
+      setProgressValue(progressBar, coverage.done);
+    } else {
+      progressText.textContent = coverage.state === "error" ? "Covered topics could not be loaded"
+        : coverage.state === "empty" ? "No covered topics yet" : "Loading covered topics…";
+    }
+    // A failed load keeps a visible way back instead of an empty panel.
+    if (coverage.state === "error") {
+      semesterRetry ??= createSemesterRetry();
+      semesterRetry.hidden = false;
+      semesterRetry.disabled = false;
+    } else if (semesterRetry) {
+      semesterRetry.hidden = true;
+    }
+  }
+
+  function createSemesterRetry() {
+    const button = createTextElement("button", "Retry");
+    button.type = "button";
+    button.className = "progress-retry";
+    button.onclick = () => {
+      button.disabled = true;
+      moduleProgress.retry();
+    };
+    progressText.after(button);
+    return button;
   }
 
   function createDisclosure(title, count, groupName, description, withBar, check) {
@@ -95,14 +156,14 @@ whenSignedIn(async () => {
     return list;
   }
 
-  function createSubjectContent(subject, returnLecture) {
+  function createSubjectContent(module, subject, returnLecture) {
     const host = document.createElement("div");
     if (subject.branches?.length) {
       for (const branch of subject.branches) {
         const lectures = subject.lectures.filter(lecture => lecture.branch === branch.id);
         const branchRow = createDisclosure(branch.title, "", `branches-${subject.id}`);
         branchRow.details.open = lectures.some(lecture => lecture.id === returnLecture?.id);
-        recordProgress(lectures, (count, total) => { branchRow.counter.textContent = `${count}/${total}`; });
+        onProgress(() => paintCount(branchRow.counter, moduleProgress.coverageOfBranch(module, subject, branch.id)));
         branchRow.content.append(createLectureList(lectures));
         host.append(branchRow.details);
       }
@@ -114,11 +175,11 @@ whenSignedIn(async () => {
     return host;
   }
 
-  function createSubject(subject, moduleId, returnLecture) {
-    const row = createDisclosure(subject.title, "", `subjects-${moduleId}`);
+  function createSubject(module, subject, returnLecture) {
+    const row = createDisclosure(subject.title, "", `subjects-${module.id}`);
     row.details.open = subject.lectures.some(lecture => lecture.id === returnLecture?.id);
-    recordProgress(subject.lectures, (count, total) => { row.counter.textContent = `${count}/${total}`; });
-    row.content.append(createSubjectContent(subject, returnLecture));
+    onProgress(() => paintCount(row.counter, moduleProgress.coverageOfSubject(module, subject)));
+    row.content.append(createSubjectContent(module, subject, returnLecture));
     return row.details;
   }
 
@@ -216,6 +277,7 @@ whenSignedIn(async () => {
     progressUpdates.push(() => {
       const count = done();
       row.counter.textContent = `${count}/${ids.length}`;
+      row.counter.title = `${count} of ${ids.length} videos watched`;
       row.bar.max = ids.length || 1;
       setProgressValue(row.bar, count);
       row.checkbox.checked = count === ids.length;
@@ -245,6 +307,7 @@ whenSignedIn(async () => {
         .flatMap(playlist => playlist.videos.map(video => youtubeLectureId(playlist, video)))
         .filter(id => completed.has(id)).length;
       row.counter.textContent = `${count}/${total}`;
+      row.counter.title = `${count} of ${total} videos watched`;
       row.bar.max = total || 1;
       setProgressValue(row.bar, count);
     });
@@ -264,13 +327,7 @@ whenSignedIn(async () => {
   function createModule(module, returnLecture, youtube) {
     const row = createDisclosure(module.title, "", "modules", `${module.subjects.length} ${module.subjects.length === 1 ? "subject" : "subjects"} · ${module.lectures.length} lectures`, true);
     row.details.className = "module-outline";
-    recordProgress(module.lectures, (count, total) => {
-      row.counter.textContent = `${completionPercent(count, total)}%`;
-      row.bar.max = total || 1;
-      setProgressValue(row.bar, count);
-      row.details.dataset.completed = String(count);
-      row.details.dataset.total = String(total);
-    });
+    onProgress(() => paintModule(row, moduleProgress.coverage(module)));
 
     const switcher = document.createElement("div");
     switcher.className = "segmented-control module-switch";
@@ -286,7 +343,7 @@ whenSignedIn(async () => {
       selectView(view, direction);
       history.replaceState(null, "", `?${new URLSearchParams({ semester, module: module.id, view })}`);
     });
-    const progressPanel = moduleProgress(module, changes => tabs.update("progress", changes));
+    const progressPanel = moduleProgress.panel(module, changes => tabs.update("progress", changes));
     const lecturesPanel = document.createElement("div");
     const practicePanel = document.createElement("div");
     practicePanel.className = "practice-setup";
@@ -294,8 +351,8 @@ whenSignedIn(async () => {
       // A module that holds one subject would only repeat its own name: put that
       // subject's contents on the module row instead of a second toggle.
       lecturesPanel.append(module.subjects.length === 1
-        ? createSubjectContent(subject, returnLecture)
-        : createSubject(subject, module.id, returnLecture));
+        ? createSubjectContent(module, subject, returnLecture)
+        : createSubject(module, subject, returnLecture));
     }
     const youtubeEntry = youtube?.modules?.find(entry => entry.moduleId === module.id && entry.playlists?.length);
     if (youtubeEntry) lecturesPanel.append(createYoutubeSection(youtubeEntry));
@@ -396,6 +453,9 @@ whenSignedIn(async () => {
     ]);
     const { lectures } = catalog;
     moduleProgress = createModuleProgress(semester, lectures);
+    // The bulletin arriving, a topic ticked or an admin edit all move the same
+    // numbers, so one subscription keeps the rows and the panel in step.
+    moduleProgress.subscribe(updateProgress);
     if (!lectures.length) {
       status.textContent = `No lectures for Semester ${semester} yet.`;
       return;
@@ -407,16 +467,9 @@ whenSignedIn(async () => {
     const returnId = params.get("from");
     const returnLecture = lectures.find(lecture => lecture.id === (catalog.aliases?.[returnId] ?? returnId));
 
-    recordProgress(lectures, (count, total) => {
-      progressText.textContent = `${count} of ${total} lectures completed`;
-      progressBar.max = total;
-      setProgressValue(progressBar, count);
-      progressPercent.textContent = `${completionPercent(count, total)}%`;
-    });
-    for (const group of groups) {
-      const subjects = groupLectures(group.lectures, getSubject);
-      moduleList.append(createModule({ ...group, subjects }, returnLecture, youtube));
-    }
+    const modules = groups.map(group => ({ ...group, subjects: groupLectures(group.lectures, getSubject) }));
+    onProgress(() => paintSemester(moduleProgress.coverageAll(modules)));
+    for (const module of modules) moduleList.append(createModule(module, returnLecture, youtube));
     updateProgress();
     status.replaceChildren();
     status.hidden = true;
@@ -433,7 +486,6 @@ whenSignedIn(async () => {
     for (const checkbox of moduleList.querySelectorAll("input[data-lecture-id]")) {
       checkbox.checked = completed.has(checkbox.dataset.lectureId);
     }
-    updateProgress();
   });
   await progress.refresh();
 });
