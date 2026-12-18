@@ -1,3 +1,33 @@
+// Brand marks for the two places a topic's material lives. Drawn inline, not
+// loaded from a file: his logos arrived as JPEGs with a white background, which
+// would sit in the row as a white box in night mode. These keep their own
+// colours in both themes, so nothing needs a second copy per theme.
+const TOPIC_ICONS = {
+  drive: `<svg viewBox="0 0 87.3 78" aria-hidden="true" focusable="false">
+    <path fill="#0066da" d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z"/>
+    <path fill="#00ac47" d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z"/>
+    <path fill="#ea4335" d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.502l5.852 11.5z"/>
+    <path fill="#00832d" d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z"/>
+    <path fill="#2684fc" d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z"/>
+    <path fill="#ffba00" d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z"/>
+  </svg>`,
+  telegram: `<svg viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+    <circle cx="120" cy="120" r="120" fill="#229ed9"/>
+    <path fill="#c8daea" d="M81.229 128.772l14.237 39.406s1.78 3.687 3.686 3.687 30.255-29.492 30.255-29.492l31.525-60.89L81.737 118.6z"/>
+    <path fill="#a9c6d8" d="M100.106 138.878l-2.733 29.046s-1.144 8.9 7.754 0 17.415-15.763 17.415-15.763"/>
+    <path fill="#fff" d="M81.486 130.178 52.2 120.636s-3.5-1.42-2.373-4.64c.232-.664.7-1.229 2.1-2.2 6.489-4.523 120.106-45.36 120.106-45.36s3.208-1.081 5.1-.362a2.766 2.766 0 0 1 1.885 2.055 9.357 9.357 0 0 1 .254 2.585c-.009.752-.1 1.449-.169 2.542-.692 11.165-21.4 94.493-21.4 94.493s-1.239 4.876-5.678 5.043a8.13 8.13 0 0 1-4.025-.349c-8.711-7.493-38.819-27.727-45.472-32.177a1.27 1.27 0 0 1-.546-.9c-.093-.469.417-1.05.417-1.05s52.426-46.6 53.821-51.492c.108-.379-.3-.566-.848-.4-3.482 1.281-63.844 39.4-70.506 43.607a3.21 3.21 0 0 1-1.647.36z"/>
+  </svg>`
+};
+
+// The chip keeps its word and gains the mark, so "Book" still says what the
+// file is while the triangle says where it lives.
+function topicIcon(name) {
+  const icon = document.createElement("span");
+  icon.className = "topic-link-icon";
+  icon.innerHTML = TOPIC_ICONS[name];
+  return icon;
+}
+
 function externalLink(url, label, className) {
   const link = document.createElement("a");
   link.className = className;
@@ -14,9 +44,11 @@ function externalLink(url, label, className) {
 
 // A Drive file opens in the preview dialog; anything else (a folder, a Telegram
 // post) keeps the plain new-tab link.
-function sourceLink(url, label, className) {
+function sourceLink(url, label, className, icon) {
   const link = externalLink(url, label, className);
-  if (!(link instanceof HTMLAnchorElement) || !driveFileId(url)) return link;
+  if (!(link instanceof HTMLAnchorElement)) return link;
+  if (icon) link.prepend(topicIcon(icon));
+  if (!driveFileId(url)) return link;
   link.addEventListener("click", event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
@@ -51,9 +83,9 @@ function renderBulletinTopic(topic, store, menu) {
 
   links.className = "topic-links";
   const sheetLabel = topic.sheetLabel || "Lecture";
-  if (topic.sheetUrl) links.append(sourceLink(topic.sheetUrl, sheetLabel, "topic-link"));
+  if (topic.sheetUrl) links.append(sourceLink(topic.sheetUrl, sheetLabel, "topic-link", "drive"));
   if (topic.audioUrl) links.append(sourceLink(topic.audioUrl, "Audio", "topic-link"));
-  if (topic.telegramUrl) links.append(sourceLink(topic.telegramUrl, "Telegram", "topic-link"));
+  if (topic.telegramUrl) links.append(sourceLink(topic.telegramUrl, "Telegram", "topic-link", "telegram"));
 
   row.append(text);
   if (links.childElementCount) row.append(links);

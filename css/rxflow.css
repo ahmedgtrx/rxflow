@@ -687,6 +687,11 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   background: currentColor;
   clip-path: polygon(20% 0, 100% 0, 100% 80%, 84% 80%, 84% 28%, 11% 100%, 0 89%, 72% 16%, 20% 16%);
 }
+/* A Drive or Telegram chip carries that source's own mark, so the small
+   out-of-page arrow is only for the chips that have none. */
+.news-app .topic-link-icon { display: inline-flex; flex: none; margin-right: 6px; }
+.news-app .topic-link-icon svg { display: block; width: 15px; height: 15px; }
+.news-app .topic-link:has(.topic-link-icon)::after { display: none; }
 .news-app .topic-link:hover { border-color: var(--accent); background: var(--soft); }
 .news-app .news-details > summary.news-summary {
   display: flex;
