@@ -352,7 +352,7 @@ whenSignedIn(async () => {
     return practiceRequest;
   }
 
-  function createModule(module, returnLecture, youtube) {
+  function createModule(module, returnLecture, youtube, infographics) {
     const row = createDisclosure(module.title, "", "modules", `${module.subjects.length} ${module.subjects.length === 1 ? "subject" : "subjects"} · ${module.lectures.length} lectures`, true);
     row.details.className = "module-outline";
     onProgress(() => paintModule(row, moduleProgress.coverage(module)));
@@ -362,16 +362,28 @@ whenSignedIn(async () => {
     switcher.setAttribute("role", "group");
     switcher.setAttribute("aria-label", `${module.title} content`);
     const requested = params.get("module") === module.id;
-    const initial = requested && ["progress", "mcqs"].includes(params.get("view")) ? params.get("view") : "lectures";
+    const requestedView = params.get("view");
+    const initial = requested && ["progress", "infographics", "lectures", "mcqs"].includes(requestedView)
+      ? requestedView : "progress";
+    const infographicFiles = moduleInfographicFiles(module, infographics);
+    // Covered in uni opens first: it is what a student comes back to between
+    // lectures, and the sheets sit right behind it.
     const tabs = mountTabs(switcher, [
-      { value: "lectures", label: "Lectures", icon: moduleViewIcons.lectures },
       { value: "progress", label: "Covered in uni", icon: moduleViewIcons.progress },
+      {
+        value: "infographics", label: "Infographics", icon: moduleViewIcons.infographics,
+        attributes: {
+          "aria-label": `Infographics, ${infographicFiles.length} ${infographicFiles.length === 1 ? "file" : "files"}`
+        }
+      },
+      { value: "lectures", label: "Lectures", icon: moduleViewIcons.lectures },
       { value: "mcqs", label: "MCQs", icon: moduleViewIcons.examPractice }
     ], initial, (view, direction) => {
       selectView(view, direction);
       history.replaceState(null, "", `?${new URLSearchParams({ semester, module: module.id, view })}`);
     });
     const progressPanel = moduleProgress.panel(module, changes => tabs.update("progress", changes));
+    const infographicsPanel = createInfographicsPanel(infographicFiles);
     const lecturesPanel = document.createElement("div");
     const practicePanel = document.createElement("div");
     practicePanel.className = "practice-setup";
@@ -384,7 +396,13 @@ whenSignedIn(async () => {
     }
     const youtubeEntry = youtube?.modules?.find(entry => entry.moduleId === module.id && entry.playlists?.length);
     if (youtubeEntry) lecturesPanel.append(createYoutubeSection(youtubeEntry));
-    row.content.append(switcher, lecturesPanel, progressPanel, practicePanel);
+    row.content.append(switcher, progressPanel, infographicsPanel, lecturesPanel, practicePanel);
+    const panels = {
+      progress: progressPanel,
+      infographics: infographicsPanel,
+      lectures: lecturesPanel,
+      mcqs: practicePanel
+    };
 
     let setupReady = false;
     const lectureIds = new Set(module.lectures.map(lecture => lecture.id));
@@ -453,12 +471,10 @@ whenSignedIn(async () => {
     let examLink;
     function selectView(view, direction) {
       const practice = view === "mcqs";
-      lecturesPanel.hidden = view !== "lectures";
-      progressPanel.hidden = view !== "progress";
-      practicePanel.hidden = !practice;
+      for (const [name, panel] of Object.entries(panels)) panel.hidden = name !== view;
       if (examLink) examLink.hidden = !practice;
       if (practice) loadPractice();
-      enterView(practice ? practicePanel : view === "progress" ? progressPanel : lecturesPanel, direction);
+      enterView(panels[view], direction);
     }
 
     if (module.lectures.some(lecture => lecture.module) && window.examModules?.[semester]?.includes(module.id)) {
@@ -474,10 +490,12 @@ whenSignedIn(async () => {
   }
 
   async function openLibrary() {
-    const [catalog, youtube] = await Promise.all([
+    const [catalog, youtube, infographics] = await Promise.all([
       loadCatalog(semester),
-      // Playlists are optional: a semester without them opens as before.
-      loadSemesterData(semester, "youtube", "libraryYoutube", "YouTube playlists").catch(() => null)
+      // Playlists and infographics are optional: a semester without them opens
+      // as before, with an empty tab.
+      loadSemesterData(semester, "youtube", "libraryYoutube", "YouTube playlists").catch(() => null),
+      loadSemesterData(semester, "infographics", "libraryInfographics", "Infographics").catch(() => null)
     ]);
     const { lectures } = catalog;
     moduleProgress = createModuleProgress(semester, lectures, catalog.aliases ?? {});
@@ -497,7 +515,7 @@ whenSignedIn(async () => {
 
     const modules = groups.map(group => ({ ...group, subjects: groupLectures(group.lectures, getSubject) }));
     onProgress(() => paintSemester(moduleProgress.coverageAll(modules)));
-    for (const module of modules) moduleList.append(createModule(module, returnLecture, youtube));
+    for (const module of modules) moduleList.append(createModule(module, returnLecture, youtube, infographics));
     updateProgress();
     status.replaceChildren();
     status.hidden = true;
