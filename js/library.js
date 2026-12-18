@@ -38,7 +38,7 @@ whenSignedIn(async () => {
     for (const update of progressUpdates) update();
   }
 
-  function createDisclosure(title, count, groupName, description, withBar) {
+  function createDisclosure(title, count, groupName, description, withBar, check) {
     const details = document.createElement("details");
     const summary = document.createElement("summary");
     const heading = createTextElement("span", title);
@@ -63,9 +63,23 @@ whenSignedIn(async () => {
       bar.setAttribute("aria-hidden", "true");
       copy.append(bar);
     }
+    let checkbox = null;
+    if (check) {
+      // A playlist's own box ticks its whole list at once. Interactive content
+      // inside a summary does not open it, so this cannot fight the disclosure.
+      checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.className = "outline-check";
+      checkbox.checked = check.checked();
+      checkbox.indeterminate = check.partial();
+      checkbox.setAttribute("aria-label", check.label);
+      checkbox.addEventListener("click", event => event.stopPropagation());
+      checkbox.addEventListener("change", () => check.onChange(checkbox));
+    }
     summary.append(copy, counter);
+    if (checkbox) summary.append(checkbox);
     details.append(summary, content);
-    return { details, content, counter, bar };
+    return { details, content, counter, bar, checkbox };
   }
 
   function createLectureList(lectures) {
@@ -108,6 +122,135 @@ whenSignedIn(async () => {
     return row.details;
   }
 
+  // Playlist progress rides on the lecture store with its own id namespace, so
+  // it syncs per account exactly like a lecture tick and never adds to the
+  // module's lecture count.
+  function youtubeLectureId(playlist, video) {
+    return `yt:${playlist.id}:${video.id}`;
+  }
+
+  function createYoutubePlaylist(playlist) {
+    const ids = playlist.videos.map(video => youtubeLectureId(playlist, video));
+    const done = () => ids.filter(id => completed.has(id)).length;
+    const row = createDisclosure(playlist.title, "", `youtube-${playlist.id}`,
+      `${playlist.channel} · ${playlist.videos.length} videos`, true, {
+        label: `Mark every lecture in ${playlist.title} finished`,
+        checked: () => ids.every(id => completed.has(id)),
+        partial: () => ids.some(id => completed.has(id)) && !ids.every(id => completed.has(id)),
+        onChange: checkbox => {
+          // Read the state once: every set() re-renders this row, and the
+          // re-render would rewrite the box before the next iteration reads it.
+          const checked = checkbox.checked;
+          for (const id of ids) progress.set(id, checked);
+        }
+      });
+    row.details.className = "youtube-playlist";
+
+    const player = document.createElement("div");
+    player.className = "youtube-player";
+    player.id = `youtube-player-${playlist.id}`;
+    const play = createTextElement("button", `Play these ${playlist.videos.length} videos here`);
+    play.type = "button";
+    play.className = "segment-button youtube-play";
+    const makeFrame = (src, title) => {
+      const frame = document.createElement("div");
+      frame.className = "youtube-frame";
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${src}`;
+      iframe.title = title;
+      iframe.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+      frame.append(iframe);
+      return frame;
+    };
+    let activeVideoFrame = null;
+    let activeVideoItem = null;
+    const clearPlayer = () => {
+      if (activeVideoFrame) {
+        activeVideoFrame.remove();
+        activeVideoItem.style.flexWrap = "";
+        activeVideoFrame = null;
+        activeVideoItem = null;
+      }
+      player.replaceChildren(play);
+    };
+    play.addEventListener("click", () => {
+      // The player loads on request, so opening the Library costs no YouTube
+      // requests and no player cookies until someone actually watches.
+      clearPlayer();
+      const frame = makeFrame(`videoseries?list=${encodeURIComponent(playlist.playlistId)}`, playlist.title);
+      player.append(frame);
+    });
+    player.append(play);
+
+    const list = document.createElement("ul");
+    list.className = "outline-lectures youtube-lectures";
+    for (const video of playlist.videos) {
+      const item = document.createElement("li");
+      const link = createTextElement("a", video.title);
+      link.href = `#${player.id}`;
+      link.setAttribute("role", "button");
+      link.setAttribute("aria-label", `Play ${video.title} inline`);
+      link.addEventListener("click", event => {
+        event.preventDefault();
+        clearPlayer();
+        const frame = makeFrame(`${encodeURIComponent(video.id)}?autoplay=1`, video.title);
+        frame.style.flex = "1 0 100%";
+        frame.style.width = "100%";
+        item.style.flexWrap = "wrap";
+        item.append(frame);
+        activeVideoFrame = frame;
+        activeVideoItem = item;
+      });
+      link.addEventListener("keydown", event => {
+        if (event.key === " ") {
+          event.preventDefault();
+          link.click();
+        }
+      });
+      item.append(createCompletionCheckbox("lecture", youtubeLectureId(playlist, video), video.title, progress), link);
+      list.append(item);
+    }
+
+    row.content.append(player, list);
+    progressUpdates.push(() => {
+      const count = done();
+      row.counter.textContent = `${count}/${ids.length}`;
+      row.bar.max = ids.length || 1;
+      setProgressValue(row.bar, count);
+      row.checkbox.checked = count === ids.length;
+      row.checkbox.indeterminate = count > 0 && count < ids.length;
+    });
+    return row.details;
+  }
+
+  function createYoutubeSection(entry) {
+    const playlists = entry.playlists ?? [];
+    const total = playlists.reduce((sum, playlist) => sum + playlist.videos.length, 0);
+    const row = createDisclosure("", "", `youtube-${entry.moduleId}`,
+      `${playlists.length} ${playlists.length === 1 ? "playlist" : "playlists"} · ${total} videos`, true);
+    row.details.className = "youtube-branch";
+    const icon = document.createElement("img");
+    icon.src = "assets/youtube-icon.png";
+    icon.alt = "YouTube";
+    icon.width = 34;
+    icon.height = 24;
+    icon.decoding = "async";
+    icon.style.display = "block";
+    icon.style.objectFit = "contain";
+    row.details.querySelector(".outline-title").append(icon);
+    for (const playlist of playlists) row.content.append(createYoutubePlaylist(playlist));
+    progressUpdates.push(() => {
+      const count = playlists
+        .flatMap(playlist => playlist.videos.map(video => youtubeLectureId(playlist, video)))
+        .filter(id => completed.has(id)).length;
+      row.counter.textContent = `${count}/${total}`;
+      row.bar.max = total || 1;
+      setProgressValue(row.bar, count);
+    });
+    return row.details;
+  }
+
   function loadModuleQuestions() {
     if (!practiceRequest) {
       practiceRequest = loadPracticeQuestions(semester).catch(error => {
@@ -118,7 +261,7 @@ whenSignedIn(async () => {
     return practiceRequest;
   }
 
-  function createModule(module, returnLecture) {
+  function createModule(module, returnLecture, youtube) {
     const row = createDisclosure(module.title, "", "modules", `${module.subjects.length} ${module.subjects.length === 1 ? "subject" : "subjects"} · ${module.lectures.length} lectures`, true);
     row.details.className = "module-outline";
     recordProgress(module.lectures, (count, total) => {
@@ -154,6 +297,8 @@ whenSignedIn(async () => {
         ? createSubjectContent(subject, returnLecture)
         : createSubject(subject, module.id, returnLecture));
     }
+    const youtubeEntry = youtube?.modules?.find(entry => entry.moduleId === module.id && entry.playlists?.length);
+    if (youtubeEntry) lecturesPanel.append(createYoutubeSection(youtubeEntry));
     row.content.append(switcher, lecturesPanel, progressPanel, practicePanel);
 
     let setupReady = false;
@@ -244,7 +389,11 @@ whenSignedIn(async () => {
   }
 
   async function openLibrary() {
-    const catalog = await loadCatalog(semester);
+    const [catalog, youtube] = await Promise.all([
+      loadCatalog(semester),
+      // Playlists are optional: a semester without them opens as before.
+      loadSemesterData(semester, "youtube", "libraryYoutube", "YouTube playlists").catch(() => null)
+    ]);
     const { lectures } = catalog;
     moduleProgress = createModuleProgress(semester, lectures);
     if (!lectures.length) {
@@ -266,7 +415,7 @@ whenSignedIn(async () => {
     });
     for (const group of groups) {
       const subjects = groupLectures(group.lectures, getSubject);
-      moduleList.append(createModule({ ...group, subjects }, returnLecture));
+      moduleList.append(createModule({ ...group, subjects }, returnLecture, youtube));
     }
     updateProgress();
     status.replaceChildren();
