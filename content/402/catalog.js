@@ -152,26 +152,6 @@ window.libraryCatalog = {
       "reviewStatus": "needs-review"
     },
     {
-      "id": "402-med402-2-012",
-      "title": "Dr.Hassan Elwan Neurology",
-      "subjectId": "med402-2",
-      "subjectTitle": "Medicine 402-2",
-      "branch": "neurology",
-      "order": 12,
-      "file": "402-med402-2-012.json",
-      "reviewStatus": "needs-review"
-    },
-    {
-      "id": "402-med402-2-011",
-      "title": "Headache",
-      "subjectId": "med402-2",
-      "subjectTitle": "Medicine 402-2",
-      "branch": "neurology",
-      "order": 11,
-      "file": "402-med402-2-011.json",
-      "reviewStatus": "needs-review"
-    },
-    {
       "id": "402-med402-2-010",
       "title": "anxiety disorders and OCD",
       "subjectId": "med402-2",
@@ -179,6 +159,406 @@ window.libraryCatalog = {
       "branch": "psychiatry",
       "order": 10,
       "file": "402-med402-2-010.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch01",
+      "title": "Introduction",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 11,
+      "file": "402-med402-2-ch01.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch02",
+      "title": "Cerebral cortex",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 12,
+      "file": "402-med402-2-ch02.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch03",
+      "title": "The motor system",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 13,
+      "file": "402-med402-2-ch03.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch04",
+      "title": "Upper and lower motor neurones",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 14,
+      "file": "402-med402-2-ch04.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch05",
+      "title": "The sensory system",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 15,
+      "file": "402-med402-2-ch05.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch06",
+      "title": "The cranial nerves",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 16,
+      "file": "402-med402-2-ch06.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch07",
+      "title": "Speech",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 17,
+      "file": "402-med402-2-ch07.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch08",
+      "title": "Hemiplegia",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 18,
+      "file": "402-med402-2-ch08.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch09",
+      "title": "Pathogenesis of cerebrovascular insufficiency",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 19,
+      "file": "402-med402-2-ch09.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch10",
+      "title": "Blood supply of the brain",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 20,
+      "file": "402-med402-2-ch10.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch11",
+      "title": "Vascular occlusive syndromes",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 21,
+      "file": "402-med402-2-ch11.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch12",
+      "title": "Paraplegia",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 22,
+      "file": "402-med402-2-ch12.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch13",
+      "title": "Cauda equina",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 23,
+      "file": "402-med402-2-ch13.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch14",
+      "title": "Neurogenic bladder",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 24,
+      "file": "402-med402-2-ch14.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch15",
+      "title": "Peripheral neuritis",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 25,
+      "file": "402-med402-2-ch15.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch16",
+      "title": "Deficiency diseases",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 26,
+      "file": "402-med402-2-ch16.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch17",
+      "title": "Myopathies",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 27,
+      "file": "402-med402-2-ch17.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch18",
+      "title": "Myasthenias",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 28,
+      "file": "402-med402-2-ch18.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch19",
+      "title": "Myotonias",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 29,
+      "file": "402-med402-2-ch19.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch20",
+      "title": "Spondylosis",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 30,
+      "file": "402-med402-2-ch20.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch21",
+      "title": "Sciatica",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 31,
+      "file": "402-med402-2-ch21.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch22",
+      "title": "Motor neurone disease",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 32,
+      "file": "402-med402-2-ch22.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch23",
+      "title": "Differential diagnosis of wasting of the small muscles of the hand",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 33,
+      "file": "402-med402-2-ch23.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch24",
+      "title": "Subarachnoid haemorrhage",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 34,
+      "file": "402-med402-2-ch24.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch25",
+      "title": "The cerebellum",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 35,
+      "file": "402-med402-2-ch25.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch26",
+      "title": "The extrapyramidal system",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 36,
+      "file": "402-med402-2-ch26.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch27",
+      "title": "Nystagmus",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 37,
+      "file": "402-med402-2-ch27.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch28",
+      "title": "Brain tumours",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 38,
+      "file": "402-med402-2-ch28.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch29",
+      "title": "Hydrocephalus",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 39,
+      "file": "402-med402-2-ch29.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch30",
+      "title": "Benign intracranial hypertension",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 40,
+      "file": "402-med402-2-ch30.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch31",
+      "title": "Demyelinating diseases",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 41,
+      "file": "402-med402-2-ch31.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch32",
+      "title": "Headache and migraine",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 42,
+      "file": "402-med402-2-ch32.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch33",
+      "title": "Temporal arteritis",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 43,
+      "file": "402-med402-2-ch33.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch34",
+      "title": "Epilepsy",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 44,
+      "file": "402-med402-2-ch34.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch35",
+      "title": "Meningitis",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 45,
+      "file": "402-med402-2-ch35.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch36",
+      "title": "Encephalitis",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 46,
+      "file": "402-med402-2-ch36.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch37",
+      "title": "Neuro-syphilis",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 47,
+      "file": "402-med402-2-ch37.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch38",
+      "title": "Dementias",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 48,
+      "file": "402-med402-2-ch38.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch39",
+      "title": "Clinical approach to a case of coma",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 49,
+      "file": "402-med402-2-ch39.json",
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "402-med402-2-ch40",
+      "title": "Neurological sheet",
+      "subjectId": "med402-2",
+      "subjectTitle": "Medicine 402-2",
+      "branch": "neurology",
+      "order": 50,
+      "file": "402-med402-2-ch40.json",
       "reviewStatus": "needs-review"
     },
     {
@@ -1132,6 +1512,8 @@ window.libraryCatalog = {
     "402-ped402-018": "402-ped402-ch13",
     "402-ped402-024": "402-ped402-ch13",
     "402-ped402-026": "402-ped402-ch13",
-    "402-sur402-1-006": "402-sur402-1-007"
+    "402-sur402-1-006": "402-sur402-1-007",
+    "402-med402-2-011": "402-med402-2-ch32",
+    "402-med402-2-012": "402-med402-2-ch01"
   }
 };

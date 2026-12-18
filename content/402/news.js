@@ -27,7 +27,7 @@ window.newsDataBySemester["402"] = {
     {
       id: "402-neuro-1-hemiplegia",
       kind: "lecture",
-      lectureId: "402-med402-2-012",
+      lectureId: "402-med402-2-ch01",
       subjectId: "med402-2",
       title: "Introduction & hemiplegia",
       note: "Neurology · lecture 1 · notes by Dr Hoopoe",
