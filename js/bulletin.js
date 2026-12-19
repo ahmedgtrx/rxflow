@@ -85,17 +85,19 @@ function renderBulletinTopic(topic, store, menu) {
   // reaches for them: the written lecture, that lecture's recording, then the
   // Telegram post. The audio chip opens the same in-page player as a Drive file,
   // so it plays here and its dialog is the way out to Drive.
+  // A topic carries the two places its material lives: the lecture post and its
+  // recording, each linking to that exact post in the subject's group. A row
+  // without a recording shows the lecture chip alone; neither chip ever falls
+  // back to the group itself.
   links.className = "topic-links";
-  const sheetLabel = topic.sheetLabel || "Lecture";
-  if (topic.sheetUrl) links.append(sourceLink(topic.sheetUrl, sheetLabel, "topic-link", "drive"));
+  if (topic.sheetUrl) links.append(sourceLink(topic.sheetUrl, "Lecture", "topic-link", "telegram"));
   if (topic.audioUrl) {
-    const audio = sourceLink(topic.audioUrl, "Audio", "topic-link topic-link-audio", "drive");
+    const audio = sourceLink(topic.audioUrl, "Audio", "topic-link topic-link-audio", "telegram");
     if (audio instanceof HTMLAnchorElement) {
       audio.setAttribute("aria-label", `Play the ${topic.title} recording`);
     }
     links.append(audio);
   }
-  if (topic.telegramUrl) links.append(sourceLink(topic.telegramUrl, "Telegram", "topic-link", "telegram"));
 
   row.append(text);
   if (links.childElementCount) row.append(links);
