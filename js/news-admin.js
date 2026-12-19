@@ -13,6 +13,63 @@ function adminButton(label, className, onClick) {
   return button;
 }
 
+// Deleting a topic or a news entry takes a short hold: the button fills while
+// the finger stays down and the action runs only when the fill completes. A
+// stray tap in a row menu resets the fill and leaves the menu open, and a
+// keyboard press still runs straight away because it cannot be a stray tap.
+const HOLD_TO_CONFIRM_MS = 500;
+
+function holdButton(label, action) {
+  const button = adminEl("button", "admin-button admin-button-danger", label);
+  button.type = "button";
+  button.title = `Hold to ${label.toLowerCase()}`;
+  button.dataset.hold = "true";
+  let timer = null;
+
+  function reset() {
+    clearTimeout(timer);
+    timer = null;
+    button.classList.remove("holding");
+  }
+
+  function start() {
+    if (timer) return;
+    button.classList.add("holding");
+    timer = setTimeout(() => {
+      timer = null;
+      button.classList.remove("holding");
+      closeTopicMenus();
+      action();
+    }, HOLD_TO_CONFIRM_MS);
+  }
+
+  button.addEventListener("pointerdown", (event) => {
+    if (event.pointerType === "mouse" && event.button !== 0) return;
+    event.preventDefault();
+    try { button.setPointerCapture(event.pointerId); } catch { /* A synthetic pointer has no capture. */ }
+    start();
+  });
+  for (const type of ["pointerup", "pointercancel", "pointerleave"]) {
+    button.addEventListener(type, reset);
+  }
+  button.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    event.preventDefault();
+    if (timer) return;
+    reset();
+    closeTopicMenus();
+    action();
+  });
+  // The tap that ends a hold, and the tap that was too short, both arrive as a
+  // click: keep it from closing the menu, so the row stays put and the fill can
+  // simply be tried again.
+  button.addEventListener("click", (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+  });
+  return button;
+}
+
 function adminField(labelText, control) {
   const label = adminEl("label", "admin-field");
   label.append(adminEl("span", "admin-field-label", labelText), control);
@@ -110,6 +167,12 @@ function createAdminMenu(entry, controls) {
       if (room.floor - box.bottom < menu.offsetHeight + 12 && box.top - room.ceiling > room.floor - box.bottom) {
         host.classList.add("menu-up");
       }
+      // The menu grows out of the dots that opened it: the scale origin sits on
+      // the toggle's centre, on the edge the menu opens from, so it reads as
+      // unfolding from the button rather than appearing beside the row.
+      const panel = menu.getBoundingClientRect();
+      const origin = Math.round(box.left + box.width / 2 - panel.left);
+      menu.style.transformOrigin = `${origin}px ${host.classList.contains("menu-up") ? "100%" : "0"}`;
     }
     toggle.setAttribute("aria-expanded", String(opening));
   });
@@ -268,7 +331,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     const row = adminEl("div", "admin-controls");
     row.append(
       adminButton("Edit", "admin-button", () => openTopicForm(topic, null, before)),
-      adminButton("Delete", "admin-button admin-button-danger", () => deleteTopic(topic))
+      holdButton("Delete", () => deleteTopic(topic))
     );
     return row;
   }
@@ -413,7 +476,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     const row = adminEl("div", "admin-controls");
     row.append(
       adminButton("Edit", "admin-button", () => openItemForm(entry)),
-      adminButton("Delete", "admin-button admin-button-danger", () => deleteItem(entry))
+      holdButton("Delete", () => deleteItem(entry))
     );
     return row;
   }
