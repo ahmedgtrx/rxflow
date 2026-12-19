@@ -102,9 +102,10 @@ body.landing .hero-kicker { margin-bottom: 10px; }
    available to the auth and onboarding screens. */
 .landing-home .premium-hero {
   display: block;
-  width: min(100%, 760px);
+  width: min(100%, 874px);
   margin: 0 auto;
   align-self: center;
+  padding-bottom: clamp(0px, 15svh - 60px, 72px);
   text-align: center;
 }
 .landing-home .premium-copy {
@@ -118,14 +119,14 @@ body.landing .hero-kicker { margin-bottom: 10px; }
   content: "";
   position: absolute;
   z-index: -1;
-  top: 22%;
+  top: 34%;
   left: 50%;
-  width: min(92vw, 680px);
+  width: min(92vw, 900px);
   aspect-ratio: 1.8;
   transform: translate(-50%, -50%);
   border-radius: 50%;
   background: radial-gradient(ellipse, var(--sky), transparent 70%);
-  background: radial-gradient(ellipse, color-mix(in srgb, var(--sky) 78%, transparent), transparent 70%);
+  background: radial-gradient(ellipse, color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%);
   pointer-events: none;
 }
 .landing-home .hero-description {
@@ -164,17 +165,32 @@ body.landing .hero-kicker { margin-bottom: 10px; }
 .landing-home .hero-description > span[aria-hidden="true"] > span:nth-child(24) { animation-delay: 960ms; }
 .landing-home .hero-description > span[aria-hidden="true"] > span:nth-child(25) { animation-delay: 1000ms; }
 .landing-home .premium-visual {
-  width: min(100%, 760px);
-  height: auto;
-  max-height: min(52svh, 440px);
-  object-fit: contain;
-  object-position: center;
-  margin: 0 auto 14px;
+  max-width: none;
+  max-height: 40svh;
+  margin: 0 auto 12px;
   animation: landing-rise 700ms ease-out both;
 }
-.landing-home #start-btn {
-  animation: landing-rise 700ms 100ms ease-out both;
+.landing-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  position: fixed;
+  z-index: 1;
+  top: calc(clamp(20px, 4vh, 40px) + 21px);
+  right: max(clamp(26px, 5.2vw, 78px), 50vw - 662px);
+  transform: translateY(-50%);
+  min-height: 40px;
 }
+.landing-home .rxf-sweep {
+  display: none;
+  stroke: var(--accent);
+  filter: drop-shadow(0 0 4px var(--accent));
+}
+/* Keep the mint trail intact when the rest of the drawing is inverted. */
+[data-theme="night"] .landing-home .rxf-sweep {
+  filter: drop-shadow(0 0 5px var(--accent)) invert(1);
+}
+#steam { width: 100%; height: 100%; }
 .landing-home #start-btn.google-sign-in {
   display: inline-block;
   border: 0;
@@ -204,7 +220,6 @@ body.landing .hero-kicker { margin-bottom: 10px; }
 @media (prefers-reduced-motion: reduce) {
   .landing-home .hero-description > span[aria-hidden="true"] > span,
   .landing-home .premium-visual,
-  .landing-home #start-btn,
   .landing-home .hero-credit {
     animation: none;
     opacity: 1;
@@ -213,5 +228,10 @@ body.landing .hero-kicker { margin-bottom: 10px; }
 @media (max-width: 740px) {
   .landing-home .premium-hero { width: 100%; padding: 16px 0; }
   .landing-home .hero-description { font-size: 15px; line-height: 1.5; }
-  .landing-home .premium-visual { margin-bottom: 10px; }
+  .landing-actions { top: 35px; right: 20px; gap: 10px; }
+}
+@media (max-width: 370px) {
+  .landing-home .landing-wordmark { font-size: 20px; gap: 5px; }
+  .landing-home .landing-signin { font-size: 12px; max-width: 90px; }
+  .landing-actions { right: 12px; gap: 6px; }
 }

@@ -1,0 +1,115 @@
+button.install-app {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  gap: 6px;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 14px;
+  color: var(--accent);
+  background: var(--soft);
+  font: 700 14px var(--font);
+  cursor: pointer;
+}
+button.install-app:hover { box-shadow: inset 0 0 0 1px var(--accent); }
+.install-app svg, .install-guide svg { width: 20px; height: 20px; flex: none; }
+.header-actions .install-app { padding: 0; }
+.header-actions .install-app span { display: none; }
+@media (max-width: 420px) {
+  .landing-actions .install-app { padding: 0; }
+  .landing-actions .install-app span { display: none; }
+}
+@media (max-width: 355px) {
+  .app-header .header-inner:has(.install-app) { gap: 5px; }
+  .app-header .header-inner:has(.install-app) .app-brand { font-size: 18px; gap: 4px; }
+}
+.install-guide {
+  box-sizing: border-box;
+  width: min(390px, 92vw);
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--overlay);
+  font: 15px/1.5 var(--font);
+}
+.install-guide::backdrop { background: rgb(6 22 30 / 56%); }
+.install-guide img { display: block; margin: auto; }
+.install-guide h2 { margin: 10px 0; text-align: center; font-size: 23px; }
+.install-guide ol { display: grid; gap: 18px; padding: 0; margin: 24px 0; }
+.install-guide li { display: flex; align-items: flex-start; gap: 14px; color: var(--muted); }
+.install-guide b { color: var(--text); }
+.install-guide svg { margin-top: 2px; color: var(--accent); }
+.install-guide button {
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: 12px;
+  color: var(--accent-text);
+  background: var(--accent);
+  font: 700 15px var(--font);
+  cursor: pointer;
+}
+
+/* Static Safari illustrations use the system palette in both site themes. */
+.install-guide:has(.safari-steps) { padding: 20px; }
+.safari-steps {
+  display: grid;
+  gap: 14px;
+  margin: 18px 0;
+  counter-reset: step;
+  font: 500 clamp(13px, 3.8vw, 16px)/1.3 -apple-system, system-ui, sans-serif;
+  color: #172333;
+}
+.safari-steps > div {
+  position: relative;
+  margin-left: 35px;
+  padding: 7px;
+  background: #f0f2f6;
+  border: 1px solid #dde3eb;
+  border-radius: 18px;
+}
+.safari-steps > div::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: -36px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-text);
+  font: 700 14px var(--font);
+}
+.safari-steps .safari-bar, .safari-row, .safari-name, .safari-steps strong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  padding: 9px;
+  border-radius: 11px;
+  background: white;
+}
+.safari-steps .safari-bar { color: #0668d7; padding: 5px 12px; }
+.safari-bar span:first-child, .safari-bar span:nth-child(2) { font-size: 27px; line-height: 1; }
+.safari-steps strong {
+  color: #006553;
+  background: #dcfff4;
+  box-shadow: inset 0 0 0 2px #07977d;
+  font-weight: 650;
+}
+.safari-row strong { padding: 6px 15px; }
+.safari-row:has(strong) { background: transparent; padding: 0 3px 7px; color: #0668d7; }
+.safari-steps svg { margin: 0; color: inherit; }
+.safari-name { justify-content: flex-start; margin-bottom: 3px; }
+.safari-name img { margin: 0; border-radius: 7px; }
+.safari-row i { background: #31c759; border-radius: 14px; width: 39px; padding: 2px; }
+.safari-row i::after { content: ""; display: block; margin-left: auto; width: 19px; height: 19px; background: white; border-radius: 50%; }
