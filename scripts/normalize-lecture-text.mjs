@@ -147,10 +147,10 @@ function normalizeText(value) {
     // two marks that the extractor left with only a space between them
     .replace(/([.,;:!?])\s+([.,;:!?])/g, "$1")
     // a doubled mark the extractor left behind
-    .replace(/::/g, ":")
-    .replace(/;;/g, ";")
-    .replace(/,,/g, ",")
-    .replace(/!!/g, "!")
+    .replace(/:{2,}/g, ":")
+    .replace(/;{2,}/g, ";")
+    .replace(/,{2,}/g, ",")
+    .replace(/!{2,}/g, "!")
     // a space before a mark that closes the word
     .replace(/\s+([,;:!?])/g, "$1")
     // a period that closes a word, but not the lost-bullet period after a colon
@@ -262,7 +262,7 @@ function transformBlock(block) {
         bump("slide marker turned into a slide reference");
         next.type = "citation";
         next.text = marker;
-        return { block: next, changed: true };
+        return { block: next, changed: JSON.stringify(next) !== JSON.stringify(block) };
       }
       if (isProvenance(value)) {
         bump("extraction note moved to the source note");
@@ -274,7 +274,7 @@ function transformBlock(block) {
         bump("bare page number turned into a page reference");
         next.type = "citation";
         next.text = `Page ${barePage[1]}`;
-        return { block: next, changed: true };
+        return { block: next, changed: JSON.stringify(next) !== JSON.stringify(block) };
       }
       const duplicatePage = value.trim().match(/^Page\s*(\d+)\s*[—–-]\s*Page\s*\1$/i);
       if (duplicatePage) { bump("duplicated page reference simplified"); value = `Page ${duplicatePage[1]}`; }
