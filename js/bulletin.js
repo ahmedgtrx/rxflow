@@ -1,4 +1,4 @@
-// Brand marks for the two places a topic's material lives. Drawn inline, not
+// Icons for topic links. Drawn inline, not
 // loaded from a file: his logos arrived as JPEGs with a white background, which
 // would sit in the row as a white box in night mode. These keep their own
 // colours in both themes, so nothing needs a second copy per theme.
@@ -16,6 +16,9 @@ const TOPIC_ICONS = {
     <path fill="#c8daea" d="M81.229 128.772l14.237 39.406s1.78 3.687 3.686 3.687 30.255-29.492 30.255-29.492l31.525-60.89L81.737 118.6z"/>
     <path fill="#a9c6d8" d="M100.106 138.878l-2.733 29.046s-1.144 8.9 7.754 0 17.415-15.763 17.415-15.763"/>
     <path fill="#fff" d="M81.486 130.178 52.2 120.636s-3.5-1.42-2.373-4.64c.232-.664.7-1.229 2.1-2.2 6.489-4.523 120.106-45.36 120.106-45.36s3.208-1.081 5.1-.362a2.766 2.766 0 0 1 1.885 2.055 9.357 9.357 0 0 1 .254 2.585c-.009.752-.1 1.449-.169 2.542-.692 11.165-21.4 94.493-21.4 94.493s-1.239 4.876-5.678 5.043a8.13 8.13 0 0 1-4.025-.349c-8.711-7.493-38.819-27.727-45.472-32.177a1.27 1.27 0 0 1-.546-.9c-.093-.469.417-1.05.417-1.05s52.426-46.6 53.821-51.492c.108-.379-.3-.566-.848-.4-3.482 1.281-63.844 39.4-70.506 43.607a3.21 3.21 0 0 1-1.647.36z"/>
+  </svg>`,
+  link: `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 13a5 5 0 0 0 7 .5l3.5-3.5a5 5 0 0 0-7-7L11.5 5m1 6a5 5 0 0 0-7-.5L2 14a5 5 0 0 0 7 7l2-2"/>
   </svg>`
 };
 
@@ -44,15 +47,18 @@ function externalLink(url, label, className) {
 
 // A Drive file opens in the preview dialog; anything else (a folder, a Telegram
 // post) keeps the plain new-tab link.
-function sourceLink(url, label, className, icon) {
+function sourceLink(url, label, className) {
   const link = externalLink(url, label, className);
-  if (!(link instanceof HTMLAnchorElement)) return link;
-  if (icon) link.prepend(topicIcon(icon));
-  if (!driveFileId(url)) return link;
+  if (!(link instanceof HTMLAnchorElement)) return null;
+  const host = link.hostname;
+  const icon = ["drive.google.com", "docs.google.com"].includes(host) ? "drive"
+    : host === "t.me" ? "telegram" : "link";
+  link.prepend(topicIcon(icon));
+  if (!driveFileId(link.href)) return link;
   link.addEventListener("click", event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    openSourcePreview(url, label);
+    openSourcePreview(link.href, label);
   });
   return link;
 }
@@ -81,21 +87,16 @@ function renderBulletinTopic(topic, store, menu) {
     text.append(note);
   }
 
-  // A topic carries the three places its material lives, in the order a student
-  // reaches for them: the written lecture, that lecture's recording, then the
-  // Telegram post. The audio chip opens the same in-page player as a Drive file,
-  // so it plays here and its dialog is the way out to Drive.
   links.className = "topic-links";
-  const sheetLabel = topic.sheetLabel || "Lecture";
-  if (topic.sheetUrl) links.append(sourceLink(topic.sheetUrl, sheetLabel, "topic-link", "drive"));
-  if (topic.audioUrl) {
-    const audio = sourceLink(topic.audioUrl, "Audio", "topic-link topic-link-audio", "drive");
-    if (audio instanceof HTMLAnchorElement) {
-      audio.setAttribute("aria-label", `Play the ${topic.title} recording`);
-    }
+  const sheet = topic.sheetUrl && sourceLink(topic.sheetUrl, topic.sheetLabel || "Lecture", "topic-link");
+  if (sheet) links.append(sheet);
+  const audio = topic.audioUrl && sourceLink(topic.audioUrl, "Audio", "topic-link topic-link-audio");
+  if (audio) {
+    audio.setAttribute("aria-label", `${driveFileId(audio.href) ? "Play" : "Open"} the ${topic.title} recording`);
     links.append(audio);
   }
-  if (topic.telegramUrl) links.append(sourceLink(topic.telegramUrl, "Telegram", "topic-link", "telegram"));
+  const telegram = topic.telegramUrl && sourceLink(topic.telegramUrl, "Telegram", "topic-link");
+  if (telegram) links.append(telegram);
 
   row.append(text);
   if (links.childElementCount) row.append(links);

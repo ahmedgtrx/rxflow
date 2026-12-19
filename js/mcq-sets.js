@@ -23,6 +23,12 @@ const SET_KIND_LABEL = {
 // scan of the important questions with no readable topic of its own.
 const SET_SOURCE_OVERRIDES = {
   "4_5953808116687577059.pdf": { name: "مهمه جدا - 01 - MSK101-1 - Scanned Important PDF", topic: "Important scan" },
+  // 501 gynaecology sets are named exactly as their Drive files are named, so
+  // the row matches the folder he studies from.
+  "MCQ 2026 mid.pdf": { topic: "MCQ 2026 mid" },
+  "REV 2025.pdf": { topic: "REV 2025" },
+  "Answers infertility.pdf": { topic: "Answers infertility" },
+  "menopause 501 answers.pdf": { topic: "menopause 501 answers" },
 };
 
 // Subject names, so a source called "⭐️ - 02 - Pharmacology - Anticoagulants"

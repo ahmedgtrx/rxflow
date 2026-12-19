@@ -1172,3 +1172,99 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   .lecture-audio { padding: 8px; }
   .lecture-audio-frame { height: 210px; }
 }
+
+/* ---- Motion the site keeps -------------------------------------------------
+   Four small transitions: the module switch's pill, the library's skeleton
+   handover, the row menu growing out of its dots, and the hold on Delete.
+   Each one is feedback for an action that has already happened, never a wait
+   before it, and every one of them steps aside for reduced motion. */
+
+/* The module switch slides a single pill between its tabs instead of each tab
+   repainting its own background, so a switch reads as movement. js/view-tabs.js
+   owns the position; this only draws it. */
+/* The frame must stay a block: the module switch is a block-level flex row that
+   shares its leftover width between the tabs, and an inline frame would shrink
+   it to its content and squeeze the labels. */
+.tab-pill-frame { position: relative; display: block; }
+.tab-pill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  border-radius: 9px;
+  background: var(--surface);
+  box-shadow: 0 1px 4px #10283622;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 190ms cubic-bezier(.2, .8, .3, 1),
+    width 190ms cubic-bezier(.2, .8, .3, 1), opacity 120ms linear;
+}
+.tab-pill.ready { opacity: 1; }
+.tab-pill-frame .segment-button { position: relative; z-index: 1; }
+.tab-pill-frame .segment-button.active,
+.tab-pill-frame .segment-button.active:hover:not(:disabled) { background-color: transparent; box-shadow: none; }
+
+/* The library's placeholder rows: the same height, divider and count chip as a
+   real module row, so the catalog arrives in place instead of pushing the page
+   around. */
+.module-skeleton-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 76px;
+  padding: 16px 22px;
+}
+.module-skeleton-row + .module-skeleton-row { border-top: 1px solid var(--line); }
+.module-skeleton-row > span:first-child {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 14px;
+  background: var(--soft);
+}
+.module-skeleton-copy { flex: 1; display: grid; gap: 8px; min-width: 0; }
+.module-skeleton-copy span { height: 14px; border-radius: 8px; background: var(--line); }
+.module-skeleton-copy span:first-child { width: min(46%, 12rem); }
+.module-skeleton-copy span:last-child { width: min(28%, 7rem); height: 10px; }
+.module-skeleton-row > span:last-child {
+  flex: none;
+  width: 4.5ch;
+  height: 20px;
+  border-radius: 1rem;
+  background: var(--soft);
+}
+/* While the real rows sit underneath, the placeholders lift off the top so the
+   two never push each other around. */
+.module-list.handoff { position: relative; }
+.module-skeleton.leaving { position: absolute; top: 0; left: 0; right: 0; }
+@media (max-width: 480px) {
+  .module-skeleton-row { padding: 16px 13px; gap: 9px; }
+  .module-skeleton-row > span:first-child { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .module-list.handoff > .module-outline { animation: module-row-in 170ms ease-out; }
+  /* The menu grows out of the dots that opened it. js/news-admin.js puts the
+     scale origin on the toggle's centre, on the edge it opens from. */
+  .news-app .topic-admin-menu:not([hidden]) { animation: topic-menu-grow 150ms cubic-bezier(.2, .8, .3, 1); }
+}
+@keyframes module-row-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes topic-menu-grow { from { opacity: 0; transform: scale(.9); } to { opacity: 1; transform: scale(1); } }
+
+/* Delete fills under the finger for the length of the hold and only then runs,
+   so a stray tap in a row menu cannot remove a topic. The fill is a background
+   wash rather than an overlay, so the label stays readable while it fills. */
+.news-app .topic-admin-menu .admin-button-danger {
+  background-image: linear-gradient(to right,
+    color-mix(in srgb, var(--error) 24%, transparent),
+    color-mix(in srgb, var(--error) 24%, transparent));
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 0% 100%;
+  transition: background-size 500ms linear;
+}
+.news-app .topic-admin-menu .admin-button-danger.holding { background-size: 100% 100%; }
+@media (prefers-reduced-motion: reduce) {
+  .tab-pill { transition: none; }
+  /* No fill to watch: the press shows the end state at once instead. */
+  .news-app .topic-admin-menu .admin-button-danger { transition: none; }
+}
