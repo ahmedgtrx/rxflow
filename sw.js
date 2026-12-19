@@ -26,7 +26,7 @@ self.addEventListener("push", event => {
   try { message = event.data?.json(); } catch {}
   const notification = self.registration.showNotification(message?.title || "RxFlow", {
     body: message?.body || "Open RxFlow to see updates.",
-    icon: "/assets/rxflow-192.png",
+    icon: "/assets/rxflow-192.png?v=2",
     tag: message?.tag || "",
     data: { url: destination(message?.url) }
   });

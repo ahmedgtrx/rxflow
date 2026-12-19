@@ -192,7 +192,6 @@ html[data-semester-owner] .header-semester { display: flex; }
   html { --header-clearance: 124px; }
   .header-inner { display: grid; grid-template-columns: 1fr auto auto auto; gap: 10px; padding-block: 11px; }
   .app-brand { font-size: 1.35rem; gap: 8px; }
-  .brand-mark { width: 33px; height: 33px; border-radius: 10px; }
   .header-actions { display: contents; }
   .header-semester { grid-column: 2; grid-row: 1; }
   .header-semester label { display: none; }

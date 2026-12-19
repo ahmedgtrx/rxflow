@@ -81,16 +81,6 @@ html {
 a { color: var(--accent); }
 button, input, select, textarea { font-family: inherit; }
 button, summary, select, input[type="checkbox"], input[type="radio"] { cursor: pointer; }
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 37px;
-  height: 37px;
-  border-radius: 12px;
-  color: var(--accent-text);
-  background: var(--accent);
-}
-.brand-mark svg { width: 29px; transform: rotate(-10deg); }
 
 @media (prefers-reduced-motion: no-preference) {
   html, body, .app-header, .rx-panel, .navigation-link, .segment-button,

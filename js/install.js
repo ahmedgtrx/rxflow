@@ -34,7 +34,7 @@
         </div>
         <div role="img" aria-label="Step 3. Leave Open as Web App on if available, then tap Add in the upper right.">
           <span class="safari-row"><span>Cancel</span><strong>Add</strong></span>
-          <span class="safari-name"><img src="assets/rxflow-180.png" width="30" height="30" alt="">RxFlow</span>
+          <span class="safari-name"><img src="assets/rxflow-180.png?v=2" width="30" height="30" alt="">RxFlow</span>
           <span class="safari-row">Open as Web App <i></i></span>
         </div>
       </div>`;
@@ -64,7 +64,7 @@
     const ua = navigator.userAgent;
     const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
     dialog.innerHTML = `
-      <img src="assets/rxflow-192.png" width="48" height="48" alt="">
+      <img src="assets/rxflow-192.png?v=2" width="48" height="48" alt="">
       <h2 id="install-title">Install RxFlow${ios ? " in Safari" : ""}</h2>
       ${ios ? safariGuide() : `<ol>${instructions(ua).map(([name, step]) => `<li>${icon(name)}<span>${step}</span></li>`).join("")}</ol>`}
       <form method="dialog"><button>Got it</button></form>`;

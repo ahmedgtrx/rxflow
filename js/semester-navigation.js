@@ -117,9 +117,7 @@ function renderShell(page) {
   document.getElementById("main").insertAdjacentHTML("beforebegin", `<a class="skip-link" href="#main">Skip to content</a>
     <header class="app-header">
       <div class="header-inner">
-        <a class="app-brand" href="index.html" aria-label="RxFlow landing page">
-          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 30 20" fill="none"><path d="M15 10C11 3 3 3 3 10s8 7 12 0 12-7 12 0-8 7-12 0Z" stroke="currentColor" stroke-width="3.1" stroke-linecap="round"/></svg></span> RxFlow
-        </a>
+        <a class="app-brand" href="index.html" aria-label="RxFlow landing page">RxFlow</a>
         <nav class="page-navigation" aria-label="Main navigation">${navLinks}</nav>
         <div class="header-actions">
           <div class="header-search" role="search">
