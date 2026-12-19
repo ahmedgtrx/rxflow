@@ -26,30 +26,84 @@ function formatExamTime(value) {
   return `${hours % 12 || 12}:${String(minutes).padStart(2, "0")} ${hours < 12 ? "AM" : "PM"}`;
 }
 
-function createExamCard(exam) {
-  const card = document.createElement("article");
-  const copy = document.createElement("div");
-  const subject = document.createElement("h3");
+// The date column reads like the faculty sheet the class gets: "Sat 16-1-27",
+// day first, then d-m-yy with no leading zeros.
+function formatExamDayShort(date) {
+  const day = parseExamDate(date);
+  const weekday = new Intl.DateTimeFormat("en-US", { weekday: "short" }).format(day);
+  return `${weekday} ${day.getDate()}-${day.getMonth() + 1}-${String(day.getFullYear()).slice(-2)}`;
+}
+
+function formatExamDayLong(date) {
+  return new Intl.DateTimeFormat("en-US", {
+    weekday: "long", month: "long", day: "numeric", year: "numeric"
+  }).format(parseExamDate(date));
+}
+
+// One chip per paper, so a day with two papers carries both in the same row.
+function createExamChip(exam) {
+  const chip = document.createElement("span");
+  const subject = document.createElement("span");
   const tag = document.createElement("span");
-  card.className = "exam-card";
-  copy.className = "exam-card-copy";
+  chip.className = "exam-chip";
+  subject.className = "exam-chip-subject";
   subject.textContent = exam.subject;
-  copy.append(subject);
+  chip.append(subject);
   const start = formatExamTime(exam.start);
   const end = formatExamTime(exam.end);
   const details = [start && end ? `${start}–${end}` : start || end, exam.hall].filter(Boolean);
   if (details.length) {
-    const detail = document.createElement("p");
-    detail.className = "exam-card-details";
+    const detail = document.createElement("span");
+    detail.className = "exam-chip-detail";
     detail.textContent = details.join(" · ");
-    copy.append(detail);
+    chip.append(detail);
   }
-  tag.className = "exam-card-tag";
+  tag.className = "exam-chip-tag";
   tag.textContent = exam.type === "finals" ? "Final" : "Midterm";
-  card.append(copy, tag);
-  return card;
+  chip.append(tag);
+  return chip;
 }
 
+// A real table: one row per exam day, the day in the first column and that
+// day's papers as chips beside it. Same shape as the paper schedule, and it
+// stays two columns on a phone so nothing scrolls sideways.
+function createExamTable(rows) {
+  const table = document.createElement("table");
+  const head = document.createElement("thead");
+  const headRow = document.createElement("tr");
+  const dayHead = document.createElement("th");
+  const papersHead = document.createElement("th");
+  const body = document.createElement("tbody");
+  table.className = "exam-table";
+  dayHead.scope = "col";
+  dayHead.className = "exam-table-day";
+  dayHead.textContent = "Day";
+  papersHead.scope = "col";
+  papersHead.textContent = "Papers";
+  headRow.append(dayHead, papersHead);
+  head.append(headRow);
+  for (const [date, exams] of rows) {
+    const row = document.createElement("tr");
+    const day = document.createElement("th");
+    const time = document.createElement("time");
+    const papers = document.createElement("td");
+    const chips = document.createElement("div");
+    day.scope = "row";
+    day.className = "exam-table-day";
+    time.dateTime = date;
+    time.textContent = formatExamDayShort(date);
+    time.setAttribute("aria-label", formatExamDayLong(date));
+    day.append(time);
+    chips.className = "exam-chips";
+    for (const exam of exams) chips.append(createExamChip(exam));
+    papers.className = "exam-table-papers";
+    papers.append(chips);
+    row.append(day, papers);
+    body.append(row);
+  }
+  table.append(head, body);
+  return table;
+}
 
 function renderExamList(container, semester, type) {
   const entries = Array.isArray(window.examScheduleData) ? window.examScheduleData : [];
@@ -59,24 +113,11 @@ function renderExamList(container, semester, type) {
     .sort((a, b) => a.date.localeCompare(b.date) ||
       String(a.start ?? "").padStart(5, "0").localeCompare(String(b.start ?? "").padStart(5, "0")));
   container.replaceChildren();
-  let currentDate = "";
-  let currentList = null;
+  const rows = new Map();
   for (const exam of visible) {
-    if (exam.date !== currentDate) {
-      currentDate = exam.date;
-      const day = document.createElement("section");
-      day.className = "exam-day";
-      const heading = document.createElement("h3");
-      heading.className = "exam-day-heading";
-      heading.textContent = new Intl.DateTimeFormat("en-US", {
-        weekday: "long", month: "long", day: "numeric", year: "numeric"
-      }).format(parseExamDate(exam.date));
-      currentList = document.createElement("div");
-      currentList.className = "exam-day-cards";
-      day.append(heading, currentList);
-      container.append(day);
-    }
-    currentList.append(createExamCard(exam));
+    if (!rows.has(exam.date)) rows.set(exam.date, []);
+    rows.get(exam.date).push(exam);
   }
+  if (rows.size) container.append(createExamTable(rows));
   return visible.length;
 }
