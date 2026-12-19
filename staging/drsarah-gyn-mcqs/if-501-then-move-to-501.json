@@ -1,0 +1,1495 @@
+[
+ {
+  "id": "qefc34873",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A 68-year-old woman presents with vaginal dryness and dyspareunia. She is on no medications nor HRT. TVS is normal. PV shows loss of rugae. Most appropriate management:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Outpatient hysteroscopy to assess the endometrium"
+   },
+   {
+    "id": "B",
+    "text": "Transdermal continuous combined HRT"
+   },
+   {
+    "id": "C",
+    "text": "Water based vaginal lubricants"
+   },
+   {
+    "id": "D",
+    "text": "Estrogen-containing vaginal pessaries"
+   },
+   {
+    "id": "E",
+    "text": "Flexible cystourethroscopy"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "1",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 1
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q7a335450",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A couple comes for infertility evaluation. Semen analysis showed 35million/ml, 50% motile and 60% normal morphology. HSG shows normal uterus with unilateral proximal tubal block. Progesterone level is 15ng/ml. a DHL showed no adhesions with bilateral free spill. The most appropriate diagnosis:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Luteal phase defect"
+   },
+   {
+    "id": "B",
+    "text": "Male factor of infertility"
+   },
+   {
+    "id": "C",
+    "text": "Tubal factor of infertility"
+   },
+   {
+    "id": "D",
+    "text": "Peritoneal factor of infertility"
+   },
+   {
+    "id": "E",
+    "text": "Unexplained infertility"
+   }
+  ],
+  "correctOptionId": "E",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "2",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 1
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q7cf82af7",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "Menopause is characterized by one of the following:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Increased basal metabolic rate"
+   },
+   {
+    "id": "B",
+    "text": "Decreased FSH and LH levels"
+   },
+   {
+    "id": "C",
+    "text": "Main circulating estrogen is estrone"
+   },
+   {
+    "id": "D",
+    "text": "Hot flushes usually start few years after complete cessation of menstruation"
+   },
+   {
+    "id": "E",
+    "text": "Risk of osteoporosis is the same as elderly men in the same age"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "4",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 1
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qc319ad8d",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A 40-year-old woman had undergone panhysterectomy for uterine fibroid. After uneventful postoperative course, she counsels about HRT. What is the best therapy for her?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Combined HRT"
+   },
+   {
+    "id": "B",
+    "text": "Corticosteroids"
+   },
+   {
+    "id": "C",
+    "text": "Eltroxine"
+   },
+   {
+    "id": "D",
+    "text": "Mineralocorticoids"
+   },
+   {
+    "id": "E",
+    "text": "Estrogen only HRT"
+   }
+  ],
+  "correctOptionId": "E",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "5",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 1
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q906c7c47",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A 25-year-old female presented with 1ry infertility for 3yrs. Semen analysis of the husband was normal. Her TVS revealed bilateral hydrosalpinx. Ideal management is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Monthly IUI for 3 cycles"
+   },
+   {
+    "id": "B",
+    "text": "Induction of ovulation"
+   },
+   {
+    "id": "C",
+    "text": "Proceed to ICSI"
+   },
+   {
+    "id": "D",
+    "text": "Perform diagnostic laparoscopy to confirm diagnosis"
+   },
+   {
+    "id": "E",
+    "text": "Tubal disconnection should be performed"
+   }
+  ],
+  "correctOptionId": "E",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "14",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 3
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q1b54b16b",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "All the following are part of the menopausal changes EXCEPT:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hot flushes"
+   },
+   {
+    "id": "B",
+    "text": "Vaginal dryness"
+   },
+   {
+    "id": "C",
+    "text": "Mood swings"
+   },
+   {
+    "id": "D",
+    "text": "Insomnia"
+   },
+   {
+    "id": "E",
+    "text": "Breast tissue hyperplasia"
+   }
+  ],
+  "correctOptionId": "E",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "17",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 3
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q9bca0614",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "The risk for developing osteoporosis in this case include all the following EXCEPT:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The age of her menopause"
+   },
+   {
+    "id": "B",
+    "text": "Her height"
+   },
+   {
+    "id": "C",
+    "text": "Her weight"
+   },
+   {
+    "id": "D",
+    "text": "No intake of HRT"
+   },
+   {
+    "id": "E",
+    "text": "Maternal spontaneous hip fracture"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "18",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 3
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qfd7f20da",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "The following can be used to treat postmenopausal osteoporosis",
+  "options": [
+   {
+    "id": "A",
+    "text": "Selective estrogen receptor modulators"
+   },
+   {
+    "id": "B",
+    "text": "Bisphosphonates"
+   },
+   {
+    "id": "C",
+    "text": "Calcitonin"
+   },
+   {
+    "id": "D",
+    "text": "Vitamin D"
+   },
+   {
+    "id": "E",
+    "text": "All of the above"
+   }
+  ],
+  "correctOptionId": "E",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "19",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 3
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q8cf9834f",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "What is the best method to screen her for osteoporosis:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Peripheral measurement for her heel with photon absorptiometry"
+   },
+   {
+    "id": "B",
+    "text": "Standard X-Ray for her spine"
+   },
+   {
+    "id": "C",
+    "text": "Dual-Energy X-ray Absorptiometry (DEXA)"
+   },
+   {
+    "id": "D",
+    "text": "Measure biochemical markers of bone remodeling"
+   },
+   {
+    "id": "E",
+    "text": "CT scan to measure the bone density"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "20",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 4
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qb2929d66",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "If the investigation needed, demonstrated osteoporosis, next step is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Begin a biphosphonate"
+   },
+   {
+    "id": "B",
+    "text": "Encourage her to engage in weight bearing exercise and take calcium"
+   },
+   {
+    "id": "C",
+    "text": "Repeat the study in 1 year"
+   },
+   {
+    "id": "D",
+    "text": "Begin raloxifene therapy"
+   },
+   {
+    "id": "E",
+    "text": "Recommend she begins combined HRT"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "21",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 4
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qdccb75d9",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "Failed long rotation in OP with deep transverse arrest of head during labor may be due to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Strong uterine contractions"
+   },
+   {
+    "id": "B",
+    "text": "Well flexed fetal head"
+   },
+   {
+    "id": "C",
+    "text": "Gynecoid pelvis"
+   },
+   {
+    "id": "D",
+    "text": "Early rupture of membranes"
+   },
+   {
+    "id": "E",
+    "text": "Rigid perineum"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "22",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 4
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q420914fd",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "Factors that favor long anterior rotation in OP include all of the following EXCEPT:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Epidural anesthesia"
+   },
+   {
+    "id": "B",
+    "text": "Strong uterine contractions"
+   },
+   {
+    "id": "C",
+    "text": "Adequate liquor"
+   },
+   {
+    "id": "D",
+    "text": "Strong pelvic floor"
+   },
+   {
+    "id": "E",
+    "text": "Adequate pelvis"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "23",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 4
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qd493fa01",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "Indications of caesarean section in OP include all of the following EXCEPT:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Persistent oblique Occipito-posterior"
+   },
+   {
+    "id": "B",
+    "text": "Deep transverse arrest"
+   },
+   {
+    "id": "C",
+    "text": "Previous three caesarean sections"
+   },
+   {
+    "id": "D",
+    "text": "Face to pubis"
+   },
+   {
+    "id": "E",
+    "text": "Fetal distress"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "24",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 4
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q29703b5c",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "The following is encouraging for a trial of vaginal delivery in breech presentation?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Primipara"
+   },
+   {
+    "id": "B",
+    "text": "Preterm breech"
+   },
+   {
+    "id": "C",
+    "text": "Estimated fetal weight between 2.5 - 3.5 kg"
+   },
+   {
+    "id": "D",
+    "text": "Footling presentation"
+   },
+   {
+    "id": "E",
+    "text": "Extended fetal head as detected by ultrasound"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "25",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 4
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qe5264a7c",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "Transverse lie in a multipara at full term is best managed by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "External cephalic version"
+   },
+   {
+    "id": "B",
+    "text": "Wait for spontaneous correction"
+   },
+   {
+    "id": "C",
+    "text": "Cesarean delivery"
+   },
+   {
+    "id": "D",
+    "text": "Oxytocin induction"
+   },
+   {
+    "id": "E",
+    "text": "Internal podalic version and breech extraction"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "26",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 4
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q3c57ae0b",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "In assisted breech delivery:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Traction on fetal trunk should be done to assist fetal head delivery"
+   },
+   {
+    "id": "B",
+    "text": "Prague maneuver is routinely used to deliver the aftercoming head"
+   },
+   {
+    "id": "C",
+    "text": "Fetal back should be kept anterior"
+   },
+   {
+    "id": "D",
+    "text": "Once fetal neck appears under symphysis, fetal body is lifted towards mother's abdomen"
+   },
+   {
+    "id": "E",
+    "text": "Episiotomy should not be done as the buttocks are soft"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "27",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 4
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q16280d70",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "Which of the following conditions, fetal head is delivered in flexion?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Direct occipito-anterior"
+   },
+   {
+    "id": "B",
+    "text": "Face mento-posterior"
+   },
+   {
+    "id": "C",
+    "text": "Oblique occipito-posterior"
+   },
+   {
+    "id": "D",
+    "text": "After coming head of breech"
+   },
+   {
+    "id": "E",
+    "text": "persistent brow"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "28",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 5
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qd3bfe9de",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A patient in the labor ward is now fully dilated with cord prolapse. Best next step is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Advise Sims Position whilst awaiting transfer to operating theater"
+   },
+   {
+    "id": "B",
+    "text": "Advise knee chest face‐down position whilst transfer to the operating theater"
+   },
+   {
+    "id": "C",
+    "text": "Speculum and/or digital vaginal examination"
+   },
+   {
+    "id": "D",
+    "text": "Expectant management (wait until you go to him)"
+   },
+   {
+    "id": "E",
+    "text": "Administer tocolytics and reassess in 30 minutes"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "29",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 5
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q73a8db72",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A 23-year-old G1 at 38 weeks presents with 6cm dilated cx & ROM. PV: fetal nose, eyes, lips and chin can be palpated anteriorly. The FHR tracing is 140b/min with accelerations. Best next step is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Perform immediate cesarean delivery"
+   },
+   {
+    "id": "B",
+    "text": "Allow spontaneous labor with vaginal delivery"
+   },
+   {
+    "id": "C",
+    "text": "Perform ventouse delivery in the second stage of labor"
+   },
+   {
+    "id": "D",
+    "text": "Wait until complete cervical dilatation then perform an IPV with breech extraction"
+   },
+   {
+    "id": "E",
+    "text": "Manual conversion of the face to vertex in the second stage of labor"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "30",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 5
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q48b8868a",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A 30-year-old G2P1 presents at 36 weeks for routine ANC. Her first pregnancy resulted in VD of a 4.4kg boy. O/E the fetus is found breech. PV: cervix is closed. The breech is high out of the pelvis. The EFW is 3.15kg with normal AFI. Best next step:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Allow the patient to undergo a vaginal breech delivery whenever"
+   },
+   {
+    "id": "B",
+    "text": "Send the patient to OR immediately for an emergent cesarean delivery"
+   },
+   {
+    "id": "C",
+    "text": "Tell her to return in 1week for reevaluation of fetal presentation"
+   },
+   {
+    "id": "D",
+    "text": "Consider external cephalic version (ECV)"
+   },
+   {
+    "id": "E",
+    "text": "Allow the patient to go into labor and do ECV at that time"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "31",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 5
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qc201677d",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A patient sustained a laceration of the perineum during delivery. It involved the muscles the perineal body but not the anal sphincter such a laceration would be classified as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "First degree"
+   },
+   {
+    "id": "B",
+    "text": "Second degree"
+   },
+   {
+    "id": "C",
+    "text": "Third degree"
+   },
+   {
+    "id": "D",
+    "text": "Fourth degree"
+   },
+   {
+    "id": "E",
+    "text": "Hidden perineal tear"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "35",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 6
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q428a1df7",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "The following is considered an alarming sign during labor:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Escape of a thick mucus plug streaked with blood in early labor"
+   },
+   {
+    "id": "B",
+    "text": "Passage of meconium after membranes rupture in cephalic presentation"
+   },
+   {
+    "id": "C",
+    "text": "Increased fetal movements"
+   },
+   {
+    "id": "D",
+    "text": "Fetal heart rate of 130 /minute"
+   },
+   {
+    "id": "E",
+    "text": "Maternal temperature 37.4C"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "37",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 6
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q3a6a34aa",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A full term 2ndGP1CS, is allowed for VBAC. The following may suggest uterine scar dehiscence:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rupture of membranes in early labor"
+   },
+   {
+    "id": "B",
+    "text": "Vaginal bleeding"
+   },
+   {
+    "id": "C",
+    "text": "Frequent uterine contractions"
+   },
+   {
+    "id": "D",
+    "text": "Cervical effacement before dilatation"
+   },
+   {
+    "id": "E",
+    "text": "Intense abdominal pain"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "38",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 6
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qbe5a6c2a",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A G2P1, with history of myomectomy, presents at 39 weeks in 2nd stage of labor. While pushing, fetal bradycardia occurs with regression of fetal head from station +2 to station -3. Your diagnosis:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Accidental hemorrhage"
+   },
+   {
+    "id": "B",
+    "text": "Uterine rupture"
+   },
+   {
+    "id": "C",
+    "text": "Umbilical cord compression"
+   },
+   {
+    "id": "D",
+    "text": "Vasa previa"
+   },
+   {
+    "id": "E",
+    "text": "Placental separation"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "39",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 6
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qf5e3cbe1",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A full term PG, occipito-posterior presents with cx 7 cm, head station 0, membranes ruptured but uterine contractions became very frequent and unbearable. What is the best management?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Oxytocin infusion"
+   },
+   {
+    "id": "B",
+    "text": "Caesarian section"
+   },
+   {
+    "id": "C",
+    "text": "Forceps application"
+   },
+   {
+    "id": "D",
+    "text": "Vacuum extraction"
+   },
+   {
+    "id": "E",
+    "text": "Epidural anesthesia"
+   }
+  ],
+  "correctOptionId": "E",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "47",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 8
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q19509502",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "A 25-year-old G2P2 4days post CS, has temp: 38. Pulse: 100/min, BP: 110/70, RR: 16/min. the area around the incision is completely normal. There is neither tenderness nor abnormal discharge on bimanual exam. Rt Breast is firm and slightly tender. Most probable cause for this pyrexia:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Endometritis"
+   },
+   {
+    "id": "B",
+    "text": "Mastitis"
+   },
+   {
+    "id": "C",
+    "text": "Milk engorgement"
+   },
+   {
+    "id": "D",
+    "text": "Preeclampsia"
+   },
+   {
+    "id": "E",
+    "text": "Wound infection"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "49",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 8
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q53428127",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "Which of the following is the best method to achieve delivery:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Deliver the fetus vaginally by breech extraction"
+   },
+   {
+    "id": "B",
+    "text": "Delivery the baby vaginally after ECV"
+   },
+   {
+    "id": "C",
+    "text": "Perform an immediate cesarean delivery"
+   },
+   {
+    "id": "D",
+    "text": "Perform an IPV"
+   },
+   {
+    "id": "E",
+    "text": "Perform a forceps-assisted vaginal breech delivery"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "52",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 8
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qa77f2d97",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "What type of breech presentation is described:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Frank"
+   },
+   {
+    "id": "B",
+    "text": "Incomplete, single footling"
+   },
+   {
+    "id": "C",
+    "text": "Incomplete, double footling"
+   },
+   {
+    "id": "D",
+    "text": "Complete"
+   },
+   {
+    "id": "E",
+    "text": "Knee position"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "53",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 9
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q808f45fb",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "This condition is called:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Shoulder dystocia"
+   },
+   {
+    "id": "B",
+    "text": "Shoulder presentation"
+   },
+   {
+    "id": "C",
+    "text": "Neglected shoulder"
+   },
+   {
+    "id": "D",
+    "text": "Obstructed labor"
+   },
+   {
+    "id": "E",
+    "text": "Arrest of 1st stage"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "54",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 9
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q29eb8b3f",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Past exam 2025 gynaecology quiz",
+  "showInExamPractice": true,
+  "question": "The above condition is best management is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "External cephalic version to allow normal cephalic delivery"
+   },
+   {
+    "id": "B",
+    "text": "External podalic version and breech extraction"
+   },
+   {
+    "id": "C",
+    "text": "Internal podalic version and breech extraction"
+   },
+   {
+    "id": "D",
+    "text": "Wait for full cervical dilatation"
+   },
+   {
+    "id": "E",
+    "text": "Upper segment CS"
+   }
+  ],
+  "correctOptionId": "E",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "REV 2025.pdf",
+    "question": "55",
+    "driveId": "1Vro6Xmlbh8_6dV9yeGPDl8ms3gcu7oZ7",
+    "page": 9
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q5db38a10",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Menopause quiz",
+  "showInExamPractice": true,
+  "question": "the most common medical complaint of women during menopausal transition is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "depression"
+   },
+   {
+    "id": "B",
+    "text": "painful intercourse"
+   },
+   {
+    "id": "C",
+    "text": "urinary incontinence"
+   },
+   {
+    "id": "D",
+    "text": "vasomotor flushes"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "menopause 501 answers.pdf",
+    "question": "15",
+    "driveId": "10fSwmcbGgemdZIdI364LQIbq3Y8rnSzs",
+    "page": 1
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qed6ef496",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Menopause quiz",
+  "showInExamPractice": true,
+  "question": "HRT is contraindicated in all the following EXCEPT:",
+  "options": [
+   {
+    "id": "A",
+    "text": "vasomotor flushes"
+   },
+   {
+    "id": "B",
+    "text": "active liver disease"
+   },
+   {
+    "id": "C",
+    "text": "known or suspected breast cancer"
+   },
+   {
+    "id": "D",
+    "text": "abnormal genital bleeding of unknown origin"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "menopause 501 answers.pdf",
+    "question": "16",
+    "driveId": "10fSwmcbGgemdZIdI364LQIbq3Y8rnSzs",
+    "page": 1
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qe21cb1b0",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Menopause quiz",
+  "showInExamPractice": true,
+  "question": "In a postmenopausal woman, the cutoff value for the endometrial thickness by TVS is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "1mm"
+   },
+   {
+    "id": "B",
+    "text": "5mm"
+   },
+   {
+    "id": "C",
+    "text": "7mm"
+   },
+   {
+    "id": "D",
+    "text": "10mm"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "menopause 501 answers.pdf",
+    "question": "14",
+    "driveId": "10fSwmcbGgemdZIdI364LQIbq3Y8rnSzs",
+    "page": 1
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "q9ff52acd",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Menopause quiz",
+  "showInExamPractice": true,
+  "question": "Postmenopausal women:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Malignancy is the commonest cause of postmenopausal bleeding"
+   },
+   {
+    "id": "B",
+    "text": "FSH and LH are charaeteristically low"
+   },
+   {
+    "id": "C",
+    "text": "Fibroid uterus tends to grow bigger"
+   },
+   {
+    "id": "D",
+    "text": "Hormonal replacement therapy increases the risk of breast cancer"
+   },
+   {
+    "id": "E",
+    "text": "Endometrium is characteristically thick on US"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "menopause 501 answers.pdf",
+    "question": "19",
+    "driveId": "10fSwmcbGgemdZIdI364LQIbq3Y8rnSzs",
+    "page": 1
+   }
+  ],
+  "importance": 0
+ },
+ {
+  "id": "qa25797e6",
+  "moduleId": "gyna402",
+  "lectureIds": [],
+  "topic": "",
+  "subtopic": "Menopause quiz",
+  "showInExamPractice": true,
+  "question": "The following is a symptom of Climacteric menopause:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Obesity"
+   },
+   {
+    "id": "B",
+    "text": "Premenstrual tension"
+   },
+   {
+    "id": "C",
+    "text": "Hot flushes"
+   },
+   {
+    "id": "D",
+    "text": "Menorrhagia"
+   },
+   {
+    "id": "E",
+    "text": "Ectopic pregnancy"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": "",
+  "needsImage": false,
+  "sources": [
+   {
+    "file": "menopause 501 answers.pdf",
+    "question": "21",
+    "driveId": "10fSwmcbGgemdZIdI364LQIbq3Y8rnSzs",
+    "page": 1
+   }
+  ],
+  "importance": 0
+ }
+]
