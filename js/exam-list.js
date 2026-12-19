@@ -121,3 +121,51 @@ function renderExamList(container, semester, type) {
   if (rows.size) container.append(createExamTable(rows));
   return visible.length;
 }
+
+// Halls belong to a semester, not to a dated paper: the sheet can name the room
+// before the date is announced. Rendered as its own small table under the exam
+// list, and hidden whenever the semester has no halls on file.
+function renderExamHalls(container, semester) {
+  if (!container) return 0;
+  const rooms = window.examHalls?.[semester];
+  const rows = Array.isArray(rooms)
+    ? rooms.filter(room => room?.subject && room?.hall)
+    : [];
+  container.replaceChildren();
+  if (!rows.length) {
+    container.hidden = true;
+    return 0;
+  }
+  const title = document.createElement("h3");
+  title.className = "exam-halls-title";
+  title.textContent = "Exam halls";
+  const table = document.createElement("table");
+  table.className = "exam-table exam-halls-table";
+  const head = document.createElement("thead");
+  const headRow = document.createElement("tr");
+  const subjectHead = document.createElement("th");
+  const hallHead = document.createElement("th");
+  subjectHead.scope = "col";
+  subjectHead.textContent = "Subject";
+  hallHead.scope = "col";
+  hallHead.textContent = "Hall";
+  headRow.append(subjectHead, hallHead);
+  head.append(headRow);
+  const body = document.createElement("tbody");
+  for (const room of rows) {
+    const row = document.createElement("tr");
+    const subject = document.createElement("th");
+    subject.scope = "row";
+    subject.className = "exam-hall-subject";
+    subject.textContent = room.subject;
+    const hall = document.createElement("td");
+    hall.className = "exam-hall-room";
+    hall.textContent = room.hall;
+    row.append(subject, hall);
+    body.append(row);
+  }
+  table.append(head, body);
+  container.append(title, table);
+  container.hidden = false;
+  return rows.length;
+}

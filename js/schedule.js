@@ -14,6 +14,7 @@ const eventLocation = document.getElementById("schedule-event-location");
 const eventModule = document.getElementById("schedule-event-module");
 const calendarScroll = document.querySelector(".calendar-scroll");
 const examList = document.getElementById("exam-list");
+const examHalls = document.getElementById("exam-halls");
 const scheduleTitle = document.getElementById("weekly-schedule");
 const days = [
   "Saturday",
@@ -99,6 +100,7 @@ function ScheduleControls() {
     scheduleTitle.textContent = exams ? "Exam schedule" : "Weekly schedule";
     calendarScroll.hidden = exams;
     examList.hidden = !exams;
+    examHalls.hidden = !exams;
 
     let active = true;
     let animation;
@@ -275,8 +277,11 @@ async function displayExams(isActive) {
     return;
   }
   if (!isActive()) return;
+  // Halls are listed even when no dates are out yet: the faculty sheet names a
+  // room per subject before it announces when the paper is.
+  const hallCount = renderExamHalls(examHalls, semester);
   if (!renderExamList(examList, semester)) {
-    scheduleStatus.textContent = `No exam dates for Semester ${semester} yet.`;
+    scheduleStatus.textContent = hallCount ? "" : `No exam dates for Semester ${semester} yet.`;
     const note = document.createElement("p");
     const link = document.createElement("a");
     note.className = "exam-empty";
@@ -420,6 +425,8 @@ function clearSchedule() {
   calendarBody.textContent = "";
   examList.replaceChildren();
   examList.hidden = true;
+  examHalls.replaceChildren();
+  examHalls.hidden = true;
   calendarScroll.hidden = false;
 }
 

@@ -11,3 +11,20 @@ window.examScheduleData = [
   { semester: "401", type: "midterm", subject: "Surgery 401", date: "2027-01-23" },
   { semester: "401", type: "midterm", subject: "Gynecology & Obstetrics 401", date: "2027-01-27" }
 ];
+
+// Exam halls are kept apart from the dated papers above: the faculty sheet for
+// 301 names a room per subject but no dates yet, so there is nothing to attach
+// them to. One row per subject, in the order the sheet lists them.
+window.examHalls = {
+  "301": [
+    { subject: "Anatomy", hall: "1 MC" },
+    { subject: "Physiology", hall: "129 MC" },
+    { subject: "Parasitology", hall: "206 MC" },
+    { subject: "Microbiology", hall: "235 MC" },
+    { subject: "Biochemistry", hall: "287 MC" },
+    { subject: "Histology", hall: "240 MC" },
+    { subject: "Pharmacology", hall: "416 MC" },
+    { subject: "PCD", hall: "508 MC" },
+    { subject: "Pathology", hall: "601 SE" }
+  ]
+};

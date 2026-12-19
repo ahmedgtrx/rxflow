@@ -3,6 +3,7 @@ import { mountTabs, enterView } from "./view-tabs.js";
 const examsHeading = document.getElementById("exams-heading");
 const examsStatus = document.getElementById("exams-status");
 const examDays = document.getElementById("exam-days");
+const examHalls = document.getElementById("exam-halls");
 const examsFootnote = document.querySelector(".exams-footnote");
 function renderExams(activeExamType, direction) {
   const count = renderExamList(examDays, getSelectedSemester(), activeExamType);
@@ -10,6 +11,7 @@ function renderExams(activeExamType, direction) {
     ? "No midterm exams listed yet." : "No finals listed yet.";
   // The footnote explains an empty list, so it goes away once dates are shown.
   if (examsFootnote) examsFootnote.hidden = count > 0;
+  renderExamHalls(examHalls, getSelectedSemester());
   enterView(count ? examDays : examsStatus, direction);
 }
 
