@@ -99,6 +99,39 @@ function groupCollections(questions, subjectTitle, moduleTitle) {
     .sort(compareSets);
 }
 
+function groupModuleQuestions(bank, module, lectureIds) {
+  const questions = bank.filter(question => question.moduleId
+    ? question.moduleId === module.id
+    : question.lectureIds?.some(id => lectureIds.has(id))).filter(isSessionQuestion);
+  const subjectByLecture = new Map(module.lectures.map(lecture => [
+    lecture.id,
+    lecture.subject?.id ?? lecture.subjectId
+  ]));
+  const groups = module.subjects.map(subject => ({
+    id: subject.id,
+    moduleId: module.id,
+    title: subject.title,
+    questions: questions.filter(question => (question.lectureIds ?? [])
+      .some(id => subjectByLecture.get(id) === subject.id))
+  }));
+  const placed = new Set(groups.flatMap(group => group.questions));
+  const unplaced = questions.filter(question => !placed.has(question));
+  if (unplaced.length) {
+    groups.push({
+      id: "unplaced",
+      moduleId: module.id,
+      // Sets are named from their own source files, so this panel is the
+      // module's own name when it holds everything, and a neutral bucket
+      // when the module also has subject panels.
+      title: groups.some(group => group.questions.length) ? "Other questions" : module.title,
+      subjectLabel: "",
+      questions: unplaced
+    });
+  }
+  for (const group of groups) group.collections = groupCollections(group.questions, group.subjectLabel ?? group.title, module.title);
+  return { groups, count: questions.length };
+}
+
 function createCollectionChip(collection) {
   const label = setChipLabel(collection.kind, collection.year);
   if (!label) return null;

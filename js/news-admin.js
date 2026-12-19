@@ -23,7 +23,6 @@ function holdButton(label, action) {
   const button = adminEl("button", "admin-button admin-button-danger", label);
   button.type = "button";
   button.title = `Hold to ${label.toLowerCase()}`;
-  button.dataset.hold = "true";
   let timer = null;
 
   function reset() {
@@ -44,12 +43,18 @@ function holdButton(label, action) {
   }
 
   button.addEventListener("pointerdown", (event) => {
-    if (event.pointerType === "mouse" && event.button !== 0) return;
+    if (!event.isPrimary || event.button !== 0) return;
     event.preventDefault();
     try { button.setPointerCapture(event.pointerId); } catch { /* A synthetic pointer has no capture. */ }
     start();
   });
-  for (const type of ["pointerup", "pointercancel", "pointerleave"]) {
+  // Captured pointers still send moves after leaving the button.
+  button.addEventListener("pointermove", event => {
+    if (!timer) return;
+    const { left, right, top, bottom } = button.getBoundingClientRect();
+    if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) reset();
+  });
+  for (const type of ["pointerup", "pointercancel", "pointerleave", "lostpointercapture", "cancelhold"]) {
     button.addEventListener(type, reset);
   }
   button.addEventListener("keydown", (event) => {
@@ -120,6 +125,7 @@ function menuRoom(host) {
 function closeTopicMenus(keep) {
   for (const menu of document.querySelectorAll(".topic-admin-menu")) {
     if (menu === keep) continue;
+    menu.querySelector(".holding")?.dispatchEvent(new Event("cancelhold"));
     menu.hidden = true;
     const toggle = menu.parentElement?.querySelector(".topic-admin-toggle");
     if (toggle) toggle.setAttribute("aria-expanded", "false");
@@ -201,10 +207,46 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     adminStatus.hidden = !text;
   }
 
+  async function saveEntry(form, saveRecord, closeForm, message) {
+    const save = form.querySelector("button[type=submit]");
+    save.disabled = true;
+    formSay(form, "Saving...");
+    try {
+      await getData().ensureStored();
+      await saveRecord();
+      closeForm();
+      say(message);
+      await reload();
+    } catch (error) {
+      if (form.hidden) say(error.message, true);
+      else formSay(form, error.message, true);
+    } finally {
+      save.disabled = false;
+    }
+  }
+
+  async function deleteEntry(prompt, remove, message) {
+    if (!confirm(prompt)) return;
+    try {
+      await getData().ensureStored();
+      await remove();
+      say(message);
+      await reload();
+    } catch (error) {
+      say(error.message, true);
+    }
+  }
+
   // ---- The topic form -------------------------------------------------------
-  // The section the form opens from decides the subject and the branch, so the
-  // form asks only what a student reads: a title, what it covers, and the three
-  // links a topic carries - its written lecture, its recording, its Telegram post.
+  // Keep both sets of inputs mounted so switching sources preserves drafts.
+  function selectSource(form, source) {
+    for (const button of form.querySelectorAll("button[data-source]")) {
+      button.setAttribute("aria-pressed", String(button.dataset.source === source));
+    }
+    for (const panel of form.querySelectorAll(".admin-source-panel")) {
+      panel.hidden = panel.dataset.source !== source;
+    }
+  }
 
   let topicTarget = { subjectId: "", branch: null, kind: "lecture" };
   let editingTopic = null;
@@ -215,9 +257,22 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     const title = adminInput("title", "text", "Thyroid, part 1");
     title.required = true;
     const note = adminInput("note", "text", "Surgery · lecture 1 · lecture slides");
-    const sheetUrl = adminInput("sheetUrl", "url", "https://drive.google.com/...");
-    const audioUrl = adminInput("audioUrl", "url", "https://drive.google.com/...");
-    const telegramUrl = adminInput("telegramUrl", "url", "https://t.me/...");
+    const sources = adminEl("div", "admin-sources");
+    sources.setAttribute("role", "group");
+    sources.setAttribute("aria-label", "Resource source");
+    function sourcePanel(source, label, placeholder, lectureName, audioName) {
+      const button = adminButton(label, "admin-button", () => selectSource(form, source));
+      button.dataset.source = source;
+      button.prepend(topicIcon(source));
+      sources.append(button);
+      const panel = adminEl("div", "admin-source-panel");
+      panel.dataset.source = source;
+      panel.append(
+        adminField(label + " lecture link", adminInput(lectureName, "url", placeholder)),
+        adminField(label + " audio link", adminInput(audioName, "url", placeholder))
+      );
+      return panel;
+    }
     const heading = adminEl("h3", "admin-form-title", "New topic");
     const status = adminEl("p", "admin-form-status");
     status.setAttribute("role", "status");
@@ -229,15 +284,17 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       id,
       heading,
       adminField("Title", title),
-      adminField("What it covers", note),
-      adminField("Drive link", sheetUrl),
-      adminField("Audio Drive link", audioUrl),
-      adminField("Telegram audio link", telegramUrl),
+      adminField("What's covered", note),
+      sources,
+      sourcePanel("telegram", "Telegram", "https://t.me/...", "telegramSheetUrl", "telegramUrl"),
+      sourcePanel("drive", "Google Drive", "https://drive.google.com/...", "sheetUrl", "audioUrl"),
       adminEl("div", "admin-form-actions"),
       status
     );
     form.querySelector(".admin-form-actions").append(save, cancel);
     form.hidden = true;
+    // Reveal the first invalid field before the browser tries to focus it.
+    form.noValidate = true;
     form.addEventListener("submit", submitTopicForm);
     return form;
   }
@@ -255,7 +312,10 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     topicForm.elements.note.value = topic?.note ?? "";
     topicForm.elements.sheetUrl.value = topic?.sheetUrl ?? "";
     topicForm.elements.audioUrl.value = topic?.audioUrl ?? "";
+    topicForm.elements.telegramSheetUrl.value = topic?.telegramSheetUrl ?? "";
     topicForm.elements.telegramUrl.value = topic?.telegramUrl ?? "";
+    const driveOnly = (topic?.sheetUrl || topic?.audioUrl) && !topic.telegramSheetUrl && !topic.telegramUrl;
+    selectSource(topicForm, driveOnly ? "drive" : "telegram");
     (before ?? topicFormHome).before(topicForm);
     topicForm.querySelector(".admin-form-title").textContent = topic ? "Edit topic" : "New topic";
     formSay(topicForm, "");
@@ -273,6 +333,13 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
   async function submitTopicForm(event) {
     event.preventDefault();
     const form = event.currentTarget;
+    const invalid = form.querySelector("input:invalid");
+    if (invalid) {
+      const panel = invalid.closest(".admin-source-panel");
+      if (panel) selectSource(form, panel.dataset.source);
+      invalid.reportValidity();
+      return;
+    }
     const title = form.elements.title.value.trim();
     if (!title) {
       formSay(form, "A topic needs a title.", true);
@@ -294,37 +361,16 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       note: form.elements.note.value.trim(),
       sheetUrl: form.elements.sheetUrl.value.trim(),
       audioUrl: form.elements.audioUrl.value.trim(),
+      telegramSheetUrl: form.elements.telegramSheetUrl.value.trim(),
       telegramUrl: form.elements.telegramUrl.value.trim(),
       position: editingTopic?.position ?? nextPosition(getData().topics)
     };
 
-    const save = form.querySelector("button[type=submit]");
-    save.disabled = true;
-    formSay(form, "Saving...");
-    try {
-      await getData().ensureStored();
-      await saveNewsTopic(topic, semester);
-      closeTopicForm();
-      say("Topic saved.");
-      await reload();
-    } catch (error) {
-      if (form.hidden) say(error.message, true);
-      else formSay(form, error.message, true);
-    } finally {
-      save.disabled = false;
-    }
+    await saveEntry(form, () => saveNewsTopic(topic, semester), closeTopicForm, "Topic saved.");
   }
 
-  async function deleteTopic(topic) {
-    if (!confirm(`Delete "${topic.title}" from the covered topics?`)) return;
-    try {
-      await getData().ensureStored();
-      await hideNewsTopic(topic.id);
-      say("Topic deleted.");
-      await reload();
-    } catch (error) {
-      say(error.message, true);
-    }
+  function deleteTopic(topic) {
+    return deleteEntry(`Delete "${topic.title}" from the covered topics?`, () => hideNewsTopic(topic.id), "Topic deleted.");
   }
 
   function topicControls(topic, before) {
@@ -443,33 +489,11 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       position
     };
 
-    const save = form.querySelector("button[type=submit]");
-    save.disabled = true;
-    formSay(form, "Saving...");
-    try {
-      await getData().ensureStored();
-      await saveNewsItem(entry, semester);
-      closeItemForm();
-      say("News saved.");
-      await reload();
-    } catch (error) {
-      if (form.hidden) say(error.message, true);
-      else formSay(form, error.message, true);
-    } finally {
-      save.disabled = false;
-    }
+    await saveEntry(form, () => saveNewsItem(entry, semester), closeItemForm, "News saved.");
   }
 
-  async function deleteItem(entry) {
-    if (!confirm(`Delete "${entry.title}" for everyone who can see it?`)) return;
-    try {
-      await getData().ensureStored();
-      await hideNewsItem(entry.id);
-      say("News deleted.");
-      await reload();
-    } catch (error) {
-      say(error.message, true);
-    }
+  function deleteItem(entry) {
+    return deleteEntry(`Delete "${entry.title}" for everyone who can see it?`, () => hideNewsItem(entry.id), "News deleted.");
   }
 
   function itemControls(entry) {

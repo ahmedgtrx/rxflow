@@ -6,3 +6,4 @@ debug.log
 /.local-tests/
 /supabase/.temp/
 /graphify-out/
+/node_modules/

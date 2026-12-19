@@ -3,6 +3,8 @@
 // would sit in the row as a white box in night mode. These keep their own
 // colours in both themes, so nothing needs a second copy per theme.
 const TOPIC_ICONS = {
+  lecture: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>',
+  audio: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H5q-2 0-2-2zM21 13h-4v8h2q2 0 2-2z"/></svg>',
   drive: `<svg viewBox="0 0 87.3 78" aria-hidden="true" focusable="false">
     <path fill="#0066da" d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z"/>
     <path fill="#00ac47" d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0 -1.2 4.5h27.5z"/>
@@ -47,13 +49,15 @@ function externalLink(url, label, className) {
 
 // A Drive file opens in the preview dialog; anything else (a folder, a Telegram
 // post) keeps the plain new-tab link.
-function sourceLink(url, label, className) {
+function sourceLink(url, label, className, resourceIcon) {
   const link = externalLink(url, label, className);
   if (!(link instanceof HTMLAnchorElement)) return null;
   const host = link.hostname;
   const icon = ["drive.google.com", "docs.google.com"].includes(host) ? "drive"
-    : host === "t.me" ? "telegram" : "link";
+    : ["t.me", "telegram.me", "telegram.org"].includes(host) ? "telegram"
+      : resourceIcon || "link";
   link.prepend(topicIcon(icon));
+  if (resourceIcon) link.title = label + " · " + link.hostname;
   if (!driveFileId(link.href)) return link;
   link.addEventListener("click", event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -63,7 +67,11 @@ function sourceLink(url, label, className) {
   return link;
 }
 
-function renderBulletinTopic(topic, store, menu) {
+function topicExamLabel(scope) {
+  return { midterm: "Midterm", final: "Final", both: "Midterm & final" }[scope];
+}
+
+function renderBulletinTopic(topic, store, menu, sharedExam = false) {
   const item = document.createElement("li");
   const row = document.createElement("div");
   const text = document.createElement("div");
@@ -80,7 +88,7 @@ function renderBulletinTopic(topic, store, menu) {
   title.textContent = topic.title;
   label.append(createCompletionCheckbox("topic", topic.id, topic.title, store), title);
   text.append(label);
-  const exam = { midterm: "Midterm", final: "Final", both: "Midterm & final" }[topic.examScope];
+  const exam = !sharedExam && topicExamLabel(topic.examScope);
   if (topic.note || exam) {
     note.className = "topic-note";
     note.textContent = [exam, topic.note].filter(Boolean).join(" · ");
@@ -88,15 +96,20 @@ function renderBulletinTopic(topic, store, menu) {
   }
 
   links.className = "topic-links";
-  const sheet = topic.sheetUrl && sourceLink(topic.sheetUrl, topic.sheetLabel || "Lecture", "topic-link");
+  const sheet = topic.sheetUrl && sourceLink(topic.sheetUrl, topic.sheetLabel || "Lecture", "topic-link", "lecture");
   if (sheet) links.append(sheet);
-  const audio = topic.audioUrl && sourceLink(topic.audioUrl, "Audio", "topic-link topic-link-audio");
+  const audio = topic.audioUrl && sourceLink(topic.audioUrl, "Audio", "topic-link topic-link-audio", "audio");
   if (audio) {
     audio.setAttribute("aria-label", `${driveFileId(audio.href) ? "Play" : "Open"} the ${topic.title} recording`);
     links.append(audio);
   }
-  const telegram = topic.telegramUrl && sourceLink(topic.telegramUrl, "Telegram", "topic-link");
-  if (telegram) links.append(telegram);
+  const telegramSheet = topic.telegramSheetUrl && topic.telegramSheetUrl !== topic.sheetUrl
+    && sourceLink(topic.telegramSheetUrl, "Telegram lecture", "topic-link");
+  if (telegramSheet) links.append(telegramSheet);
+  const telegramAudio = topic.telegramUrl
+    && ![topic.sheetUrl, topic.audioUrl, topic.telegramSheetUrl].includes(topic.telegramUrl)
+    && sourceLink(topic.telegramUrl, "Telegram audio", "topic-link topic-link-audio");
+  if (telegramAudio) links.append(telegramAudio);
 
   row.append(text);
   if (links.childElementCount) row.append(links);

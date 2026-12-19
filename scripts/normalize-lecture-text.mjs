@@ -228,16 +228,12 @@ function isBlank(value) {
 function transformBlock(block) {
   const type = block.type;
   const next = { ...block };
-  let changed = false;
 
   if (Array.isArray(next.items)) {
-    const items = next.items.map(item => {
+    next.items = next.items.map(item => {
       if (typeof item !== "string") return item;
-      const value = stripLeadingMarker(normalizeText(item), true);
-      if (value !== item) changed = true;
-      return value;
+      return stripLeadingMarker(normalizeText(item), true);
     });
-    if (changed) next.items = items;
     if (Array.isArray(next.nested)) {
       next.nested = next.nested.map(list => Array.isArray(list)
         ? list.map(item => typeof item === "string" ? stripLeadingMarker(normalizeText(item), true) : item)
@@ -262,19 +258,19 @@ function transformBlock(block) {
         bump("slide marker turned into a slide reference");
         next.type = "citation";
         next.text = marker;
-        return { block: next, changed: JSON.stringify(next) !== JSON.stringify(block) };
+        return next;
       }
       if (isProvenance(value)) {
         bump("extraction note moved to the source note");
-        return { block: { type: "source", text: normalizeText(value) }, changed: true };
+        return { type: "source", text: normalizeText(value) };
       }
-      if (pageFooter(value)) { bump("page footer removed"); return { block: null, changed: true }; }
+      if (pageFooter(value)) { bump("page footer removed"); return null; }
       const barePage = value.trim().match(/^Page\s*(\d+)$/i);
       if (barePage) {
         bump("bare page number turned into a page reference");
         next.type = "citation";
         next.text = `Page ${barePage[1]}`;
-        return { block: next, changed: JSON.stringify(next) !== JSON.stringify(block) };
+        return next;
       }
       const duplicatePage = value.trim().match(/^Page\s*(\d+)\s*[—–-]\s*Page\s*\1$/i);
       if (duplicatePage) { bump("duplicated page reference simplified"); value = `Page ${duplicatePage[1]}`; }
@@ -282,33 +278,32 @@ function transformBlock(block) {
       if (unprefixed !== null) {
         bump("slide prefix stripped from the text");
         value = unprefixed;
-        if (!value) return { block: null, changed: true };
+        if (!value) return null;
         if (isProvenance(value)) {
           bump("extraction note moved to the source note");
-          return { block: { type: "source", text: normalizeText(value) }, changed: true };
+          return { type: "source", text: normalizeText(value) };
         }
       }
     }
 
     value = normalizeText(value);
     if (type === "paragraph" || type === "heading" || type === "citation") value = stripLeadingMarker(value, false);
-    if (value !== next.text) changed = true;
     next.text = value;
   }
 
-  if (type === "heading" && isBlank(next.text)) { bump("empty heading removed"); return { block: null, changed: true }; }
-  if (type === "paragraph" && isBlank(next.text)) { bump("empty paragraph removed"); return { block: null, changed: true }; }
+  if (type === "heading" && isBlank(next.text)) { bump("empty heading removed"); return null; }
+  if (type === "paragraph" && isBlank(next.text)) { bump("empty paragraph removed"); return null; }
   if (type === "list" && (!Array.isArray(next.items) || next.items.every(item => typeof item !== "string" || !item.trim()))) {
     bump("empty list removed");
-    return { block: null, changed: true };
+    return null;
   }
   if (type === "table") {
     const columns = next.columns ?? [];
     const rows = next.rows ?? [];
-    if (!columns.length || !rows.length) { bump("empty table removed"); return { block: null, changed: true }; }
+    if (!columns.length || !rows.length) { bump("empty table removed"); return null; }
   }
 
-  return { block: next, changed };
+  return next;
 }
 
 function blockText(block) {
@@ -338,9 +333,9 @@ for (const semester of SEMESTERS) {
     let blockChanges = 0;
 
     for (const block of original) {
-      const { block: next, changed } = transformBlock(block);
+      const next = transformBlock(block);
       if (!next) { blockChanges += 1; continue; }
-      if (changed) blockChanges += 1;
+      if (JSON.stringify(next) !== JSON.stringify(block)) blockChanges += 1;
 
       if (next.type === "heading") {
         const level = next.level;

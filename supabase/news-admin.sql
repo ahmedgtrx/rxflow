@@ -108,6 +108,7 @@ alter table public.news_topics add column if not exists exam_scope text
 -- added inside a section of the Tracker stays in that section. Null means the
 -- topic belongs to no branch, which is where the clinical rounds sit.
 alter table public.news_topics add column if not exists branch text;
+alter table public.news_topics add column if not exists telegram_sheet_url text;
 update public.news_items set subject_ids = array['sur402-1', 'gyna402']
   where id = '402-news-incision' and subject_ids is null;
 
@@ -227,9 +228,9 @@ begin
   if not found then return; end if;
 
   insert into public.news_topics
-    (id, semester, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position, exam_scope)
+    (id, semester, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, telegram_sheet_url, position, exam_scope)
     select id, p_semester, kind, subject_id, nullif(lecture_id, id), title, note, sheet_url,
-           sheet_label, audio_url, telegram_url, position, exam_scope
+           sheet_label, audio_url, telegram_url, telegram_sheet_url, position, exam_scope
       from jsonb_populate_recordset(null::public.news_topics, p_topics)
     on conflict (id) do nothing;
   insert into public.news_items
