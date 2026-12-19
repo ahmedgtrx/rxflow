@@ -1088,6 +1088,11 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
       block-size: auto;
       opacity: 1;
     }
+    /* A covered-in-uni section holds a row menu that opens past the row, so its
+       content is not a box to clip: the browser wraps a details' content in
+       ::details-content and clips it while the section opens and closes, which
+       also cut the menu of the last row in a section. */
+    .module-outline details.coverage-branch[open]::details-content { overflow: visible; }
   }
 }
 

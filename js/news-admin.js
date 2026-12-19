@@ -45,6 +45,21 @@ function newId(semester, prefix) {
   return `${semester}-${prefix}-${stamp}${salt}`;
 }
 
+// The edges the menu has to stay inside: the nearest ancestor that clips its
+// children (the module card) and the window. Anything past them is cut off.
+function menuRoom(host) {
+  let floor = window.innerHeight;
+  let ceiling = 0;
+  for (let node = host.parentElement; node; node = node.parentElement) {
+    const style = getComputedStyle(node);
+    if (style.overflowX === "visible" && style.overflowY === "visible") continue;
+    const box = node.getBoundingClientRect();
+    floor = Math.min(floor, box.bottom);
+    ceiling = Math.max(ceiling, box.top);
+  }
+  return { floor, ceiling };
+}
+
 function closeTopicMenus(keep) {
   for (const menu of document.querySelectorAll(".topic-admin-menu")) {
     if (menu === keep) continue;
@@ -85,10 +100,16 @@ function createAdminMenu(entry, controls) {
     closeTopicMenus(menu);
     host.classList.remove("menu-up");
     menu.hidden = !opening;
-    // A row near the bottom of the screen opens its menu upward, so the
-    // controls are never below the fold.
-    if (opening && toggle.getBoundingClientRect().bottom + menu.offsetHeight + 12 > window.innerHeight) {
-      host.classList.add("menu-up");
+    // The menu opens below its row unless there is less room there than it
+    // needs. A row can sit at the end of its section or at the end of the
+    // module card, and those edges cut the menu off, so it opens upward when
+    // the room above is the larger one.
+    if (opening) {
+      const box = toggle.getBoundingClientRect();
+      const room = menuRoom(host);
+      if (room.floor - box.bottom < menu.offsetHeight + 12 && box.top - room.ceiling > room.floor - box.bottom) {
+        host.classList.add("menu-up");
+      }
     }
     toggle.setAttribute("aria-expanded", String(opening));
   });
