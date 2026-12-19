@@ -1,5 +1,5 @@
 import webpush from "web-push";
-import { timingSafeEqual } from "node:crypto";
+import { createHmac, timingSafeEqual } from "node:crypto";
 import { deliver } from "./delivery.mjs";
 
 function required(name: string) {
@@ -28,14 +28,19 @@ async function rpc(name: string, args: unknown) {
 }
 
 Deno.serve(async (req) => {
+  const timestamp = req.headers.get("x-push-time") || "";
+  const secret = required("PUSH_CRON_TOKEN");
+  if (req.method !== "POST" || secret.length < 32 || !/^\d{10}$/.test(timestamp) ||
+    Math.abs(Date.now() / 1000 - Number(timestamp)) > 60) {
+    return new Response(null, { status: 403 });
+  }
+  const expected = createHmac("sha256", secret).update("send-push:" + timestamp).digest("hex");
+  const supplied = req.headers.get("x-push-signature") || "";
   const encoder = new TextEncoder();
-  const token = encoder.encode(required("PUSH_CRON_TOKEN"));
-  const supplied = encoder.encode(req.headers.get("x-push-token") || "");
-  if (
-    req.method !== "POST" || token.length < 32 ||
-    token.length !== supplied.length ||
-    !timingSafeEqual(token, supplied)
-  ) return new Response(null, { status: 403 });
+  if (!/^[a-f0-9]{64}$/.test(supplied) ||
+    !timingSafeEqual(encoder.encode(expected), encoder.encode(supplied))) {
+    return new Response(null, { status: 403 });
+  }
 
   try {
     const publicKey = required("VAPID_PUBLIC_KEY");

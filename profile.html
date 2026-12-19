@@ -38,15 +38,10 @@
           <input type="checkbox" id="profile-night" role="switch">
         </label>
       </section>
-      <section class="rx-panel profile-settings" aria-labelledby="push-heading">
-        <h2 id="push-heading">Notifications</h2>
-        <label class="profile-row">
-          <span><strong>Push notifications</strong><small>Get updates for your current semester on this device.</small></span>
-          <input type="checkbox" role="switch" id="profile-push" aria-describedby="push-status" disabled>
-        </label>
-        <p id="push-status" role="status">Checking notification settings…</p>
-        <button type="button" class="segment-button" id="push-retry" hidden>Check again</button>
-      </section>
+      <label class="rx-panel profile-row">
+        <strong>Notifications</strong>
+        <input type="checkbox" role="switch" id="profile-push" disabled>
+      </label>
       <dialog id="semester-dialog" aria-labelledby="semester-title" class="rx-panel">
         <h2 id="semester-title">Change semester</h2>
         <label for="semester-change">Semester</label>

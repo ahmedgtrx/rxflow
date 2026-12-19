@@ -466,9 +466,6 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .profile-settings h2 { margin: 0; padding: 16px 18px; }
 .profile-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; border-top: 1px solid var(--line); padding: 15px 18px; }
 .profile-row small { display: block; color: var(--muted); }
-#push-status { margin: 0; padding: 0 18px 15px; color: var(--muted); font-size: .9rem; }
-#push-status:empty { padding: 0; }
-#push-retry { margin: 0 18px 15px; }
 .profile-row input:disabled { opacity: .55; }
 .profile-row:has(input:disabled) { cursor: default; }
 /* The native checkbox remains the interactive control, including in forced colors. */

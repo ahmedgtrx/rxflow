@@ -6,56 +6,43 @@ whenSignedIn(() => {
 });
 
 function wirePushSettings() {
+  const toggle = document.getElementById("profile-push");
   const push = window.RxPush;
-  const master = document.getElementById("profile-push");
-  const status = document.getElementById("push-status");
-  const retry = document.getElementById("push-retry");
-  const messages = {
-    enabled: "",
-    disabled: "",
-    denied: "Notifications are blocked. Allow notifications for RxFlow in your browser or device settings, then check again.",
-    "install-required": "On iPhone, open RxFlow in Safari, tap Share, then Add to Home Screen. Open RxFlow from the Home Screen and return to Profile to turn on notifications.",
-    unsupported: "This browser does not support push notifications.",
-    unconfigured: "Push notifications are currently unavailable."
+  if (!push) return;
+
+  const hints = {
+    denied: "Allow notifications in your device settings.",
+    "install-required": "Add RxFlow to your Home Screen and open it there.",
+    unsupported: "This browser does not support notifications.",
+    unconfigured: "Notifications are currently unavailable."
   };
-  let state;
 
-  function render(message = messages[state?.status]) {
-    const enabled = state?.status === "enabled";
-    master.checked = enabled;
-    master.disabled = !enabled && state?.status !== "disabled";
-    status.textContent = message;
-    retry.hidden = !push || !message || state?.status === "unsupported" || state?.status === "install-required";
-  }
-
-  async function update(action, reading = false) {
-    const focused = document.activeElement;
-    master.disabled = true;
-    retry.hidden = true;
-    status.textContent = reading ? "Checking notification settings…" : "Saving notification settings…";
+  async function update(action, userInitiated = false) {
+    const previous = userInitiated ? !toggle.checked : toggle.checked;
+    const focused = document.activeElement === toggle;
+    toggle.disabled = true;
+    let hint;
     try {
-      state = await action();
-      render();
+      const { status } = await action();
+      toggle.checked = status === "enabled";
+      hint = hints[status];
     } catch {
-      render(reading ? "Could not load notification settings. Check your connection and try again."
-        : "Could not confirm this change. Check again to see your saved settings.");
+      toggle.checked = previous;
+      hint = "Could not update notifications. Try again.";
     }
-    if (document.activeElement === document.body && [master, retry].includes(focused)) {
-      if (!focused.disabled && !focused.hidden) focused.focus();
-      else if (!master.disabled) master.focus();
-      else if (!retry.hidden) retry.focus();
+    toggle.disabled = false;
+    toggle.title = hint || "";
+    if (focused && document.activeElement === document.body) toggle.focus();
+    if (userInitiated && hint) {
+      toggle.setCustomValidity(hint);
+      toggle.reportValidity();
+      toggle.setCustomValidity("");
     }
   }
 
-  if (!push) {
-    render(messages.unconfigured);
-    return;
-  }
-  // Keep enable in the click handler so the permission prompt has user activation.
-  master.onclick = () => update(() => master.checked ? push.enable() : push.disable());
-  const refresh = () => update(() => push.getState(), true);
-  retry.onclick = refresh;
-  refresh();
+  // Safari requires the permission request to start directly from the tap.
+  toggle.onchange = () => update(toggle.checked ? push.enable : push.disable, true);
+  update(push.getState);
 }
 
 function fillProfile() {
