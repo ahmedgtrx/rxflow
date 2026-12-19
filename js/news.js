@@ -95,4 +95,6 @@ whenSignedIn(async () => {
   newsProgress = progressStore("news", newsSemester);
   newsProgress.subscribe(displayAnnouncements);
   await Promise.all([openAssignments(newsSemester, adminReady, setUpdateCount), openNews(), newsProgress.refresh()]);
+  const ids = new Set(new URLSearchParams(location.search).getAll("item"));
+  if (initialFeed === "news") revealBulletinItems(newsFeed, ids, "news");
 }).catch(() => showRetry("Could not load semester news."));

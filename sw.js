@@ -13,15 +13,24 @@ function destination(value) {
   return new URL("/news.html#news-feed", self.location.origin).href;
 }
 
+async function updateBadge(count) {
+  if (!Number.isSafeInteger(count) || count < 0) return;
+  try {
+    if (count) await navigator.setAppBadge?.(count);
+    else await navigator.clearAppBadge?.();
+  } catch { /* Badging is optional. Always show the notification. */ }
+}
+
 self.addEventListener("push", event => {
   let message;
   try { message = event.data?.json(); } catch {}
-  event.waitUntil(self.registration.showNotification(message?.title || "RxFlow", {
+  const notification = self.registration.showNotification(message?.title || "RxFlow", {
     body: message?.body || "Open RxFlow to see updates.",
     icon: "/assets/rxflow-192.png",
     tag: message?.tag || "",
     data: { url: destination(message?.url) }
-  }));
+  });
+  event.waitUntil(Promise.all([notification, updateBadge(message?.badge)]));
 });
 
 self.addEventListener("notificationclick", event => {

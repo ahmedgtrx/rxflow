@@ -285,7 +285,7 @@ whenSignedIn(async () => {
       tabs.update("news", { unread, attributes: { "aria-label": `Subject News, ${unread} unread` } });
       tabs.update("progress", { attributes: { "aria-label": "Covered in uni, " + label } });
     }
-    const progressPanel = moduleProgress.panel(module, updateIndicators, destination);
+    const { panel: progressPanel, loaded } = moduleProgress.panel(module, updateIndicators, destination);
     row.details.addEventListener("toggle", () => {
       if (!row.details.open) progressPanel.querySelector("audio")?.pause();
     });
@@ -370,7 +370,7 @@ whenSignedIn(async () => {
     // the row opens.
     row.details.addEventListener("toggle", () => tabs.refreshPill());
     selectView(initial, 0);
-    return row.details;
+    return { details: row.details, loaded };
   }
 
   async function openLibrary() {
@@ -417,14 +417,17 @@ whenSignedIn(async () => {
     onProgress(() => paintSemester(moduleProgress.coverageAll(modules)));
     const section = params.get("section");
     const subjectId = params.get("subject");
-    const target = ["topics", "subject-news"].includes(section) && subjectId
+    const ids = new Set(params.getAll("item"));
+    const topicModule = section === "topics" && ids.size
+      ? await moduleProgress.findTopicModule(modules, ids) : null;
+    const target = topicModule ?? (["topics", "subject-news"].includes(section) && subjectId
       ? modules.find(module => module.subjects.some(subject => subject.id === subjectId))
-      : null;
+      : null);
     let targetRow;
     for (const module of modules) {
-      const destination = module === target ? { subjectId, section } : null;
+      const destination = module === target ? { subjectId, section, ids } : null;
       const row = createModule(module, returnLecture, youtube, infographics, destination);
-      moduleList.append(row);
+      moduleList.append(row.details);
       if (destination) targetRow = row;
     }
     updateProgress();
@@ -433,7 +436,13 @@ whenSignedIn(async () => {
     status.replaceChildren();
     status.hidden = true;
     semesterProgress.hidden = moduleList.hidden = false;
-    if (targetRow?.open) targetRow.scrollIntoView({ block: "start" });
+    if (targetRow) {
+      await targetRow.loaded;
+      const kind = section === "topics" ? "topic" : "news";
+      if (targetRow.details.open && !revealBulletinItems(targetRow.details, ids, kind)) {
+        targetRow.details.scrollIntoView({ block: "start" });
+      }
+    }
   }
 
   openLibrary().catch(() => {

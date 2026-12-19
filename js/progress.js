@@ -63,6 +63,7 @@ function progressStore(kind, semester) {
           : await query.delete().eq("user_id", userId).eq(column, id);
         if (error) throw error;
         version++;
+        if (kind === "news" || kind === "topic") window.RxPush?.refreshBadge();
         if (pending.get(id) === checked) {
           pending.delete(id);
           try { localStorage.removeItem(prefix + id); } catch {}

@@ -1,7 +1,7 @@
 const endpoints =
   /^https:\/\/(?:fcm\.googleapis\.com\/(?:fcm\/send|wp)\/|web\.push\.apple\.com\/|updates\.push\.services\.mozilla\.com\/wpush\/v[12]\/)[A-Za-z0-9_:-]{16,}$/;
 
-export function payload({ category, semester, subject, batch, count, title }) {
+export function payload({ category, semester, subject, batch, count, title, ids = [], badge }) {
   const topics = category === "topics";
   const general = category === "general_news";
   const params = new URLSearchParams({ semester });
@@ -9,7 +9,13 @@ export function payload({ category, semester, subject, batch, count, title }) {
     if (subject) params.set("subject", subject);
     params.set("section", topics ? "topics" : "subject-news");
   }
+  // Bound long topic batches so the encrypted push still fits on mobile.
+  for (const id of ids) {
+    if (params.toString().length + encodeURIComponent(id).length > 1800) break;
+    params.append("item", id);
+  }
   return {
+    ...(Number.isSafeInteger(badge) && badge >= 0 ? { badge } : {}),
     title: "RxFlow · " +
       (topics ? "Covered in uni" : general ? "General news" : "Subject news"),
     body: count > 1

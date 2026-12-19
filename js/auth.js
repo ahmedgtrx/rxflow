@@ -92,6 +92,7 @@ async function clearDevicePush(keepUser, removeRemote = false) {
     if (await registration.pushManager.getSubscription()) throw new Error("Could not unsubscribe");
   }
   localStorage.removeItem(pushOwnerKey);
+  try { await navigator.clearAppBadge?.(); } catch { /* Badges may be disabled. */ }
   try {
     const visible = await registration.getNotifications?.();
     visible?.forEach(notification => notification.close());

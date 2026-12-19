@@ -56,6 +56,12 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
     return data ? moduleTopics(module, data.topics, aliases) : null;
   }
 
+  async function findTopicModule(modules, ids) {
+    const bulletin = await loadBulletinOnce();
+    const matches = bulletin?.topics.filter(topic => ids.has(topic.id));
+    if (matches?.length) return modules.find(module => moduleTopics(module, matches, aliases).length);
+  }
+
   function counted(state, topics) {
     const counts = coverageOf(topics, topicProgress.ids);
     return { ...counts, state: counts.total ? state : "empty" };
@@ -266,6 +272,8 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
           return section;
         });
         selectSection(sections.find(section => section.group.key === selectedKey)
+          ?? sections.find(({ group }) => destination?.section === "topics"
+            && group.topics.some(topic => destination.ids.has(topic.id)))
           ?? sections.find(({ group }) => group.subjectId === destination?.subjectId && group.topics.length)
           ?? sections.find(({ group }) => group.subjectId === destination?.subjectId)
           ?? sections.find(section => section.group.topics.length) ?? sections[0]);
@@ -277,12 +285,12 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
       news.subscribe(refresh);
       topicProgress.subscribe(refresh);
     }
-    void load();
-    return panel;
+    return { panel, loaded: load() };
   }
 
   return {
     panel: createPanel,
+    findTopicModule,
     coverage: coverageOfModule,
     coverageAll,
     coverageOfSubject,

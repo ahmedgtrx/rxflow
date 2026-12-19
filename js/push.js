@@ -44,6 +44,25 @@
     return registration?.pushManager.getSubscription();
   }
 
+  // Read the server total after saved changes. Ignore responses from older
+  // requests or a previous account, and keep the last badge while offline.
+  let badgeRequest = 0;
+  async function refreshBadge() {
+    if (!navigator.setAppBadge || !rxSession) return;
+    const request = ++badgeRequest;
+    const user = rxSession.user.id;
+    try {
+      if (localStorage.getItem(pushOwnerKey) !== user) return;
+      const subscription = await currentSubscription();
+      if (!subscription) return;
+      const count = await rpc("get_push_badge", { p_endpoint: subscription.endpoint });
+      if (request !== badgeRequest || rxSession?.user.id !== user
+        || localStorage.getItem(pushOwnerKey) !== user || !Number.isSafeInteger(count)) return;
+      if (count > 0) await navigator.setAppBadge(count);
+      else await navigator.clearAppBadge();
+    } catch { /* Try again when the app resumes. */ }
+  }
+
   function matchesKey(subscription, key) {
     const previous = new Uint8Array(subscription.options?.applicationServerKey);
     return !previous.length || key.every((byte, index) => byte === previous[index]);
@@ -97,6 +116,7 @@
       if (account() !== user) throw new Error("Account changed.");
       localStorage.setItem(pushOwnerKey, user);
       const result = await save(subscription, defaults, user);
+      void refreshBadge();
       localStorage.removeItem(promptKey(user));
       return result;
     } catch (error) {
@@ -121,7 +141,12 @@
   }
 
   const promptKey = user => `rxflow:${user}:push-prompt`;
-  window.RxPush = { getState, enable, disable };
+  window.RxPush = { getState, enable, disable, refreshBadge };
+  whenSignedIn(refreshBadge);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") void refreshBadge();
+  });
+  window.addEventListener("online", refreshBadge);
 
   async function offerPush() {
     if (!rxProfile?.semester || document.getElementById("profile-push")) return;

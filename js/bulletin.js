@@ -118,6 +118,25 @@ function renderBulletinTopic(topic, store, menu, sharedExam = false) {
   return item;
 }
 
+// A push can group several topics. Reveal the first match without checking it.
+function revealBulletinItems(root, ids, kind) {
+  if (!ids.size) return false;
+  const matches = [...root.querySelectorAll("[data-" + kind + "-id]")]
+    .filter(box => ids.has(box.dataset[kind + "Id"]));
+  if (!matches.length) return false;
+  const first = matches[0].closest("li");
+  const details = first.closest("details");
+  if (details) details.open = true;
+  first.scrollIntoView({ block: "center" });
+  for (const box of matches) {
+    box.closest("li").animate?.(
+      [{ backgroundColor: "rgba(245, 180, 40, .35)" }, { backgroundColor: "transparent" }],
+      { duration: 3000, easing: "ease-in" }
+    );
+  }
+  return true;
+}
+
 function renderBulletinItem(entry, store, controls, kind = "news") {
   const item = document.createElement("li");
   const label = document.createElement("label");
