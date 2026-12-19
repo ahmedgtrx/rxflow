@@ -3,6 +3,7 @@ let rxSession = null;
 let rxProfile = null;
 let authFailed = false;
 const profileKey = "rxflow:navigation-profile";
+const pushOwnerKey = "rxflow:push-owner";
 const rxAuthReady = startSession();
 const rxOwnerReady = rxAuthReady.then(async () => {
   if (authFailed || !rxSession || !document.querySelector(".page-navigation")) return false;
@@ -77,12 +78,45 @@ async function loadProfile(user) {
   return profile;
 }
 
+// Runs even on pages without the Profile controls. An endpoint belongs to
+// the browser, so never carry it over to another signed-in account.
+async function clearDevicePush(keepUser, removeRemote = false) {
+  if (!navigator.serviceWorker || !window.PushManager) return;
+  if (keepUser && localStorage.getItem(pushOwnerKey) === keepUser) return;
+  const registration = await navigator.serviceWorker.getRegistration("/");
+  if (!registration?.pushManager) return;
+  const subscription = await registration.pushManager.getSubscription();
+  if (keepUser && localStorage.getItem(pushOwnerKey) === keepUser) return;
+  if (subscription) {
+    await subscription.unsubscribe();
+    if (await registration.pushManager.getSubscription()) throw new Error("Could not unsubscribe");
+  }
+  localStorage.removeItem(pushOwnerKey);
+  try {
+    const visible = await registration.getNotifications?.();
+    visible?.forEach(notification => notification.close());
+  } catch { /* Revoked notification permission can prevent enumeration. */ }
+  if (subscription && removeRemote) {
+    // A retired endpoint cannot receive pushes, even if server cleanup fails.
+    try {
+      const { error } = await supabaseClient.rpc("remove_push_subscription", { p_endpoint: subscription.endpoint });
+      if (error) throw error;
+    } catch { console.warn("Could not remove the retired endpoint from the server."); }
+  }
+}
+
+async function reconcileDevicePush(userId) {
+  try { await clearDevicePush(userId); }
+  catch { console.warn("Could not clear this device's previous push subscription."); }
+}
+
 async function startSession() {
   try {
     if (!supabaseClient) throw new Error("The sign-in service is unavailable.");
     const { data, error } = await supabaseClient.auth.getSession();
     if (error) throw error;
     rxSession = data.session;
+    await reconcileDevicePush(rxSession?.user.id);
     const page = location.pathname.split("/").pop() || "index.html";
     if (!rxSession) {
       cacheNavigationProfile(null);
@@ -97,13 +131,16 @@ async function startSession() {
       if (event === "SIGNED_OUT" || (session && session.user.id !== user.id)) {
         cacheNavigationProfile(null);
         rxSession = rxProfile = null;
-        location.replace("index.html");
+        void reconcileDevicePush(session?.user.id).then(() => location.replace("index.html"));
       }
     });
     window.addEventListener("pageshow", async (event) => {
       if (!event.persisted) return;
       const result = await supabaseClient.auth.getSession();
-      if (result.data?.session?.user.id !== user.id) location.replace("index.html");
+      if (result.data?.session?.user.id !== user.id) {
+        await reconcileDevicePush(result.data?.session?.user.id);
+        location.replace("index.html");
+      }
     });
     rxProfile = await loadProfile(user);
     if (typeof initializeNavigation === "function") initializeNavigation();
@@ -139,6 +176,9 @@ async function signOutNow() {
   const button = document.getElementById("sign-out");
   button.disabled = true;
   try {
+    // Browser storage restrictions must never prevent account sign-out.
+    try { await clearDevicePush(null, true); }
+    catch { console.warn("Could not clear device notifications before sign-out."); }
     const { error } = await supabaseClient.auth.signOut();
     if (error) throw error;
     const result = await supabaseClient.auth.getSession();

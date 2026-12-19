@@ -2,7 +2,61 @@ whenSignedIn(() => {
   fillProfile();
   wireButtons();
   offerProgressImport();
+  wirePushSettings();
 });
+
+function wirePushSettings() {
+  const push = window.RxPush;
+  const master = document.getElementById("profile-push");
+  const status = document.getElementById("push-status");
+  const retry = document.getElementById("push-retry");
+  const messages = {
+    enabled: "",
+    disabled: "",
+    denied: "Notifications are blocked. Allow notifications for RxFlow in your browser or device settings, then check again.",
+    "install-required": "On iPhone, open RxFlow in Safari, tap Share, then Add to Home Screen. Open RxFlow from the Home Screen and return to Profile to turn on notifications.",
+    unsupported: "This browser does not support push notifications.",
+    unconfigured: "Push notifications are currently unavailable."
+  };
+  let state;
+
+  function render(message = messages[state?.status]) {
+    const enabled = state?.status === "enabled";
+    master.checked = enabled;
+    master.disabled = !enabled && state?.status !== "disabled";
+    status.textContent = message;
+    retry.hidden = !push || !message || state?.status === "unsupported" || state?.status === "install-required";
+  }
+
+  async function update(action, reading = false) {
+    const focused = document.activeElement;
+    master.disabled = true;
+    retry.hidden = true;
+    status.textContent = reading ? "Checking notification settings…" : "Saving notification settings…";
+    try {
+      state = await action();
+      render();
+    } catch {
+      render(reading ? "Could not load notification settings. Check your connection and try again."
+        : "Could not confirm this change. Check again to see your saved settings.");
+    }
+    if (document.activeElement === document.body && [master, retry].includes(focused)) {
+      if (!focused.disabled && !focused.hidden) focused.focus();
+      else if (!master.disabled) master.focus();
+      else if (!retry.hidden) retry.focus();
+    }
+  }
+
+  if (!push) {
+    render(messages.unconfigured);
+    return;
+  }
+  // Keep enable in the click handler so the permission prompt has user activation.
+  master.onclick = () => update(() => master.checked ? push.enable() : push.disable());
+  const refresh = () => update(() => push.getState(), true);
+  retry.onclick = refresh;
+  refresh();
+}
 
 function fillProfile() {
   const photo = document.getElementById("profile-photo");

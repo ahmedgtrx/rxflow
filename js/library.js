@@ -222,7 +222,7 @@ whenSignedIn(async () => {
     return practiceRequest;
   }
 
-  function createModule(module, returnLecture, youtube, infographics) {
+  function createModule(module, returnLecture, youtube, infographics, destination) {
     // A subject the class studies can be in the library before it has a single
     // lecture in it: its Covered in uni tracker is still the reason to open it.
     const lectureCount = module.lectures.length ? `${module.lectures.length} lectures` : "no lectures yet";
@@ -238,17 +238,18 @@ whenSignedIn(async () => {
     switcher.className = "segmented-control module-switch";
     switcher.setAttribute("role", "group");
     switcher.setAttribute("aria-label", `${module.title} content`);
-    const requested = params.get("module") === module.id;
-    const requestedView = params.get("view");
-    const initial = requested && ["progress", "infographics", "lectures", "mcqs"].includes(requestedView)
+    const requested = !!destination || params.get("module") === module.id;
+    const requestedView = destination?.section === "subject-news" ? "news" : params.get("view");
+    const initial = requested && ["progress", "news", "infographics", "lectures", "mcqs"].includes(requestedView)
       ? requestedView : "progress";
     const infographicFiles = moduleInfographicFiles(module, infographics);
     // Covered in uni opens first: it is what a student comes back to between
     // lectures, and the sheets sit right behind it.
     const tabs = mountTabs(switcher, [
       { value: "progress", label: "Covered in uni", icon: moduleViewIcons.progress },
+      { value: "news", label: "News" },
       {
-        value: "infographics", label: "Infographics", icon: moduleViewIcons.infographics,
+        value: "infographics", title: "Infographics", icon: moduleViewIcons.infographics,
         attributes: {
           "aria-label": `Infographics, ${infographicFiles.length} ${infographicFiles.length === 1 ? "file" : "files"}`
         }
@@ -259,7 +260,32 @@ whenSignedIn(async () => {
       selectView(view, direction);
       history.replaceState(null, "", `?${new URLSearchParams({ semester, module: module.id, view })}`);
     }, { pill: true });
-    const progressPanel = moduleProgress.panel(module, changes => tabs.update("progress", changes));
+    const badge = document.createElement("button");
+    badge.type = "button";
+    badge.className = "module-unread";
+    badge.hidden = true;
+    badge.innerHTML = `<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span></span>`;
+    const indicators = document.createElement("span");
+    indicators.className = "module-indicators";
+    row.counter.before(indicators);
+    indicators.append(badge, row.counter);
+    badge.onclick = event => {
+      event.preventDefault();
+      row.details.open = true;
+      tabs.select("news");
+      switcher.querySelector('[data-view="news"]')?.focus();
+    };
+
+    function updateIndicators(unread, label) {
+      badge.hidden = !unread;
+      badge.lastElementChild.textContent = unread;
+      badge.setAttribute("aria-label", `Open news for ${module.title}, ${unread} unread`);
+      tabs.update("news", { unread, attributes: { "aria-label": `Subject News, ${unread} unread` } });
+      tabs.update("progress", { attributes: { "aria-label": "Covered in uni, " + label } });
+    }
+    const progressPanel = moduleProgress.panel(module, updateIndicators, destination);
     row.details.addEventListener("toggle", () => {
       if (!row.details.open) progressPanel.querySelector("audio")?.pause();
     });
@@ -323,10 +349,13 @@ whenSignedIn(async () => {
     function selectView(view, direction) {
       if (view !== "progress") progressPanel.querySelector("audio")?.pause();
       const practice = view === "mcqs";
-      for (const [name, panel] of Object.entries(panels)) panel.hidden = name !== view;
+      // News and coverage share the bulletin, editor and loading state.
+      const panelName = view === "news" ? "progress" : view;
+      progressPanel.classList.toggle("show-news", view === "news");
+      for (const [name, panel] of Object.entries(panels)) panel.hidden = name !== panelName;
       if (examLink) examLink.hidden = !practice;
       if (practice) loadPractice();
-      enterView(panels[view], direction);
+      enterView(panels[panelName], direction);
     }
 
     if (module.lectures.some(lecture => lecture.module) && window.examModules?.[semester]?.includes(module.id)) {
@@ -362,7 +391,7 @@ whenSignedIn(async () => {
     // The bulletin arriving, a topic ticked or an admin edit all move the same
     // numbers, so one subscription keeps the rows and the panel in step.
     moduleProgress.subscribe(updateProgress);
-    if (!lectures.length) {
+    if (!lectures.length && !catalog.subjects?.length) {
       moduleList.removeAttribute("aria-busy");
       moduleList.replaceChildren();
       moduleList.hidden = true;
@@ -386,13 +415,25 @@ whenSignedIn(async () => {
     }
     modules.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
     onProgress(() => paintSemester(moduleProgress.coverageAll(modules)));
-    for (const module of modules) moduleList.append(createModule(module, returnLecture, youtube, infographics));
+    const section = params.get("section");
+    const subjectId = params.get("subject");
+    const target = ["topics", "subject-news"].includes(section) && subjectId
+      ? modules.find(module => module.subjects.some(subject => subject.id === subjectId))
+      : null;
+    let targetRow;
+    for (const module of modules) {
+      const destination = module === target ? { subjectId, section } : null;
+      const row = createModule(module, returnLecture, youtube, infographics, destination);
+      moduleList.append(row);
+      if (destination) targetRow = row;
+    }
     updateProgress();
     moduleList.removeAttribute("aria-busy");
     await handOffSkeleton(skeleton, moduleList);
     status.replaceChildren();
     status.hidden = true;
     semesterProgress.hidden = moduleList.hidden = false;
+    if (targetRow?.open) targetRow.scrollIntoView({ block: "start" });
   }
 
   openLibrary().catch(() => {

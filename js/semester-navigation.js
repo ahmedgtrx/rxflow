@@ -63,7 +63,12 @@ const themeIcons = {
 const moduleViewIcons = {
   progress: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.3 12.2l2.7 2.7 4.7-5.2"/></svg>',
   lectures: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5C5 4 8.5 4 12 6c3.5-2 7-2 10-.5v13C19 17 15.5 17 12 19c-3.5-2-7-2-10-.5v-13z"/><path d="M12 6v13"/></svg>',
-  infographics: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9.5" r="1.6"/><path d="M3.5 17l4.6-4.4 3.6 3.4 3.4-3.2 5.4 5"/></svg>',
+  infographics: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2" y="3.5" width="20" height="17" rx="3.5"/>
+    <circle cx="8" cy="9" r="2" fill="currentColor" stroke="none"/>
+    <path d="m3 17 4-4 3 3 6-6 6 6v1a3.5 3.5 0 0 1-3.5 3.5h-13A3.5 3.5 0 0 1 2 17Z" fill="currentColor" fill-opacity=".16" stroke="none"/>
+    <path d="m2.5 17.5 4.5-4.5 3 3m-2 2 8-8 6 6"/>
+  </svg>`,
   examPractice: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5l5 5L8 21H3v-5L14.5 4.5z"/><path d="M12.5 6.5l5 5"/></svg>'
 };
 

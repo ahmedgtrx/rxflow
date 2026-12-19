@@ -75,11 +75,13 @@ async function openNews() {
 
 const assignments = document.querySelector(".assignment-panel");
 const newsFeed = document.getElementById("news-feed");
+const initialFeed = location.hash === "#news-feed" ? "news" : "all";
+assignments.hidden = initialFeed === "news";
 const feeds = mountTabs(document.querySelector(".updates-filter"), [
   { value: "all", label: "All", attributes: { "data-feed": "all" } },
   { value: "assignments", label: "Assignments", count: 0, attributes: { "data-feed": "assignments" } },
   { value: "news", label: "News", count: 0, attributes: { "data-feed": "news" } }
-], "all", (value, direction) => {
+], initialFeed, (value, direction) => {
   assignments.hidden = value === "news";
   newsFeed.hidden = value === "assignments";
   if (!assignments.hidden) enterView(assignments, direction);

@@ -441,6 +441,8 @@ html[data-semester-owner] .header-semester { display: flex; }
 dialog.rx-panel, .schedule-event-details { color: var(--text); padding: 24px; box-shadow: var(--overlay); }
 dialog.rx-panel { width: min(90vw, 380px); }
 dialog.rx-panel::backdrop { background: rgb(6 17 31 / 60%); }
+.push-prompt form { flex-wrap: wrap; }
+.push-prompt button[hidden] { display: none; }
 dialog h2 { margin: 0 0 16px; }
 dialog select { width: 100%; }
 dialog form { display: flex; justify-content: flex-end; gap: 8px; margin-top: 22px; }
@@ -464,6 +466,11 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .profile-settings h2 { margin: 0; padding: 16px 18px; }
 .profile-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; border-top: 1px solid var(--line); padding: 15px 18px; }
 .profile-row small { display: block; color: var(--muted); }
+#push-status { margin: 0; padding: 0 18px 15px; color: var(--muted); font-size: .9rem; }
+#push-status:empty { padding: 0; }
+#push-retry { margin: 0 18px 15px; }
+.profile-row input:disabled { opacity: .55; }
+.profile-row:has(input:disabled) { cursor: default; }
 /* The native checkbox remains the interactive control, including in forced colors. */
 .profile-row { cursor: pointer; }
 @media (forced-colors: none) {
@@ -723,7 +730,14 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .news-app .news-entry-head { display: flex; align-items: flex-start; gap: 10px; font-weight: 600; cursor: pointer; }
 .news-app .news-entry-head input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; }
 .news-app .news-entry-head input:checked + .news-entry-title { color: var(--muted); }
-.news-app .news-entry-body { margin: 0 0 0 28px; color: var(--muted); font-size: .875rem; }
+.news-app .news-entry-body {
+  margin: 0 0 0 28px;
+  color: var(--muted);
+  font-size: .875rem;
+  white-space: pre-line;
+  unicode-bidi: plaintext;
+  overflow-wrap: anywhere;
+}
 .news-app .news-entry-link { margin-left: 28px; width: fit-content; color: var(--accent); font-size: .875rem; font-weight: 600; }
 /* Search: one box in the header, results in a panel under it.
    The index is loaded on focus, never on page load. */
@@ -1011,9 +1025,15 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 /* Library module progress */
 .module-switch .segment-button { position: relative; min-width: 0; }
 .module-progress { padding-block: 6px 14px; font-size: .9rem; }
-.progress-tabs { display: flex; gap: 6px; margin-bottom: 14px; }
-.progress-tabs .segment-button { position: relative; font-size: .8rem; min-height: 34px; padding: 6px 14px; border-radius: 20px; }
-.progress-tabs .active { color: var(--accent); background: var(--soft); }
+.module-progress.show-news > .coverage,
+.module-progress:not(.show-news) > .subject-news { display: none; }
+.module-indicators { display: flex; align-items: center; gap: 12px; }
+.module-unread:not([hidden]) {
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  flex: none; min-height: 36px; padding: 0 10px; font: inherit; font-weight: 700;
+  border: 1px solid currentColor; border-radius: 24px; cursor: pointer;
+  background: var(--bg); color: var(--accent);
+}
 .segment-button.has-unread::after { content: ""; position: absolute; top: 4px; right: 4px; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; }
 .module-outline:not([open]) .module-topic-count, .module-topic-count:empty { display: none; }
 .coverage-layout { display: flex; align-items: flex-start; gap: 16px; }
@@ -1115,18 +1135,17 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .infographics-panel .topic-links { margin-left: 0; }
 .infographics-panel .infographic-file { margin: 2px 0 0; color: var(--muted); font-size: .8125rem; }
 .infographic-empty { margin: 6px 0; color: var(--muted); }
-/* The marks step aside at 560, not 430: below that the four labels and their
-   icons no longer share a line, and a wrapped label is worse than no icon.
-   From there the type steps down instead, so no tab is ever pushed off the row
-   or hidden behind a sideways scroll. */
+/* The image is the only label on the Infographics tab. */
+.module-switch [data-view="infographics"] svg { width: 21px; height: 21px; }
 @media (max-width: 560px) {
   .module-switch { gap: 2px; }
-  .module-switch .segment-button { gap: 0; font-size: .78rem; padding-inline: 2px; }
-  .module-switch .segment-button svg { display: none; }
+  .module-switch .segment-button { gap: 0; font-size: .78rem; padding-inline: 2px; min-height: 42px; }
+  .module-switch .segment-button:not([data-view="infographics"]) svg { display: none; }
+  .module-indicators { flex-direction: column; gap: 4px; }
 }
-@media (max-width: 340px) {
-  .module-switch { gap: 0; padding-inline: 3px; }
-  .module-switch .segment-button { padding-inline: 1px; font-size: .74rem; }
+@media (max-width: 380px) {
+  .module-switch .segment-button:first-child { white-space: normal; flex-basis: 58px; line-height: 1.15; }
+  .module-switch .segment-button.has-unread::after { top: 3px; right: 2px; }
 }
 
 .module-icon { display: contents; }

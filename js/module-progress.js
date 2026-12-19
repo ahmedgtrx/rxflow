@@ -104,7 +104,7 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
     for (const update of panels) update();
   }
 
-  function createPanel(module, updateButton) {
+  function createPanel(module, updateButton, destination) {
     const panel = document.createElement("div");
     panel.className = "module-progress news-app";
     showSkeleton(panel, "Loading progress…");
@@ -128,10 +128,6 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
 
     function display(canEdit) {
       panel.innerHTML = `
-        <div class="progress-tabs" role="group" aria-label="Covered in uni">
-          <button type="button" class="segment-button">Tracker</button>
-          <button type="button" class="segment-button">Subject News</button>
-        </div>
         <div class="coverage">
           <div class="coverage-layout">
             <div class="coverage-subjects" role="group" aria-label="Subjects"></div>
@@ -145,8 +141,7 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
             </div>
           </div>
         </div>
-        <div class="subject-news" hidden><div class="news-actions"></div><ul class="news-items"></ul></div>`;
-      const [tracker, announcements] = panel.querySelectorAll("button");
+        <div class="subject-news"><div class="news-actions"></div><ul class="news-items"></ul></div>`;
       const coverage = panel.querySelector(".coverage");
       const sidebar = coverage.querySelector(".coverage-subjects");
       const heading = coverage.querySelector(".coverage-heading");
@@ -175,20 +170,6 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
         editor.attachItems(subjectNews.querySelector(".news-actions"), feed);
       }
 
-      function select(showNews) {
-        if (showNews) list.querySelector("audio")?.pause();
-        coverage.hidden = showNews;
-        subjectNews.hidden = !showNews;
-        for (const button of [tracker, announcements]) {
-          const active = button === (showNews ? announcements : tracker);
-          button.classList.toggle("active", active);
-          button.setAttribute("aria-pressed", String(active));
-        }
-      }
-      tracker.onclick = () => select(false);
-      announcements.onclick = () => select(true);
-      select(false);
-
       function update() {
         topics = topicsOf(module) ?? [];
         items = data.items.filter(item => item.subjectIds?.some(id => subjects.has(id)));
@@ -203,15 +184,12 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
 
       function refresh() {
         const unread = items.filter(item => !news.ids.has(item.id)).length;
-        const unreadLabel = unread ? `, ${unread} unread` : "";
-        announcements.classList.toggle("has-unread", unread > 0);
-        announcements.setAttribute("aria-label", "Subject News" + unreadLabel);
         const counts = coverageOfModule(module);
         const label = counts.state === "ready"
           ? `${counts.done} of ${counts.total} covered topics done`
           : counts.state === "empty" ? "No covered topics yet"
             : counts.state === "error" ? "Covered topics could not be loaded" : "Loading covered topics";
-        updateButton({ unread, attributes: { "aria-label": "Covered in uni, " + label + unreadLabel } });
+        updateButton(unread, label);
         for (const box of feed.querySelectorAll("[data-news-id]")) box.checked = news.ids.has(box.dataset.newsId);
         for (const box of list.querySelectorAll("[data-topic-id]")) {
           box.checked = topicProgress.ids.has(box.dataset.topicId);
@@ -288,6 +266,8 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
           return section;
         });
         selectSection(sections.find(section => section.group.key === selectedKey)
+          ?? sections.find(({ group }) => group.subjectId === destination?.subjectId && group.topics.length)
+          ?? sections.find(({ group }) => group.subjectId === destination?.subjectId)
           ?? sections.find(section => section.group.topics.length) ?? sections[0]);
         refresh();
       }
