@@ -19,7 +19,13 @@ function whenSignedIn(render) {
 }
 
 function showRetry(message) {
-  document.querySelectorAll(".skeleton").forEach(placeholder => placeholder.remove());
+  // Placeholders go with the retry: an empty list under a failed page would
+  // only look like content that never arrives.
+  document.querySelectorAll(".skeleton, .module-skeleton").forEach(placeholder => {
+    const list = placeholder.closest(".module-list");
+    placeholder.remove();
+    if (list && !list.childElementCount) list.hidden = true;
+  });
   document.querySelector(".profile-name")?.removeAttribute("aria-busy");
   const status = document.querySelector("#hero-session, #callback-status, #onboarding-status") ||
     document.body.insertBefore(document.createElement("p"), document.body.firstChild);

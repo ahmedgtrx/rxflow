@@ -1,5 +1,45 @@
 import { mountTabs, enterView } from "./view-tabs.js";
 
+// The library opens on placeholders shaped like its own module rows: same
+// height, same count chip, same divider. The rows then arrive underneath and
+// the placeholders fade away, so the page hands over instead of blinking empty
+// and reflowing once the catalog lands.
+function createLibrarySkeleton() {
+  const host = document.createElement("div");
+  host.className = "module-skeleton";
+  host.setAttribute("aria-hidden", "true");
+  for (let index = 0; index < 5; index += 1) {
+    const row = document.createElement("div");
+    const copy = document.createElement("div");
+    row.className = "module-skeleton-row";
+    copy.className = "module-skeleton-copy";
+    copy.append(document.createElement("span"), document.createElement("span"));
+    row.append(document.createElement("span"), copy, document.createElement("span"));
+    host.append(row);
+  }
+  return host;
+}
+
+// The rows are already in place when this runs, so nothing waits on the fade:
+// the placeholders lift off the top and anyone who asked for reduced motion
+// gets the swap without it.
+function handOffSkeleton(skeleton, host) {
+  if (!skeleton.isConnected) return Promise.resolve();
+  if (!skeleton.animate || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    skeleton.remove();
+    return Promise.resolve();
+  }
+  host.classList.add("handoff");
+  skeleton.classList.add("leaving");
+  const fade = skeleton.animate([{ opacity: 1 }, { opacity: 0 }], {
+    duration: 160, easing: "ease-out", fill: "forwards"
+  });
+  return fade.finished.then(() => {
+    skeleton.remove();
+    host.classList.remove("handoff");
+  }, () => skeleton.remove());
+}
+
 whenSignedIn(async () => {
   const params = new URLSearchParams(location.search);
   const semester = getSelectedSemester();
@@ -385,7 +425,7 @@ whenSignedIn(async () => {
     ], initial, (view, direction) => {
       selectView(view, direction);
       history.replaceState(null, "", `?${new URLSearchParams({ semester, module: module.id, view })}`);
-    });
+    }, { pill: true });
     const progressPanel = moduleProgress.panel(module, changes => tabs.update("progress", changes));
     const infographicsPanel = createInfographicsPanel(infographicFiles);
     const lecturesPanel = document.createElement("div");
@@ -400,7 +440,7 @@ whenSignedIn(async () => {
     }
     const youtubeEntry = youtube?.modules?.find(entry => entry.moduleId === module.id && entry.playlists?.length);
     if (youtubeEntry) lecturesPanel.append(createYoutubeSection(youtubeEntry));
-    row.content.append(switcher, progressPanel, infographicsPanel, lecturesPanel, practicePanel);
+    row.content.append(tabs.frame ?? switcher, progressPanel, infographicsPanel, lecturesPanel, practicePanel);
     const panels = {
       progress: progressPanel,
       infographics: infographicsPanel,
@@ -489,11 +529,21 @@ whenSignedIn(async () => {
     }
 
     row.details.open = requested || lectureIds.has(returnLecture?.id);
+    // A closed module has no width to measure, so the pill takes its place when
+    // the row opens.
+    row.details.addEventListener("toggle", () => tabs.refreshPill());
     selectView(initial, 0);
     return row.details;
   }
 
   async function openLibrary() {
+    // The page ships row-shaped placeholders; take them over, so the library
+    // keeps one shape from the first paint to the real rows. The status keeps
+    // its line for screen readers only.
+    const skeleton = moduleList.querySelector(".module-skeleton") ?? createLibrarySkeleton();
+    if (!skeleton.isConnected) moduleList.append(skeleton);
+    moduleList.hidden = false;
+    moduleList.setAttribute("aria-busy", "true");
     const [catalog, youtube, infographics] = await Promise.all([
       loadCatalog(semester),
       // Playlists and infographics are optional: a semester without them opens as before.
@@ -506,6 +556,9 @@ whenSignedIn(async () => {
     // numbers, so one subscription keeps the rows and the panel in step.
     moduleProgress.subscribe(updateProgress);
     if (!lectures.length) {
+      moduleList.removeAttribute("aria-busy");
+      moduleList.replaceChildren();
+      moduleList.hidden = true;
       status.textContent = `No lectures for Semester ${semester} yet.`;
       return;
     }
@@ -528,12 +581,20 @@ whenSignedIn(async () => {
     onProgress(() => paintSemester(moduleProgress.coverageAll(modules)));
     for (const module of modules) moduleList.append(createModule(module, returnLecture, youtube, infographics));
     updateProgress();
+    moduleList.removeAttribute("aria-busy");
+    await handOffSkeleton(skeleton, moduleList);
     status.replaceChildren();
     status.hidden = true;
     semesterProgress.hidden = moduleList.hidden = false;
   }
 
-  openLibrary().catch(() => { status.textContent = "Library could not be loaded."; });
+  openLibrary().catch(() => {
+    moduleList.removeAttribute("aria-busy");
+    moduleList.replaceChildren();
+    moduleList.hidden = true;
+    status.hidden = false;
+    status.textContent = "Library could not be loaded.";
+  });
 
   window.addEventListener("popstate", () => {
     if (!history.state?.moduleQuiz && !quiz.hidden) quiz.querySelector("button").click();

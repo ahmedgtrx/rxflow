@@ -25,12 +25,19 @@
         <strong id="library-percent">0%</strong>
       </section>
       <p id="library-status" role="status">
-        <span class="skeleton"><span class="sr-only">Loading library…</span></span>
-        <span class="skeleton"></span>
-        <span class="skeleton"></span>
-        <span class="skeleton"></span>
+        <span class="sr-only">Loading library…</span>
       </p>
-      <section id="library-modules" class="rx-panel module-list" aria-label="Library modules" hidden></section>
+      <!-- Row-shaped placeholders, so the page keeps the library's own layout
+           while the catalog loads. js/library.js fades them out as the real
+           rows arrive. -->
+      <section id="library-modules" class="rx-panel module-list" aria-label="Library modules" aria-busy="true">
+        <span class="module-skeleton" aria-hidden="true">
+          <span class="module-skeleton-row"><span></span><span class="module-skeleton-copy"><span></span><span></span></span><span></span></span>
+          <span class="module-skeleton-row"><span></span><span class="module-skeleton-copy"><span></span><span></span></span><span></span></span>
+          <span class="module-skeleton-row"><span></span><span class="module-skeleton-copy"><span></span><span></span></span><span></span></span>
+          <span class="module-skeleton-row"><span></span><span class="module-skeleton-copy"><span></span><span></span></span><span></span></span>
+        </span>
+      </section>
       <section id="module-quiz" hidden></section>
       <footer class="creator-footer">
         <a class="rx-creator" href="ahmed.html?from=library">
