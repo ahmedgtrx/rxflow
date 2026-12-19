@@ -1,30 +1,14 @@
 import { mountTabs, enterView } from "./view-tabs.js";
-
-// The library opens on placeholders shaped like its own module rows: same
-// height, same count chip, same divider. The rows then arrive underneath and
-// the placeholders fade away, so the page hands over instead of blinking empty
-// and reflowing once the catalog lands.
-function createLibrarySkeleton() {
-  const host = document.createElement("div");
-  host.className = "module-skeleton";
-  host.setAttribute("aria-hidden", "true");
-  for (let index = 0; index < 5; index += 1) {
-    const row = document.createElement("div");
-    const copy = document.createElement("div");
-    row.className = "module-skeleton-row";
-    copy.className = "module-skeleton-copy";
-    copy.append(document.createElement("span"), document.createElement("span"));
-    row.append(document.createElement("span"), copy, document.createElement("span"));
-    host.append(row);
-  }
-  return host;
-}
+import { createModuleProgress } from "./module-progress.js";
+import { studyIcon } from "./study-icons.js";
+import { animateProgress } from "./tracker-effects.js";
+import { createYoutubeSection } from "./library-youtube.js";
 
 // The rows are already in place when this runs, so nothing waits on the fade:
 // the placeholders lift off the top and anyone who asked for reduced motion
 // gets the swap without it.
 function handOffSkeleton(skeleton, host) {
-  if (!skeleton.isConnected) return Promise.resolve();
+  if (!skeleton?.isConnected) return Promise.resolve();
   if (!skeleton.animate || matchMedia("(prefers-reduced-motion: reduce)").matches) {
     skeleton.remove();
     return Promise.resolve();
@@ -92,6 +76,7 @@ whenSignedIn(async () => {
 
   function paintModule(row, coverage) {
     const ready = coverage.state === "ready";
+    const previous = row.bar.value;
     row.counter.textContent = ready ? `${coverage.percent}%`
       : coverage.state === "loading" ? "…" : coverage.state === "empty" ? "none" : "—";
     row.counter.title = ready
@@ -99,9 +84,12 @@ whenSignedIn(async () => {
       : coverage.state === "error" ? "Covered topics could not be loaded"
         : coverage.state === "empty" ? "No covered topics yet" : "Loading covered topics";
     row.bar.hidden = !ready;
+    row.topicCount.textContent = ready ? `${coverage.done} of ${coverage.total} topics complete` : "";
     row.bar.max = ready ? coverage.total : 1;
     if (ready) setProgressValue(row.bar, coverage.done);
     else row.bar.value = 0;
+    row.details.classList.toggle("module-complete", ready && coverage.done === coverage.total);
+    if (ready && previous !== coverage.done && row.details.open) animateProgress(row, coverage.done > previous);
   }
 
   let semesterRetry;
@@ -224,165 +212,6 @@ whenSignedIn(async () => {
     return row.details;
   }
 
-  // Playlist progress rides on the lecture store with its own id namespace, so
-  // it syncs per account exactly like a lecture tick and never adds to the
-  // module's lecture count.
-  function youtubeLectureId(playlist, video) {
-    return `yt:${playlist.id}:${video.id}`;
-  }
-
-  function createYoutubePlaylist(playlist) {
-    const ids = playlist.videos.map(video => youtubeLectureId(playlist, video));
-    const done = () => ids.filter(id => completed.has(id)).length;
-    const row = createDisclosure(playlist.title, "", `youtube-${playlist.id}`,
-      `${playlist.channel} · ${playlist.videos.length} videos`, true, {
-        label: `Mark every lecture in ${playlist.title} finished`,
-        checked: () => ids.every(id => completed.has(id)),
-        partial: () => ids.some(id => completed.has(id)) && !ids.every(id => completed.has(id)),
-        onChange: checkbox => {
-          // Read the state once: every set() re-renders this row, and the
-          // re-render would rewrite the box before the next iteration reads it.
-          const checked = checkbox.checked;
-          for (const id of ids) progress.set(id, checked);
-        }
-      });
-    row.details.className = "youtube-playlist";
-
-    // A video whose owner blocks embedding cannot play in a frame. It is still
-    // listed, and it opens on YouTube in a new tab, so no row here is ever a
-    // dead player.
-    const inline = playlist.videos.filter(video => video.embed !== false);
-
-    const player = document.createElement("div");
-    player.className = "youtube-player";
-    player.id = `youtube-player-${playlist.id}`;
-    const makeFrame = (src, title) => {
-      const frame = document.createElement("div");
-      frame.className = "youtube-frame";
-      const iframe = document.createElement("iframe");
-      iframe.src = `https://www.youtube-nocookie.com/embed/${src}`;
-      iframe.title = title;
-      iframe.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";
-      iframe.allowFullscreen = true;
-      frame.append(iframe);
-      return frame;
-    };
-    let activeVideoFrame = null;
-    let activeVideoItem = null;
-    let playButton = null;
-    const clearPlayer = () => {
-      if (activeVideoFrame) {
-        activeVideoFrame.remove();
-        activeVideoItem.style.flexWrap = "";
-        activeVideoFrame = null;
-        activeVideoItem = null;
-      }
-      player.replaceChildren(...(playButton ? [playButton] : []));
-    };
-    if (inline.length === playlist.videos.length) {
-      playButton = createTextElement("button", `Play these ${playlist.videos.length} videos here`);
-      playButton.type = "button";
-      playButton.className = "segment-button youtube-play";
-      playButton.addEventListener("click", () => {
-        // The player loads on request, so opening the Library costs no YouTube
-        // requests and no player cookies until someone actually watches.
-        clearPlayer();
-        const frame = makeFrame(`videoseries?list=${encodeURIComponent(playlist.playlistId)}`, playlist.title);
-        player.append(frame);
-      });
-      player.append(playButton);
-    } else {
-      // A series with blocked videos cannot play end to end in one frame, so
-      // the whole-series action hands over to the playlist on YouTube.
-      const watchAll = createTextElement("a", inline.length
-        ? "Watch the full series on YouTube"
-        : `Watch these ${playlist.videos.length} videos on YouTube`);
-      watchAll.href = playlist.url;
-      watchAll.target = "_blank";
-      watchAll.rel = "noopener";
-      watchAll.className = "segment-button youtube-play";
-      player.append(watchAll);
-    }
-
-    const list = document.createElement("ul");
-    list.className = "outline-lectures youtube-lectures";
-    for (const video of playlist.videos) {
-      const item = document.createElement("li");
-      const blocked = video.embed === false;
-      const link = createTextElement("a", video.title);
-      if (blocked) {
-        link.href = `https://www.youtube.com/watch?v=${encodeURIComponent(video.id)}`;
-        link.target = "_blank";
-        link.rel = "noopener";
-        link.title = "Opens on YouTube";
-        link.setAttribute("aria-label", `Open ${video.title} on YouTube`);
-      } else {
-        link.href = `#${player.id}`;
-        link.setAttribute("role", "button");
-        link.setAttribute("aria-label", `Play ${video.title} inline`);
-        link.addEventListener("click", event => {
-          event.preventDefault();
-          clearPlayer();
-          const frame = makeFrame(`${encodeURIComponent(video.id)}?autoplay=1`, video.title);
-          frame.style.flex = "1 0 100%";
-          frame.style.width = "100%";
-          item.style.flexWrap = "wrap";
-          item.append(frame);
-          activeVideoFrame = frame;
-          activeVideoItem = item;
-        });
-        link.addEventListener("keydown", event => {
-          if (event.key === " ") {
-            event.preventDefault();
-            link.click();
-          }
-        });
-      }
-      item.append(createCompletionCheckbox("lecture", youtubeLectureId(playlist, video), video.title, progress), link);
-      list.append(item);
-    }
-
-    row.content.append(player, list);
-    progressUpdates.push(() => {
-      const count = done();
-      row.counter.textContent = `${count}/${ids.length}`;
-      row.counter.title = `${count} of ${ids.length} videos watched`;
-      row.bar.max = ids.length || 1;
-      setProgressValue(row.bar, count);
-      row.checkbox.checked = count === ids.length;
-      row.checkbox.indeterminate = count > 0 && count < ids.length;
-    });
-    return row.details;
-  }
-
-  function createYoutubeSection(entry) {
-    const playlists = entry.playlists ?? [];
-    const total = playlists.reduce((sum, playlist) => sum + playlist.videos.length, 0);
-    const row = createDisclosure("", "", `youtube-${entry.moduleId}`,
-      `${playlists.length} ${playlists.length === 1 ? "playlist" : "playlists"} · ${total} videos`, true);
-    row.details.className = "youtube-branch";
-    const icon = document.createElement("img");
-    icon.src = "assets/youtube-icon.png";
-    icon.alt = "YouTube";
-    icon.width = 34;
-    icon.height = 24;
-    icon.decoding = "async";
-    icon.style.display = "block";
-    icon.style.objectFit = "contain";
-    row.details.querySelector(".outline-title").append(icon);
-    for (const playlist of playlists) row.content.append(createYoutubePlaylist(playlist));
-    progressUpdates.push(() => {
-      const count = playlists
-        .flatMap(playlist => playlist.videos.map(video => youtubeLectureId(playlist, video)))
-        .filter(id => completed.has(id)).length;
-      row.counter.textContent = `${count}/${total}`;
-      row.counter.title = `${count} of ${total} videos watched`;
-      row.bar.max = total || 1;
-      setProgressValue(row.bar, count);
-    });
-    return row.details;
-  }
-
   function loadModuleQuestions() {
     if (!practiceRequest) {
       practiceRequest = loadPracticeQuestions(semester).catch(error => {
@@ -399,6 +228,10 @@ whenSignedIn(async () => {
     const lectureCount = module.lectures.length ? `${module.lectures.length} lectures` : "no lectures yet";
     const row = createDisclosure(module.title, "", "modules", `${module.subjects.length} ${module.subjects.length === 1 ? "subject" : "subjects"} · ${lectureCount}`, true);
     row.details.className = "module-outline";
+    row.details.querySelector("summary").prepend(studyIcon(module.id));
+    row.topicCount = document.createElement("small");
+    row.topicCount.className = "module-topic-count";
+    row.bar.before(row.topicCount);
     onProgress(() => paintModule(row, moduleProgress.coverage(module)));
 
     const switcher = document.createElement("div");
@@ -427,6 +260,9 @@ whenSignedIn(async () => {
       history.replaceState(null, "", `?${new URLSearchParams({ semester, module: module.id, view })}`);
     }, { pill: true });
     const progressPanel = moduleProgress.panel(module, changes => tabs.update("progress", changes));
+    row.details.addEventListener("toggle", () => {
+      if (!row.details.open) progressPanel.querySelector("audio")?.pause();
+    });
     const infographicsPanel = createInfographicsPanel(infographicFiles);
     const lecturesPanel = document.createElement("div");
     const practicePanel = document.createElement("div");
@@ -439,7 +275,7 @@ whenSignedIn(async () => {
         : createSubject(module, subject, returnLecture));
     }
     const youtubeEntry = youtube?.modules?.find(entry => entry.moduleId === module.id && entry.playlists?.length);
-    if (youtubeEntry) lecturesPanel.append(createYoutubeSection(youtubeEntry));
+    if (youtubeEntry) lecturesPanel.append(createYoutubeSection(youtubeEntry, progress, createDisclosure));
     row.content.append(tabs.frame ?? switcher, progressPanel, infographicsPanel, lecturesPanel, practicePanel);
     const panels = {
       progress: progressPanel,
@@ -456,39 +292,10 @@ whenSignedIn(async () => {
       try {
         const bank = await loadModuleQuestions();
         if (setupReady) return;
-        const records = bank.filter(question => question.moduleId
-          ? question.moduleId === module.id
-          : question.lectureIds?.some(id => lectureIds.has(id)));
-        const questions = records.filter(isSessionQuestion);
-        tabs.update("mcqs", { attributes: { "aria-label": `MCQs (${questions.length})` } });
-        const subjectByLecture = new Map(module.lectures.map(lecture => [
-          lecture.id,
-          lecture.subject ?? { id: lecture.subjectId, title: lecture.subjectTitle }
-        ]));
-        const groups = module.subjects.map(subject => ({
-          id: subject.id,
-          moduleId: module.id,
-          title: subject.title,
-          questions: questions.filter(question => (question.lectureIds ?? [])
-            .some(id => subjectByLecture.get(id)?.id === subject.id))
-        }));
-        const placed = new Set(groups.flatMap(group => group.questions));
-        const unplaced = questions.filter(question => !placed.has(question));
-        if (unplaced.length) {
-          groups.push({
-            id: "unplaced",
-            moduleId: module.id,
-            // Sets are named from their own source files, so this panel is the
-            // module's own name when it holds everything, and a neutral bucket
-            // when the module also has subject panels.
-            title: groups.some(group => group.questions.length) ? "Other questions" : module.title,
-            subjectLabel: "",
-            questions: unplaced
-          });
-        }
-        for (const group of groups) group.collections = groupCollections(group.questions, group.subjectLabel ?? group.title, module.title);
+        const { groups, count } = groupModuleQuestions(bank, module, lectureIds);
+        tabs.update("mcqs", { attributes: { "aria-label": `MCQs (${count})` } });
         displayPracticeList(practicePanel, groups, module.title, quiz, {
-          makeDisclosure: (title, count, name, description) => createDisclosure(title, count, name, description),
+          makeDisclosure: createDisclosure,
           onExit: () => {
             semesterProgress.hidden = moduleList.hidden = false;
             switcher.querySelector("[aria-pressed=true]").focus();
@@ -514,6 +321,7 @@ whenSignedIn(async () => {
 
     let examLink;
     function selectView(view, direction) {
+      if (view !== "progress") progressPanel.querySelector("audio")?.pause();
       const practice = view === "mcqs";
       for (const [name, panel] of Object.entries(panels)) panel.hidden = name !== view;
       if (examLink) examLink.hidden = !practice;
@@ -540,8 +348,7 @@ whenSignedIn(async () => {
     // The page ships row-shaped placeholders; take them over, so the library
     // keeps one shape from the first paint to the real rows. The status keeps
     // its line for screen readers only.
-    const skeleton = moduleList.querySelector(".module-skeleton") ?? createLibrarySkeleton();
-    if (!skeleton.isConnected) moduleList.append(skeleton);
+    const skeleton = moduleList.querySelector(".module-skeleton");
     moduleList.hidden = false;
     moduleList.setAttribute("aria-busy", "true");
     const [catalog, youtube, infographics] = await Promise.all([

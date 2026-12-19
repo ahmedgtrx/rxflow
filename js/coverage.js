@@ -33,3 +33,45 @@ function coverageOf(topics, doneIds) {
   for (const topic of topics) if (doneIds.has(topic.id)) done++;
   return { done, total: topics.length, percent: completionPercent(done, topics.length) };
 }
+
+function groupCoveredTopics(subjects, topics, lecturesById, aliases, canEdit) {
+  // A module divided into branches, or holding more than one subject, gets one
+  // section per part; each section files the topics added from it under its
+  // own subject, so the add control needs no subject picker.
+  const sections = subjects.flatMap(subject => (subject.branches ?? []).length
+    ? subject.branches.map(branch => ({
+      key: `${subject.id}:${branch.id}`,
+      title: branch.title,
+      subjectId: subject.id,
+      branch: branch.id,
+      kind: "lecture", topics: []
+    }))
+    : subjects.length > 1
+      ? [{ key: `${subject.id}:all`, title: subject.title, subjectId: subject.id, branch: null, kind: "lecture", topics: [] }]
+      : []);
+
+  if (!sections.length) {
+    return [{ subjectId: subjects[0]?.id, branch: null, kind: "lecture", topics }];
+  }
+
+  const byKey = new Map(sections.map(section => [section.key, section]));
+
+  // Keep clinical rounds after the catalog sections, in subject order.
+  const clinical = new Map(subjects.map(subject => [subject.id, { title: subject.title, topics: [] }]));
+  for (const topic of topics) {
+    const id = topicSubject(topic, lecturesById, aliases);
+    const branch = topicBranch(topic, lecturesById, aliases);
+    const section = byKey.get(`${id}:${branch || "all"}`);
+    if (!clinical.has(id)) clinical.set(id, { title: id, topics: [] });
+    (section ?? clinical.get(id)).topics.push(topic);
+  }
+  for (const [id, group] of clinical) {
+    if (!group.topics.length && !(canEdit && subjects.length === 1)) continue;
+    sections.push({
+      key: `${id}:clinical`,
+      title: clinical.size > 1 ? `Clinical · ${group.title ?? id}` : "Clinical",
+      subjectId: id, branch: null, kind: "clinical", topics: group.topics
+    });
+  }
+  return sections;
+}

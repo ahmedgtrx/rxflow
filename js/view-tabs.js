@@ -3,13 +3,13 @@ import { createElement as h, createRoot } from "./vendor/schedule-react.js";
 const motion = matchMedia("(prefers-reduced-motion: no-preference)");
 const running = new WeakMap();
 
-export function enterView(element, direction) {
+export function enterView(element, direction, duration = 220) {
   running.get(element)?.cancel();
   if (!direction || !motion.matches || !element.animate) return;
   const animation = element.animate([
     { opacity: 0.35, transform: `translateX(${Math.sign(direction) * 12}px)` },
     { opacity: 1, transform: "translateX(0)" }
-  ], { duration: 220, easing: "cubic-bezier(.2,.7,.3,1)" });
+  ], { duration, easing: "cubic-bezier(.2,.7,.3,1)" });
   running.set(element, animation);
   return animation;
 }
@@ -58,8 +58,8 @@ function createPill(switcher) {
 
   const active = () => switcher.querySelector('.segment-button[aria-pressed="true"]');
   const refresh = (glide = false) => place(active(), glide);
-  new ResizeObserver(() => refresh(false)).observe(switcher);
-  window.addEventListener("resize", () => refresh(false));
+  const observer = new ResizeObserver(() => refresh(false));
+  observer.observe(switcher);
 
   return { place, refresh, frame };
 }

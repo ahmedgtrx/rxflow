@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "http-server . -a 127.0.0.1 -p 8000 -e html -c-1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

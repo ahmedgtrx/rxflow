@@ -12,6 +12,10 @@ async function rxIsSemesterAdmin(semester) {
 }
 
 function topicFromRow(row) {
+  // Earlier imports (including 201) put Telegram URLs in the general fields.
+  const telegram = /^https?:\/\/(?:www\.)?(?:t\.me|telegram\.me|telegram\.org)\//i;
+  const telegramSheet = !row.telegram_sheet_url && telegram.test(row.sheet_url);
+  const telegramAudio = !row.telegram_url && telegram.test(row.audio_url);
   return {
     id: row.id,
     kind: row.kind === "clinical" ? "clinical" : "lecture",
@@ -21,10 +25,11 @@ function topicFromRow(row) {
     lectureId: row.lecture_id ?? "",
     title: row.title ?? "",
     note: row.note ?? "",
-    sheetUrl: row.sheet_url ?? "",
+    sheetUrl: telegramSheet ? "" : row.sheet_url ?? "",
     sheetLabel: row.sheet_label ?? "",
-    audioUrl: row.audio_url ?? "",
-    telegramUrl: row.telegram_url ?? "",
+    audioUrl: telegramAudio ? "" : row.audio_url ?? "",
+    telegramSheetUrl: telegramSheet ? row.sheet_url : row.telegram_sheet_url ?? "",
+    telegramUrl: telegramAudio ? row.audio_url : row.telegram_url ?? "",
     position: row.position ?? 0
   };
 }
@@ -40,9 +45,10 @@ function topicToRow(topic, semester) {
     lecture_id: topic.lectureId === topic.id ? null : topic.lectureId || null,
     title: String(topic.title ?? "").trim(),
     note: topic.note || null,
-    sheet_url: topic.sheetUrl || null,
+    sheet_url: topic.sheetUrl || (!telegramSheetsAvailable && topic.telegramSheetUrl) || null,
     sheet_label: topic.sheetLabel || null,
     audio_url: topic.audioUrl || null,
+    ...(telegramSheetsAvailable && { telegram_sheet_url: topic.telegramSheetUrl || null }),
     telegram_url: topic.telegramUrl || null,
     position: Number.isFinite(topic.position) ? topic.position : 0,
     hidden: false,
@@ -83,10 +89,13 @@ function newsItemToRow(item, semester) {
 // columns later schema updates added (subject tags, exam scope, branch): an
 // older database answers with 42703 and the page reloads without them.
 let newsTagsAvailable = true;
+let telegramSheetsAvailable = true;
 async function loadNewsFromStore(semester) {
   const [topics, items, imports] = await Promise.all([
     supabaseClient.from("news_topics")
-      .select("id, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position" + (newsTagsAvailable ? ", exam_scope, branch" : ""))
+      .select("id, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position"
+        + (telegramSheetsAvailable ? ", telegram_sheet_url" : "")
+        + (newsTagsAvailable ? ", exam_scope, branch" : ""))
       .eq("semester", semester).eq("hidden", false).order("position").order("id"),
     supabaseClient.from("news_items")
       .select("id, title, body, link_url, link_label, updated_at, position" + (newsTagsAvailable ? ", subject_ids" : ""))
@@ -94,6 +103,10 @@ async function loadNewsFromStore(semester) {
     supabaseClient.from("news_imports").select("semester").eq("semester", semester)
   ]);
   // Keep older installations readable until the bulletin schema is updated.
+  if (telegramSheetsAvailable && topics.error?.code === "42703" && topics.error.message.includes("telegram_sheet_url")) {
+    telegramSheetsAvailable = false;
+    return loadNewsFromStore(semester);
+  }
   if (newsTagsAvailable && [topics, items].some(result => result.error?.code === "42703")) {
     newsTagsAvailable = false;
     return loadNewsFromStore(semester);
@@ -142,6 +155,9 @@ async function seedNewsStore(data, semester) {
 }
 
 async function saveNewsTopic(topic, semester) {
+  if (!telegramSheetsAvailable && topic.telegramSheetUrl && topic.sheetUrl) {
+    throw new Error("Saving both lecture links requires the topic links database update. Your changes are still here.");
+  }
   const { error } = await supabaseClient
     .from("news_topics")
     .upsert(topicToRow(topic, semester), { onConflict: "id" });

@@ -326,21 +326,8 @@ html[data-semester-owner] .header-semester { display: flex; }
 .module-outline summary:focus-visible { outline-offset: -3px; }
 .module-outline > summary { min-height: 76px; padding: 16px 22px; gap: 18px; }
 .module-outline > summary::before { order: 2; margin-right: 3px; }
-.module-outline > summary::after {
-  content: "";
-  order: -1;
-  flex: none;
-  width: 24px;
-  height: 24px;
-  padding: 11px;
-  border-radius: 14px;
-  background: var(--soft) url("../assets/book.svg") center / 24px no-repeat;
-}
 .module-outline > summary .outline-title { font-size: 1.05rem; letter-spacing: -.02em; font-weight: 700; }
 .module-outline > summary .outline-count { width: 4ch; text-align: right; }
-@media (max-width: 480px) {
-  .module-outline > summary::after { display: none; }
-}
 .outline-copy { flex: 1; display: flex; flex-direction: column; min-width: 0; }
 .outline-title { font-weight: 620; overflow-wrap: anywhere; }
 .outline-copy small { margin-top: 2px; color: var(--muted); }
@@ -919,6 +906,29 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 }
 .news-app .admin-form-title { margin: 0; font-size: 1rem; font-weight: 620; }
 .news-app .admin-field { display: grid; gap: 4px; }
+.news-app .admin-sources {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.news-app .admin-sources .admin-button {
+  justify-content: center;
+  padding: 6px 4px;
+  min-height: 40px;
+  border-color: transparent;
+  border-radius: 9px;
+  white-space: normal;
+}
+.news-app .admin-sources .admin-button[aria-pressed=true] {
+  background: var(--soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.news-app .admin-source-panel:not([hidden]) { display: grid; gap: 10px; min-width: 0; }
 .news-app .admin-field-label { color: var(--muted); font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
 .news-app .admin-form input,
 .news-app .admin-form select,
@@ -1000,18 +1010,95 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 /* Library module progress */
 .module-switch .segment-button { position: relative; min-width: 0; }
 .module-progress { padding-block: 6px 14px; font-size: .9rem; }
-.progress-tabs { display: flex; justify-content: center; gap: 6px; }
+.progress-tabs { display: flex; gap: 6px; margin-bottom: 14px; }
 .progress-tabs .segment-button { position: relative; font-size: .8rem; min-height: 34px; padding: 6px 14px; border-radius: 20px; }
 .progress-tabs .active { color: var(--accent); background: var(--soft); }
 .segment-button.has-unread::after { content: ""; position: absolute; top: 4px; right: 4px; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; }
-.coverage-add { margin: 0 0 10px; }
-.coverage-branch > .coverage-add { margin: 0 12px 10px; }
-.module-progress .coverage-branch > .admin-form { margin: 0 12px 10px; }
-.coverage-branch { margin-top: 10px; border: 1px solid var(--line); border-radius: 10px; }
-.coverage-branch > summary { padding: 10px 12px; color: var(--text); font-weight: 700; cursor: pointer; }
-.coverage-branch > .news-topic-list { padding: 0 12px 10px; }
-.coverage-branch > summary::marker { color: var(--muted); }
-.coverage-count { font-size: .82rem; color: var(--muted); margin: 12px 0 4px; }
+.module-outline:not([open]) .module-topic-count, .module-topic-count:empty { display: none; }
+.coverage-layout { display: flex; align-items: flex-start; gap: 16px; }
+.coverage-subjects, .coverage-content { border: 1px solid var(--line); border-radius: 14px; min-width: 0; }
+.coverage-subjects { flex: 0 0 24%; padding: 7px; }
+.coverage-subjects button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 13px 10px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  font: 600 .875rem var(--font);
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.coverage-subjects button span { color: var(--muted); font-size: .8rem; white-space: nowrap; }
+.coverage-subjects button:hover { background: var(--bg); }
+.coverage-subjects button[aria-pressed="true"] { background: var(--soft); color: var(--accent); }
+.coverage-subjects button[aria-pressed="true"] span { color: inherit; }
+.coverage-content { flex: 1; }
+.coverage-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 13px 13px 0 0;
+  background: var(--bg);
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+.coverage-heading select { display: none; }
+.coverage-exam { color: var(--muted); background: var(--surface); font-size: .75rem; padding: 4px 8px; border-radius: 6px; }
+.coverage-exam:empty { display: none; }
+.coverage-heading .coverage-add { margin-left: auto; gap: 4px; color: var(--accent); }
+.coverage-add::before { content: "+"; }
+.coverage-sections { padding: 0 14px; }
+.coverage-sections li:only-child:not(.news-topic) { padding-block: 16px; color: var(--muted); }
+.module-progress .news-topic { padding-block: 13px; }
+.module-progress .news-topic-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; }
+.module-progress .topic-admin { grid-area: 1 / 3; }
+.module-progress .news-topic .topic-links { justify-content: flex-end; max-width: 280px; }
+.module-progress .news-topic .topic-link {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  border-radius: 9px;
+  background: var(--soft);
+  min-height: 34px;
+}
+.module-progress .topic-title, .module-progress .topic-note { overflow-wrap: anywhere; }
+@media (max-width: 800px) {
+  .coverage-subjects, .coverage-heading:has(select:not([hidden])) strong { display: none; }
+  .coverage-heading { padding: 9px; gap: 6px; }
+  .coverage-heading select:not([hidden]) {
+    display: block;
+    flex: 1 1 145px;
+    min-width: 0;
+    max-width: 100%;
+    background: var(--bg);
+    border: 0;
+    padding: 0;
+    min-height: 38px;
+    font: 650 .94rem var(--font);
+    color: var(--text);
+  }
+  .coverage-sections { padding-inline: 10px; }
+  .module-progress .news-topic-row { grid-template-columns: minmax(0, 1fr) auto; align-items: start; }
+  .module-progress .topic-admin { grid-column: 2; }
+  .module-progress .news-topic .topic-links {
+    grid-area: 2 / 1 / 3 / -1;
+    justify-content: flex-start;
+    max-width: none;
+    margin-left: 28px;
+  }
+  .module-progress .news-topic .topic-link { min-height: 38px; }
+  .module-progress .news-topic-head { align-items: flex-start; }
+}
+@media (max-width: 380px) {
+  .coverage-heading select:not([hidden]) { flex-basis: 100%; }
+}
 .module-progress .news-actions:not(:empty) { margin-top: 12px; text-align: right; }
 .module-progress .admin-form { margin: 10px 0; grid-template-columns: minmax(0, 1fr); }
 .module-progress .admin-field select { min-width: 0; }
@@ -1088,11 +1175,6 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
       block-size: auto;
       opacity: 1;
     }
-    /* A covered-in-uni section holds a row menu that opens past the row, so its
-       content is not a box to clip: the browser wraps a details' content in
-       ::details-content and clips it while the section opens and closes, which
-       also cut the menu of the last row in a section. */
-    .module-outline details.coverage-branch[open]::details-content { overflow: visible; }
   }
 }
 

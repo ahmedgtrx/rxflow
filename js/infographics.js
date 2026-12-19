@@ -52,7 +52,7 @@ function createInfographicsPanel(files) {
       note.textContent = file.name;
       text.append(note);
     }
-    links.append(sourceLink(`https://drive.google.com/file/d/${file.driveId}/view`, "Infographics", "topic-link", "drive"));
+    links.append(sourceLink(`https://drive.google.com/file/d/${file.driveId}/view`, "Infographics", "topic-link"));
     row.append(text, links);
     item.append(row);
     list.append(item);
