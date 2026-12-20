@@ -63,7 +63,8 @@ drop policy if exists "admins import" on public.news_imports;
 create policy "admins import" on public.news_imports for insert to authenticated
   with check ((select public.is_semester_admin(semester)));
 
--- 4. The import function checks the semester it imports into, not "admin".
+-- 4. The import function checks the semester it imports into, not "admin",
+--    and carries every column an admin can set, telegram_sheet_url included.
 create or replace function public.seed_news(p_semester text, p_topics jsonb, p_items jsonb)
 returns void language plpgsql security invoker set search_path = ''
 as $$
@@ -75,9 +76,9 @@ begin
   if not found then return; end if;
 
   insert into public.news_topics
-    (id, semester, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position, exam_scope)
+    (id, semester, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, telegram_sheet_url, position, exam_scope)
     select id, p_semester, kind, subject_id, nullif(lecture_id, id), title, note, sheet_url,
-           sheet_label, audio_url, telegram_url, position, exam_scope
+           sheet_label, audio_url, telegram_url, telegram_sheet_url, position, exam_scope
       from jsonb_populate_recordset(null::public.news_topics, p_topics)
     on conflict (id) do nothing;
   insert into public.news_items
