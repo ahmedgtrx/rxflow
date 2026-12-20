@@ -1,10 +1,11 @@
-// The infographics for one module: one row per Drive file that the semester's
-// data files against a lecture in it. content/<semester>/infographics.js is the
-// only place that says which Drive file belongs to which lecture.
+// The infographics for one module: one row per lecture that the semester's data
+// files an infographic against. content/<semester>/infographics.js is the only
+// place that says which file belongs to which lecture.
 //
 // The row is the one a covered topic already uses, and the chip opens the same
 // in-page Drive preview (sourceLink in bulletin.js), so a sheet opens the same
-// way wherever a student meets it.
+// way wherever a student meets it. An entry that names a `url` (a Telegram post)
+// opens that instead: sourceLink keeps it a plain new-tab link.
 function moduleInfographicFiles(module, data) {
   const lectures = new Map(module.lectures.map(lecture => [lecture.id, lecture]));
   return (data?.files ?? [])
@@ -52,7 +53,7 @@ function createInfographicsPanel(files) {
       note.textContent = file.name;
       text.append(note);
     }
-    links.append(sourceLink(`https://drive.google.com/file/d/${file.driveId}/view`, "Infographics", "topic-link"));
+    links.append(sourceLink(file.url || `https://drive.google.com/file/d/${file.driveId}/view`, "Infographics", "topic-link"));
     row.append(text, links);
     item.append(row);
     list.append(item);
