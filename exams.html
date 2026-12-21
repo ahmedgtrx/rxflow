@@ -32,13 +32,10 @@
       <section class="rx-panel exams-panel" aria-labelledby="exams-title">
         <div class="panel-heading">
           <h2 id="exams-title">Exam schedule</h2>
-          <div class="segmented-control" role="group" aria-label="Exam type"></div>
         </div>
         <p id="exams-status" class="schedule-status" role="status" aria-live="polite"><span class="skeleton"><span class="sr-only">Loading exams…</span></span></p>
-        <div id="exam-days" class="exam-days" aria-live="polite"></div>
-        <div id="exam-halls" class="exam-halls" aria-live="polite" hidden></div>
+        <div id="exam-view"></div>
       </section>
-      <p class="muted small exams-footnote">Exam dates will appear here when they are added to the schedule.</p>
     </main>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
     <script src="js/core/supabase-client.js"></script>
@@ -46,7 +43,7 @@
     <script src="js/pwa/push.js"></script>
     <script src="js/shared/page-utils.js"></script>
     <script src="js/shared/content-utils.js"></script>
-    <script src="js/exams/exam-list.js"></script>
+    <script src="js/library/library-catalog.js"></script>
     <script src="js/search.js"></script>
     <script type="module" src="js/exams/exams.js"></script>
   </body>

@@ -1,12 +1,13 @@
 import { mountTabs, enterView } from "../shared/view-tabs.js";
 import { createModuleProgress } from "../progress/module-progress.js";
-import { studyIcon } from "../shared/study-icons.js";
 import { animateProgress } from "../progress/tracker-effects.js";
+import { createExamCountdowns } from "./exam-countdowns.js";
 import { createYoutubeSection } from "./library-youtube.js";
 
 whenSignedIn(async () => {
   const params = new URLSearchParams(location.search);
   const semester = getSelectedSemester();
+  const addCountdown = createExamCountdowns(semester);
   const status = document.getElementById("library-status");
   const moduleList = document.getElementById("library-modules");
   const semesterProgress = document.getElementById("library-progress");
@@ -59,21 +60,17 @@ whenSignedIn(async () => {
 
   function paintModule(row, coverage) {
     const ready = coverage.state === "ready";
-    const previous = row.bar.value;
+    const previous = row.done;
     row.counter.textContent = ready ? `${coverage.percent}%`
       : coverage.state === "loading" ? "…" : coverage.state === "empty" ? "none" : "—";
     row.counter.title = ready
       ? `${coverage.done} of ${coverage.total} covered topics done`
       : coverage.state === "error" ? "Covered topics could not be loaded"
         : coverage.state === "empty" ? "No covered topics yet" : "Loading covered topics";
-    row.bar.hidden = !ready && coverage.state !== "loading";
-    row.bar.setAttribute("aria-busy", coverage.state === "loading");
+    row.done = ready ? coverage.done : 0;
+    row.counter.style.setProperty("--covered", ready ? coverage.percent + "%" : "0%");
     row.topicCount.textContent = ready ? `${coverage.done} of ${coverage.total} topics complete` : "";
-    row.bar.max = ready ? coverage.total : 1;
-    if (ready) setProgressValue(row.bar, coverage.done);
-    else row.bar.value = 0;
-    row.details.classList.toggle("module-complete", ready && coverage.done === coverage.total);
-    if (ready && previous !== coverage.done && row.details.open) animateProgress(row, coverage.done > previous);
+    if (ready && previous !== undefined && previous !== coverage.done && row.details.open) animateProgress(row);
   }
 
   let semesterRetry;
@@ -128,8 +125,6 @@ whenSignedIn(async () => {
     if (description) copy.append(createTextElement("small", description));
     let bar = null;
     if (withBar) {
-      // Each module carries its own bar, so the row says how far that module is
-      // without opening it or doing the arithmetic from the overall number.
       bar = document.createElement("progress");
       bar.className = "outline-bar";
       bar.max = 1;
@@ -153,7 +148,7 @@ whenSignedIn(async () => {
     summary.append(copy, counter);
     if (checkbox) summary.append(checkbox);
     details.append(summary, content);
-    return { details, content, counter, bar, checkbox };
+    return { details, heading, content, counter, bar, checkbox };
   }
 
   function createLectureList(lectures) {
@@ -191,6 +186,7 @@ whenSignedIn(async () => {
 
   function createSubject(module, subject, returnLecture) {
     const row = createDisclosure(subject.title, "", `subjects-${module.id}`);
+    addCountdown(row.heading, [subject]);
     row.details.open = subject.lectures.some(lecture => lecture.id === returnLecture?.id);
     onProgress(() => paintCount(row.counter, moduleProgress.coverageOfSubject(module, subject)));
     row.content.append(createSubjectContent(module, subject, returnLecture));
@@ -210,13 +206,16 @@ whenSignedIn(async () => {
   function createModule(module, returnLecture, infographics, destination) {
     // A subject the class studies can be in the library before it has a single
     // lecture in it: its Covered in uni tracker is still the reason to open it.
-    const lectureCount = module.lectures.length ? `${module.lectures.length} lectures` : "no lectures yet";
-    const row = createDisclosure(module.title, "", "modules", `${module.subjects.length} ${module.subjects.length === 1 ? "subject" : "subjects"} · ${lectureCount}`, true);
+    const lectureCount = module.lectures.length === 1 ? "1 lecture" : module.lectures.length + " lectures";
+    const description = module.subjects.length > 1 ? module.subjects.length + " subjects · " + lectureCount : lectureCount;
+    const row = createDisclosure(module.title, "", "modules", description);
     row.details.className = "module-outline";
-    row.details.querySelector("summary").prepend(studyIcon(module.id));
+    const summary = row.details.querySelector("summary");
+    summary.prepend(row.counter);
+    addCountdown(summary, module.subjects);
     row.topicCount = document.createElement("small");
     row.topicCount.className = "module-topic-count";
-    row.bar.before(row.topicCount);
+    row.heading.parentElement.append(row.topicCount);
     onProgress(() => paintModule(row, moduleProgress.coverage(module)));
 
     const switcher = document.createElement("div");
@@ -230,14 +229,14 @@ whenSignedIn(async () => {
     // Covered in uni opens first: it is what a student comes back to between
     // lectures, and the sheets sit right behind it.
     const tabs = mountTabs(switcher, [
-      { value: "progress", label: "Covered in uni", icon: moduleViewIcons.progress },
+      { value: "progress", label: "Covered in uni" },
       { value: "news", label: "News" },
       {
-        value: "infographics", title: "Infographics", icon: moduleViewIcons.infographics,
+        value: "infographics", title: "Infographics", label: "Images",
         attributes: { "aria-label": "Infographics" }
       },
-      { value: "lectures", label: "Lectures", icon: moduleViewIcons.lectures },
-      { value: "mcqs", label: "MCQs", icon: moduleViewIcons.examPractice }
+      { value: "lectures", label: "Lectures" },
+      { value: "mcqs", label: "MCQs" }
     ], initial, (view, direction) => {
       selectView(view, direction);
       history.replaceState(null, "", `?${new URLSearchParams({ semester, module: module.id, view })}`);
@@ -251,8 +250,8 @@ whenSignedIn(async () => {
       <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span></span>`;
     const indicators = document.createElement("span");
     indicators.className = "module-indicators";
-    row.counter.before(indicators);
-    indicators.append(badge, row.counter);
+    summary.append(indicators);
+    indicators.append(badge);
     badge.onclick = event => {
       event.preventDefault();
       row.details.open = true;

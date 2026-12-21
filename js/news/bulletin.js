@@ -71,7 +71,7 @@ function topicExamLabel(scope) {
   return { midterm: "Midterm", final: "Final", both: "Midterm & final" }[scope];
 }
 
-function renderBulletinTopic(topic, store, menu, sharedExam = false) {
+function renderBulletinTopic(topic, store, menu, sharedExam, sectionTitle) {
   const item = document.createElement("li");
   const row = document.createElement("div");
   const text = document.createElement("div");
@@ -89,14 +89,20 @@ function renderBulletinTopic(topic, store, menu, sharedExam = false) {
   label.append(createCompletionCheckbox("topic", topic.id, topic.title, store), title);
   text.append(label);
   const exam = !sharedExam && topicExamLabel(topic.examScope);
-  if (topic.note || exam) {
+  const parts = (topic.note || "").split(/\s*·\s*/);
+  if (parts[0].toLowerCase() === sectionTitle.toLowerCase()) parts.shift();
+  const kind = parts.at(-1)?.toLowerCase();
+  const format = kind === "lecture pdf" ? "PDF" : kind === "lecture slides" ? "Slides" : "";
+  if (format && (topic.telegramSheetUrl || (topic.sheetUrl && !topic.sheetLabel))) parts.pop();
+  const description = parts.join(" · ").replace(/^lecture (\d)/, "Lecture $1");
+  if (description || exam) {
     note.className = "topic-note";
-    note.textContent = [exam, topic.note].filter(Boolean).join(" · ");
+    note.textContent = [exam, description].filter(Boolean).join(" · ");
     text.append(note);
   }
 
   links.className = "topic-links";
-  const sheet = topic.sheetUrl && sourceLink(topic.sheetUrl, topic.sheetLabel || "Lecture", "topic-link", "lecture");
+  const sheet = topic.sheetUrl && sourceLink(topic.sheetUrl, topic.sheetLabel || format || "Lecture", "topic-link", "lecture");
   if (sheet) links.append(sheet);
   const audio = topic.audioUrl && sourceLink(topic.audioUrl, "Audio", "topic-link topic-link-audio", "audio");
   if (audio) {
@@ -104,12 +110,15 @@ function renderBulletinTopic(topic, store, menu, sharedExam = false) {
     links.append(audio);
   }
   const telegramSheet = topic.telegramSheetUrl && topic.telegramSheetUrl !== topic.sheetUrl
-    && sourceLink(topic.telegramSheetUrl, "Telegram lecture", "topic-link");
-  if (telegramSheet) links.append(telegramSheet);
+    && sourceLink(topic.telegramSheetUrl, format || "Lecture", "topic-link");
+  if (telegramSheet) links.insertBefore(telegramSheet, audio || null);
   const telegramAudio = topic.telegramUrl
     && ![topic.sheetUrl, topic.audioUrl, topic.telegramSheetUrl].includes(topic.telegramUrl)
-    && sourceLink(topic.telegramUrl, "Telegram audio", "topic-link topic-link-audio");
+    && sourceLink(topic.telegramUrl, "Audio", "topic-link topic-link-audio");
   if (telegramAudio) links.append(telegramAudio);
+  for (const link of [telegramSheet, telegramAudio]) {
+    if (link) link.setAttribute("aria-label", link.textContent.trim() + " on Telegram for " + topic.title);
+  }
 
   row.append(text);
   if (links.childElementCount) row.append(links);

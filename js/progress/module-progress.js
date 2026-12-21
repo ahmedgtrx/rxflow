@@ -3,7 +3,6 @@
 // row, the subject row and the panel cannot disagree.
 import { enterView } from "../shared/view-tabs.js";
 import { celebrate, playRecording } from "./tracker-effects.js";
-import { studyIcon } from "../shared/study-icons.js";
 import { createTopicReorder } from "../news/topic-reorder.js";
 
 export function createModuleProgress(semester, lectures, aliases = {}) {
@@ -142,8 +141,12 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
             <div class="coverage-subjects" role="group" aria-label="Subjects"></div>
             <div class="coverage-content">
               <div class="coverage-heading">
-                <select aria-label="Choose subject"></select>
-                <strong></strong>
+                <div class="section-picker">
+                  <strong></strong>
+                  <span class="section-count"></span>
+                  <select aria-label="Choose subject"></select>
+                </div>
+                <button class="admin-button finish-order" type="button" hidden>Done</button>
                 <span class="coverage-exam"></span>
               </div>
               <div class="coverage-sections"></div>
@@ -156,6 +159,8 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
       const heading = coverage.querySelector(".coverage-heading");
       const picker = heading.querySelector("select");
       const title = heading.querySelector("strong");
+      const sectionCount = heading.querySelector(".section-count");
+      const finishOrder = heading.querySelector(".finish-order");
       const exam = heading.querySelector(".coverage-exam");
       const list = coverage.querySelector(".coverage-sections");
       let sections = [];
@@ -184,6 +189,13 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
         editor.attachItems(subjectNews.querySelector(".news-actions"), feed);
       }
 
+      function setOrdering(enabled) {
+        reorder?.cancel();
+        panel.classList.toggle("reorder-mode", enabled);
+        finishOrder.hidden = !enabled;
+      }
+      finishOrder.onclick = () => setOrdering(false);
+
       function update() {
         topics = topicsOf(module) ?? [];
         items = data.items.filter(item => item.subjectIds?.some(id => subjects.has(id)));
@@ -208,9 +220,9 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
         for (const box of list.querySelectorAll("[data-topic-id]")) {
           box.checked = topicProgress.ids.has(box.dataset.topicId);
         }
-        for (const { group, counter, option, icon } of sections) {
-          const { done, total, percent } = coverageOf(group.topics, topicProgress.ids);
-          icon.style.setProperty("--covered", percent + "%");
+        for (const { group, counter, option } of sections) {
+          const { done, total } = coverageOf(group.topics, topicProgress.ids);
+          if (activeSection?.group === group) sectionCount.textContent = done + "/" + total;
           counter.textContent = `${done}/${total}`;
           option.textContent = `${group.title} · ${done}/${total}`;
         }
@@ -218,14 +230,13 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
 
       function selectSection(active) {
         if (active === activeSection) return;
-        reorder?.cancel();
+        setOrdering(false);
         const previous = activeSection;
         activeSection = active;
         previous?.container.querySelector("audio")?.pause();
         selectedKey = active.group.key;
         picker.selectedIndex = sections.indexOf(active);
-        heading.querySelector(".study-icon")?.remove();
-        heading.prepend(active.icon.cloneNode(true));
+        sectionCount.textContent = active.counter.textContent;
         title.textContent = active.group.title;
         exam.textContent = active.sharedExam || "";
         heading.querySelector(".coverage-add")?.remove();
@@ -256,8 +267,6 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
           group.title ??= module.subjects[0]?.title || module.title;
           const button = createTextElement("button", group.title);
           button.type = "button";
-          const icon = studyIcon(group.kind === "clinical" ? "clinical" : group.branch || group.subjectId);
-          button.prepend(icon);
           const counter = document.createElement("span");
           button.append(counter);
           sidebar.append(button);
@@ -271,15 +280,19 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
           const scope = group.topics[0]?.examScope;
           const sharedExam = scope && group.topics.every(topic => topic.examScope === scope) && topicExamLabel(scope);
           for (const topic of group.topics) {
-            const menu = editor?.topicMenu(topic, topicList);
-            const row = renderBulletinTopic(topic, topicProgress, menu, sharedExam);
+            const startOrder = group.topics.length > 1 ? () => {
+              setOrdering(true);
+              row.querySelector(".topic-grip").focus();
+            } : null;
+            const menu = editor?.topicMenu(topic, topicList, startOrder);
+            const row = renderBulletinTopic(topic, topicProgress, menu, sharedExam, group.title);
             reorder?.attach(row, topic, group.topics.length);
             topicList.append(row);
           }
           if (!group.topics.length) topicList.append(createTextElement("li", "No covered topics yet."));
           container.append(topicList);
           const add = editor?.topicAdder(group, topicList);
-          const section = { group, button, icon, counter, option, container, sharedExam, add };
+          const section = { group, button, counter, option, container, sharedExam, add };
           button.onclick = () => selectSection(section);
           return section;
         });

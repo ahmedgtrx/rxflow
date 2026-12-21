@@ -89,7 +89,7 @@ function createAdminMenu(entry, controls) {
   toggle.textContent = "⋯";
   toggle.setAttribute("aria-haspopup", "true");
   toggle.setAttribute("aria-expanded", "false");
-  toggle.setAttribute("aria-label", "Edit or delete " + entry.title);
+  toggle.setAttribute("aria-label", "Options for " + entry.title);
   menu.className = "topic-admin-menu";
   menu.hidden = true;
   menu.append(controls);
@@ -321,12 +321,13 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     return deleteEntry(`Delete "${topic.title}" from the covered topics?`, () => hideNewsTopic(topic.id), "Topic deleted.");
   }
 
-  function topicControls(topic, before) {
+  function topicControls(topic, before, startOrder) {
     const row = adminEl("div", "admin-controls");
     row.append(
       adminButton("Edit", "admin-button", () => openTopicForm(topic, null, before)),
       adminButton("Delete", "admin-button admin-button-danger", () => deleteTopic(topic))
     );
+    if (startOrder) row.append(adminButton("Reorder", "admin-button", startOrder));
     return row;
   }
 
@@ -452,7 +453,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
   return {
     attachItems, attachTopics, say, itemControls, topicAdder,
     // `before` is the row's own list, so editing opens the form where the topic sits.
-    topicMenu: (topic, before) => createAdminMenu(topic, topicControls(topic, before))
+    topicMenu: (topic, before, startOrder) => createAdminMenu(topic, topicControls(topic, before, startOrder))
   };
 }
 

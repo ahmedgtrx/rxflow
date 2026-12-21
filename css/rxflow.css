@@ -362,7 +362,7 @@ html[data-semester-owner] .header-semester { display: flex; }
 .module-outline summary::-webkit-details-marker { display: none; }
 .module-outline summary::before { content: ""; width: 7px; height: 7px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(-45deg); flex: none; }
 .module-outline details[open] > summary::before, .module-outline[open] > summary::before { transform: rotate(45deg); }
-.module-outline[open] > summary, .module-outline summary:hover { background: var(--soft); }
+.module-outline:not([open]) summary:hover { background: var(--soft); }
 .module-outline summary:focus-visible { outline-offset: -3px; }
 .module-outline > summary { min-height: 76px; padding: 16px 22px; gap: 18px; }
 .module-outline > summary::before { order: 2; margin-right: 3px; }
@@ -423,9 +423,7 @@ html[data-semester-owner] .header-semester { display: flex; }
 .mixed-form .primary-button { margin-top: 12px; width: 100%; }
 .mixed-form .study-hint { min-height: 20px; margin: 8px 0 0; }
 .module-switch { display: flex; gap: 4px; margin: 11px 0 7px; background: var(--bg); overflow: visible; }
-/* Size each tab to its own label before sharing the leftover width: four
-   labels at equal widths would squeeze "Covered in uni" into two lines. A
-   label never wraps, so the row can only ever stay on one line. */
+/* Give longer tab labels room before distributing the remaining width. */
 .module-switch > button { flex: 1 1 auto; padding-inline: 5px; white-space: nowrap; }
 .practice-setup { padding: 13px 0; }
 .practice-setup h3, .practice-setup p { margin: 0 0 8px; }
@@ -1023,17 +1021,6 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .news-app .admin-add-form .admin-form-status { flex: 1 1 100%; }
 .news-app .admin-scope { flex: none; color: var(--muted); font-size: .8125rem; }
 
-.module-list .module-outline > summary .outline-count {
-  width: auto;
-  min-width: 4.5ch;
-  text-align: center;
-  padding: 4px 8px;
-  border-radius: 1rem;
-  background: var(--soft);
-}
-.module-list .module-outline[open] > summary .outline-count,
-.module-list .module-outline > summary:hover .outline-count { background: var(--surface); }
-
 @media (max-width: 480px) {
   .module-list .module-outline > summary { padding: 14px; gap: 10px; }
   .module-list .module-outline > summary .outline-title { font-size: 1rem; }
@@ -1058,16 +1045,23 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .module-progress:not(.show-news) > .subject-news { display: none; }
 .module-indicators { display: flex; align-items: center; gap: 12px; }
 .module-unread:not([hidden]) {
-  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
-  flex: none; min-height: 36px; padding: 0 10px; font: inherit; font-weight: 700;
-  border: 1px solid currentColor; border-radius: 24px; cursor: pointer;
-  background: var(--bg); color: var(--accent);
+  position: relative; display: inline-grid; place-items: center; flex: none;
+  width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%;
+  background: transparent; color: var(--text); cursor: pointer;
+}
+.module-unread svg { width: 20px; height: 20px; stroke-width: 1.75; }
+.module-unread span {
+  position: absolute; top: 0; left: 21px; min-width: 20px; padding-inline: 3px;
+  border-radius: 20px; border: 2px solid var(--surface);
+  background: var(--accent); color: var(--accent-text); font: inherit;
+  font-size: 11px; line-height: 16px; font-weight: 700;
 }
 .segment-button.has-unread::after { content: ""; position: absolute; top: 4px; right: 4px; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; }
 .module-outline:not([open]) .module-topic-count, .module-topic-count:empty { display: none; }
-.coverage-layout { display: flex; align-items: flex-start; gap: 16px; }
-.coverage-subjects, .coverage-content { border: 1px solid var(--line); border-radius: 14px; min-width: 0; }
-.coverage-subjects { flex: 0 0 24%; padding: 7px; }
+.coverage-layout { display: flex; }
+.coverage-subjects, .coverage-content { min-width: 0; }
+.coverage-subjects { flex: 0 0 max(200px, 23%); padding: 20px 12px; border-right: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 40%, var(--surface)); }
+.coverage-subjects::before { content: "Sections"; display: block; margin: 0 12px 14px; text-transform: uppercase; color: var(--muted); font-size: 11px; letter-spacing: 1.4px; font-weight: 700; }
 .coverage-subjects button {
   display: flex;
   align-items: center;
@@ -1095,17 +1089,17 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   flex-wrap: wrap;
   gap: 8px;
   padding: 12px 14px;
-  border-radius: 13px 13px 0 0;
-  background: var(--bg);
+  border-bottom: 1px solid var(--line);
   font-size: 1rem;
   overflow-wrap: anywhere;
 }
+.section-picker { display: flex; align-items: center; position: relative; gap: 7px; min-height: 38px; min-width: 0; }
 .coverage-heading select { display: none; }
 .coverage-exam { color: var(--muted); background: var(--surface); font-size: .75rem; padding: 4px 8px; border-radius: 6px; }
 .coverage-exam:empty { display: none; }
 .coverage-heading .coverage-add { margin-left: auto; gap: 4px; color: var(--accent); }
 .coverage-add::before { content: "+"; }
-.coverage-sections { padding: 0 14px; }
+.coverage-sections { padding: 0 20px; }
 .coverage-sections li:only-child:not(.news-topic) { padding-block: 16px; color: var(--muted); }
 .module-progress .news-topic { padding-block: 13px; }
 .module-progress .news-topic-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; }
@@ -1115,26 +1109,19 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   max-width: 100%;
   overflow-wrap: anywhere;
   border-radius: 9px;
-  background: var(--soft);
-  min-height: 34px;
+  background: var(--inset);
+  border: 1px solid var(--line);
+  color: var(--text);
+  min-height: 36px;
 }
 .module-progress .topic-title, .module-progress .topic-note { overflow-wrap: anywhere; }
 @media (max-width: 800px) {
-  .coverage-subjects, .coverage-heading:has(select:not([hidden])) strong { display: none; }
+  .coverage-subjects { display: none; }
   .coverage-heading { padding: 9px; gap: 6px; }
-  .coverage-heading select:not([hidden]) {
-    display: block;
-    flex: 1 1 145px;
-    min-width: 0;
-    max-width: 100%;
-    background: var(--bg);
-    border: 0;
-    padding: 0;
-    min-height: 38px;
-    font: 650 .94rem var(--font);
-    color: var(--text);
-  }
-  .coverage-sections { padding-inline: 10px; }
+  .section-picker:has(select:not([hidden]))::after { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); margin: 0 3px 3px; }
+  .section-picker:focus-within { outline: 2px solid var(--accent); }
+  .coverage-heading select:not([hidden]) { display: block; position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; cursor: pointer; }
+  .coverage-sections { padding-inline: 14px; }
   .module-progress .news-topic-row { grid-template-columns: minmax(0, 1fr) auto; align-items: start; }
   .module-progress .topic-admin { grid-column: 2; }
   .module-progress .news-topic .topic-links {
@@ -1146,9 +1133,7 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   .module-progress .news-topic .topic-link { min-height: 38px; }
   .module-progress .news-topic-head { align-items: flex-start; }
 }
-@media (max-width: 380px) {
-  .coverage-heading select:not([hidden]) { flex-basis: 100%; }
-}
+
 .module-progress .news-actions:not(:empty) { margin-top: 12px; text-align: right; }
 .module-progress .admin-form { margin: 10px 0; grid-template-columns: minmax(0, 1fr); }
 .module-progress .admin-field select { min-width: 0; }
@@ -1164,12 +1149,9 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .infographics-panel .topic-links { margin-left: 0; }
 .infographics-panel .infographic-file { margin: 2px 0 0; color: var(--muted); font-size: .8125rem; }
 .infographic-empty { margin: 6px 0; color: var(--muted); }
-/* The image is the only label on the Infographics tab. */
-.module-switch [data-view="infographics"] svg { width: 21px; height: 21px; }
 @media (max-width: 560px) {
   .module-switch { gap: 2px; }
   .module-switch .segment-button { gap: 0; font-size: .78rem; padding-inline: 2px; min-height: 42px; }
-  .module-switch .segment-button:not([data-view="infographics"]) svg { display: none; }
   .module-indicators { flex-direction: column; gap: 4px; }
 }
 @media (max-width: 380px) {
@@ -1381,12 +1363,13 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 }
 
 /* Library topic order controls are siblings of the checkbox and editor. */
-.module-progress .movable-topic {
+.module-progress.reorder-mode .movable-topic {
   display: grid;
   grid-template-columns: 34px minmax(0, 1fr);
   align-items: start;
   gap: 4px;
 }
+.module-progress:not(.reorder-mode) .topic-grip { display: none; }
 .module-progress .topic-grip {
   display: grid;
   place-items: center;

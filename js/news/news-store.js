@@ -2,15 +2,6 @@ function rxAccountEmail() {
   return String(rxSession?.user.email ?? "").trim().toLowerCase();
 }
 
-// The database owns the rule: the owner may edit every semester, an admin only
-// the semesters on their row. Each page asks about the semester it is showing.
-async function rxIsSemesterAdmin(semester) {
-  try {
-    const { data, error } = await supabaseClient.rpc("is_semester_admin", { p_semester: semester });
-    return !error && data === true;
-  } catch { return false; }
-}
-
 function topicFromRow(row) {
   // Earlier imports (including 201) put Telegram URLs in the general fields.
   const telegram = /^https?:\/\/(?:www\.)?(?:t\.me|telegram\.me|telegram\.org)\//i;

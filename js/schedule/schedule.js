@@ -13,8 +13,7 @@ const eventTime = document.getElementById("schedule-event-time");
 const eventLocation = document.getElementById("schedule-event-location");
 const eventModule = document.getElementById("schedule-event-module");
 const calendarScroll = document.querySelector(".calendar-scroll");
-const examList = document.getElementById("exam-list");
-const examHalls = document.getElementById("exam-halls");
+const examView = document.getElementById("exam-view");
 const scheduleTitle = document.getElementById("weekly-schedule");
 const days = [
   "Saturday",
@@ -99,14 +98,13 @@ function ScheduleControls() {
     const exams = kind === "exam";
     scheduleTitle.textContent = exams ? "Exam schedule" : "Weekly schedule";
     calendarScroll.hidden = exams;
-    examList.hidden = !exams;
-    examHalls.hidden = !exams;
+    examView.hidden = !exams;
 
     let active = true;
     let animation;
     if (exams) {
       displayExams(() => active).then(() => {
-        if (active) animation = enterView(examList, direction);
+        if (active) animation = enterView(examView, direction);
       });
     } else {
       displaySchedule(kind, group);
@@ -264,35 +262,17 @@ function createEvent({ entry, start, end, lane }, calendarStart, laneCount) {
   return event;
 }
 
-// Exam dates are not weekly classes, so they get a dated list in the same
-// panel instead of a place on the week grid.
 async function displayExams(isActive) {
-  const semester = currentSchedule.semester;
-  examList.replaceChildren();
-  showSkeleton(scheduleStatus, `Loading Semester ${semester} exams…`);
+  scheduleStatus.textContent = "";
+  if (examView.childElementCount) return;
+  showSkeleton(scheduleStatus, "Loading exams…");
   try {
-    await loadExamData();
+    const { mountExamSchedule } = await import("../exams/exams.js");
+    if (isActive()) await mountExamSchedule(examView, currentSchedule.semester, isActive);
+    if (isActive()) scheduleStatus.textContent = "";
   } catch {
     if (isActive()) scheduleStatus.textContent = "Could not load exam dates.";
-    return;
   }
-  if (!isActive()) return;
-  // Halls are listed even when no dates are out yet: the faculty sheet names a
-  // room per subject before it announces when the paper is.
-  const hallCount = renderExamHalls(examHalls, semester);
-  if (!renderExamList(examList, semester)) {
-    scheduleStatus.textContent = hallCount ? "" : `No exam dates for Semester ${semester} yet.`;
-    const note = document.createElement("p");
-    const link = document.createElement("a");
-    note.className = "exam-empty";
-    link.href = `exams.html?semester=${semester}`;
-    link.textContent = "Open the exams page";
-    note.append("Midterm and final dates will show here once they are added. ", link);
-    examList.append(note);
-    return;
-  }
-
-  scheduleStatus.textContent = "";
 }
 
 function displaySchedule(kind, group) {
@@ -423,10 +403,8 @@ function clearSchedule() {
   controlsRoot.render(null);
   calendarDays.textContent = "";
   calendarBody.textContent = "";
-  examList.replaceChildren();
-  examList.hidden = true;
-  examHalls.replaceChildren();
-  examHalls.hidden = true;
+  examView.replaceChildren();
+  examView.hidden = true;
   calendarScroll.hidden = false;
 }
 

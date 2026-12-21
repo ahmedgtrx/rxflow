@@ -1,15 +1,8 @@
 const motion = matchMedia("(prefers-reduced-motion: no-preference)");
 
-export function animateProgress(row, increased) {
+export function animateProgress(row) {
   if (!motion.matches) return;
   row.counter.animate([{ scale: "1" }, { scale: "1.12" }, { scale: "1" }], 250);
-  if (increased) {
-    row.bar.parentElement.animate([
-      { backgroundPosition: "120% 0", opacity: 0 },
-      { opacity: 1, offset: .35 },
-      { backgroundPosition: "-20% 0", opacity: 0 }
-    ], { duration: 420, pseudoElement: "::after" });
-  }
 }
 
 let dismiss;

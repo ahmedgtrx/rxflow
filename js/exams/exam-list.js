@@ -1,14 +1,3 @@
-let examDataRequest;
-
-function loadExamData() {
-  if (Array.isArray(window.examScheduleData)) return Promise.resolve();
-  examDataRequest ??= loadScript("content/exams.js").catch(error => {
-    examDataRequest = undefined;
-    throw error;
-  });
-  return examDataRequest;
-}
-
 function parseExamDate(value) {
   const match = String(value ?? "").match(/^(\d{4})-(\d{2})-(\d{2})$/);
   if (!match) return null;
@@ -41,10 +30,10 @@ function formatExamDayLong(date) {
 }
 
 // One chip per paper, so a day with two papers carries both in the same row.
-function createExamChip(exam) {
+function createExamChip(exam, actions) {
   const chip = document.createElement("span");
   const subject = document.createElement("span");
-  const tag = document.createElement("span");
+
   chip.className = "exam-chip";
   subject.className = "exam-chip-subject";
   subject.textContent = exam.subject;
@@ -58,16 +47,14 @@ function createExamChip(exam) {
     detail.textContent = details.join(" · ");
     chip.append(detail);
   }
-  tag.className = "exam-chip-tag";
-  tag.textContent = exam.type === "finals" ? "Final" : "Midterm";
-  chip.append(tag);
+  if (actions) chip.append(actions(exam));
   return chip;
 }
 
 // A real table: one row per exam day, the day in the first column and that
 // day's papers as chips beside it. Same shape as the paper schedule, and it
 // stays two columns on a phone so nothing scrolls sideways.
-function createExamTable(rows) {
+function createExamTable(rows, actions) {
   const table = document.createElement("table");
   const head = document.createElement("thead");
   const headRow = document.createElement("tr");
@@ -95,7 +82,7 @@ function createExamTable(rows) {
     time.setAttribute("aria-label", formatExamDayLong(date));
     day.append(time);
     chips.className = "exam-chips";
-    for (const exam of exams) chips.append(createExamChip(exam));
+    for (const exam of exams) chips.append(createExamChip(exam, actions));
     papers.className = "exam-table-papers";
     papers.append(chips);
     row.append(day, papers);
@@ -105,11 +92,8 @@ function createExamTable(rows) {
   return table;
 }
 
-function renderExamList(container, semester, type) {
-  const entries = Array.isArray(window.examScheduleData) ? window.examScheduleData : [];
-  const visible = entries.filter(exam =>
-    exam.semester === semester && exam.subject && parseExamDate(exam.date) &&
-    ["midterm", "finals"].includes(exam.type) && (!type || exam.type === type))
+export function renderExamList(container, entries, type, actions) {
+  const visible = entries.filter(exam => exam.type === type && parseExamDate(exam.date))
     .sort((a, b) => a.date.localeCompare(b.date) ||
       String(a.start ?? "").padStart(5, "0").localeCompare(String(b.start ?? "").padStart(5, "0")));
   container.replaceChildren();
@@ -118,14 +102,14 @@ function renderExamList(container, semester, type) {
     if (!rows.has(exam.date)) rows.set(exam.date, []);
     rows.get(exam.date).push(exam);
   }
-  if (rows.size) container.append(createExamTable(rows));
+  if (rows.size) container.append(createExamTable(rows, actions));
   return visible.length;
 }
 
 // Halls belong to a semester, not to a dated paper: the sheet can name the room
 // before the date is announced. Rendered as its own small table under the exam
 // list, and hidden whenever the semester has no halls on file.
-function renderExamHalls(container, semester) {
+export function renderExamHalls(container, semester) {
   if (!container) return 0;
   const rooms = window.examHalls?.[semester];
   const rows = Array.isArray(rooms)
