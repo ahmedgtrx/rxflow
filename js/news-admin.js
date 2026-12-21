@@ -13,68 +13,6 @@ function adminButton(label, className, onClick) {
   return button;
 }
 
-// Deleting a topic or a news entry takes a short hold: the button fills while
-// the finger stays down and the action runs only when the fill completes. A
-// stray tap in a row menu resets the fill and leaves the menu open, and a
-// keyboard press still runs straight away because it cannot be a stray tap.
-const HOLD_TO_CONFIRM_MS = 500;
-
-function holdButton(label, action) {
-  const button = adminEl("button", "admin-button admin-button-danger", label);
-  button.type = "button";
-  button.title = `Hold to ${label.toLowerCase()}`;
-  let timer = null;
-
-  function reset() {
-    clearTimeout(timer);
-    timer = null;
-    button.classList.remove("holding");
-  }
-
-  function start() {
-    if (timer) return;
-    button.classList.add("holding");
-    timer = setTimeout(() => {
-      timer = null;
-      button.classList.remove("holding");
-      closeTopicMenus();
-      action();
-    }, HOLD_TO_CONFIRM_MS);
-  }
-
-  button.addEventListener("pointerdown", (event) => {
-    if (!event.isPrimary || event.button !== 0) return;
-    event.preventDefault();
-    try { button.setPointerCapture(event.pointerId); } catch { /* A synthetic pointer has no capture. */ }
-    start();
-  });
-  // Captured pointers still send moves after leaving the button.
-  button.addEventListener("pointermove", event => {
-    if (!timer) return;
-    const { left, right, top, bottom } = button.getBoundingClientRect();
-    if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) reset();
-  });
-  for (const type of ["pointerup", "pointercancel", "pointerleave", "lostpointercapture", "cancelhold"]) {
-    button.addEventListener(type, reset);
-  }
-  button.addEventListener("keydown", (event) => {
-    if (event.key !== "Enter" && event.key !== " ") return;
-    event.preventDefault();
-    if (timer) return;
-    reset();
-    closeTopicMenus();
-    action();
-  });
-  // The tap that ends a hold, and the tap that was too short, both arrive as a
-  // click: keep it from closing the menu, so the row stays put and the fill can
-  // simply be tried again.
-  button.addEventListener("click", (event) => {
-    event.preventDefault();
-    event.stopPropagation();
-  });
-  return button;
-}
-
 function adminField(labelText, control) {
   const label = adminEl("label", "admin-field");
   label.append(adminEl("span", "admin-field-label", labelText), control);
@@ -125,7 +63,6 @@ function menuRoom(host) {
 function closeTopicMenus(keep) {
   for (const menu of document.querySelectorAll(".topic-admin-menu")) {
     if (menu === keep) continue;
-    menu.querySelector(".holding")?.dispatchEvent(new Event("cancelhold"));
     menu.hidden = true;
     const toggle = menu.parentElement?.querySelector(".topic-admin-toggle");
     if (toggle) toggle.setAttribute("aria-expanded", "false");
@@ -388,7 +325,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     const row = adminEl("div", "admin-controls");
     row.append(
       adminButton("Edit", "admin-button", () => openTopicForm(topic, null, before)),
-      holdButton("Delete", () => deleteTopic(topic))
+      adminButton("Delete", "admin-button admin-button-danger", () => deleteTopic(topic))
     );
     return row;
   }
@@ -484,7 +421,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     const row = adminEl("div", "admin-controls");
     row.append(
       adminButton("Edit", "admin-button", () => openItemForm(entry)),
-      holdButton("Delete", () => deleteItem(entry))
+      adminButton("Delete", "admin-button admin-button-danger", () => deleteItem(entry))
     );
     return row;
   }
