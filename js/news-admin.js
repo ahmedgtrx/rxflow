@@ -251,11 +251,48 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
   let topicTarget = { subjectId: "", branch: null, kind: "lecture" };
   let editingTopic = null;
 
-  function buildTopicForm() {
+  function createForm(name, placeholder, onSubmit) {
     const form = adminEl("form", "admin-form");
-    const id = adminInput("id", "hidden");
-    const title = adminInput("title", "text", "Thyroid, part 1");
+    const title = adminInput("title", "text", placeholder);
     title.required = true;
+    form.hidden = true;
+    form.append(
+      adminInput("id", "hidden"),
+      adminEl("h3", "admin-form-title", "New " + name),
+      adminField("Title", title)
+    );
+    form.addEventListener("submit", onSubmit);
+    return form;
+  }
+
+  function appendActions(form, label, close) {
+    const actions = adminEl("div", "admin-form-actions");
+    const save = adminEl("button", "primary-button", label);
+    save.type = "submit";
+    actions.append(save, adminButton("Cancel", "admin-button", close));
+    const status = adminEl("p", "admin-form-status");
+    status.setAttribute("role", "status");
+    form.append(actions, status);
+  }
+
+  function populateForm(form, entry, fields) {
+    form.reset();
+    for (const name of ["id", "title", ...fields]) {
+      form.elements[name].value = entry?.[name] ?? "";
+    }
+  }
+
+  function showForm(form, name, entry) {
+    form.querySelector(".admin-form-title").textContent = (entry ? "Edit " : "New ") + name;
+    formSay(form, "");
+    form.hidden = false;
+    say("");
+    form.elements.title.focus();
+    form.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+
+  function buildTopicForm() {
+    const form = createForm("topic", "Thyroid, part 1", submitTopicForm);
     const note = adminInput("note", "text", "Surgery · lecture 1 · lecture slides");
     const sources = adminEl("div", "admin-sources");
     sources.setAttribute("role", "group");
@@ -273,29 +310,15 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       );
       return panel;
     }
-    const heading = adminEl("h3", "admin-form-title", "New topic");
-    const status = adminEl("p", "admin-form-status");
-    status.setAttribute("role", "status");
-    const save = adminEl("button", "primary-button", "Save topic");
-    save.type = "submit";
-    const cancel = adminButton("Cancel", "admin-button", () => closeTopicForm());
-
     form.append(
-      id,
-      heading,
-      adminField("Title", title),
       adminField("What's covered", note),
       sources,
       sourcePanel("telegram", "Telegram", "https://t.me/...", "telegramSheetUrl", "telegramUrl"),
-      sourcePanel("drive", "Google Drive", "https://drive.google.com/...", "sheetUrl", "audioUrl"),
-      adminEl("div", "admin-form-actions"),
-      status
+      sourcePanel("drive", "Google Drive", "https://drive.google.com/...", "sheetUrl", "audioUrl")
     );
-    form.querySelector(".admin-form-actions").append(save, cancel);
-    form.hidden = true;
+    appendActions(form, "Save topic", closeTopicForm);
     // Reveal the first invalid field before the browser tries to focus it.
     form.noValidate = true;
-    form.addEventListener("submit", submitTopicForm);
     return form;
   }
 
@@ -306,23 +329,11 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     topicTarget = topic
       ? { subjectId: topic.subjectId, branch: topic.branch ?? null, kind: topic.kind }
       : target ?? topicTarget;
-    topicForm.reset();
-    topicForm.elements.id.value = topic?.id ?? "";
-    topicForm.elements.title.value = topic?.title ?? "";
-    topicForm.elements.note.value = topic?.note ?? "";
-    topicForm.elements.sheetUrl.value = topic?.sheetUrl ?? "";
-    topicForm.elements.audioUrl.value = topic?.audioUrl ?? "";
-    topicForm.elements.telegramSheetUrl.value = topic?.telegramSheetUrl ?? "";
-    topicForm.elements.telegramUrl.value = topic?.telegramUrl ?? "";
+    populateForm(topicForm, topic, ["note", "sheetUrl", "audioUrl", "telegramSheetUrl", "telegramUrl"]);
     const driveOnly = (topic?.sheetUrl || topic?.audioUrl) && !topic.telegramSheetUrl && !topic.telegramUrl;
     selectSource(topicForm, driveOnly ? "drive" : "telegram");
     (before ?? topicFormHome).before(topicForm);
-    topicForm.querySelector(".admin-form-title").textContent = topic ? "Edit topic" : "New topic";
-    formSay(topicForm, "");
-    topicForm.hidden = false;
-    say("");
-    topicForm.elements.title.focus();
-    topicForm.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    showForm(topicForm, "topic", topic);
   }
 
   function closeTopicForm() {
@@ -385,10 +396,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
   // ---- The subject news form ------------------------------------------------
 
   function buildItemForm() {
-    const form = adminEl("form", "admin-form");
-    const id = adminInput("id", "hidden");
-    const title = adminInput("title", "text", "Department books are on the Drive");
-    title.required = true;
+    const form = createForm("news entry", "Department books are on the Drive", submitItemForm);
     const choices = adminEl("fieldset", "admin-subjects");
     if (module) {
       choices.append(adminEl("legend", "admin-field-label", "Subjects"));
@@ -406,35 +414,19 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     body.placeholder = "One or two lines under the title.";
     const linkLabel = adminInput("linkLabel", "text", "Open the Drive");
     const linkUrl = adminInput("linkUrl", "url", "https://drive.google.com/...");
-    const heading = adminEl("h3", "admin-form-title", "New news entry");
-    const status = adminEl("p", "admin-form-status");
-    status.setAttribute("role", "status");
-    const save = adminEl("button", "primary-button", "Save news");
-    save.type = "submit";
-    const cancel = adminButton("Cancel", "admin-button", () => closeItemForm());
-
     form.append(
-      id,
-      heading,
-      adminField("Title", title),
       ...(module ? [choices] : []),
       adminEl("p", "admin-shared"),
       adminField("Body", body),
       adminField("Link label", linkLabel),
-      adminField("Link URL", linkUrl),
-      adminEl("div", "admin-form-actions"),
-      status
+      adminField("Link URL", linkUrl)
     );
-    form.querySelector(".admin-form-actions").append(save, cancel);
-    form.hidden = true;
-    form.addEventListener("submit", submitItemForm);
+    appendActions(form, "Save news", closeItemForm);
     return form;
   }
 
   function openItemForm(entry) {
-    itemForm.reset();
-    itemForm.elements.id.value = entry?.id ?? "";
-    itemForm.elements.title.value = entry?.title ?? "";
+    populateForm(itemForm, entry, ["body", "linkLabel", "linkUrl"]);
     const tags = entry?.subjectIds ?? [];
     for (const box of itemForm.querySelectorAll("[name=subjectIds]")) {
       box.checked = entry ? tags.includes(box.value) : subjects.length === 1;
@@ -444,16 +436,8 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     const hint = itemForm.querySelector(".admin-shared");
     hint.hidden = !otherSubjects.length;
     hint.textContent = "This announcement also appears in other modules. Changes apply everywhere.";
-    itemForm.elements.body.value = entry?.body ?? "";
-    itemForm.elements.linkLabel.value = entry?.linkLabel ?? "";
-    itemForm.elements.linkUrl.value = entry?.linkUrl ?? "";
     itemForm.dataset.position = String(entry?.position ?? "");
-    itemForm.querySelector(".admin-form-title").textContent = (entry ? "Edit " : "New ") + itemName;
-    formSay(itemForm, "");
-    itemForm.hidden = false;
-    say("");
-    itemForm.elements.title.focus();
-    itemForm.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    showForm(itemForm, itemName, entry);
   }
 
   function closeItemForm() {

@@ -1,4 +1,33 @@
 * { box-sizing: border-box; }
+@media (pointer: coarse) {
+  html { overscroll-behavior-y: none; }
+}
+.release-notice {
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px 4px 16px;
+  border-radius: 24px;
+  background: #172e35;
+  color: white;
+  font-size: 14px;
+  white-space: nowrap;
+  box-shadow: 0 4px 16px #0003;
+}
+.release-notice button {
+  background: transparent;
+  border: 0;
+  color: #96f8dd;
+  font: inherit;
+  font-weight: 700;
+  padding: 8px;
+  cursor: pointer;
+}
 .rx-app {
   --page-width: 1296px;
   --gutter: clamp(16px, 4vw, 48px);
@@ -463,6 +492,8 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .photo-controls { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; font-size: 14px; }
 .photo-controls input { width: min(100%, 235px); }
 .profile-settings h2 { margin: 0; padding: 16px 18px; }
+.profile-update { padding: 15px 18px; border-top: 1px solid var(--line); }
+.profile-update small { display: block; margin-top: 6px; color: var(--muted); }
 .profile-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; border-top: 1px solid var(--line); padding: 15px 18px; }
 .profile-row small { display: block; color: var(--muted); }
 .profile-row input:disabled { opacity: .55; }
@@ -944,8 +975,8 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .news-app .admin-form input,
 .news-app .admin-form select,
 .news-app .admin-form textarea,
-.news-app .admin-add-form input {
-  width: 100%;
+.news-app .admin-add-form input,
+.news-app .admin-add-form select {
   min-height: 38px;
   padding: 8px 10px;
   border: 1px solid var(--line);
@@ -955,6 +986,7 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   font: inherit;
   font-size: .9375rem;
 }
+.news-app .admin-form :is(input, select, textarea) { width: 100%; }
 .news-app .admin-form textarea { resize: vertical; }
 .news-app .admin-form-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
 .news-app .admin-form-status { margin: 0; color: var(--muted); font-size: .8125rem; min-height: 1em; }
@@ -975,18 +1007,7 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .news-app .admin-owner-tag { flex: none; padding: 2px 9px; border-radius: 999px; background: var(--soft); color: var(--accent); font-size: .75rem; font-weight: 700; }
 .news-app .admin-add-form { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 19px 18px; }
 .news-app .admin-add-form input { flex: 1 1 200px; width: auto; }
-.news-app .admin-add-form select {
-  flex: 0 0 auto;
-  width: auto;
-  min-height: 38px;
-  padding: 8px 10px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--surface);
-  color: var(--text);
-  font: inherit;
-  font-size: .9375rem;
-}
+.news-app .admin-add-form select { flex: 0 0 auto; width: auto; }
 .news-app .admin-add-form .admin-form-status { flex: 1 1 100%; }
 .news-app .admin-scope { flex: none; color: var(--muted); font-size: .8125rem; }
 
@@ -1365,4 +1386,63 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   .tab-pill { transition: none; }
   /* No fill to watch: the press shows the end state at once instead. */
   .news-app .topic-admin-menu .admin-button-danger { transition: none; }
+}
+
+/* Library topic order controls are siblings of the checkbox and editor. */
+.module-progress .movable-topic {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  align-items: start;
+  gap: 4px;
+}
+.module-progress .topic-grip {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.module-progress .topic-grip::before {
+  content: "";
+  width: 14px;
+  height: 21px;
+  background: radial-gradient(circle, currentColor 1.6px, transparent 2px) 0 0 / 7px 7px;
+}
+.module-progress .topic-grip:is(:hover, :focus-visible, [aria-pressed="true"]) {
+  color: var(--accent);
+  background-color: var(--soft);
+}
+.module-progress .topic-grip:disabled { opacity: .4; cursor: default; touch-action: auto; }
+.module-progress.saving-topic-order .topic-grip { cursor: progress; opacity: .55; }
+.module-progress .ordering-topics { overflow-anchor: none; user-select: none; }
+.module-progress .ordering-topics .moving-topic {
+  position: relative;
+  z-index: 2;
+  background: var(--surface);
+  border-radius: 10px;
+  box-shadow: 0 5px 18px #0002, 0 0 0 1px var(--accent);
+}
+.module-progress .moving-topic .topic-grip { cursor: grabbing; }
+@media (prefers-reduced-motion: no-preference) {
+  .module-progress .ordering-topics .movable-topic:not(.moving-topic) {
+    transition: transform 160ms ease-out;
+  }
+}
+.module-progress .topic-order-error {
+  position: sticky;
+  bottom: 12px;
+  z-index: 3;
+  padding: 10px;
+  background: var(--surface);
+  color: var(--error);
+  border: 1px solid currentColor;
+  border-radius: 8px;
 }

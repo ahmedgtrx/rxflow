@@ -1,5 +1,10 @@
 const startButton = document.getElementById("start-btn");
 rxAuthReady.then(() => {
+  if (!authFailed && rxSession && isInstalledApp()) {
+    location.replace(dashboardUrl(landingDestination() || lastStudyPage()));
+    return;
+  }
+  document.documentElement.classList.remove("app-starting");
   startButton.disabled = false;
   if (authFailed) {
     startButton.textContent = "Retry sign-in";

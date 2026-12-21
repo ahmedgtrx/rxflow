@@ -141,14 +141,17 @@ body.landing-home {
 }
 .landing-home #laptop { filter: drop-shadow(0 0 7px #73ffd633); }
 .landing-home #student-head .rim-light { filter: drop-shadow(0 0 5px #73ffd6); }
-@media (prefers-reduced-motion: no-preference) {
-  .landing-home .hero-description { animation: landing-rise 650ms 160ms ease-out both; }
+.landing-home .creator-photo { z-index: 1; }
+.landing-home .creator-reveal { clip-path: inset(-8px -8px -8px -10px); }
+.landing-home .creator-byline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 .landing-home .premium-visual {
   max-width: none;
   max-height: 48svh;
   margin: 0 auto 12px;
-  animation: landing-rise 700ms ease-out both;
 }
 .landing-actions {
   display: flex;
@@ -183,23 +186,11 @@ body.landing-home {
 .landing-home #start-btn.google-sign-in::before { display: none; }
 .landing-home .hero-credit {
   margin: 16px 0 0;
-  animation: landing-rise 700ms 160ms ease-out both;
 }
 .landing-home .landing-signin:focus-visible,
 .landing-home .rx-creator:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 4px;
-}
-@keyframes landing-rise {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .landing-home .premium-visual,
-  .landing-home .hero-credit {
-    animation: none;
-    opacity: 1;
-  }
 }
 @media (max-width: 740px) {
   .landing-home .premium-visual { width: calc(100% + 32px); margin-inline: -16px; }

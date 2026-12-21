@@ -117,9 +117,9 @@ async function startSession() {
     const { data, error } = await supabaseClient.auth.getSession();
     if (error) throw error;
     rxSession = data.session;
-    await reconcileDevicePush(rxSession?.user.id);
     const page = location.pathname.split("/").pop() || "index.html";
     if (!rxSession) {
+      await reconcileDevicePush();
       cacheNavigationProfile(null);
       if (!["index.html", "auth-callback.html"].includes(page)) {
         const next = page + location.search + location.hash;
@@ -128,11 +128,13 @@ async function startSession() {
       return;
     }
     const user = rxSession.user;
+    const pushReady = reconcileDevicePush(user.id);
     supabaseClient.auth.onAuthStateChange?.((event, session) => {
       if (event === "SIGNED_OUT" || (session && session.user.id !== user.id)) {
         cacheNavigationProfile(null);
         rxSession = rxProfile = null;
-        void reconcileDevicePush(session?.user.id).then(() => location.replace("index.html"));
+        void pushReady.then(() => reconcileDevicePush(session?.user.id))
+          .then(() => location.replace("index.html"));
       }
     });
     window.addEventListener("pageshow", async (event) => {
@@ -143,7 +145,16 @@ async function startSession() {
         location.replace("index.html");
       }
     });
-    rxProfile = await loadProfile(user);
+    // Fetch the profile during device cleanup, but finish cleanup even on failure.
+    let profile;
+    try {
+      profile = await loadProfile(user);
+    } finally {
+      await pushReady;
+    }
+    if (rxSession?.user.id !== user.id) return;
+    rxProfile = profile;
+    if (isInstalledApp() && studyDestination(page)) trackStudyPage(user.id);
     if (typeof initializeNavigation === "function") initializeNavigation();
   } catch (error) {
     authFailed = true;
@@ -158,6 +169,59 @@ async function startSession() {
 function studyDestination(value) {
   return /^(home|library|lecture|news|exams|exam-practice|profile)(\.html)?([?#]|$)/.test(value)
     ? value : "";
+}
+
+function isInstalledApp() {
+  return window.top === window && (matchMedia("(display-mode: standalone)").matches || navigator.standalone);
+}
+
+function trackStudyPage(userId) {
+  const version = "__RXFLOW_RELEASE__";
+  let checking = false;
+  async function checkRelease() {
+    if (checking || version.startsWith("__") || document.querySelector(".release-notice")) return;
+    checking = true;
+    try {
+      const response = await fetch("/release.json", { cache: "no-store", signal: AbortSignal.timeout(10000) });
+      if (!response.ok) return;
+      const latest = await response.json();
+      if (!latest.version || latest.version === version || rxSession?.user.id !== userId) return;
+
+      const notice = document.createElement("div");
+      notice.className = "release-notice";
+      notice.setAttribute("role", "status");
+      notice.innerHTML = 'Update available <button type="button">Refresh</button> <button type="button" aria-label="Dismiss update">×</button>';
+      const [refresh, dismiss] = notice.querySelectorAll("button");
+      refresh.onclick = () => location.reload();
+      dismiss.onclick = () => notice.remove();
+      document.body.append(notice);
+    } catch { /* Offline or interrupted. Keep the study session open. */ }
+    finally { checking = false; }
+  }
+
+  function savePage() {
+    if (rxSession?.user.id !== userId) return;
+    const page = location.pathname.split("/").pop();
+    const destination = studyDestination(page + location.search + location.hash);
+    if (!destination) return;
+    try { localStorage.setItem("rxflow:last-page:" + userId, destination); } catch {}
+  }
+
+  savePage();
+  window.addEventListener("pageshow", savePage);
+  window.addEventListener("hashchange", savePage);
+  // Library tabs and semester switches update the URL without loading a page.
+  window.navigation?.addEventListener("currententrychange", savePage);
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) savePage();
+    else checkRelease();
+  });
+}
+
+function lastStudyPage() {
+  try {
+    return studyDestination(localStorage.getItem("rxflow:last-page:" + rxSession.user.id));
+  } catch { return ""; }
 }
 
 function landingDestination() {

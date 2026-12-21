@@ -4,6 +4,7 @@
 import { enterView } from "./view-tabs.js";
 import { celebrate, playRecording } from "./tracker-effects.js";
 import { studyIcon } from "./study-icons.js";
+import { createTopicReorder } from "./topic-reorder.js";
 
 export function createModuleProgress(semester, lectures, aliases = {}) {
   const topicProgress = progressStore("topic", semester);
@@ -170,7 +171,12 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
       const subjectNews = panel.querySelector(".subject-news");
       let topics, items;
       let editor;
+      let reorder;
       if (canEdit) {
+        reorder = createTopicReorder(panel, async (original, ordered) => {
+          await data.ensureStored();
+          await reorderTopics(semester, original, ordered);
+        }, reload);
         editor = createBulletinEditor({ semester, module, getData: () => data, reload, statusHost: panel });
         editor.attachTopics(list);
         editor.attachItems(subjectNews.querySelector(".news-actions"), feed);
@@ -210,6 +216,7 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
 
       function selectSection(active) {
         if (active === activeSection) return;
+        reorder?.cancel();
         const previous = activeSection;
         activeSection = active;
         previous?.container.querySelector("audio")?.pause();
@@ -236,6 +243,7 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
       }
 
       function renderTopics() {
+        reorder?.cancel();
         activeSection = null;
         list.replaceChildren();
         sidebar.replaceChildren();
@@ -262,7 +270,9 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
           const sharedExam = scope && group.topics.every(topic => topic.examScope === scope) && topicExamLabel(scope);
           for (const topic of group.topics) {
             const menu = editor?.topicMenu(topic, topicList);
-            topicList.append(renderBulletinTopic(topic, topicProgress, menu, sharedExam));
+            const row = renderBulletinTopic(topic, topicProgress, menu, sharedExam);
+            reorder?.attach(row, topic, group.topics.length);
+            topicList.append(row);
           }
           if (!group.topics.length) topicList.append(createTextElement("li", "No covered topics yet."));
           container.append(topicList);

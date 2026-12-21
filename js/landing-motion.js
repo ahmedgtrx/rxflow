@@ -46,6 +46,36 @@
   art.querySelectorAll("#doodles > g").forEach(enableDrag);
 
   // Each curve samples the same rising current at a different phase.
+  function revealBranches() {
+    const paths = art.querySelectorAll("#wisps path:not(#outgoing-wisp)");
+    const intro = gsap.timeline({ delay: .15 });
+    gsap.set(paths, {
+      attr: { pathLength: 100 }, strokeDasharray: "100 104", strokeDashoffset: 102
+    });
+
+    // Both branches reach their junction before the shared line starts.
+    function draw(id, start, end) {
+      intro.to("#" + id, {
+        strokeDashoffset: 0, duration: end - start, ease: "none", autoRound: false
+      }, start);
+    }
+    draw("phone-wisp", 0, 1.2);
+    draw("play-wisp", .04, .64);
+    draw("list-wisp", .36, .64);
+    draw("left-join", .64, 1.2);
+    draw("folder-wisp", .1, .7);
+    draw("brain-wisp", .46, .7);
+    draw("lower-join", .7, 1.2);
+    draw("pdf-wisp", .12, .95);
+    draw("plane-wisp", .69, .95);
+    draw("upper-join", .95, 1.2);
+    draw("calendar-wisp", .18, .91);
+    draw("bell-wisp", .62, .91);
+    draw("base-join", .91, 1.2);
+    draw("r-join", 1.2, 1.34);
+    intro.set(paths, { clearProps: "strokeDasharray,strokeDashoffset" });
+  }
+
   function animateSteam(context) {
     const ink = context.createLinearGradient(0, 110, 0, 8);
     ink.addColorStop(0, "rgba(251,233,205,0)");
@@ -70,8 +100,60 @@
     };
   }
 
+  // Retain whitespace and inline markup so the browser still chooses line breaks.
+  function words(element) {
+    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    const spans = [];
+    for (const node of nodes) {
+      node.replaceWith(...node.data.split(/(\s+)/).map(part => {
+        if (!part.trim()) return part;
+        const span = document.createElement("span");
+        span.style.display = "inline-block";
+        span.textContent = part;
+        spans.push(span);
+        return span;
+      }));
+    }
+    return spans;
+  }
+
+  function revealCopy() {
+    const description = document.querySelector(".hero-description");
+    const creator = document.querySelector(".hero-credit .rx-creator");
+    const intro = words(description);
+    const byline = creator.querySelector(".creator-byline");
+    gsap.from(intro, { opacity: 0, duration: .38, ease: "power2.out", delay: .28, stagger: .068 });
+
+    const roll = gsap.timeline({ paused: true })
+      .from(creator.querySelector(".creator-photo"), {
+        x: -180, rotation: -720, opacity: 0, duration: .94, ease: "power3.out"
+      })
+      .from(byline, { xPercent: -100, x: -16, duration: 1.05, ease: "expo.out" });
+
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        observer.disconnect();
+        roll.play();
+      }
+    });
+    observer.observe(creator);
+    const finish = () => roll.progress(1);
+    creator.addEventListener("focus", finish);
+    return () => {
+      observer.disconnect();
+      creator.removeEventListener("focus", finish);
+      for (const span of intro) span.replaceWith(span.textContent);
+      description.normalize();
+      creator.normalize();
+    };
+  }
+
   const media = gsap.matchMedia();
   media.add("(prefers-reduced-motion: no-preference)", () => {
+    const resetCopy = revealCopy();
+    revealBranches();
     let draw;
     const context = art.querySelector("#steam").getContext("2d");
     if (context) {
@@ -110,6 +192,7 @@
       ease: "sine.inOut"
     });
     return () => {
+      resetCopy();
       if (!draw) return;
       gsap.ticker.remove(draw);
       context.clearRect(0, 0, 105, 115);

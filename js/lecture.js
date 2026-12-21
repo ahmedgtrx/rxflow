@@ -27,8 +27,8 @@ function setupLectureViews(semester, lectureId) {
     mcqPanel.replaceChildren(status);
 
     try {
-      const bank = await loadPracticeQuestions(semester);
-      const questions = bank.filter(question => question.lectureIds.includes(lectureId));
+      const bank = await loadPracticeBank(semester);
+      const questions = withUniqueOptionLists(bank.filter(question => question.lectureIds?.includes(lectureId)));
       if (questions.length === 0) {
         status.textContent = "No MCQs for this lecture yet.";
         return;

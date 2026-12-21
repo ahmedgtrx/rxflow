@@ -76,6 +76,19 @@ function mixedStoreKey(moduleTitle, questions, key = questionKey) {
   return `mixed|${moduleTitle}|${questions.length}|${hash}`;
 }
 
+// Older sessions used the selection before duplicate questions were removed.
+function migrateMixedAnswers(moduleTitle, pickedQuestions, storeKey) {
+  const key = getSelectedSemester() === "402" ? oldPromptKey : questionKey;
+  const oldKey = mixedStoreKey(moduleTitle, pickedQuestions, key);
+  if (oldKey === storeKey) return;
+  try {
+    const imported = localStorage.getItem(accountKey("rxflow-mcq-answers:" + oldKey));
+    if (imported && !localStorage.getItem(answersKey(storeKey))) {
+      localStorage.setItem(answersKey(storeKey), imported);
+    }
+  } catch { /* Local storage is optional. */ }
+}
+
 // One row per set, named "Subject · Topic" from the source names in the bank.
 function groupCollections(questions, subjectTitle, moduleTitle) {
   const groups = new Map();
@@ -100,9 +113,10 @@ function groupCollections(questions, subjectTitle, moduleTitle) {
 }
 
 function groupModuleQuestions(bank, module, lectureIds) {
-  const questions = bank.filter(question => question.moduleId
+  const matching = bank.filter(question => question.moduleId
     ? question.moduleId === module.id
-    : question.lectureIds?.some(id => lectureIds.has(id))).filter(isSessionQuestion);
+    : question.lectureIds?.some(id => lectureIds.has(id)));
+  const questions = withUniqueOptionLists(matching).filter(isSessionQuestion);
   const subjectByLecture = new Map(module.lectures.map(lecture => [
     lecture.id,
     lecture.subject?.id ?? lecture.subjectId
@@ -224,10 +238,6 @@ function createMixedPractice(subjects, moduleTitle, quiz, onExit, onStart, makeD
     }
   }
 
-  function selectedQuestions() {
-    return boxes.filter(entry => entry.box.checked).flatMap(entry => entry.questions);
-  }
-
   form.addEventListener("submit", event => {
     event.preventDefault();
     const picked = boxes.filter(entry => entry.box.checked);
@@ -236,19 +246,10 @@ function createMixedPractice(subjects, moduleTitle, quiz, onExit, onStart, makeD
       return;
     }
     message.textContent = "";
-    const pickedQuestions = selectedQuestions();
+    const pickedQuestions = picked.flatMap(entry => entry.questions);
     const questions = shuffleQuestions(uniqueQuestions(pickedQuestions));
     const storeKey = mixedStoreKey(moduleTitle, questions);
-    const oldKey = mixedStoreKey(moduleTitle, pickedQuestions, q =>
-      getSelectedSemester() === "402" ? oldPromptKey(q) : questionKey(q));
-    if (oldKey !== storeKey) {
-      try {
-        const imported = localStorage.getItem(accountKey("rxflow-mcq-answers:" + oldKey));
-        if (imported && !localStorage.getItem(answersKey(storeKey))) {
-          localStorage.setItem(answersKey(storeKey), imported);
-        }
-      } catch { /* Local storage is optional. */ }
-    }
+    migrateMixedAnswers(moduleTitle, pickedQuestions, storeKey);
     onStart();
     openModuleQuiz(quiz, `${moduleTitle} · Mixed practice (${picked.length} ${picked.length === 1 ? "topic" : "topics"})`, questions, onExit, {
       topicOf: question => labelByQuestion.get(question) ?? question.subtopic ?? "NL",
@@ -308,8 +309,13 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     return control;
   }
 
-  const back = button("← Back to module", () => {
+  function disconnectFeed() {
     feedObserver?.disconnect();
+    feedObserver = null;
+  }
+
+  const back = button("← Back to module", () => {
+    disconnectFeed();
     quiz.hidden = true;
     quiz.replaceChildren();
     onExit();
@@ -327,10 +333,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
   }
 
   function showSummary() {
-    if (feedObserver) {
-      feedObserver.disconnect();
-      feedObserver = null;
-    }
+    disconnectFeed();
     const heading = openHeading("Practice complete");
     const correct = questions.filter(isCorrect).length;
     const incorrect = questions.filter(question => question.correctOptionId && answers.has(question) && !isCorrect(question)).length;
@@ -378,10 +381,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
   }
 
   function showFeed() {
-    if (feedObserver) {
-      feedObserver.disconnect();
-      feedObserver = null;
-    }
+    disconnectFeed();
 
     const heading = openHeading("MCQ practice");
     const top = document.createElement("div");
@@ -437,10 +437,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
       }
 
       if (rendered >= questions.length) {
-        if (feedObserver) {
-          feedObserver.disconnect();
-          feedObserver = null;
-        }
+        disconnectFeed();
         sentinel.remove();
       }
     }
@@ -449,7 +446,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     quiz.append(top, bar, feed, sentinel);
     renderChunk();
 
-    if (typeof IntersectionObserver === "function") {
+    if (rendered < questions.length && typeof IntersectionObserver === "function") {
       feedObserver = new IntersectionObserver(entries => {
         if (entries.some(entry => entry.isIntersecting)) renderChunk();
       }, { rootMargin: "800px 0px" });

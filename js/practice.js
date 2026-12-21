@@ -262,15 +262,20 @@ function withUniqueOptionLists(questions) {
   return questions.map(withUniqueOptions);
 }
 
-async function loadPracticeQuestions(semester) {
+// Resolve references before filtering since the original may belong to another lecture.
+async function loadPracticeBank(semester) {
   await loadScript(`content/${semester}/mcqs.js`);
-  if (Array.isArray(window.practiceQuestions)) return withUniqueOptionLists(resolvePlacements(window.practiceQuestions));
+  if (Array.isArray(window.practiceQuestions)) return resolvePlacements(window.practiceQuestions);
 
   const legacyBank = window.lectureMcqs;
   if (!legacyBank || typeof legacyBank !== "object" || Array.isArray(legacyBank)) {
     throw new Error("Invalid MCQ bank.");
   }
-  return withUniqueOptionLists(Object.entries(legacyBank).flatMap(([lectureId, questions]) =>
+  return Object.entries(legacyBank).flatMap(([lectureId, questions]) =>
     questions.map(question => ({ ...question, lectureIds: [lectureId] }))
-  ));
+  );
+}
+
+async function loadPracticeQuestions(semester) {
+  return withUniqueOptionLists(await loadPracticeBank(semester));
 }

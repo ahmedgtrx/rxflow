@@ -123,6 +123,9 @@ async function loadNewsFromStore(semester) {
   };
 }
 
+// Keep the loaded order separate from any drag preview.
+const bulletinTopics = new Map();
+
 // Both pages use the same original bulletin until it has been imported.
 async function loadBulletin(semester) {
   const stored = await loadNewsFromStore(semester);
@@ -132,14 +135,19 @@ async function loadBulletin(semester) {
   const original = (useOriginal || needsImport)
     ? await loadSemesterData(semester, "news", "newsDataBySemester", "News")
     : null;
+  const bulletin = useOriginal ? original : stored;
+  bulletinTopics.set(semester, bulletin.topics.map(topic => ({ ...topic })));
   return {
-    ...(useOriginal ? original : stored),
+    ...bulletin,
     useOriginal,
     writable: Boolean(stored),
     canImport: needsImport && (original.items.length || original.topics.length),
     async ensureStored() {
       if (!needsImport) return;
       await seedNewsStore(original, semester);
+      if (useOriginal) {
+        bulletinTopics.set(semester, original.topics.map(topic => topicFromRow(topicToRow(topic, semester))));
+      }
       needsImport = false;
     }
   };
@@ -154,13 +162,66 @@ async function seedNewsStore(data, semester) {
   if (error) throw new Error("News import failed. Check the database setup and retry.");
 }
 
+// Section boundaries depend on catalog aliases and branches that aren't in
+// Postgres. Rebuild the Library's modules and use the same coverage rules.
+function matchesCoveredSection(semester, topics, ids) {
+  const catalog = window.libraryCatalog;
+  if (catalog?.semester !== semester) return false;
+  const { subjects = [], lectures, aliases = {} } = catalog;
+  const byId = new Map(lectures.map(lecture => [lecture.id, lecture]));
+  const bySubject = new Map(subjects.map(subject => [subject.id, subject]));
+  const modules = new Map();
+  for (const lecture of lectures) {
+    const subject = bySubject.get(lecture.subjectId) ?? lecture.subject;
+    const key = (lecture.module ?? subject).id;
+    if (!modules.has(key)) modules.set(key, { subjects: [], lectures: [] });
+    const group = modules.get(key);
+    group.lectures.push(lecture);
+    if (!group.subjects.some(item => item.id === subject.id)) group.subjects.push(subject);
+  }
+  for (const subject of subjects) {
+    if (!modules.has(subject.id)) modules.set(subject.id, { subjects: [subject], lectures: [] });
+  }
+  for (const group of modules.values()) {
+    const members = moduleTopics(group, topics, aliases);
+    if (!members.some(topic => topic.id === ids[0])) continue;
+    const sections = groupCoveredTopics(group.subjects, members, byId, aliases, true);
+    if (sections.some(section => section.topics.length === ids.length &&
+      section.topics.every((topic, index) => topic.id === ids[index]))) return true;
+  }
+  return false;
+}
+
+async function reorderTopics(semester, originalIds, orderedIds) {
+  const topics = bulletinTopics.get(semester);
+  const valid = ids => Array.isArray(ids) && ids.length >= 2 &&
+    ids.every(id => typeof id === "string" && id.trim()) && new Set(ids).size === ids.length;
+  if (!topics || !valid(originalIds) || !valid(orderedIds) ||
+      originalIds.length !== orderedIds.length || !orderedIds.every(id => originalIds.includes(id)) ||
+      !matchesCoveredSection(semester, topics, originalIds)) {
+    throw new Error("Check the section and refresh before reordering topics.");
+  }
+  const { error } = await supabaseClient.rpc("reorder_topics", {
+    p_semester: semester,
+    p_original_ids: originalIds,
+    p_ordered_ids: orderedIds,
+    p_snapshot: topics.map(topic => [topic.id, topic.subjectId || "", topic.branch || "", topic.lectureId || ""])
+  });
+  if (error?.code === "PT409") throw new Error("Topics changed. Refresh and try again.");
+  if (error) throw new Error(`Topic order was not saved: ${error.message}`);
+}
+
 async function saveNewsTopic(topic, semester) {
   if (!telegramSheetsAvailable && topic.telegramSheetUrl && topic.sheetUrl) {
     throw new Error("Saving both lecture links requires the topic links database update. Your changes are still here.");
   }
-  const { error } = await supabaseClient
-    .from("news_topics")
-    .upsert(topicToRow(topic, semester), { onConflict: "id" });
+  const { id, position, ...fields } = topicToRow(topic, semester);
+  const existing = bulletinTopics.get(semester)?.some(entry => entry.id === id);
+  const table = supabaseClient.from("news_topics");
+  // A form may predate another editor's reorder. Only inserts set position.
+  const { error } = existing
+    ? await table.update(fields).eq("id", id).eq("semester", semester).eq("hidden", false).select("id").single()
+    : await table.insert({ id, position, ...fields });
   if (error) throw new Error(`The topic was not saved: ${error.message}`);
 }
 

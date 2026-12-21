@@ -15,6 +15,23 @@
     <link rel="stylesheet" href="css/install.css">
     <script defer src="js/install.js"></script>
     <script src="js/theme-init.js"></script>
+    <script>
+      // Keep the landing page out of the first frame while checking sign-in.
+      if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) {
+        document.documentElement.classList.add("app-starting");
+        setTimeout(() => document.documentElement.classList.remove("app-starting"), 8000);
+      }
+    </script>
+    <style>
+      .app-starting .landing { visibility: hidden; }
+      .app-starting body::before {
+        content: "Opening RxFlow...";
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+      }
+    </style>
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc" crossorigin="anonymous"></script>
     <script defer src="js/landing-motion.js"></script>
     <link rel="stylesheet" href="css/theme.css">
@@ -25,7 +42,7 @@
     <div class="landing">
       <header class="landing-top">
         <div class="landing-actions">
-          <button class="landing-signin" type="button" id="start-btn" disabled>Checking sign-in…</button>
+          <button class="landing-signin" type="button" id="start-btn" disabled>Checking sign-in&hellip;</button>
         </div>
       </header>
       <main class="premium-hero">
@@ -80,9 +97,11 @@
                   <path id="brain-wisp" d="M203 280 Q220 285 232 282"/>
                   <path id="calendar-wisp" d="M202 348 C263 368 275 326 295 277"/>
                   <path id="bell-wisp" d="M265 309 Q283 299 295 277"/>
-                  <path d="M298 201 Q309 222 327 231 M227 205 C257 229 282 207 327 231
-                           M232 282 C262 257 301 268 327 231 M295 277 Q307 246 327 231"/>
-                  <path d="M327 231 Q335 230 345 232" stroke-width="2.7"/>
+                  <path id="upper-join" d="M298 201 Q309 222 327 231"/>
+                  <path id="left-join" d="M227 205 C257 229 282 207 327 231"/>
+                  <path id="lower-join" d="M232 282 C262 257 301 268 327 231"/>
+                  <path id="base-join" d="M295 277 Q307 246 327 231"/>
+                  <path id="r-join" d="M327 231 Q335 230 345 232" stroke-width="2.7"/>
                   <path id="outgoing-wisp" stroke-width="2.4" d="M504 239 C551 238 550 209 586 210 S617 217 644 205"/>
                 </g>
                 <use href="#wisps" filter="url(#soft-ink)" opacity=".85"/>
@@ -190,8 +209,12 @@
           <p class="hero-credit">
             <a class="rx-creator" href="ahmed.html">
               <span class="creator-photo"><img src="assets/creator/ahmed.webp" width="1086" height="1448" alt="" decoding="async" loading="lazy"></span>
-              <span>Meet the <span class="creator-ink">student<svg aria-hidden="true" viewBox="0 0 70 7" fill="none"><path d="M2 5Q27 -.5 68 2.5Q50 2 24 5.6" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg></span> behind RxFlow</span>
-              <span class="creator-more" aria-hidden="true"></span>
+              <span class="creator-reveal">
+                <span class="creator-byline">
+                  <span>Meet the <span class="creator-ink">student<svg aria-hidden="true" viewBox="0 0 70 7" fill="none"><path d="M2 5Q27 -.5 68 2.5Q50 2 24 5.6" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg></span> behind RxFlow</span>
+                  <span class="creator-more" aria-hidden="true"></span>
+                </span>
+              </span>
             </a>
           </p>
         </div>

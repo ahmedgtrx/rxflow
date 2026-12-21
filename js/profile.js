@@ -106,7 +106,24 @@ function wireButtons() {
     }
   };
   document.getElementById("sign-out").onclick = signOutNow;
+  document.getElementById("check-updates").onclick = checkForUpdates;
   document.getElementById("profile-night").onchange = event => setNightMode(event.target.checked);
+}
+
+async function checkForUpdates(event) {
+  const button = event.currentTarget;
+  const status = document.getElementById("update-status");
+  button.disabled = true;
+  status.textContent = "Checking for updates…";
+  try {
+    // Avoid replacing a working screen with an offline error.
+    const response = await fetch(location.href, { cache: "no-cache", signal: AbortSignal.timeout(10000) });
+    if (!response.ok) throw new Error("Profile unavailable");
+    location.reload();
+  } catch {
+    status.textContent = "Could not reach RxFlow. Check your connection and try again.";
+    button.disabled = false;
+  }
 }
 
 // Older releases used browser-wide keys with no owner. Only claim them on

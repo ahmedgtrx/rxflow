@@ -38,6 +38,7 @@ whenSignedIn(async () => {
   const completed = progress.ids;
   const progressUpdates = [];
   let practiceRequest;
+  let youtubeRequest;
   let moduleProgress;
 
   function groupLectures(lectures, getGroup) {
@@ -54,6 +55,8 @@ whenSignedIn(async () => {
   // so a row can never disagree with the panel.
   function onProgress(write) {
     progressUpdates.push(write);
+    // A tab opened later needs the current counts even if no more updates arrive.
+    write();
   }
 
   function updateProgress() {
@@ -214,7 +217,7 @@ whenSignedIn(async () => {
 
   function loadModuleQuestions() {
     if (!practiceRequest) {
-      practiceRequest = loadPracticeQuestions(semester).catch(error => {
+      practiceRequest = loadPracticeBank(semester).catch(error => {
         practiceRequest = undefined;
         throw error;
       });
@@ -222,7 +225,7 @@ whenSignedIn(async () => {
     return practiceRequest;
   }
 
-  function createModule(module, returnLecture, youtube, infographics, destination) {
+  function createModule(module, returnLecture, infographics, destination) {
     // A subject the class studies can be in the library before it has a single
     // lecture in it: its Covered in uni tracker is still the reason to open it.
     const lectureCount = module.lectures.length ? `${module.lectures.length} lectures` : "no lectures yet";
@@ -242,7 +245,6 @@ whenSignedIn(async () => {
     const requestedView = destination?.section === "subject-news" ? "news" : params.get("view");
     const initial = requested && ["progress", "news", "infographics", "lectures", "mcqs"].includes(requestedView)
       ? requestedView : "progress";
-    const infographicFiles = moduleInfographicFiles(module, infographics);
     // Covered in uni opens first: it is what a student comes back to between
     // lectures, and the sheets sit right behind it.
     const tabs = mountTabs(switcher, [
@@ -250,9 +252,7 @@ whenSignedIn(async () => {
       { value: "news", label: "News" },
       {
         value: "infographics", title: "Infographics", icon: moduleViewIcons.infographics,
-        attributes: {
-          "aria-label": `Infographics, ${infographicFiles.length} ${infographicFiles.length === 1 ? "file" : "files"}`
-        }
+        attributes: { "aria-label": "Infographics" }
       },
       { value: "lectures", label: "Lectures", icon: moduleViewIcons.lectures },
       { value: "mcqs", label: "MCQs", icon: moduleViewIcons.examPractice }
@@ -289,19 +289,30 @@ whenSignedIn(async () => {
     row.details.addEventListener("toggle", () => {
       if (!row.details.open) progressPanel.querySelector("audio")?.pause();
     });
-    const infographicsPanel = createInfographicsPanel(infographicFiles);
+    const infographicsPanel = document.createElement("div");
+    showSkeleton(infographicsPanel, "Loading infographics…");
+    infographics.then(data => {
+      const files = moduleInfographicFiles(module, data);
+      tabs.update("infographics", { attributes: {
+        "aria-label": `Infographics, ${files.length} ${files.length === 1 ? "file" : "files"}`
+      } });
+      infographicsPanel.replaceChildren(createInfographicsPanel(files));
+    });
     const lecturesPanel = document.createElement("div");
     const practicePanel = document.createElement("div");
     practicePanel.className = "practice-setup";
-    for (const subject of module.subjects) {
-      // A module that holds one subject would only repeat its own name: put that
-      // subject's contents on the module row instead of a second toggle.
-      lecturesPanel.append(module.subjects.length === 1
-        ? createSubjectContent(module, subject, returnLecture)
-        : createSubject(module, subject, returnLecture));
+    async function loadLectures() {
+      if (lecturesPanel.childElementCount) return;
+      for (const subject of module.subjects) {
+        lecturesPanel.append(module.subjects.length === 1
+          ? createSubjectContent(module, subject, returnLecture)
+          : createSubject(module, subject, returnLecture));
+      }
+      youtubeRequest ??= loadSemesterData(semester, "youtube", "libraryYoutube", "YouTube playlists").catch(() => null);
+      const youtube = await youtubeRequest;
+      const entry = youtube?.modules?.find(item => item.moduleId === module.id && item.playlists?.length);
+      if (entry) lecturesPanel.append(createYoutubeSection(entry, progress, createDisclosure));
     }
-    const youtubeEntry = youtube?.modules?.find(entry => entry.moduleId === module.id && entry.playlists?.length);
-    if (youtubeEntry) lecturesPanel.append(createYoutubeSection(youtubeEntry, progress, createDisclosure));
     row.content.append(tabs.frame ?? switcher, progressPanel, infographicsPanel, lecturesPanel, practicePanel);
     const panels = {
       progress: progressPanel,
@@ -355,6 +366,7 @@ whenSignedIn(async () => {
       for (const [name, panel] of Object.entries(panels)) panel.hidden = name !== panelName;
       if (examLink) examLink.hidden = !practice;
       if (practice) loadPractice();
+      if (view === "lectures") void loadLectures();
       enterView(panels[panelName], direction);
     }
 
@@ -380,12 +392,7 @@ whenSignedIn(async () => {
     const skeleton = moduleList.querySelector(".module-skeleton");
     moduleList.hidden = false;
     moduleList.setAttribute("aria-busy", "true");
-    const [catalog, youtube, infographics] = await Promise.all([
-      loadCatalog(semester),
-      // Playlists and infographics are optional: a semester without them opens as before.
-      loadSemesterData(semester, "youtube", "libraryYoutube", "YouTube playlists").catch(() => null),
-      loadSemesterData(semester, "infographics", "libraryInfographics", "Infographics").catch(() => null)
-    ]);
+    const catalog = await loadCatalog(semester);
     const { lectures } = catalog;
     moduleProgress = createModuleProgress(semester, lectures, catalog.aliases ?? {});
     // The bulletin arriving, a topic ticked or an admin edit all move the same
@@ -424,13 +431,13 @@ whenSignedIn(async () => {
       ? modules.find(module => module.subjects.some(subject => subject.id === subjectId))
       : null);
     let targetRow;
+    const infographics = loadSemesterData(semester, "infographics", "libraryInfographics", "Infographics").catch(() => null);
     for (const module of modules) {
       const destination = module === target ? { subjectId, section, ids } : null;
-      const row = createModule(module, returnLecture, youtube, infographics, destination);
+      const row = createModule(module, returnLecture, infographics, destination);
       moduleList.append(row.details);
       if (destination) targetRow = row;
     }
-    updateProgress();
     moduleList.removeAttribute("aria-busy");
     await handOffSkeleton(skeleton, moduleList);
     status.replaceChildren();
