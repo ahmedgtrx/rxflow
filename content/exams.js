@@ -9,7 +9,14 @@ window.examScheduleData = [
   { semester: "401", type: "midterm", subject: "Medicine 401", date: "2027-01-16" },
   { semester: "401", type: "midterm", subject: "Pediatrics 401", date: "2027-01-20" },
   { semester: "401", type: "midterm", subject: "Surgery 401", date: "2027-01-23" },
-  { semester: "401", type: "midterm", subject: "Gynecology & Obstetrics 401", date: "2027-01-27" }
+  { semester: "401", type: "midterm", subject: "Gynecology & Obstetrics 401", date: "2027-01-27" },
+
+  // Semester 402, Fall 2026–2027. The sheet lists Pediatrics as PAD 402.
+  { semester: "402", type: "midterm", subject: "Surgery 402-1", date: "2027-01-13" },
+  { semester: "402", type: "midterm", subject: "Medicine 402-1", date: "2027-01-16" },
+  { semester: "402", type: "midterm", subject: "Pediatrics 402", date: "2027-01-20" },
+  { semester: "402", type: "midterm", subject: "Medicine 402-2", date: "2027-01-23" },
+  { semester: "402", type: "midterm", subject: "Gynecology & Obstetrics 402", date: "2027-01-27" }
 ];
 
 // Exam halls are kept apart from the dated papers above: the faculty sheet for
