@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Second-pass formatting normaliser for the stored lecture text in
- * content/<semester>/lectures/*.js.
+ * content/<semester>/lectures/ and its subfolders.
  *
  * clean-lecture-text.mjs removed junk (credits, watermarks, publisher
  * boilerplate, OCR rubble). This pass fixes the layout mistakes that survived,
@@ -317,7 +317,7 @@ for (const semester of SEMESTERS) {
   const dir = join(ROOT, "content", semester, "lectures");
   if (!existsSync(dir)) continue;
   const semStats = { files: 0, changed: 0, blocks: 0 };
-  for (const name of readdirSync(dir).filter(file => file.endsWith(".js")).sort()) {
+  for (const name of readdirSync(dir, { recursive: true }).filter(file => file.endsWith(".js")).sort()) {
     const path = join(dir, name);
     const raw = readFileSync(path, "utf8");
     const prefix = raw.match(/^\s*window\.lectureData\s*=\s*/);

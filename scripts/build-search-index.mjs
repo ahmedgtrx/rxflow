@@ -8,12 +8,12 @@
 // The browser ranks these entries and fetches snippets for the best matches.
 
 import { fileURLToPath } from "node:url";
-import utils from "../js/content-utils.js";
+import utils from "../js/shared/content-utils.js";
 import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
 
-const { resolvePlacements, searchWords, searchText, blockText, questionKey } = utils;
+const { lectureFolder, lecturePath, resolvePlacements, searchWords, searchText, blockText, questionKey } = utils;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CONTENT = path.join(ROOT, "content");
 
@@ -63,22 +63,19 @@ function listSemesters() {
 
 function buildSemester(semester, vocabulary) {
   const folder = path.join(CONTENT, semester);
-  const lecturesFolder = path.join(folder, "lectures");
   const catalog = readScript(path.join(folder, "catalog.js"), "libraryCatalog");
   const byId = new Map(catalog.lectures.map((entry) => [entry.id, entry]));
 
-  const files = fs.readdirSync(lecturesFolder).filter((name) => name.endsWith(".js")).sort();
   const lectures = [];
   const postings = new Map();
 
-  for (const file of files) {
-    const id = file.replace(/\.js$/, "");
-    const data = readScript(path.join(lecturesFolder, file), "lectureData");
+  for (const id of [...byId.keys()].sort()) {
+    const entry = byId.get(id);
+    const data = readScript(path.join(ROOT, lecturePath(semester, entry)), "lectureData");
     if (!data || !Array.isArray(data.blocks)) continue;
 
     const blocks = data.blocks.map(blockText).filter(Boolean);
     const glyphs = learnGlyphs(blocks, vocabulary);
-    const entry = byId.get(id) ?? { title: id, subjectTitle: "", branch: null };
 
     const counts = new Map();
     for (const block of data.blocks) {
@@ -98,6 +95,7 @@ function buildSemester(semester, vocabulary) {
     const index = lectures.length;
     lectures.push({
       id,
+      folder: lectureFolder(entry),
       title: entry.title,
       subject: entry.subjectTitle || "",
       branch: entry.branch || "",
@@ -173,7 +171,7 @@ function corpusVocabulary(semesters) {
   const vocabulary = new Set();
   for (const semester of semesters) {
     const folder = path.join(CONTENT, semester, "lectures");
-    for (const file of fs.readdirSync(folder).filter((name) => name.endsWith(".js"))) {
+    for (const file of fs.readdirSync(folder, { recursive: true }).filter((name) => name.endsWith(".js"))) {
       const data = readScript(path.join(folder, file), "lectureData");
       for (const block of data?.blocks ?? []) {
         const text = blockText(block);

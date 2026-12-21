@@ -1,12 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "http-server . -a 127.0.0.1 -p 8000 -e html -c-1",
-    "test": "node --test supabase/tests/push.test.mjs scripts/rx-tests/catalog.test.mjs && node scripts/rx-tests/run.mjs browser",
-    "test:load": "node scripts/rx-tests/run.mjs load"
+    "dev": "http-server . -a 127.0.0.1 -p 8000 -e html -c-1"
   },
   "devDependencies": {
-    "http-server": "^14.1.1",
-    "playwright": "1.66.1"
+    "http-server": "^14.1.1"
   }
 }

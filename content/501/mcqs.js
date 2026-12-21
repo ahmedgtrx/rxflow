@@ -2,8 +2,7 @@
 // (drive folder 1WBKR6XrT7iXjGaAJOwaq1u9mYi4zCTLX > GYN 501 > Extra).
 // One set per source PDF, and each set is named after the Drive file it came
 // from. Every question keeps its source file, page and question number.
-// Questions with no printed or highlighted answer are not here; they are listed
-// in staging/501-extra-mcqs/review.csv.
+// Questions with no printed or highlighted answer are excluded.
 window.practiceQuestions = [
   {
     "id": "q7621a6e7",

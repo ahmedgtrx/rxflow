@@ -38,12 +38,19 @@ self.addEventListener("notificationclick", event => {
   const target = destination(event.notification.data?.url);
   event.waitUntil((async () => {
     const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
-    // Refresh a matching page for fresh bulletin data. Leave unrelated study sessions alone.
-    const existing = windows.find(client => client.url === target);
+    // An installed app may resume its current page when asked to open a second window.
+    // Reuse its window, but don't guess between multiple study sessions.
+    const pages = windows.filter(client => client.frameType !== "nested");
+    const existing = pages.find(client => client.url === target)
+      ?? (pages.length === 1 ? pages[0] : null);
     if (existing) {
       try {
         const page = await existing.navigate(target);
-        if (page) return page.focus();
+        if (page) {
+          // Navigation succeeded. A denied focus request shouldn't open a duplicate.
+          try { await page.focus(); } catch {}
+          return;
+        }
       } catch {}
     }
     return self.clients.openWindow(target);

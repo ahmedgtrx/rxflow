@@ -45954,7 +45954,7 @@ window.practiceQuestions = [
 
 window.practiceExamPanels = {
   "msk102-1": {
-    "separateQuestionFile": "content/102/msk102-1-real-past-exam.js",
+    "separateQuestionFile": "content/102/exams/msk102-1-real-past-exam.js",
     "topics": [
       {
         "title": "Thigh and femoral triangle / gluteal region",
@@ -46055,7 +46055,7 @@ window.practiceExamPanels = {
     }
   },
   "fhb102-2": {
-    "separateQuestionFile": "content/102/fhb102-2-real-past-exam.js",
+    "separateQuestionFile": "content/102/exams/fhb102-2-real-past-exam.js",
     "stages": {
       "midterm": [
         {
@@ -46111,7 +46111,7 @@ window.practiceExamPanels = {
     }
   },
   "fhb102-1": {
-    "separateQuestionFile": "content/102/fhb102-1-trial-exam.js",
+    "separateQuestionFile": "content/102/exams/fhb102-1-trial-exam.js",
     "stages": {
       "midterm": [
         {
@@ -46144,7 +46144,7 @@ window.practiceExamPanels = {
     }
   },
   "msk102-2": {
-    "separateQuestionFile": "content/102/msk102-2-formative-exams.js",
+    "separateQuestionFile": "content/102/exams/msk102-2-formative-exams.js",
     "stages": {
       "midterm": [
         {

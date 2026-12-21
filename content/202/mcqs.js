@@ -48898,7 +48898,7 @@ window.practiceQuestions = [
 
 window.practiceExamPanels = {
   "dhb-1": {
-    "separateQuestionFile": "content/202/dhb-1-real-past-exam.js",
+    "separateQuestionFile": "content/202/exams/dhb-1-real-past-exam.js",
     "stages": {
       "midterm": [
         {
@@ -49358,7 +49358,7 @@ window.practiceExamPanels = {
     }
   },
   "dhb-2": {
-    "separateQuestionFile": "content/202/dhb-2-real-past-exam.js",
+    "separateQuestionFile": "content/202/exams/dhb-2-real-past-exam.js",
     "stages": {
       "midterm": [
         {

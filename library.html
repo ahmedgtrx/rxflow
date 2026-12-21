@@ -12,34 +12,32 @@
     <link rel="apple-touch-icon" href="assets/rxflow-180.png?v=2">
     <meta name="theme-color" content="#087565">
     <link rel="stylesheet" href="css/install.css">
-    <script defer src="js/install.js"></script>
-    <script src="js/theme-init.js"></script>
+    <script defer src="js/pwa/install.js"></script>
+    <script src="js/core/theme-init.js"></script>
     <link rel="stylesheet" href="css/theme.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/rxflow.css">
     <link rel="stylesheet" href="css/tracker.css">
     <link rel="stylesheet" href="css/creator-credit.css">
-    <link rel="modulepreload" href="js/view-tabs.js">
+    <link rel="modulepreload" href="js/shared/view-tabs.js">
     <link rel="modulepreload" href="js/vendor/schedule-react.js">
   </head>
   <body class="rx-app">
     <main id="main" class="library-page">
-      <script src="js/semester-navigation.js" data-page="library"></script>
-      <section id="library-progress" class="rx-panel progress-panel panorama" aria-label="Study progress" hidden>
+      <script src="js/core/semester-navigation.js" data-page="library"></script>
+      <section id="library-progress" class="rx-panel progress-panel panorama" aria-label="Study progress" aria-busy="true">
         <svg class="campus" aria-hidden="true" viewBox="0 0 720 144"><use href="assets/campus.svg#scene"/></svg>
         <div>
           <p class="eyebrow">Study progress</p>
-          <h1 id="library-progress-text">Library</h1>
+          <h1 id="library-progress-text">Loading covered topics…</h1>
           <progress id="library-progress-bar" value="0" max="1" aria-label="Covered topics completion"></progress>
         </div>
-        <strong id="library-percent">0%</strong>
+        <strong id="library-percent"></strong>
       </section>
       <p id="library-status" role="status">
         <span class="sr-only">Loading library…</span>
       </p>
-      <!-- Row-shaped placeholders, so the page keeps the library's own layout
-           while the catalog loads. js/library.js fades them out as the real
-           rows arrive. -->
+      <!-- Keep space for the module list while the catalog loads. -->
       <section id="library-modules" class="rx-panel module-list" aria-label="Library modules" aria-busy="true">
         <span class="module-skeleton" aria-hidden="true">
           <span class="module-skeleton-row"><span></span><span class="module-skeleton-copy"><span></span><span></span></span><span></span></span>
@@ -58,24 +56,24 @@
       </footer>
     </main>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
-    <script src="js/supabase-client.js"></script>
-    <script src="js/auth.js"></script>
-    <script src="js/push.js"></script>
-    <script src="js/progress.js"></script>
-    <script src="js/page-utils.js"></script>
-    <script src="js/content-utils.js"></script>
+    <script src="js/core/supabase-client.js"></script>
+    <script src="js/core/auth.js"></script>
+    <script src="js/pwa/push.js"></script>
+    <script src="js/progress/progress.js"></script>
+    <script src="js/shared/page-utils.js"></script>
+    <script src="js/shared/content-utils.js"></script>
     <script src="js/search.js"></script>
-    <script src="js/library-catalog.js"></script>
-    <script src="js/practice.js"></script>
-    <script src="js/mcq-sets.js"></script>
-    <script src="js/module-practice.js"></script>
+    <script src="js/library/library-catalog.js"></script>
+    <script src="js/practice/practice.js"></script>
+    <script src="js/practice/mcq-sets.js"></script>
+    <script src="js/practice/module-practice.js"></script>
     <script src="content/exam-modules.js"></script>
-    <script src="js/news-store.js"></script>
-    <script src="js/source-preview.js"></script>
-    <script src="js/bulletin.js"></script>
-    <script src="js/infographics.js"></script>
-    <script src="js/news-admin.js"></script>
-    <script src="js/coverage.js"></script>
-    <script type="module" src="js/library.js"></script>
+    <script src="js/news/news-store.js"></script>
+    <script src="js/shared/source-preview.js"></script>
+    <script src="js/news/bulletin.js"></script>
+    <script src="js/library/infographics.js"></script>
+    <script src="js/news/news-admin.js"></script>
+    <script src="js/progress/coverage.js"></script>
+    <script type="module" src="js/library/library.js"></script>
   </body>
 </html>

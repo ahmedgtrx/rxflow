@@ -40,6 +40,8 @@ $aliases = if (Test-Path -LiteralPath $aliasesFile) {
 
 $existingById = @{}
 if (Test-Path -LiteralPath $outputFile -PathType Leaf) {
+    $folders = node "$PSScriptRoot/lecture-folders.mjs" $outputFile | ConvertFrom-Json -AsHashtable
+    if ($LASTEXITCODE) { throw "Could not resolve lecture folders." }
     $existingScript = Get-Content -Raw -Encoding utf8 -LiteralPath $outputFile
     $existing = ($existingScript -replace '^window\.libraryCatalog = ', '' -replace ';\s*$', '') | ConvertFrom-Json
     foreach ($entry in $existing.lectures) { $existingById[$entry.id] = $entry }
@@ -88,7 +90,7 @@ foreach ($file in Get-ChildItem -LiteralPath $sourceFolder -Filter "*.json") {
 foreach ($entry in $existingById.Values) {
     if ($aliases.Contains($entry.id) -or $catalogById.ContainsKey($entry.id) -or
         $unpublishedIds.Contains($entry.id)) { continue }
-    $bundledLecture = Join-Path $semesterFolder "lectures/$($entry.id).js"
+    $bundledLecture = Join-Path $semesterFolder "lectures/$($folders[$entry.id])/$($entry.id).js"
     if (-not (Test-Path -LiteralPath $bundledLecture -PathType Leaf)) {
         throw "Lecture $($entry.id) is missing from the source and the bundled library."
     }

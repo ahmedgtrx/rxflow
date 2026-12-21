@@ -18,7 +18,7 @@ function searchSemester() {
 async function loadSearchIndex(semester) {
   if (SEARCH.indexes.has(semester)) return SEARCH.indexes.get(semester);
   if (!SEARCH.loading.has(semester)) {
-    const promise = loadScript(`content/${semester}/search-index.js?v=2`)
+    const promise = loadScript(`content/${semester}/search-index.js?v=3`)
       .then(() => {
         const index = window.searchIndexBySemester?.[semester];
         if (!index) throw new Error(`No search index for ${semester}.`);
@@ -130,8 +130,8 @@ function rankMcqs(index, query, limit) {
 
 // Fetching a lecture gives the passage text; the index only says where the
 // words are, never what the sentence says.
-async function lectureBlocks(semester, id, signal) {
-  const response = await fetch(`content/${semester}/lectures/${encodeURIComponent(id)}.js`, { signal });
+async function lectureBlocks(semester, lecture, signal) {
+  const response = await fetch(lecturePath(semester, lecture), { signal });
   if (!response.ok) throw new Error("Lecture could not be loaded.");
   const source = await response.text();
   const start = source.indexOf("{");
@@ -340,7 +340,7 @@ function applyPassages(results, words, signal) {
   }
   return Promise.all(targets.map(async (result) => {
     try {
-      const blocks = await lectureBlocks(result.semester, result.lecture.id, signal);
+      const blocks = await lectureBlocks(result.semester, result.lecture, signal);
       const best = bestBlock(blocks, words, result.lecture);
       if (best) {
         result.index = best.index;

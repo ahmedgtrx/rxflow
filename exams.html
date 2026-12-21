@@ -12,18 +12,18 @@
     <link rel="apple-touch-icon" href="assets/rxflow-180.png?v=2">
     <meta name="theme-color" content="#087565">
     <link rel="stylesheet" href="css/install.css">
-    <script defer src="js/install.js"></script>
-    <script src="js/theme-init.js"></script>
+    <script defer src="js/pwa/install.js"></script>
+    <script src="js/core/theme-init.js"></script>
     <link rel="stylesheet" href="css/theme.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/rxflow.css">
     <link rel="stylesheet" href="css/exams.css">
-    <link rel="modulepreload" href="js/view-tabs.js">
+    <link rel="modulepreload" href="js/shared/view-tabs.js">
     <link rel="modulepreload" href="js/vendor/schedule-react.js">
   </head>
   <body class="rx-app exams-app">
     <main id="main">
-      <script src="js/semester-navigation.js" data-page="home"></script>
+      <script src="js/core/semester-navigation.js" data-page="home"></script>
       <a class="lecture-back" href="home.html">← Schedule</a>
       <div class="schedule-toolbar panorama">
         <svg class="campus" aria-hidden="true" viewBox="0 0 720 144"><use href="assets/campus.svg#scene"/></svg>
@@ -41,13 +41,13 @@
       <p class="muted small exams-footnote">Exam dates will appear here when they are added to the schedule.</p>
     </main>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
-    <script src="js/supabase-client.js"></script>
-    <script src="js/auth.js"></script>
-    <script src="js/push.js"></script>
-    <script src="js/page-utils.js"></script>
-    <script src="js/content-utils.js"></script>
-    <script src="js/exam-list.js"></script>
+    <script src="js/core/supabase-client.js"></script>
+    <script src="js/core/auth.js"></script>
+    <script src="js/pwa/push.js"></script>
+    <script src="js/shared/page-utils.js"></script>
+    <script src="js/shared/content-utils.js"></script>
+    <script src="js/exams/exam-list.js"></script>
     <script src="js/search.js"></script>
-    <script type="module" src="js/exams.js"></script>
+    <script type="module" src="js/exams/exams.js"></script>
   </body>
 </html>

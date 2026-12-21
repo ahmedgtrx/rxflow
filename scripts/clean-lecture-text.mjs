@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Strips extraction junk out of the stored lecture text in content/<semester>/lectures/*.js.
+ * Strips extraction junk out of stored lecture text in content/<semester>/lectures/ and its subfolders.
  *
  * What it does, and nothing else:
  *   - removes stock-photo credits, social/book-piracy watermarks, university logo
@@ -366,7 +366,7 @@ for (const semester of SEMESTERS) {
   if (onlySemester && semester !== onlySemester) continue;
   const dir = join(ROOT, "content", semester, "lectures");
   if (!existsSync(dir)) continue;
-  for (const name of readdirSync(dir).filter(file => file.endsWith(".js")).sort()) {
+  for (const name of readdirSync(dir, { recursive: true }).filter(file => file.endsWith(".js")).sort()) {
     const path = join(dir, name);
     currentFile = `${semester}/${name}`;
     const raw = readFileSync(path, "utf8");

@@ -13,8 +13,8 @@
     <link rel="apple-touch-icon" href="assets/rxflow-180.png?v=2">
     <meta name="theme-color" content="#087565">
     <link rel="stylesheet" href="css/install.css">
-    <script defer src="js/install.js"></script>
-    <script src="js/theme-init.js"></script>
+    <script defer src="js/pwa/install.js"></script>
+    <script src="js/core/theme-init.js"></script>
     <script>
       // Keep the landing page out of the first frame while checking sign-in.
       if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) {
@@ -33,7 +33,7 @@
       }
     </style>
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc" crossorigin="anonymous"></script>
-    <script defer src="js/landing-motion.js"></script>
+    <script defer src="js/landing/landing-motion.js"></script>
     <link rel="stylesheet" href="css/theme.css">
     <link rel="stylesheet" href="css/landing.css">
     <link rel="stylesheet" href="css/creator-credit.css">
@@ -221,8 +221,8 @@
       </main>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
-    <script src="js/supabase-client.js"></script>
-    <script src="js/auth.js"></script>
-    <script src="js/landing.js"></script>
+    <script src="js/core/supabase-client.js"></script>
+    <script src="js/core/auth.js"></script>
+    <script src="js/landing/landing.js"></script>
   </body>
 </html>

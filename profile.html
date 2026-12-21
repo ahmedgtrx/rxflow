@@ -12,15 +12,15 @@
     <link rel="apple-touch-icon" href="assets/rxflow-180.png?v=2">
     <meta name="theme-color" content="#087565">
     <link rel="stylesheet" href="css/install.css">
-    <script defer src="js/install.js"></script>
-    <script src="js/theme-init.js"></script>
+    <script defer src="js/pwa/install.js"></script>
+    <script src="js/core/theme-init.js"></script>
     <link rel="stylesheet" href="css/theme.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/rxflow.css">
   </head>
   <body class="rx-app profile-app">
     <main id="main" class="profile-page">
-      <script src="js/semester-navigation.js" data-page="profile"></script>
+      <script src="js/core/semester-navigation.js" data-page="profile"></script>
       <header class="profile-hero">
         <div class="profile-avatar">
           <svg class="profile-avatar-fallback" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>
@@ -38,6 +38,7 @@
         <label class="profile-row">
           <span><strong>Night mode</strong><small>Use a darker version of RxFlow</small></span>
           <input type="checkbox" id="profile-night" role="switch">
+          <script>document.getElementById("profile-night").checked = document.documentElement.dataset.theme === "night";</script>
         </label>
         <div class="profile-update">
           <button type="button" class="segment-button" id="check-updates">Check for updates</button>
@@ -62,13 +63,13 @@
       <p id="profile-status" role="status"></p>
     </main>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
-    <script src="js/supabase-client.js"></script>
-    <script src="js/auth.js"></script>
-    <script src="js/progress.js"></script>
-    <script src="js/page-utils.js"></script>
-    <script src="js/content-utils.js"></script>
+    <script src="js/core/supabase-client.js"></script>
+    <script src="js/core/auth.js"></script>
+    <script src="js/progress/progress.js"></script>
+    <script src="js/shared/page-utils.js"></script>
+    <script src="js/shared/content-utils.js"></script>
     <script src="js/search.js"></script>
-    <script src="js/push.js"></script>
+    <script src="js/pwa/push.js"></script>
     <script src="js/profile.js"></script>
   </body>
 </html>

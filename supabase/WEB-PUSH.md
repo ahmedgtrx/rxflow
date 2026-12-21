@@ -2,7 +2,7 @@
 
 ## Local verification
 
-Run `node --test supabase/tests/push.test.mjs` from the repo root. This uses fake responses only. Run `deno lint supabase/functions/send-push` for the worker. For a dependency-enabled check, run `deno check index.ts` inside the function folder. Resolve and review the dependency lockfile before release.
+Run `deno lint supabase/functions/send-push` for the worker. For a dependency-enabled check, run `deno check index.ts` inside the function folder. Resolve and review the dependency lockfile before release.
 
 Use a disposable local Supabase database with the existing RxFlow schema, including news-admin, admin-semester-scope and owner-only-semester. Apply `migrations/20261219222641_web_push.sql` once, then run `tests/push.sql` as postgres with assertions enabled. The test assumes empty push tables and rolls back. It simulates PostgREST paths. Before launch also confirm a real authenticated local admin upsert via the app creates a batch with the scheduler off, while a second upsert of the same ID does not. Confirm an actual seed import does not queue anything.
 

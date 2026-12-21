@@ -12,7 +12,10 @@ if (-not $SourceFolder) {
 $projectFolder = Split-Path -Parent $PSScriptRoot
 $semesterFolder = Join-Path $projectFolder "content/$Semester"
 $outputFolder = Join-Path $semesterFolder 'lectures'
-$catalogScript = Get-Content -Raw -Encoding utf8 -LiteralPath (Join-Path $semesterFolder 'catalog.js')
+$catalogFile = Join-Path $semesterFolder 'catalog.js'
+$folders = node "$PSScriptRoot/lecture-folders.mjs" $catalogFile | ConvertFrom-Json -AsHashtable
+if ($LASTEXITCODE) { throw "Could not resolve lecture folders." }
+$catalogScript = Get-Content -Raw -Encoding utf8 -LiteralPath $catalogFile
 $catalog = ($catalogScript -replace '^window\.libraryCatalog = ', '' -replace ';\s*$', '') | ConvertFrom-Json
 $utf8 = [System.Text.UTF8Encoding]::new($false)
 $sourceAssets = Join-Path (Split-Path -Parent $SourceFolder) 'assets'
@@ -38,7 +41,8 @@ $preserved = 0
 foreach ($entry in $catalog.lectures) {
     if ($entry.id -notmatch '^[a-z0-9-]+$') { throw "Invalid lecture ID: $($entry.id)" }
     $sourcePath = Join-Path $SourceFolder $entry.file
-    $outputFile = Join-Path $outputFolder "$($entry.id).js"
+    $directory = Join-Path $outputFolder $folders[$entry.id]
+    $outputFile = Join-Path $directory "$($entry.id).js"
     if (-not (Test-Path -LiteralPath $sourcePath -PathType Leaf) -and
         (Test-Path -LiteralPath $outputFile -PathType Leaf)) {
         $preserved++
@@ -87,6 +91,7 @@ foreach ($entry in $catalog.lectures) {
         blocks = @($blocks)
     }
     $json = $data | ConvertTo-Json -Depth 12 -Compress
+    [void][System.IO.Directory]::CreateDirectory($directory)
     [System.IO.File]::WriteAllText($outputFile, "window.lectureData = $json;`n", $utf8)
     $generated++
 }
