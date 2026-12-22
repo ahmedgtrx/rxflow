@@ -164,3 +164,31 @@
   .module-progress .news-topic-head input:checked:focus { animation: tick-pop 180ms ease-out; }
   .module-progress .news-topic-head input:checked:focus::before { animation: draw-check 140ms ease-out; }
 }
+
+.module-progress .news-topic.next-lecture {
+  margin-block: 10px;
+  padding: 12px;
+  border: 1px solid color-mix(in srgb, #509af5 38%, var(--line));
+  border-radius: 12px;
+  background: color-mix(in srgb, #509af5 9%, var(--surface));
+}
+.module-progress .next-lecture-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 5px;
+  font-size: .75rem;
+  font-weight: 700;
+  color: color-mix(in srgb, #509af5 45%, var(--text));
+}
+.next-lecture-label::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  background: linear-gradient(currentColor 0 0) 50% 25% / 1px 4px no-repeat,
+              linear-gradient(currentColor 0 0) 70% 50% / 4px 1px no-repeat;
+}
+.module-progress .next-lecture .news-topic-head { cursor: default; }
+.module-progress .news-topic.next-lecture :is(.topic-note, .topic-links) { margin-left: 0; }

@@ -217,7 +217,7 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
             : counts.state === "error" ? "Covered topics could not be loaded" : "Loading covered topics";
         updateButton(unread, label);
         for (const box of feed.querySelectorAll("[data-news-id]")) box.checked = news.ids.has(box.dataset.newsId);
-        for (const box of list.querySelectorAll("[data-topic-id]")) {
+        for (const box of list.querySelectorAll("input[data-topic-id]")) {
           box.checked = topicProgress.ids.has(box.dataset.topicId);
         }
         for (const { group, counter, option } of sections) {
@@ -275,23 +275,28 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
 
           const container = document.createElement("div");
           list.append(container);
-          const topicList = document.createElement("ul");
-          topicList.className = "news-topic-list";
-          const scope = group.topics[0]?.examScope;
-          const sharedExam = scope && group.topics.every(topic => topic.examScope === scope) && topicExamLabel(scope);
-          for (const topic of group.topics) {
-            const startOrder = group.topics.length > 1 ? () => {
-              setOrdering(true);
-              row.querySelector(".topic-grip").focus();
-            } : null;
-            const menu = editor?.topicMenu(topic, topicList, startOrder);
-            const row = renderBulletinTopic(topic, topicProgress, menu, sharedExam, group.title);
-            reorder?.attach(row, topic, group.topics.length);
-            topicList.append(row);
+          const [upcoming, covered] = topicOrderLists(group.topics);
+          const scope = covered[0]?.examScope;
+          const sharedExam = scope && covered.every(topic => topic.examScope === scope) && topicExamLabel(scope);
+          for (const entries of [upcoming, covered]) {
+            if (!entries.length) continue;
+            const topicList = document.createElement("ul");
+            topicList.className = "news-topic-list";
+            topicList.setAttribute("aria-label", entries === upcoming ? "Next lectures" : "Covered topics");
+            for (const topic of entries) {
+              const startOrder = entries.length > 1 ? () => {
+                setOrdering(true);
+                row.querySelector(".topic-grip").focus();
+              } : null;
+              const menu = editor?.topicMenu(topic, topicList, startOrder);
+              const row = renderBulletinTopic(topic, topicProgress, menu, entries === covered && sharedExam, group.title);
+              reorder?.attach(row, topic, entries.length);
+              topicList.append(row);
+            }
+            container.append(topicList);
           }
-          if (!group.topics.length) topicList.append(createTextElement("li", "No covered topics yet."));
-          container.append(topicList);
-          const add = editor?.topicAdder(group, topicList);
+          if (!group.topics.length) container.append(createTextElement("p", "No covered topics yet."));
+          const add = editor?.topicAdder(group, container.firstElementChild);
           const section = { group, button, counter, option, container, sharedExam, add };
           button.onclick = () => selectSection(section);
           return section;

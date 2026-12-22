@@ -1,8 +1,10 @@
 const endpoints =
   /^https:\/\/(?:fcm\.googleapis\.com\/(?:fcm\/send|wp)\/|web\.push\.apple\.com\/|updates\.push\.services\.mozilla\.com\/wpush\/v[12]\/)[A-Za-z0-9_:-]{16,}$/;
 
-export function payload({ category, semester, subject, batch, count, title, ids = [], badge }) {
+export function payload({ category, semester, subject, batch, count, upcoming = 0, title, ids = [], badge }) {
   const topics = category === "topics";
+  const topicTitle = !upcoming ? "Covered in uni"
+    : upcoming === count ? "Next lecture" : "Lecture updates";
   const general = category === "general_news";
   const params = new URLSearchParams({ semester });
   if (!general) {
@@ -17,9 +19,9 @@ export function payload({ category, semester, subject, batch, count, title, ids 
   return {
     ...(Number.isSafeInteger(badge) && badge >= 0 ? { badge } : {}),
     title: "RxFlow · " +
-      (topics ? "Covered in uni" : general ? "General news" : "Subject news"),
+      (topics ? topicTitle : general ? "General news" : "Subject news"),
     body: count > 1
-      ? count + " new topics" + (subject ? " · " + subject : "")
+      ? count + (upcoming === count ? " upcoming topics" : " new topics") + (subject ? " · " + subject : "")
       : title,
     url: (general ? "/news.html?" : "/library.html?") + params,
     tag: "rx-" + batch,

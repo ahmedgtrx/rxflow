@@ -228,8 +228,28 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     form.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }
 
+  function selectStatus(form, status) {
+    form.elements.status.value = status;
+    for (const button of form.querySelectorAll("[data-status]")) {
+      button.setAttribute("aria-pressed", String(button.dataset.status === status));
+    }
+    form.elements.lectureDate.closest("label").hidden = status !== "upcoming";
+    form.elements.lectureDate.disabled = status !== "upcoming";
+  }
+
   function buildTopicForm() {
     const form = createForm("topic", "Thyroid, part 1", submitTopicForm);
+    const choices = adminEl("div", "admin-sources");
+    choices.setAttribute("role", "group");
+    choices.setAttribute("aria-label", "Topic status");
+    for (const [status, label] of [["covered", "New Topic"], ["upcoming", "Next Lecture"]]) {
+      const button = adminButton(label, "admin-button", () => selectStatus(form, status));
+      button.dataset.status = status;
+      button.disabled = status === "upcoming" && !topicStatusAvailable;
+      choices.append(button);
+    }
+    form.querySelector("h3").after(adminInput("status", "hidden"), choices,
+      adminField("Lecture date (optional)", adminInput("lectureDate", "date")));
     const note = adminInput("note", "text", "Surgery · lecture 1 · lecture slides");
     const sources = adminEl("div", "admin-sources");
     sources.setAttribute("role", "group");
@@ -248,7 +268,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       return panel;
     }
     form.append(
-      adminField("What's covered", note),
+      adminField("Note (optional)", note),
       sources,
       sourcePanel("telegram", "Telegram", "https://t.me/...", "telegramSheetUrl", "telegramUrl"),
       sourcePanel("drive", "Google Drive", "https://drive.google.com/...", "sheetUrl", "audioUrl")
@@ -266,7 +286,8 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     topicTarget = topic
       ? { subjectId: topic.subjectId, branch: topic.branch ?? null, kind: topic.kind }
       : target ?? topicTarget;
-    populateForm(topicForm, topic, ["note", "sheetUrl", "audioUrl", "telegramSheetUrl", "telegramUrl"]);
+    populateForm(topicForm, topic, ["lectureDate", "note", "sheetUrl", "audioUrl", "telegramSheetUrl", "telegramUrl"]);
+    selectStatus(topicForm, topic?.status ?? "covered");
     const driveOnly = (topic?.sheetUrl || topic?.audioUrl) && !topic.telegramSheetUrl && !topic.telegramUrl;
     selectSource(topicForm, driveOnly ? "drive" : "telegram");
     (before ?? topicFormHome).before(topicForm);
@@ -303,6 +324,8 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       ...editingTopic,
       id: editingTopic?.id ?? newId(semester, "admin"),
       kind: topicTarget.kind,
+      status: form.elements.status.value,
+      lectureDate: form.elements.lectureDate.value,
       subjectId: topicTarget.subjectId,
       branch: topicTarget.branch ?? "",
       title,
@@ -318,11 +341,28 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
   }
 
   function deleteTopic(topic) {
-    return deleteEntry(`Delete "${topic.title}" from the covered topics?`, () => hideNewsTopic(topic.id), "Topic deleted.");
+    return deleteEntry(`Delete "${topic.title}" from the topic list?`, () => hideNewsTopic(topic.id), "Topic deleted.");
   }
 
   function topicControls(topic, before, startOrder) {
     const row = adminEl("div", "admin-controls");
+    if (topic.status === "upcoming") {
+      row.append(adminButton("Mark as covered", "admin-button", async event => {
+        const button = event.currentTarget;
+        button.disabled = true;
+        try {
+          await getData().ensureStored();
+          await markTopicCovered(topic.id, semester);
+          if (editingTopic?.id === topic.id) closeTopicForm();
+          say("Marked as covered.");
+          await reload();
+        } catch (error) {
+          say(error.message, true);
+        } finally {
+          button.disabled = false;
+        }
+      }));
+    }
     row.append(
       adminButton("Edit", "admin-button", () => openTopicForm(topic, null, before)),
       adminButton("Delete", "admin-button admin-button-danger", () => deleteTopic(topic))

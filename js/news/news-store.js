@@ -9,6 +9,8 @@ function topicFromRow(row) {
   const telegramAudio = !row.telegram_url && telegram.test(row.audio_url);
   return {
     id: row.id,
+    status: row.status ?? "covered",
+    lectureDate: row.lecture_date ?? "",
     kind: row.kind === "clinical" ? "clinical" : "lecture",
     examScope: row.exam_scope ?? "",
     subjectId: row.subject_id ?? "",
@@ -28,6 +30,10 @@ function topicFromRow(row) {
 function topicToRow(topic, semester) {
   return {
     id: topic.id,
+    ...(topicStatusAvailable && {
+      status: topic.status ?? "covered",
+      lecture_date: topic.status === "upcoming" ? topic.lectureDate || null : null
+    }),
     semester,
     kind: topic.kind === "clinical" ? "clinical" : "lecture",
     ...(newsTagsAvailable && { exam_scope: topic.examScope || null }),
@@ -79,12 +85,14 @@ function newsItemToRow(item, semester) {
 // feed from a semester whose initial import has never run. It also covers the
 // columns later schema updates added (subject tags, exam scope, branch): an
 // older database answers with 42703 and the page reloads without them.
+let topicStatusAvailable = true;
 let newsTagsAvailable = true;
 let telegramSheetsAvailable = true;
 async function loadNewsFromStore(semester) {
   const [topics, items, imports] = await Promise.all([
     supabaseClient.from("news_topics")
       .select("id, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position"
+        + (topicStatusAvailable ? ", status, lecture_date" : "")
         + (telegramSheetsAvailable ? ", telegram_sheet_url" : "")
         + (newsTagsAvailable ? ", exam_scope, branch" : ""))
       .eq("semester", semester).eq("hidden", false).order("position").order("id"),
@@ -94,6 +102,10 @@ async function loadNewsFromStore(semester) {
     supabaseClient.from("news_imports").select("semester").eq("semester", semester)
   ]);
   // Keep older installations readable until the bulletin schema is updated.
+  if (topicStatusAvailable && topics.error?.code === "42703" && /status|lecture_date/.test(topics.error.message)) {
+    topicStatusAvailable = false;
+    return loadNewsFromStore(semester);
+  }
   if (telegramSheetsAvailable && topics.error?.code === "42703" && topics.error.message.includes("telegram_sheet_url")) {
     telegramSheetsAvailable = false;
     return loadNewsFromStore(semester);
@@ -131,7 +143,7 @@ async function loadBulletin(semester) {
   // Reuse only display data. Editing and notification targets require a fresh read.
   cache.save({
     items: bulletin.items.filter(item => !item.subjectIds?.length),
-    topics: bulletin.topics.map(({ id, lectureId, subjectId, branch }) => ({ id, lectureId, subjectId, branch }))
+    topics: bulletin.topics.map(({ id, lectureId, subjectId, branch, status }) => ({ id, lectureId, subjectId, branch, status }))
   });
   bulletinTopics.set(semester, bulletin.topics.map(topic => ({ ...topic })));
   return {
@@ -183,8 +195,8 @@ function matchesCoveredSection(semester, topics, ids) {
     const members = moduleTopics(group, topics, aliases);
     if (!members.some(topic => topic.id === ids[0])) continue;
     const sections = groupCoveredTopics(group.subjects, members, byId, aliases, true);
-    if (sections.some(section => section.topics.length === ids.length &&
-      section.topics.every((topic, index) => topic.id === ids[index]))) return true;
+    if (sections.some(section => topicOrderLists(section.topics).some(list =>
+      list.length === ids.length && list.every((topic, index) => topic.id === ids[index])))) return true;
   }
   return false;
 }
@@ -202,13 +214,17 @@ async function reorderTopics(semester, originalIds, orderedIds) {
     p_semester: semester,
     p_original_ids: originalIds,
     p_ordered_ids: orderedIds,
-    p_snapshot: topics.map(topic => [topic.id, topic.subjectId || "", topic.branch || "", topic.lectureId || ""])
+    p_snapshot: topics.map(topic => [topic.id, topic.subjectId || "", topic.branch || "", topic.lectureId || "",
+      ...(topic.status === "upcoming" ? ["upcoming"] : [])])
   });
   if (error?.code === "PT409") throw new Error("Topics changed. Refresh and try again.");
   if (error) throw new Error(`Topic order was not saved: ${error.message}`);
 }
 
 async function saveNewsTopic(topic, semester) {
+  if (!topicStatusAvailable && topic.status === "upcoming") {
+    throw new Error("Apply the Next Lecture database update and reload before announcing lectures.");
+  }
   if (!telegramSheetsAvailable && topic.telegramSheetUrl && topic.sheetUrl) {
     throw new Error("Saving both lecture links requires the topic links database update. Your changes are still here.");
   }
@@ -220,6 +236,15 @@ async function saveNewsTopic(topic, semester) {
     ? await table.update(fields).eq("id", id).eq("semester", semester).eq("hidden", false).select("id").single()
     : await table.insert({ id, position, ...fields });
   if (error) throw new Error(`The topic was not saved: ${error.message}`);
+}
+
+async function markTopicCovered(id, semester) {
+  // Change only the status fields so concurrent edits and reorders survive.
+  const { error } = await supabaseClient.from("news_topics")
+    .update({ status: "covered", lecture_date: null })
+    .eq("id", id).eq("semester", semester).eq("hidden", false).eq("status", "upcoming")
+    .select("id").single();
+  if (error) throw new Error("Could not mark this topic as covered. Refresh and try again.");
 }
 
 // A delete is a flag, not a lost row: the entry disappears from the page and

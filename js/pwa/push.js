@@ -165,7 +165,7 @@
     dialog.className = "rx-panel push-prompt";
     dialog.setAttribute("aria-labelledby", "push-title");
     dialog.innerHTML = `<h2 id="push-title">Stay up to date</h2>
-      <p role="status">Get alerts for newly covered topics, subject news and general announcements in your semester.</p>
+      <p role="status">Get alerts for upcoming lectures, covered topics, subject news and general announcements in your semester.</p>
       <form method="dialog">
         <button class="segment-button">Maybe later</button>
         <button class="segment-button" type="button">Enable notifications</button>

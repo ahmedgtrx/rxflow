@@ -28,10 +28,18 @@ function topicBranch(topic, lecturesById, aliases) {
   return topic.branch || lecturesById.get(topicLectureId(topic, aliases))?.branch || "";
 }
 
+function topicOrderLists(topics) {
+  return [topics.filter(t => t.status === "upcoming"), topics.filter(t => t.status !== "upcoming")];
+}
+
 function coverageOf(topics, doneIds) {
-  let done = 0;
-  for (const topic of topics) if (doneIds.has(topic.id)) done++;
-  return { done, total: topics.length, percent: completionPercent(done, topics.length) };
+  let done = 0, total = 0;
+  for (const topic of topics) {
+    if (topic.status === "upcoming") continue;
+    total++;
+    if (doneIds.has(topic.id)) done++;
+  }
+  return { done, total, percent: completionPercent(done, total) };
 }
 
 function groupCoveredTopics(subjects, topics, lecturesById, aliases, canEdit) {

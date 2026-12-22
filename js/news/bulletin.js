@@ -86,7 +86,25 @@ function renderBulletinTopic(topic, store, menu, sharedExam, sectionTitle) {
   label.className = "news-entry-head news-topic-head";
   title.className = "topic-title";
   title.textContent = topic.title;
-  label.append(createCompletionCheckbox("topic", topic.id, topic.title, store), title);
+  if (topic.status === "upcoming") {
+    item.classList.add("next-lecture");
+    item.dataset.topicId = topic.id;
+    const badge = document.createElement("span");
+    badge.className = "next-lecture-label";
+    badge.textContent = "Next lecture";
+    if (topic.lectureDate) {
+      const date = document.createElement("time");
+      date.dateTime = topic.lectureDate;
+      date.textContent = new Date(topic.lectureDate + "T12:00:00").toLocaleDateString("en-GB", {
+        day: "numeric", month: "short", year: "numeric"
+      });
+      badge.append(" · ", date);
+    }
+    text.append(badge);
+  } else {
+    label.append(createCompletionCheckbox("topic", topic.id, topic.title, store));
+  }
+  label.append(title);
   text.append(label);
   const exam = !sharedExam && topicExamLabel(topic.examScope);
   const parts = (topic.note || "").split(/\s*·\s*/);
