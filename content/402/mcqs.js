@@ -9765,5 +9765,9669 @@ window.practiceQuestions = [
       }
     ],
     "importance": 0
+  },
+  {
+    "id": "ped402-growth-kasr-001",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "An infant who sits with only minimal support and who rolls over from supine to prone position, but does not say a word. Which of the following is the most likely age of the infant?",
+    "options": [
+      {
+        "id": "1-month",
+        "text": "1 month."
+      },
+      {
+        "id": "3-months",
+        "text": "3 months"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months."
+      },
+      {
+        "id": "8-months",
+        "text": "8 months."
+      }
+    ],
+    "correctOptionId": "8-months",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q1. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-002",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "An infant can move his head from side to side while following moving objects can lift his head from prone position 45 degrees off the examining table, smiles when encouraged but cannot maintain a seated position. Which of the following is the most likely age of the infant?",
+    "options": [
+      {
+        "id": "1-month",
+        "text": "1 month."
+      },
+      {
+        "id": "3-months",
+        "text": "3 months."
+      },
+      {
+        "id": "6-months",
+        "text": "6 months."
+      },
+      {
+        "id": "9-months",
+        "text": "9 months."
+      }
+    ],
+    "correctOptionId": "3-months",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q2. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-003",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "An infant can move his head from side to side while following moving object, can lift his head from prone position 45 degrees off the examining table, smiles when encouraged and can sit without support. Which of the following is the most likely age of the infant?",
+    "options": [
+      {
+        "id": "1-month",
+        "text": "1 month."
+      },
+      {
+        "id": "3-months",
+        "text": "3 months."
+      },
+      {
+        "id": "7-months",
+        "text": "7 months."
+      },
+      {
+        "id": "9-months",
+        "text": "9 months."
+      }
+    ],
+    "correctOptionId": "7-months",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q3. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-004",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A child is brought to your clinic for routine examination. She can dress with help, knows her own age and can speak short sentences. Which of the following is the most likely age of the infant?",
+    "options": [
+      {
+        "id": "1-year",
+        "text": "1 year."
+      },
+      {
+        "id": "2-years",
+        "text": "2 years."
+      },
+      {
+        "id": "3-years",
+        "text": "3 years."
+      },
+      {
+        "id": "4-years",
+        "text": "4 years."
+      }
+    ],
+    "correctOptionId": "3-years",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q4. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-005",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "An infant can stand unsupported, walk with support and says 2 meaningful words. Which of the following is the most likely age of the infant?",
+    "options": [
+      {
+        "id": "12-months",
+        "text": "12 months."
+      },
+      {
+        "id": "16-months",
+        "text": "16 months."
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "24-months",
+        "text": "24 months."
+      }
+    ],
+    "correctOptionId": "12-months",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q5. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-006",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "An infant can walk unsupported, points to several body parts, climbs over furniture and can ascend or descend stairs.Which of the following is the most likely age of the infant?",
+    "options": [
+      {
+        "id": "1-year",
+        "text": "1 year."
+      },
+      {
+        "id": "2-years",
+        "text": "2 years."
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      }
+    ],
+    "correctOptionId": "2-years",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q6. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-007",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "An infant can wave bye-bye, points to body parts and feed with spoon. He walks ' unsupported, but still unable to give full name, age and sex. Which of the following is the most likely age of the infant?",
+    "options": [
+      {
+        "id": "1-year",
+        "text": "1 year."
+      },
+      {
+        "id": "2-years",
+        "text": "2 years."
+      },
+      {
+        "id": "3-years",
+        "text": "3 years."
+      },
+      {
+        "id": "4-years",
+        "text": "4 years."
+      }
+    ],
+    "correctOptionId": "2-years",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q7. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-008",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A child is brought to your clinic for routine examination. He can descend stairs like an adult, know her own age, recognize most of colors, and can speak short sentences. Which of the following is the most likely age of the infant?.",
+    "options": [
+      {
+        "id": "1-year",
+        "text": "1 year."
+      },
+      {
+        "id": "2-years",
+        "text": "2 years."
+      },
+      {
+        "id": "3-years",
+        "text": "3 years."
+      },
+      {
+        "id": "4-years",
+        "text": "4 years."
+      }
+    ],
+    "correctOptionId": "4-years",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q8. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-009",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A child can jump and starts to hop, can copy a square, can draw a person with three parts and dress with supervision but still unable to write his name. Which of the following is the most likely age of the child?",
+    "options": [
+      {
+        "id": "1-year",
+        "text": "1 year."
+      },
+      {
+        "id": "2-years",
+        "text": "2 years."
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years."
+      }
+    ],
+    "correctOptionId": "4-years",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q9. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-010",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "You are evaluating a 15 months old infant for motor and mental development. He can walk alone, wave bye-bye and says 3 words. He has difficulty in ascending stairs. You are going to tell the mother that",
+    "options": [
+      {
+        "id": "her-infant-has-a-mental-delay",
+        "text": "Her infant has a mental delay"
+      },
+      {
+        "id": "her-infant-has-a-motor-delay",
+        "text": "Her infant has a motor delay."
+      },
+      {
+        "id": "her-infant-is-developmentally-normal",
+        "text": "Her infant is developmentally normal."
+      },
+      {
+        "id": "we-need-to-do-an-x-ray-to-exclude-rickets",
+        "text": "We need to do an x ray to exclude rickets."
+      }
+    ],
+    "correctOptionId": "her-infant-is-developmentally-normal",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q10. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-011",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "During examination of a 7 months old infant, you notice that he can support his head, recognize his mother, sit unsupported but he does not respond to his own name. You are going to tell the mother that:",
+    "options": [
+      {
+        "id": "hearing-assessment-is-essential",
+        "text": "Hearing assessment is essential."
+      },
+      {
+        "id": "her-infant-has-a-mental-delay",
+        "text": "Her infant has a mental delay."
+      },
+      {
+        "id": "her-infant-has-a-motor-delay",
+        "text": "Her infant has a motor delay."
+      },
+      {
+        "id": "her-infant-is-developmentally-normal",
+        "text": "Her infant is developmentally normal"
+      }
+    ],
+    "correctOptionId": "her-infant-is-developmentally-normal",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q11. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-012",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A child is brought to your clinic for routine follow up. She can identify three colors, say her full name, age and sex, ascend and descend stairs in an adult manner, can draw a man with all features and can write her name. Which of the following is the most likely age of the child?",
+    "options": [
+      {
+        "id": "2-years",
+        "text": "2 years."
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years."
+      },
+      {
+        "id": "4-years",
+        "text": "4 years."
+      }
+    ],
+    "correctOptionId": "4-years",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q12. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-013",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A child is brought:to your'clinic for a routine examination. She can dress with help,: make a tower of 10 cubes, knows her own name and age and can say short sentences. She had difficulty in copying a square. The age of this child is most likely?",
+    "options": [
+      {
+        "id": "36-months",
+        "text": "36 months."
+      },
+      {
+        "id": "4-years",
+        "text": "4 years."
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      },
+      {
+        "id": "6-years",
+        "text": "6 years."
+      }
+    ],
+    "correctOptionId": "36-months",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q13. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-014",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "An infant, lies smiling, and babbling, he can roll over, sits briefly, leaning forward on his hands, with rounded back. He can stand with support, he reaches out and grasps for large objects using the-palms, and laughs and giggles when shown himself in the mirror. Estimated age of development is?",
+    "options": [
+      {
+        "id": "3-months",
+        "text": "3 months."
+      },
+      {
+        "id": "5-months",
+        "text": "5 months."
+      },
+      {
+        "id": "7-months",
+        "text": "7 months."
+      },
+      {
+        "id": "9-months",
+        "text": "9 months."
+      }
+    ],
+    "correctOptionId": "9-months",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q14. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-015",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A 5-year-old girl Presents with short stature. Her height is less than the 5th percentile, and her weight is in 10th percentile. Heart auscultation revealed ejection systolic murmur on the left sternal border. What would the most useful investigation be?",
+    "options": [
+      {
+        "id": "complete-blood-count",
+        "text": "Complete blood count."
+      },
+      {
+        "id": "karyotyping",
+        "text": "Karyotyping."
+      },
+      {
+        "id": "kidney-function-test",
+        "text": "Kidney function test."
+      },
+      {
+        "id": "thyroid-function-test",
+        "text": "Thyroid function test"
+      }
+    ],
+    "correctOptionId": "karyotyping",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q15. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-016",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A 7 year old boy presents to your clinic for evaluation of short stature. Parents report that he has always been the shortest boy in his class. He has been well with no chronic medical problems. His height is below the 5th percentile with weight on the 25th percentile. His mother is 145 cm. The patient's father is 155 cm. There is no family history of any medical problems. What is your diagnosis?",
+    "options": [
+      {
+        "id": "constitutional-delay-in-growth",
+        "text": "Constitutional delay in growth."
+      },
+      {
+        "id": "familial-short-stature",
+        "text": "Familial short stature"
+      },
+      {
+        "id": "growth-hormone-deficiency",
+        "text": "Growth hormone deficiency"
+      },
+      {
+        "id": "hypothyroidism",
+        "text": "Hypothyroidism"
+      }
+    ],
+    "correctOptionId": "familial-short-stature",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q16. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-017",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A'7 year old boy presents to your clinic for evaluation of short stature. He has no history of any chronic symptoms. His Height is below the 5th percentile with weight on the 10th™ percentile. He has no abnormal features. What is the first most appropriate step to do?",
+    "options": [
+      {
+        "id": "growth-hormone-assay",
+        "text": "Growth hormone assay."
+      },
+      {
+        "id": "measure-the-height-of-the-mother-and-father",
+        "text": "Measure the height of the mother and father."
+      },
+      {
+        "id": "serum-protein-and-full-blood-count",
+        "text": "Serum protein and full blood count."
+      },
+      {
+        "id": "thyroid-function-test",
+        "text": "Thyroid function test"
+      }
+    ],
+    "correctOptionId": "measure-the-height-of-the-mother-and-father",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q17. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-018",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "This is a 12 year old boy who is seen by his physician for short stature. His past medical history is normal. No family history of short stature but he has an older male sibling age 18 years with history of delayed onset of puberty. What is most likely the cause of short stature?",
+    "options": [
+      {
+        "id": "constitutional-delay-in-growth-and-puberty",
+        "text": "Constitutional delay in growth and puberty."
+      },
+      {
+        "id": "familial-short-stature",
+        "text": "Familial short stature."
+      },
+      {
+        "id": "growth-hormone-deficiency",
+        "text": "Growth hormone deficiency"
+      },
+      {
+        "id": "hypothyroidism",
+        "text": "Hypothyroidism"
+      }
+    ],
+    "correctOptionId": "constitutional-delay-in-growth-and-puberty",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q18. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-019",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A 5-year-old boy presents with proportionate short stature. His height is less than the 5th percentile, and his weight is in 10th percentile. He is asymptomatic with normal features. His mid-parental height percentile was the 50\". What is the most useful investigation?",
+    "options": [
+      {
+        "id": "growth-hormone-assay",
+        "text": "Growth hormone assay."
+      },
+      {
+        "id": "karyotyping",
+        "text": "Karyotyping."
+      },
+      {
+        "id": "kidney-function-test",
+        "text": "Kidney function test."
+      },
+      {
+        "id": "skeletal-survey",
+        "text": "Skeletal survey."
+      }
+    ],
+    "correctOptionId": "growth-hormone-assay",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q19. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-020",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A 3-year-old child with short stature, height below the 5\"\" percentile, upper segment to lower segment ratio is 1.5/1. Which of the following investigation is most likely to be helpful?",
+    "options": [
+      {
+        "id": "cranial-ct",
+        "text": "Cranial CT."
+      },
+      {
+        "id": "endocrine-testing-for-growth-hormone-level-and-p",
+        "text": "Endocrine testing for growth hormone level and pituitary function."
+      },
+      {
+        "id": "examination-of-both-parents",
+        "text": "Examination of both parents."
+      },
+      {
+        "id": "skeletal-survey",
+        "text": "Skeletal survey"
+      }
+    ],
+    "correctOptionId": "skeletal-survey",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q20. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-021",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A 13-year-old boy was reviewed at school for moderate learning difficulties. His height was more than the 95th percentile with weight at the 50th percentile. He had bilateral testicular volumes of 2ml and no pubic or axillary hair. His mid-parental height percentile was the 50th. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "constitutional-tall-stature",
+        "text": "Constitutional tall stature."
+      },
+      {
+        "id": "down-syndrome",
+        "text": "Down syndrome."
+      },
+      {
+        "id": "marfan-syndrome",
+        "text": "Marfan syndrome."
+      },
+      {
+        "id": "klinefelter-syndrome",
+        "text": "Klinefelter syndrome."
+      }
+    ],
+    "correctOptionId": "klinefelter-syndrome",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q21. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-022",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The parents of a 14 year old boy are concerned about his short stature and lack of sexual development. He had a normal growth pattern, although he was always shorter than children of his age. Examination revealed height at the 5\"yercentile, upper segment to lower segment ratio is 0.98. A small number of fine axillary and pubic hairs are present. Which of the following is the most appropriate action?",
+    "options": [
+      {
+        "id": "measure-pituitary-gonadotropin",
+        "text": "Measure pituitary gonadotropin."
+      },
+      {
+        "id": "measure-serum-testosterone",
+        "text": "Measure serum testosterone"
+      },
+      {
+        "id": "obtain-a-ct-scan-of-pituitary-gland",
+        "text": "Obtain a CT scan of pituitary gland."
+      },
+      {
+        "id": "reassure-the-parents",
+        "text": "Reassure the parents."
+      }
+    ],
+    "correctOptionId": "reassure-the-parents",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q22. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-023",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "An otherwise healthy 6-year-old girl is brought to you to be evaluated because he is the shortest child in his class, careful measurement of his upper and lower segments demonstrates normal body proportions for his age.Which of the following disorders of growth is most likely?",
+    "options": [
+      {
+        "id": "achondroplasia",
+        "text": "Achondroplasia"
+      },
+      {
+        "id": "growth-hormone-deficiency",
+        "text": "Growth hormone deficiency."
+      },
+      {
+        "id": "mucopolysaccharidosis",
+        "text": "Mucopolysaccharidosis"
+      },
+      {
+        "id": "marfan-syndrome",
+        "text": "Marfan syndrome."
+      }
+    ],
+    "correctOptionId": "growth-hormone-deficiency",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q23. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-024",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "An 18-month-old boy is brought to his pediatrician for follow up. He has been healthy since birth. During the examination, the baby walks and runs, and his mother states that he can climb stairs. However, he has not been observed to jump. He is able to grasp objects with his finger and thumb and bang cubes together. Which of the following assessments of his motor development is correct?",
+    "options": [
+      {
+        "id": "delayed-gross-motor-skills-delayed-fine-motor-sk",
+        "text": "Delayed gross motor skills, delayed fine motor skills"
+      },
+      {
+        "id": "delayed-gross-motor-skills-normal-fine-motor-ski",
+        "text": "Delayed gross motor skills, normal fine motor skills"
+      },
+      {
+        "id": "normal-gross-motor-skills-delayed-fine-motor-ski",
+        "text": "Normal gross motor skills, delayed fine motor skills."
+      },
+      {
+        "id": "normal-gross-motor-skills-normal-fine-motor-skil",
+        "text": "Normal gross motor skills, normal fine motor skills."
+      }
+    ],
+    "correctOptionId": "normal-gross-motor-skills-normal-fine-motor-skil",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q24. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-025",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A 2-year-old girl is brought to her pediatrician because her parents are concerned that she is not talking as well as her older sister did at the same age. She is able to point to 4 pictures and combines 2 words together and sometimes 3 words together. Which of the following is the most likely diagnosis for this patient?",
+    "options": [
+      {
+        "id": "attention-deficit-disorder",
+        "text": "Attention deficit disorder."
+      },
+      {
+        "id": "hearing-loss",
+        "text": "Hearing loss."
+      },
+      {
+        "id": "mental-retardation",
+        "text": "Mental retardation."
+      },
+      {
+        "id": "normal-language-development",
+        "text": "Normal language development."
+      }
+    ],
+    "correctOptionId": "normal-language-development",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q25. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-026",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A 6-year-old boy is brought to your office because his mother is concerned that he is not eating enough and may need vitamins. On growth curve, his weight is at the 97th percentile for age and 50th percentile for height. Physical examination is otherwise normal. Which of the following statements best reflects the appropriate management for this child?",
+    "options": [
+      {
+        "id": "a-dietary-history-should-be-taken",
+        "text": "A dietary history should be taken."
+      },
+      {
+        "id": "investigations-to-exclude-endocrine-disorders",
+        "text": "Investigations to exclude endocrine disorders."
+      },
+      {
+        "id": "no-intervention-is-required-at-this-time",
+        "text": "No intervention is required at this time"
+      },
+      {
+        "id": "subcutaneous-skin-fold-thickness-should-be-follo",
+        "text": "Subcutaneous skin fold thickness should be followed closely."
+      }
+    ],
+    "correctOptionId": "a-dietary-history-should-be-taken",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q26. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-027",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "A 16 month-old child's parent is concerned because she says no words other than “mama” and “dada.” Which of the following is appropriate?",
+    "options": [
+      {
+        "id": "refer-for-audiology-evaluation",
+        "text": "Refer for audiology evaluation."
+      },
+      {
+        "id": "parent-reassurance",
+        "text": "Parent reassurance"
+      },
+      {
+        "id": "order-mri-brain",
+        "text": "Order MRI brain"
+      },
+      {
+        "id": "order-eeg",
+        "text": "Order EEG"
+      }
+    ],
+    "correctOptionId": "refer-for-audiology-evaluation",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q27. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-028",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The highest rates of somatic growth after birth occur during",
+    "options": [
+      {
+        "id": "first-10-years-of-life",
+        "text": "First 10 years of life."
+      },
+      {
+        "id": "first-4-years-and-adolescence",
+        "text": "First 4 years, and adolescence."
+      },
+      {
+        "id": "first-year-second-year-and-with-adolescence",
+        "text": "First year, second year, and with adolescence."
+      },
+      {
+        "id": "first-month-2nd-year-of-life-and-late-childhood",
+        "text": "First month, 2nd year of life, and late childhood."
+      }
+    ],
+    "correctOptionId": "first-year-second-year-and-with-adolescence",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q28. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-029",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Which of the following is false?",
+    "options": [
+      {
+        "id": "anterior-fontanel-closes-at-10-months",
+        "text": "Anterior fontanel closes at 10 months"
+      },
+      {
+        "id": "the-average-height-at-4-years-is-100-cm",
+        "text": "The average height at 4 years is 100 cm."
+      },
+      {
+        "id": "the-permanent-canines-usually-erupt-at-11-years",
+        "text": "The permanent canines usually erupt at 11 years."
+      },
+      {
+        "id": "the-skull-circumference-at-6-months-is-around-43",
+        "text": "The skull circumference at 6 months is around 43 cm."
+      }
+    ],
+    "correctOptionId": "anterior-fontanel-closes-at-10-months",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q29. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-030",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "At 4 years age, the weight of a normal child is expected to be about?",
+    "options": [
+      {
+        "id": "about-12-kg",
+        "text": "About 12 kg"
+      },
+      {
+        "id": "about-18-kg",
+        "text": "About 18 kg."
+      },
+      {
+        "id": "about-14-kg",
+        "text": "About 14 kg."
+      },
+      {
+        "id": "about-16-kg",
+        "text": "About 16 kg"
+      }
+    ],
+    "correctOptionId": "about-16-kg",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q30. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-031",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "What is the average weight of a normal 18-month-old infant?",
+    "options": [
+      {
+        "id": "14kg",
+        "text": "14kg."
+      },
+      {
+        "id": "8kg",
+        "text": "8kg"
+      },
+      {
+        "id": "11-kg",
+        "text": "11 kg."
+      },
+      {
+        "id": "9kg",
+        "text": "9kg."
+      }
+    ],
+    "correctOptionId": "11-kg",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q31. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-032",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Increased skull circumference is not due to",
+    "options": [
+      {
+        "id": "chronic-hemolytic-anemia",
+        "text": "Chronic hemolytic anemia."
+      },
+      {
+        "id": "fanconi-anemia",
+        "text": "Fanconi anemia"
+      },
+      {
+        "id": "hydrocephalus",
+        "text": "Hydrocephalus."
+      },
+      {
+        "id": "rickets",
+        "text": "Rickets."
+      }
+    ],
+    "correctOptionId": "fanconi-anemia",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q32. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-033",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Causes of microcephaly do not include",
+    "options": [
+      {
+        "id": "congenital-infections",
+        "text": "Congenital infections"
+      },
+      {
+        "id": "down-syndrome",
+        "text": "Down syndrome."
+      },
+      {
+        "id": "fanconi-anemia",
+        "text": "Fanconi anemia"
+      },
+      {
+        "id": "neurofibromatosis",
+        "text": "Neurofibromatosis"
+      }
+    ],
+    "correctOptionId": "neurofibromatosis",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q33. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-034",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The milk dentition (primary) that commonly erupts first is?",
+    "options": [
+      {
+        "id": "lower-canine-teeth",
+        "text": "Lower canine teeth."
+      },
+      {
+        "id": "lower-central-incisors",
+        "text": "Lower central incisors"
+      },
+      {
+        "id": "upper-canine-teeth",
+        "text": "Upper canine teeth"
+      },
+      {
+        "id": "upper-central-incisors",
+        "text": "Upper central incisors"
+      }
+    ],
+    "correctOptionId": "lower-central-incisors",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q34. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-035",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The primary tooth that commonly erupts at 18 months is?",
+    "options": [
+      {
+        "id": "canine-teeth",
+        "text": "Canine teeth."
+      },
+      {
+        "id": "first-molar-teeth",
+        "text": "First molar teeth"
+      },
+      {
+        "id": "lower-central-incisors",
+        "text": "Lower central incisors."
+      },
+      {
+        "id": "lower-lateral-incisors",
+        "text": "Lower lateral incisors"
+      }
+    ],
+    "correctOptionId": "canine-teeth",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q35. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-036",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The first permanent dentition is normally expected to erupt at?",
+    "options": [
+      {
+        "id": "6-months",
+        "text": "6 months."
+      },
+      {
+        "id": "6-years",
+        "text": "6 years."
+      },
+      {
+        "id": "12-months",
+        "text": "12 months."
+      },
+      {
+        "id": "18-years",
+        "text": "18 years."
+      }
+    ],
+    "correctOptionId": "6-years",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q36. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-037",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Bone age is best evaluated by X-rays of",
+    "options": [
+      {
+        "id": "elbow-joint",
+        "text": "Elbow joint."
+      },
+      {
+        "id": "hand-and-wrist",
+        "text": "Hand and wrist"
+      },
+      {
+        "id": "hip",
+        "text": "Hip."
+      },
+      {
+        "id": "knee-joint",
+        "text": "Knee joint."
+      }
+    ],
+    "correctOptionId": "hand-and-wrist",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q37. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-038",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Retarded bone age is not expected in",
+    "options": [
+      {
+        "id": "constitutional-delay-in-growth",
+        "text": "Constitutional delay in growth"
+      },
+      {
+        "id": "hypothyroidism",
+        "text": "Hypothyroidism"
+      },
+      {
+        "id": "pituitary-dwarfism",
+        "text": "Pituitary dwarfism."
+      },
+      {
+        "id": "precocious-puberty",
+        "text": "Precocious puberty."
+      }
+    ],
+    "correctOptionId": "precocious-puberty",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q38. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-039",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Increased skull circumference is not observed in",
+    "options": [
+      {
+        "id": "chronic-hemolytic-anemia",
+        "text": "Chronic hemolytic anemia."
+      },
+      {
+        "id": "congenital-rubella-syndrome",
+        "text": "Congenital rubella syndrome"
+      },
+      {
+        "id": "chronic-subdural-effusion",
+        "text": "Chronic subdural effusion."
+      },
+      {
+        "id": "rickets",
+        "text": "Rickets."
+      }
+    ],
+    "correctOptionId": "congenital-rubella-syndrome",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q39. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-040",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The first physical change associated with puberty in boys is?",
+    "options": [
+      {
+        "id": "height-spurt",
+        "text": "Height spurt."
+      },
+      {
+        "id": "penile-lengthening",
+        "text": "Penile lengthening."
+      },
+      {
+        "id": "pubic-hair-development",
+        "text": "Pubic hair development."
+      },
+      {
+        "id": "testicular-enlargement",
+        "text": "Testicular enlargement."
+      }
+    ],
+    "correctOptionId": "testicular-enlargement",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q40. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-041",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The first physical change associated with puberty in girls is?",
+    "options": [
+      {
+        "id": "areolar-elevation",
+        "text": "Areolar elevation."
+      },
+      {
+        "id": "breast-budding",
+        "text": "Breast budding."
+      },
+      {
+        "id": "height-spurt",
+        "text": "Height spurt."
+      },
+      {
+        "id": "menarche",
+        "text": "Menarche."
+      }
+    ],
+    "correctOptionId": "menarche",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q41. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-042",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "As regard childhood obesity which is true?",
+    "options": [
+      {
+        "id": "bmi-more-than-80th-percentile",
+        "text": "BMI more than 80th percentile"
+      },
+      {
+        "id": "endogenous-obesity-is-the-most-common-etiology",
+        "text": "Endogenous obesity is the most common etiology"
+      },
+      {
+        "id": "hyperthyroidism-may-be-an-etiology",
+        "text": "Hyperthyroidism may be an etiology"
+      },
+      {
+        "id": "prader-willi-syndrome-have-feeding-difficulties-",
+        "text": "Prader-Willi syndrome have feeding difficulties in infancy"
+      }
+    ],
+    "correctOptionId": "prader-willi-syndrome-have-feeding-difficulties-",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q42. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-043",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Investigations of a case microcephaly includes?",
+    "options": [
+      {
+        "id": "liver-function-tests",
+        "text": "Liver function tests"
+      },
+      {
+        "id": "karyotyping",
+        "text": "Karyotyping"
+      },
+      {
+        "id": "kidney-function-tests",
+        "text": "Kidney function tests"
+      },
+      {
+        "id": "thyroid-profile",
+        "text": "Thyroid profile"
+      }
+    ],
+    "correctOptionId": "karyotyping",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q43. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-044",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Short stature in children is not associated with:",
+    "options": [
+      {
+        "id": "achondroplasia",
+        "text": "Achondroplasia"
+      },
+      {
+        "id": "congenital-hypothyroidism",
+        "text": "Congenital hypothyroidism"
+      },
+      {
+        "id": "down-syndrome",
+        "text": "Down syndrome"
+      },
+      {
+        "id": "marfan-syndrome",
+        "text": "Marfan syndrome"
+      }
+    ],
+    "correctOptionId": "marfan-syndrome",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q44. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-045",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Obesity in children is defined as BMI >?",
+    "options": [
+      {
+        "id": "80th-percentile",
+        "text": "80th percentile"
+      },
+      {
+        "id": "85th-percentile",
+        "text": "85th percentile"
+      },
+      {
+        "id": "90th-percentile",
+        "text": "90th percentile"
+      },
+      {
+        "id": "95th-percentile",
+        "text": "95th percentile"
+      }
+    ],
+    "correctOptionId": "95th-percentile",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q45. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-046",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Which one of the following is a cause of disproportionate short stature?",
+    "options": [
+      {
+        "id": "congenital-hypothyroidism",
+        "text": "Congenital hypothyroidism"
+      },
+      {
+        "id": "cushing-syndrome",
+        "text": "Cushing syndrome"
+      },
+      {
+        "id": "familial-short-stature",
+        "text": "Familial short stature"
+      },
+      {
+        "id": "growth-hormone-deficiency",
+        "text": "Growth hormone deficiency"
+      }
+    ],
+    "correctOptionId": "congenital-hypothyroidism",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q46. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-047",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Factors affecting physical growth do not include?",
+    "options": [
+      {
+        "id": "mentality",
+        "text": "Mentality."
+      },
+      {
+        "id": "race",
+        "text": "Race."
+      },
+      {
+        "id": "socioeconomic-factors",
+        "text": "Socioeconomic factors."
+      },
+      {
+        "id": "sex",
+        "text": "Sex."
+      }
+    ],
+    "correctOptionId": "mentality",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q47. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-048",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding growth curves, which criterion is false?",
+    "options": [
+      {
+        "id": "composed-for-different-aspects-of-physical-growt",
+        "text": "Composed for different aspects of physical growth"
+      },
+      {
+        "id": "vary-from-boys-to-girls",
+        "text": "Vary from boys to girls"
+      },
+      {
+        "id": "no-difference-between-countries",
+        "text": "No difference between countries"
+      },
+      {
+        "id": "the-child-should-follow-the-same-percentile-leve",
+        "text": "The child should follow the same percentile level throughout the growth period."
+      }
+    ],
+    "correctOptionId": "no-difference-between-countries",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q48. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-049",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Values of serial measurements of growth curves include?",
+    "options": [
+      {
+        "id": "assess-the-growth-rate",
+        "text": "Assess the growth rate"
+      },
+      {
+        "id": "detect-abnormal-growth",
+        "text": "Detect abnormal growth"
+      },
+      {
+        "id": "should-follow-same-percentile-through-the-growth",
+        "text": "Should follow same percentile through the growth period"
+      },
+      {
+        "id": "all-of-the-above",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "all-of-the-above",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q49. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-050",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The birthweight usually quadruples by the age of?",
+    "options": [
+      {
+        "id": "year",
+        "text": "Year"
+      },
+      {
+        "id": "2-year",
+        "text": "2 year"
+      },
+      {
+        "id": "2-5-year",
+        "text": "2.5 year"
+      },
+      {
+        "id": "3-year",
+        "text": "3 year"
+      }
+    ],
+    "correctOptionId": "2-5-year",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q50. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-051",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The first permanent tooth to erupt is",
+    "options": [
+      {
+        "id": "central-incisor-at-6-year",
+        "text": "Central incisor at 6 year"
+      },
+      {
+        "id": "molar-at-6-year",
+        "text": "Molar at 6 year"
+      },
+      {
+        "id": "premolar-at-6-7-year",
+        "text": "Premolar at 6-7 year"
+      },
+      {
+        "id": "lower-canine-at-6-7-year",
+        "text": "Lower canine at 6-7 year"
+      }
+    ],
+    "correctOptionId": "molar-at-6-year",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q51. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-052",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The parent asks you when their child's full set of primary teeth should come in. Which of the following is correct?",
+    "options": [
+      {
+        "id": "12-to-17-months",
+        "text": "12 to 17 months"
+      },
+      {
+        "id": "18-to-24-months",
+        "text": "18 to 24 months"
+      },
+      {
+        "id": "25-to-33-months",
+        "text": "25 to 33 months"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      }
+    ],
+    "correctOptionId": "25-to-33-months",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q52. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-053",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "The limit age for fear of strangers is:",
+    "options": [
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "7-month",
+        "text": "7 month"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "6-months",
+        "text": "6 Months"
+      }
+    ],
+    "correctOptionId": "10-months",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q53. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-kasr-054",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Kasr question bank",
+    "question": "Which one of the following is a sign of normal mental development?",
+    "options": [
+      {
+        "id": "gives-full-name-starting-at-5-years",
+        "text": "Gives full name starting at 5 years"
+      },
+      {
+        "id": "says-2-words-at-one-year",
+        "text": "Says 2 words at one year"
+      },
+      {
+        "id": "tells-a-story-at-2-years",
+        "text": "Tells a story at 2 years"
+      },
+      {
+        "id": "waves-bye-bye-at-2-years",
+        "text": "Waves 'bye-bye' at 2 years"
+      }
+    ],
+    "correctOptionId": "says-2-words-at-one-year",
+    "explanation": "Kasr Al Ainy question bank, Growth and development, Q54. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-growth-liss-3-7-1",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Rosette can build a three-cube tower and can point to her nose.",
+    "options": [
+      {
+        "id": "6-weeks",
+        "text": "6 weeks"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "2-years",
+        "text": "2 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "18-months",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.7: at what age would you expect children to achieve the milestone (median age)? Printed answer: F.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-7-2",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Peace has just taken her first steps!",
+    "options": [
+      {
+        "id": "6-weeks",
+        "text": "6 weeks"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "2-years",
+        "text": "2 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "12-months",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.7: at what age would you expect children to achieve the milestone (median age)? Printed answer: E.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-7-3",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Anthony has a friend at nursery, and they enjoy playing with toy cars together.",
+    "options": [
+      {
+        "id": "6-weeks",
+        "text": "6 weeks"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "2-years",
+        "text": "2 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "3-years",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.7: at what age would you expect children to achieve the milestone (median age)? Printed answer: H.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-7-4",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Herbert can transfer objects from one hand to the other whilst sitting without support and with a straight back.",
+    "options": [
+      {
+        "id": "6-weeks",
+        "text": "6 weeks"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "2-years",
+        "text": "2 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "8-months",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.7: at what age would you expect children to achieve the milestone (median age)? Printed answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-7-5",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Grace enjoys drawing. She has just learnt to copy drawing a square, and can build steps using blocks after being shown.",
+    "options": [
+      {
+        "id": "6-weeks",
+        "text": "6 weeks"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "2-years",
+        "text": "2 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "4-years",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.7: at what age would you expect children to achieve the milestone (median age)? Printed answer: I.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-7-6",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Rita's father is thrilled that she has just said her first word - says 'dada' to her father only.",
+    "options": [
+      {
+        "id": "6-weeks",
+        "text": "6 weeks"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "2-years",
+        "text": "2 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "10-months",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.7: at what age would you expect children to achieve the milestone (median age)? Printed answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-7-7",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Rinah can follow her mother's two-step commands, such as 'Go to the cupboard and fetch your red shoes'.",
+    "options": [
+      {
+        "id": "6-weeks",
+        "text": "6 weeks"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "2-years",
+        "text": "2 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "3-years",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.7: at what age would you expect children to achieve the milestone (median age)? Printed answer: H.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-7-8",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Blessing's mother is so pleased; her baby has just learnt to smile when she smiles at her!",
+    "options": [
+      {
+        "id": "6-weeks",
+        "text": "6 weeks"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "2-years",
+        "text": "2 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "6-weeks",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.7: at what age would you expect children to achieve the milestone (median age)? Printed answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-7-9",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Ivan can tie his shoe laces all by himself.",
+    "options": [
+      {
+        "id": "6-weeks",
+        "text": "6 weeks"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "2-years",
+        "text": "2 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "5-years",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.7: at what age would you expect children to achieve the milestone (median age)? Printed answer: J.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-7-10",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Lizzie has just started crawling.",
+    "options": [
+      {
+        "id": "6-weeks",
+        "text": "6 weeks"
+      },
+      {
+        "id": "6-months",
+        "text": "6 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "10-months",
+        "text": "10 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "18-months",
+        "text": "18 months"
+      },
+      {
+        "id": "2-years",
+        "text": "2 years"
+      },
+      {
+        "id": "3-years",
+        "text": "3 years"
+      },
+      {
+        "id": "4-years",
+        "text": "4 years"
+      },
+      {
+        "id": "5-years",
+        "text": "5 years"
+      }
+    ],
+    "correctOptionId": "8-months",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.7: at what age would you expect children to achieve the milestone (median age)? Printed answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-8-1",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "First measles/mumps/rubella (MMR) immunization.",
+    "options": [
+      {
+        "id": "newborn",
+        "text": "Newborn"
+      },
+      {
+        "id": "5-6-days",
+        "text": "5-6 days"
+      },
+      {
+        "id": "12-days",
+        "text": "12 days"
+      },
+      {
+        "id": "8-weeks",
+        "text": "8 weeks"
+      },
+      {
+        "id": "3-months",
+        "text": "3 months"
+      },
+      {
+        "id": "4-months",
+        "text": "4 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "2-3-years",
+        "text": "2-3 years"
+      },
+      {
+        "id": "4-5-years-preschool",
+        "text": "4-5 years (preschool)"
+      },
+      {
+        "id": "5-years-school-entry",
+        "text": "5 years (school entry)"
+      }
+    ],
+    "correctOptionId": "12-months",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.8: at which of these ages is this action usually first taken in the UK child health surveillance and promotion programme? Printed answer: H.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-8-2",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Biochemical screening test (Guthrie test).",
+    "options": [
+      {
+        "id": "newborn",
+        "text": "Newborn"
+      },
+      {
+        "id": "5-6-days",
+        "text": "5-6 days"
+      },
+      {
+        "id": "12-days",
+        "text": "12 days"
+      },
+      {
+        "id": "8-weeks",
+        "text": "8 weeks"
+      },
+      {
+        "id": "3-months",
+        "text": "3 months"
+      },
+      {
+        "id": "4-months",
+        "text": "4 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "2-3-years",
+        "text": "2-3 years"
+      },
+      {
+        "id": "4-5-years-preschool",
+        "text": "4-5 years (preschool)"
+      },
+      {
+        "id": "5-years-school-entry",
+        "text": "5 years (school entry)"
+      }
+    ],
+    "correctOptionId": "5-6-days",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.8: at which of these ages is this action usually first taken in the UK child health surveillance and promotion programme? Printed answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-8-3",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Advice on reducing the risk of sudden infant death syndrome by 'back to sleep', avoiding overheating and avoiding parental smoking.",
+    "options": [
+      {
+        "id": "newborn",
+        "text": "Newborn"
+      },
+      {
+        "id": "5-6-days",
+        "text": "5-6 days"
+      },
+      {
+        "id": "12-days",
+        "text": "12 days"
+      },
+      {
+        "id": "8-weeks",
+        "text": "8 weeks"
+      },
+      {
+        "id": "3-months",
+        "text": "3 months"
+      },
+      {
+        "id": "4-months",
+        "text": "4 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "2-3-years",
+        "text": "2-3 years"
+      },
+      {
+        "id": "4-5-years-preschool",
+        "text": "4-5 years (preschool)"
+      },
+      {
+        "id": "5-years-school-entry",
+        "text": "5 years (school entry)"
+      }
+    ],
+    "correctOptionId": "newborn",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.8: at which of these ages is this action usually first taken in the UK child health surveillance and promotion programme? Printed answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-8-4",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Hearing test using otoacoustic emission or auditory brainstem response audiometry.",
+    "options": [
+      {
+        "id": "newborn",
+        "text": "Newborn"
+      },
+      {
+        "id": "5-6-days",
+        "text": "5-6 days"
+      },
+      {
+        "id": "12-days",
+        "text": "12 days"
+      },
+      {
+        "id": "8-weeks",
+        "text": "8 weeks"
+      },
+      {
+        "id": "3-months",
+        "text": "3 months"
+      },
+      {
+        "id": "4-months",
+        "text": "4 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "2-3-years",
+        "text": "2-3 years"
+      },
+      {
+        "id": "4-5-years-preschool",
+        "text": "4-5 years (preschool)"
+      },
+      {
+        "id": "5-years-school-entry",
+        "text": "5 years (school entry)"
+      }
+    ],
+    "correctOptionId": "newborn",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.8: at which of these ages is this action usually first taken in the UK child health surveillance and promotion programme? Printed answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-3-8-5",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "An orthoptist assessment for visual impairment.",
+    "options": [
+      {
+        "id": "newborn",
+        "text": "Newborn"
+      },
+      {
+        "id": "5-6-days",
+        "text": "5-6 days"
+      },
+      {
+        "id": "12-days",
+        "text": "12 days"
+      },
+      {
+        "id": "8-weeks",
+        "text": "8 weeks"
+      },
+      {
+        "id": "3-months",
+        "text": "3 months"
+      },
+      {
+        "id": "4-months",
+        "text": "4 months"
+      },
+      {
+        "id": "8-months",
+        "text": "8 months"
+      },
+      {
+        "id": "12-months",
+        "text": "12 months"
+      },
+      {
+        "id": "2-3-years",
+        "text": "2-3 years"
+      },
+      {
+        "id": "4-5-years-preschool",
+        "text": "4-5 years (preschool)"
+      },
+      {
+        "id": "5-years-school-entry",
+        "text": "5 years (school entry)"
+      }
+    ],
+    "correctOptionId": "4-5-years-preschool",
+    "explanation": "Lissauer and Will self-assessment, matching set 3.8: at which of these ages is this action usually first taken in the UK child health surveillance and promotion programme? Printed answer: J.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-12-6-1",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "May, a 14-year-old girl, is referred by the school nurse because she is found to be below the 0.4th centile for height. Her mother is 167 cm tall and her father is 175 cm tall. She was born at term, birth weight 3.2 kg. She says she has always been the shortest in the class. Physical examination reveals a girl in the early stages of puberty. Her previous history is unremarkable. Her blood pressure is 135/65 mmHg.",
+    "options": [
+      {
+        "id": "bone-age-wrist-x-ray",
+        "text": "Bone age (wrist X-ray)"
+      },
+      {
+        "id": "coeliac-screen",
+        "text": "Coeliac screen"
+      },
+      {
+        "id": "c-reactive-protein-crp-and-erythrocyte-sedimenta",
+        "text": "C-reactive protein (CRP) and erythrocyte sedimentation rate (ESR)"
+      },
+      {
+        "id": "creatinine-and-electrolytes",
+        "text": "Creatinine and electrolytes"
+      },
+      {
+        "id": "full-blood-count",
+        "text": "Full blood count"
+      },
+      {
+        "id": "growth-hormone-provocation-tests",
+        "text": "Growth hormone provocation tests"
+      },
+      {
+        "id": "insulin-like-growth-factor-1-igf-1",
+        "text": "Insulin-like growth factor-1 (IGF-1)"
+      },
+      {
+        "id": "karyotype",
+        "text": "Karyotype"
+      },
+      {
+        "id": "mri-scan-of-the-brain",
+        "text": "MRI scan of the brain"
+      },
+      {
+        "id": "skeletal-survey",
+        "text": "Skeletal survey"
+      },
+      {
+        "id": "thyroid-stimulating-hormone-tsh",
+        "text": "Thyroid stimulating hormone (TSH)"
+      },
+      {
+        "id": "ultrasound-scan-of-the-uterus",
+        "text": "Ultrasound scan of the uterus"
+      },
+      {
+        "id": "vitamin-d-levels",
+        "text": "Vitamin D levels"
+      }
+    ],
+    "correctOptionId": "karyotype",
+    "explanation": "Lissauer and Will self-assessment, matching set 12.6: which investigation is most likely to lead to the correct diagnosis? Printed answer: H.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-12-6-2",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Eleanor, a 7-year-old girl, is referred because of short stature. She is on the 5th centile for height and the 25th centile for weight. Her growth chart shows that 9 months previously her height and weight were on the 15th centile. Her mother says that she has become lethargic, her school work has deteriorated and that she now refuses to do sport.",
+    "options": [
+      {
+        "id": "bone-age-wrist-x-ray",
+        "text": "Bone age (wrist X-ray)"
+      },
+      {
+        "id": "coeliac-screen",
+        "text": "Coeliac screen"
+      },
+      {
+        "id": "c-reactive-protein-crp-and-erythrocyte-sedimenta",
+        "text": "C-reactive protein (CRP) and erythrocyte sedimentation rate (ESR)"
+      },
+      {
+        "id": "creatinine-and-electrolytes",
+        "text": "Creatinine and electrolytes"
+      },
+      {
+        "id": "full-blood-count",
+        "text": "Full blood count"
+      },
+      {
+        "id": "growth-hormone-provocation-tests",
+        "text": "Growth hormone provocation tests"
+      },
+      {
+        "id": "insulin-like-growth-factor-1-igf-1",
+        "text": "Insulin-like growth factor-1 (IGF-1)"
+      },
+      {
+        "id": "karyotype",
+        "text": "Karyotype"
+      },
+      {
+        "id": "mri-scan-of-the-brain",
+        "text": "MRI scan of the brain"
+      },
+      {
+        "id": "skeletal-survey",
+        "text": "Skeletal survey"
+      },
+      {
+        "id": "thyroid-stimulating-hormone-tsh",
+        "text": "Thyroid stimulating hormone (TSH)"
+      },
+      {
+        "id": "ultrasound-scan-of-the-uterus",
+        "text": "Ultrasound scan of the uterus"
+      },
+      {
+        "id": "vitamin-d-levels",
+        "text": "Vitamin D levels"
+      }
+    ],
+    "correctOptionId": "thyroid-stimulating-hormone-tsh",
+    "explanation": "Lissauer and Will self-assessment, matching set 12.6: which investigation is most likely to lead to the correct diagnosis? Printed answer: K.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-growth-liss-12-6-3",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Growth and development",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Jake, a 5-year-old boy with Down syndrome, has a check-up with his general practitioner. He is short but until 6 months ago was following his growth centiles. You note that his height has dropped one centile line and his weight two centile lines. His mother reports that he has become very irritable and difficult to manage. On direct questioning, his appetite has deteriorated, with meal times becoming problematic.",
+    "options": [
+      {
+        "id": "bone-age-wrist-x-ray",
+        "text": "Bone age (wrist X-ray)"
+      },
+      {
+        "id": "coeliac-screen",
+        "text": "Coeliac screen"
+      },
+      {
+        "id": "c-reactive-protein-crp-and-erythrocyte-sedimenta",
+        "text": "C-reactive protein (CRP) and erythrocyte sedimentation rate (ESR)"
+      },
+      {
+        "id": "creatinine-and-electrolytes",
+        "text": "Creatinine and electrolytes"
+      },
+      {
+        "id": "full-blood-count",
+        "text": "Full blood count"
+      },
+      {
+        "id": "growth-hormone-provocation-tests",
+        "text": "Growth hormone provocation tests"
+      },
+      {
+        "id": "insulin-like-growth-factor-1-igf-1",
+        "text": "Insulin-like growth factor-1 (IGF-1)"
+      },
+      {
+        "id": "karyotype",
+        "text": "Karyotype"
+      },
+      {
+        "id": "mri-scan-of-the-brain",
+        "text": "MRI scan of the brain"
+      },
+      {
+        "id": "skeletal-survey",
+        "text": "Skeletal survey"
+      },
+      {
+        "id": "thyroid-stimulating-hormone-tsh",
+        "text": "Thyroid stimulating hormone (TSH)"
+      },
+      {
+        "id": "ultrasound-scan-of-the-uterus",
+        "text": "Ultrasound scan of the uterus"
+      },
+      {
+        "id": "vitamin-d-levels",
+        "text": "Vitamin D levels"
+      }
+    ],
+    "correctOptionId": "coeliac-screen",
+    "explanation": "Lissauer and Will self-assessment, matching set 12.6: which investigation is most likely to lead to the correct diagnosis? Printed answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Growth and development - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-cardio-kasr-001",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "An acyanotic newborn presents with a harsh heart murmur at the left sternal edge. The chest radiograph shows cardiomegaly with increased pulmonary vascular markings. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "asd",
+        "text": "ASD"
+      },
+      {
+        "id": "tricuspid-atresia",
+        "text": "Tricuspid atresia"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "'Transposition of the great arteries"
+      },
+      {
+        "id": "vsd",
+        "text": "VSD"
+      }
+    ],
+    "correctOptionId": "vsd",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q1. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-002",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "During regular checkup of an 8 year old child, you note a loud first heart sound with fixed and widely split second heart sound at the upper left sternal border that does not change with respiration. The patient is otherwise active and healthy. Which of the following most likely explains these findings?",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot."
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect."
+      }
+    ],
+    "correctOptionId": "atrial-septal-defect",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q2. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-003",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 7-year-old boy had a sore throat two weeks ago. His mother is worried that he may be at risk for rheumatic fever. You tell her that several criteria must be met to make the diagnosis. The most common finding in rheumatic fever is:",
+    "options": [
+      {
+        "id": "arthralgia",
+        "text": "Arthralgia."
+      },
+      {
+        "id": "carditis",
+        "text": "Carditis."
+      },
+      {
+        "id": "erythema-marginatum",
+        "text": "Erythema marginatum."
+      },
+      {
+        "id": "subcutaneous-nodules",
+        "text": "Subcutaneous nodules."
+      }
+    ],
+    "correctOptionId": "arthralgia",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q3. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-004",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 1-month-baby presents with breathlessness and poor feeding. Her mother says she has been getting worse over the last week. On examination she is found to have a large liver, a respiratory rate of 60/min, and an active precordium with a soft murmur. Her oxygen saturation is 94% and she has good femoral pulses. What would you advise as the most appropriate treatment?",
+    "options": [
+      {
+        "id": "restrict-milk-feeds-and-fluids",
+        "text": "Restrict milk feeds and fluids."
+      },
+      {
+        "id": "start-captopril-in-casualty-and-follow-her-in-th",
+        "text": "Start captopril in casualty and follow her in the clinic in 1 month."
+      },
+      {
+        "id": "start-digoxin-and-diuretics-and-follow-her-in-th",
+        "text": "Start digoxin and diuretics and follow her in the clinic after 3 months."
+      },
+      {
+        "id": "start-diuretics-and-admit-to-the-ward-for-observ",
+        "text": "Start diuretics and admit to the ward for observation."
+      }
+    ],
+    "correctOptionId": "start-diuretics-and-admit-to-the-ward-for-observ",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q4. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-005",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "One day old baby who is otherwise asymptomatic presents with a loud harsh heart murmur at the 2nd left space. There are no features of heart failure present, the oxygen saturation is normal. What is the most likely diagnosis in this case?",
+    "options": [
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect."
+      },
+      {
+        "id": "large-muscular-ventricular-septal-defect",
+        "text": "Large muscular ventricular septal defect."
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "small-muscular-ventricular-septal-defect",
+        "text": "Small muscular ventricular septal defect."
+      }
+    ],
+    "correctOptionId": "pulmonary-stenosis",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q5. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-006",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 1 month baby severely cyanosed is diagnosed as having Fallot tetralogy following an echocardiogram. After stabilization parents ask you to tell them what will be the next step?",
+    "options": [
+      {
+        "id": "a-balloon-atrial-septostomy-is-the-treatment-of-",
+        "text": "A balloon atrial septostomy is the treatment of choice."
+      },
+      {
+        "id": "the-baby-should-be-taken-to-theatre-to-have-the-",
+        "text": "The baby should be taken to theatre to have the ventricular septal defect closed"
+      },
+      {
+        "id": "the-baby-should-be-taken-to-theatre-to-have-a-bl",
+        "text": "The baby should be taken to theatre to have a Blalock-Taussig shunt inserted."
+      },
+      {
+        "id": "the-baby-should-be-taken-to-theatre-to-have-a-pu",
+        "text": "The baby should be taken to theatre to have a pulmonary artery band applied"
+      }
+    ],
+    "correctOptionId": "the-baby-should-be-taken-to-theatre-to-have-a-bl",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q6. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-007",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "One month-old baby is seen after turning blue when feeding. Auscultation of the heart reveals a harsh systolic ejection murmur over the pulmonary area that radiates to the back. Chest x-ray reveals mild heart enlargement with a reduced main pulmonary artery segment. What is the most probable diagnosis?",
+    "options": [
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect."
+      },
+      {
+        "id": "patent-ductus-arteriosus",
+        "text": "Patent ductus arteriosus."
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot."
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect."
+      }
+    ],
+    "correctOptionId": "tetralogy-of-fallot",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q7. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-008",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "An acyanotic 1-month-old male is seen with a complaint of sweating on his forehead during feeding, tachypnea and irritability. Auscultation reveals a harsh holosystolic murmur at the lower left sternal border. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "severe-pulmonary-stenosis",
+        "text": "Severe pulmonary stenosis"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "total-anomalous-pulmonary-venous-return",
+        "text": "Total anomalous pulmonary venous return"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "ventricular-septal-defect",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q8. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-009",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 3 day old infant with cyanosis since birth and respiratory distress. Chest X-ray demonstrates cardiomegaly. What is the most probable diagnosis?",
+    "options": [
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "mitral-valve-prolapse",
+        "text": "Mitral valve prolapse"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "transposition-of-the-great-arteries",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q9. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-010",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 3-week-old full term baby is referred to the hospital. He has recently been having problems completing his feeds and today appears short of breath. On examination, his heart rate 180/min, respiratory rate 70/min and a 5 cm hepatomegaly. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "heart-failure",
+        "text": "Heart failure"
+      },
+      {
+        "id": "neonatal-pneumonia",
+        "text": "Neonatal pneumonia"
+      },
+      {
+        "id": "neonatal-hepatitis",
+        "text": "Neonatal hepatitis"
+      },
+      {
+        "id": "respiratory-distress-syndrome",
+        "text": "Respiratory distress syndrome"
+      }
+    ],
+    "correctOptionId": "heart-failure",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q10. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-011",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A' 4 year old male presents for a preschool physical examination. His mother mentions that he seems to get short of breath with exercise recently. On examination radial pulse is prominent while femoral pulse is not felt. A systolic murmur is heard on the left side of the chest. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "congenital-aortic-stenosis",
+        "text": "Congenital aortic stenosis"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "severe-pulmonary-stenosis",
+        "text": "Severe pulmonary stenosis"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "coarctation-of-the-aorta",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q11. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-012",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "An 11- year - boy presents with fever 39°C with shortness of breath. The symptoms have been present now for 12 days, but getting worse on the last 2 days. Examination reveals heart rate 100 /m, respiratory rate 40/m. He has a pansystolic murmur at apex radiating to the axilla and mild splenomegaly. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "heart-failure",
+        "text": "Heart failure"
+      },
+      {
+        "id": "infective-endocarditis",
+        "text": "Infective endocarditis."
+      },
+      {
+        "id": "pericardial-effusion",
+        "text": "Pericardial effusion."
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect."
+      }
+    ],
+    "correctOptionId": "infective-endocarditis",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q12. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-013",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 2 years old boy has been doing well despite diagnosis of tetralogy of Fallot. He presented to the emergency room few days ago with fever, lethargy and headache. What is the most likely explanation of these symptoms?",
+    "options": [
+      {
+        "id": "brain-abscess",
+        "text": "Brain abscess"
+      },
+      {
+        "id": "brain-tumor",
+        "text": "Brain tumor"
+      },
+      {
+        "id": "infective-endocarditis",
+        "text": "Infective endocarditis"
+      },
+      {
+        "id": "meningitis",
+        "text": "Meningitis"
+      }
+    ],
+    "correctOptionId": "brain-abscess",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q13. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-014",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding the previous case, the most appropriate first step is to do:",
+    "options": [
+      {
+        "id": "blood-culture",
+        "text": "Blood culture"
+      },
+      {
+        "id": "csf-examination",
+        "text": "CSF examination"
+      },
+      {
+        "id": "ct-brain",
+        "text": "CT brain"
+      },
+      {
+        "id": "echocardiography",
+        "text": "Echocardiography"
+      }
+    ],
+    "correctOptionId": "ct-brain",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q14. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-015",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 6 weeks old female presents to the emergency room with complaints of lethargy, poor feeding, and respiratory distress. Her parents report that she sweats a lot on her forehead when feeding. She is acyanotic with mild to moderate subcostal and intercostal retractions. The liver edge is palpable 4 cm below the right costal margin. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "heart-failure",
+        "text": "Heart failure"
+      },
+      {
+        "id": "neonatal-pneumonia",
+        "text": "Neonatal pneumonia"
+      },
+      {
+        "id": "neonatal-hepatitis",
+        "text": "Neonatal hepatitis"
+      },
+      {
+        "id": "respiratory-distress-syndrome",
+        "text": "Respiratory distress syndrome"
+      }
+    ],
+    "correctOptionId": "heart-failure",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q15. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-016",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A newborn presents with cyanosis, the X-ray chest revealed decreased broncho vascular markings and normal sized heart. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "pulmonary-atresia",
+        "text": "Pulmonary atresia"
+      },
+      {
+        "id": "vsd",
+        "text": "VSD"
+      },
+      {
+        "id": "transposition-of-great-arteries",
+        "text": "Transposition of great arteries"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      }
+    ],
+    "correctOptionId": "tetralogy-of-fallot",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q16. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-017",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 3 day old newborn with single second heart sound has had progressively deepening of cyanosis since birth but no respiratory distress. Chest X-ray demonstrates cardiomegaly with special configuration. What is the most probable diagnosis?",
+    "options": [
+      {
+        "id": "mitral-valve-prolapse",
+        "text": "Mitral valve prolapse"
+      },
+      {
+        "id": "total-anomalous-pulmonary-venous-return",
+        "text": "Total anomalous pulmonary venous return"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "transposition-of-the-great-arteries",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q17. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-018",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "An ill appearing 2-week-old girl is brought to the emergency room. She is pale and dyspneic with respiratory rate 80/min, heart rate 195/min. Heart sounds are distant and a gallop is heard. X ray revealed cardiomegaly. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "endocarditis",
+        "text": "Endocarditis"
+      },
+      {
+        "id": "glycogen-storage-disease",
+        "text": "Glycogen storage disease"
+      },
+      {
+        "id": "myocarditis",
+        "text": "Myocarditis"
+      },
+      {
+        "id": "pericarditis",
+        "text": "Pericarditis"
+      }
+    ],
+    "correctOptionId": "myocarditis",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q18. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-019",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "An 18 months old child is noted to assume a squatting position. The day of admission, the child becomes restless, and deeply cyanotic. Within 10 minutes, the child becomes unresponsive. The most likely underlying lesion is:",
+    "options": [
+      {
+        "id": "anomalous-coronary-artery",
+        "text": "Anomalous coronary artery"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "vsd",
+        "text": "VSD"
+      }
+    ],
+    "correctOptionId": "tetralogy-of-fallot",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q19. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-020",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A previously well 3 months old boy presents with poor feeding and poor growth. RR 70/min, pulse 175/min and BP 90/65 mmHg in the upper and lower extremities. The cardiac examination reveals a palpable parasternal lift and a systolic thrill. On auscultation, there is a holosystolic murmur (grade 4). The chest radiograph reveals cardiomegaly. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "cardiomyopathy",
+        "text": "Cardiomyopathy"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "vsd",
+        "text": "VSD"
+      }
+    ],
+    "correctOptionId": "vsd",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q20. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-021",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A neonate presents with cyanosis and hepatomegaly. There is a grade 4/6 systolic ejection murmur. The ECG reveals right ventricular hypertrophy. The best method to evaluate this patient is to perform:",
+    "options": [
+      {
+        "id": "chest-x-ray",
+        "text": "Chest x-ray"
+      },
+      {
+        "id": "echocardiogram",
+        "text": "Echocardiogram"
+      },
+      {
+        "id": "immediate-cardiac-catheterization",
+        "text": "Immediate cardiac catheterization"
+      },
+      {
+        "id": "mri-heart",
+        "text": "MRI heart"
+      }
+    ],
+    "correctOptionId": "echocardiogram",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q21. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-022",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 12 year old boy has previous history of a heart murmur as an infant, now he experiences severe dyspnea. At your office, he has a normal rhythm, pulse, and blood pressure. There is a grade 4/6 systolic ejection murmur that radiates to the neck. There is also an ejection click. An ECG reveals left ventricular hypertrophy. The most likely diagnosis in this patient is:",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "patent-ductus-arteriosus",
+        "text": "Patent ductus arteriosus"
+      },
+      {
+        "id": "vsd",
+        "text": "VSD"
+      }
+    ],
+    "correctOptionId": "aortic-stenosis",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q22. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-023",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 6 months old infant is presenting with tachycardia, tachypnea and poor feeding for 3 months. Physical examination reveals a continuous machinery murmur and a wide pulse pressure with a prominent apical impulse. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "patent-ductus-arteriosus",
+        "text": "Patent ductus arteriosus"
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "total-anomalous-pulmonary-venous-return",
+        "text": "Total anomalous pulmonary venous return"
+      }
+    ],
+    "correctOptionId": "patent-ductus-arteriosus",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q23. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-024",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 7 year old girl presents with a tender and swollen right knee joint, as well as fever. Recently. She developed arthritis of the left wrist. Which of the following modified Jones criteria does this patient have?",
+    "options": [
+      {
+        "id": "1-major-1-minor",
+        "text": "1 major & 1 minor"
+      },
+      {
+        "id": "2-major",
+        "text": "2 major"
+      },
+      {
+        "id": "2-major-1-minor",
+        "text": "2 major & 1 minor"
+      },
+      {
+        "id": "2-minor",
+        "text": "2 minor"
+      }
+    ],
+    "correctOptionId": "1-major-1-minor",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q24. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-025",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "What is the most appropriate treatment for the previous case?",
+    "options": [
+      {
+        "id": "antibiotics",
+        "text": "Antibiotics"
+      },
+      {
+        "id": "nsaids",
+        "text": "NSAIDs"
+      },
+      {
+        "id": "salicylates",
+        "text": "Salicylates"
+      },
+      {
+        "id": "steroids",
+        "text": "Steroids"
+      }
+    ],
+    "correctOptionId": "salicylates",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q25. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-026",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "An 8-yr-old boy presents with fever of 2 weeks' duration, shortness of breath, ankle edema, intermittent painful swelling of the wrists, elbows, and knees unrelated to edema, and a new systolic murmur. One month ago he had a sore throat that lasted for 5 days, which resolved spontaneously. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "infective-endocarditis",
+        "text": "Infective endocarditis"
+      },
+      {
+        "id": "juvenile-idiopathic-arthritis",
+        "text": "Juvenile idiopathic arthritis."
+      },
+      {
+        "id": "meningococcal-sepsis",
+        "text": "Meningococcal sepsis"
+      },
+      {
+        "id": "rheumatic-fever",
+        "text": "Rheumatic fever"
+      }
+    ],
+    "correctOptionId": "rheumatic-fever",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q26. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-027",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 3 months old female infant has a history of poor feeding, shortness of breath during feedings, failure to thrive and chronic cough. Examination reveals tachycardia and a gallop rhythm but no murmur. There is hepatomegaly but no cyanosis. Chest x ray reveals cardiomegaly. The appropriate diagnostic test is:",
+    "options": [
+      {
+        "id": "echocardiogram",
+        "text": "Echocardiogram"
+      },
+      {
+        "id": "electrocardiogram",
+        "text": "Electrocardiogram"
+      },
+      {
+        "id": "blood-culture",
+        "text": "Blood culture"
+      },
+      {
+        "id": "serum-amino-acids",
+        "text": "Serum amino acids"
+      }
+    ],
+    "correctOptionId": "echocardiogram",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q27. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-028",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 9-month-old infant accidentally ingests an unknown quantity of digitalis. Which of the following is the most important non cardiac manifestation of toxicity in this infant?",
+    "options": [
+      {
+        "id": "dizziness",
+        "text": "Dizziness."
+      },
+      {
+        "id": "fever",
+        "text": "Fever."
+      },
+      {
+        "id": "vomiting",
+        "text": "Vomiting."
+      },
+      {
+        "id": "visual-disturbances",
+        "text": "Visual disturbances."
+      }
+    ],
+    "correctOptionId": "vomiting",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q28. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-029",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 2-years-old boy presents with a murmur heard in both systole and diastole at the upper sternal edge, which disappears upon lying down. Physical examination was otherwise normal. He is a well, asymptomatic child and there are no signs of cardiac failure. What do you consider to be the best management plan?",
+    "options": [
+      {
+        "id": "perform-an-electrocardiogram-chest-radiograph-an",
+        "text": "Perform an electrocardiogram, chest radiograph, and oxygen saturation and then refer for echocardiography."
+      },
+      {
+        "id": "refer-for-echocardiography-and-specialist-opinio",
+        "text": "Refer for echocardiography and specialist opinion."
+      },
+      {
+        "id": "reassure-them-that-the-murmur-is-innocent",
+        "text": "Reassure them that the murmur is innocent."
+      },
+      {
+        "id": "say-that-you-suspect-the-murmur-is-caused-by-a-p",
+        "text": "Say that you suspect the murmur is caused by a persistent arterial duct."
+      }
+    ],
+    "correctOptionId": "reassure-them-that-the-murmur-is-innocent",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q29. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-030",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which of the following statements concerning VSD is false?",
+    "options": [
+      {
+        "id": "it-causes-left-to-right-shunt",
+        "text": "It causes left to right shunt"
+      },
+      {
+        "id": "spontaneous-closure-may-occur",
+        "text": "Spontaneous closure may occur"
+      },
+      {
+        "id": "prophylaxis-against-infective-endocarditis-is-no",
+        "text": "Prophylaxis against infective endocarditis is not needed if asymptomatic and small lesion"
+      },
+      {
+        "id": "heart-failure-is-a-known-complication",
+        "text": "Heart failure is a known complication"
+      }
+    ],
+    "correctOptionId": "prophylaxis-against-infective-endocarditis-is-no",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q30. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-031",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding patent ductus arteriosus (PDA), which is the correct statement?",
+    "options": [
+      {
+        "id": "allows-right-to-left-shunting-of-blood",
+        "text": "Allows right-to-left shunting of blood."
+      },
+      {
+        "id": "associated-with-narrow-pulse-pressure",
+        "text": "Associated with narrow pulse pressure."
+      },
+      {
+        "id": "may-be-due-to-maternal-rubella-during-early-preg",
+        "text": "May be due to maternal rubella during early pregnancy."
+      },
+      {
+        "id": "occurs-only-as-an-isolated-anomaly",
+        "text": "Occurs only as an isolated anomaly."
+      }
+    ],
+    "correctOptionId": "may-be-due-to-maternal-rubella-during-early-preg",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q31. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-032",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding patent ductus arteriosus (PDA), It is characterized by:",
+    "options": [
+      {
+        "id": "classically-it-presents-with-a-machinery-murmur",
+        "text": "Classically it presents with a machinery murmur."
+      },
+      {
+        "id": "is-the-commonest-cardiac-lesion-in-patients-with",
+        "text": "Is the commonest cardiac lesion in patients with Turner syndrome."
+      },
+      {
+        "id": "is-associated-with-right-ventricular-hypertrophy",
+        "text": "Is associated with right ventricular hypertrophy."
+      },
+      {
+        "id": "the-chest-x-ray-shows-pulmonary-oligemia",
+        "text": "The chest X-ray shows pulmonary oligemia."
+      }
+    ],
+    "correctOptionId": "classically-it-presents-with-a-machinery-murmur",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q32. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-033",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which is not true regarding coarctation of aorta?",
+    "options": [
+      {
+        "id": "dorsalis-pedis-pulsations-are-weak-or-not-palpab",
+        "text": "Dorsalis pedis pulsations are weak or not palpable."
+      },
+      {
+        "id": "is-associated-with-hypertension",
+        "text": "Is associated with hypertension."
+      },
+      {
+        "id": "is-a-common-finding-in-klinefelter-syndrome",
+        "text": "Is a common finding in Klinefelter syndrome."
+      },
+      {
+        "id": "systolic-murmur-can-be-heard",
+        "text": "Systolic murmur can be heard."
+      }
+    ],
+    "correctOptionId": "is-a-common-finding-in-klinefelter-syndrome",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q33. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-034",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding coarctation of aorta, It is characterized by:",
+    "options": [
+      {
+        "id": "big-volume-femoral-pulse",
+        "text": "Big volume femoral pulse."
+      },
+      {
+        "id": "is-the-commonest-cardiac-lesion-in-patients-with",
+        "text": "Is the commonest cardiac lesion in patients with Turner syndrome."
+      },
+      {
+        "id": "pulmonary-hypertension",
+        "text": "Pulmonary hypertension"
+      },
+      {
+        "id": "systemic-hypotension",
+        "text": "Systemic hypotension"
+      }
+    ],
+    "correctOptionId": "is-the-commonest-cardiac-lesion-in-patients-with",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q34. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-035",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Rheumatic fever may be a complication following:",
+    "options": [
+      {
+        "id": "acute-glomerulonephritis",
+        "text": "Acute glomerulonephritis."
+      },
+      {
+        "id": "measles",
+        "text": "Measles."
+      },
+      {
+        "id": "otitis-media",
+        "text": "Otitis media."
+      },
+      {
+        "id": "scarlet-fever",
+        "text": "Scarlet fever."
+      }
+    ],
+    "correctOptionId": "scarlet-fever",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q35. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-036",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Carey comb murmur of rheumatic fever is:",
+    "options": [
+      {
+        "id": "apical-pansystolic-murmur",
+        "text": "Apical Pansystolic murmur"
+      },
+      {
+        "id": "apical-early-diastolic-murmur",
+        "text": "Apical early diastolic murmur"
+      },
+      {
+        "id": "apical-mid-diastolic-murmur",
+        "text": "Apical mid diastolic murmur"
+      },
+      {
+        "id": "basal-ejection-systolic-murmur",
+        "text": "Basal ejection systolic murmur"
+      }
+    ],
+    "correctOptionId": "apical-mid-diastolic-murmur",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q36. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-037",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which of the following is not a major criterion of acute rheumatic fever?",
+    "options": [
+      {
+        "id": "carditis",
+        "text": "Carditis."
+      },
+      {
+        "id": "erythema-nodosum",
+        "text": "Erythema nodosum."
+      },
+      {
+        "id": "polyarthritis",
+        "text": "Polyarthritis."
+      },
+      {
+        "id": "subcutaneous-nodules",
+        "text": "Subcutaneous nodules."
+      }
+    ],
+    "correctOptionId": "erythema-nodosum",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q37. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-038",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Major criteria of rheumatic fever include:",
+    "options": [
+      {
+        "id": "fever",
+        "text": "Fever."
+      },
+      {
+        "id": "prolongation-of-p-r-interval",
+        "text": "Prolongation of P-R interval."
+      },
+      {
+        "id": "mono-arthritis",
+        "text": "Mono- arthritis"
+      },
+      {
+        "id": "subcutaneous-nodules",
+        "text": "Subcutaneous nodules."
+      }
+    ],
+    "correctOptionId": "subcutaneous-nodules",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q38. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-039",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Minor criteria of rheumatic fever include:",
+    "options": [
+      {
+        "id": "arthralgia",
+        "text": "Arthralgia."
+      },
+      {
+        "id": "chorea",
+        "text": "Chorea."
+      },
+      {
+        "id": "erythema-marginatum",
+        "text": "Erythema marginatum."
+      },
+      {
+        "id": "subcutaneous-nodules",
+        "text": "Subcutaneous nodules."
+      }
+    ],
+    "correctOptionId": "arthralgia",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q39. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-040",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which presentation suggests the diagnosis of rheumatic Fever?",
+    "options": [
+      {
+        "id": "arthralgia-with-fever",
+        "text": "Arthralgia with fever"
+      },
+      {
+        "id": "carditis-with-arthralgia-and-fever",
+        "text": "Carditis with arthralgia and fever."
+      },
+      {
+        "id": "chronic-recurrent-tonsillitis-with-high-esr",
+        "text": "Chronic recurrent tonsillitis with high ESR."
+      },
+      {
+        "id": "arthralgia-with-prolonged-pr-interval",
+        "text": "Arthralgia with prolonged PR interval."
+      }
+    ],
+    "correctOptionId": "carditis-with-arthralgia-and-fever",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q40. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-041",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Concerning rheumatic polyarthritis, which is the correct statement?",
+    "options": [
+      {
+        "id": "it-is-usually-associated-with-chorea",
+        "text": "It is usually associated with chorea"
+      },
+      {
+        "id": "it-usually-affects-the-small-joints",
+        "text": "It usually affects the small joints."
+      },
+      {
+        "id": "joint-deformities-develop-if-the-appropriate-tre",
+        "text": "Joint deformities develop if the appropriate treatment is not introduced in time"
+      },
+      {
+        "id": "the-affected-joints-are-swollen-warm-and-movemen",
+        "text": "The affected joints are swollen, warm, and movements are painful"
+      }
+    ],
+    "correctOptionId": "the-affected-joints-are-swollen-warm-and-movemen",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q41. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-042",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which of the following is a feature of acute rheumatic carditis?",
+    "options": [
+      {
+        "id": "accentuated-heart-sounds",
+        "text": "Accentuated heart sounds."
+      },
+      {
+        "id": "bradycardia",
+        "text": "Bradycardia"
+      },
+      {
+        "id": "arthralgia-must-be-present",
+        "text": "Arthralgia must be present."
+      },
+      {
+        "id": "chest-pain-due-to-pericarditis",
+        "text": "Chest pain due to pericarditis."
+      }
+    ],
+    "correctOptionId": "chest-pain-due-to-pericarditis",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q42. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-043",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "False statement about rheumatic carditis includes",
+    "options": [
+      {
+        "id": "it-may-lead-to-heart-failure",
+        "text": "It may lead to heart failure."
+      },
+      {
+        "id": "it-occurs-in-about-50-of-the-initial-attacks-of-",
+        "text": "It occurs in about 50% of the initial attacks of rheumatic fever."
+      },
+      {
+        "id": "the-pulmonary-valve-is-commonly-affected",
+        "text": "The pulmonary valve is commonly affected"
+      },
+      {
+        "id": "there-is-tachycardia-disproportionate-to-fever",
+        "text": "There is tachycardia disproportionate to fever."
+      }
+    ],
+    "correctOptionId": "the-pulmonary-valve-is-commonly-affected",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q43. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-044",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Concerning infective endocarditis. Which is the correct statement?",
+    "options": [
+      {
+        "id": "blue-clubbing-is-common",
+        "text": "Blue clubbing is common"
+      },
+      {
+        "id": "cardiac-vegetations-is-a-minor-duke-criterion",
+        "text": "Cardiac vegetations is a minor Duke criterion"
+      },
+      {
+        "id": "it-can-affect-normal-heart",
+        "text": "It can affect normal heart"
+      },
+      {
+        "id": "it-may-complicate-asd-secundum",
+        "text": "It may complicate ASD secundum"
+      }
+    ],
+    "correctOptionId": "it-can-affect-normal-heart",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q44. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-045",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "The following is not a feature of Infective endocarditis:",
+    "options": [
+      {
+        "id": "cerebral-strokes",
+        "text": "Cerebral strokes"
+      },
+      {
+        "id": "clubbing",
+        "text": "Clubbing"
+      },
+      {
+        "id": "dysuria",
+        "text": "Dysuria"
+      },
+      {
+        "id": "splenomegaly",
+        "text": "Splenomegaly"
+      }
+    ],
+    "correctOptionId": "dysuria",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q45. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-046",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Laboratory findings of rheumatic fever include:",
+    "options": [
+      {
+        "id": "high-c-reactive-protein",
+        "text": "High C-reactive protein"
+      },
+      {
+        "id": "leukopenia",
+        "text": "Leukopenia"
+      },
+      {
+        "id": "lymphocytosis",
+        "text": "Lymphocytosis"
+      },
+      {
+        "id": "low-esr",
+        "text": "Low ESR."
+      }
+    ],
+    "correctOptionId": "high-c-reactive-protein",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q46. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-047",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "The following is typical of Fallot tetralogy:",
+    "options": [
+      {
+        "id": "cyanosis-at-birth",
+        "text": "Cyanosis at birth."
+      },
+      {
+        "id": "peripheral-cyanosis",
+        "text": "Peripheral cyanosis."
+      },
+      {
+        "id": "huge-cardiomegaly",
+        "text": "Huge cardiomegaly."
+      },
+      {
+        "id": "right-ventricular-hypertrophy",
+        "text": "Right ventricular hypertrophy."
+      }
+    ],
+    "correctOptionId": "right-ventricular-hypertrophy",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q47. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-048",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding Fallot tetralogy, which is the correct statement?",
+    "options": [
+      {
+        "id": "anemia-is-a-common-complication",
+        "text": "Anemia is a common complication."
+      },
+      {
+        "id": "blalock-taussig-operation-connects-the-subclavia",
+        "text": "Blalock-Taussig operation connects the subclavian artery to left pulmonary artery."
+      },
+      {
+        "id": "left-ventricular-hypertrophy-is-common",
+        "text": "Left ventricular hypertrophy is common"
+      },
+      {
+        "id": "systolic-thrill-at-the-apex-can-be-detected",
+        "text": "Systolic thrill at the apex can be detected."
+      }
+    ],
+    "correctOptionId": "blalock-taussig-operation-connects-the-subclavia",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q48. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-049",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which is false Fallot tetralogy?",
+    "options": [
+      {
+        "id": "cyanosis-may-be-only-during-exertion",
+        "text": "Cyanosis may be only during exertion."
+      },
+      {
+        "id": "clubbing-of-the-fingers-is-due-to-tissue-anoxia",
+        "text": "Clubbing of the fingers is due to tissue anoxia."
+      },
+      {
+        "id": "growth-is-usually-not-affected",
+        "text": "Growth is usually not affected."
+      },
+      {
+        "id": "squatting-position-improves-cyanotic-spells",
+        "text": "Squatting position improves cyanotic spells."
+      }
+    ],
+    "correctOptionId": "growth-is-usually-not-affected",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q49. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-050",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "After recent scarlet fever, diagnosis of rheumatic fever is most probable when a child has:",
+    "options": [
+      {
+        "id": "carditis-arthralgia-and-high-esr",
+        "text": "Carditis, arthralgia and high ESR."
+      },
+      {
+        "id": "erythema-marginatum-and-high-aso-titer",
+        "text": "Erythema marginatum and high ASO titer."
+      },
+      {
+        "id": "polyarthritis-arthralgia-and-high-aso-titer",
+        "text": "Polyarthritis, arthralgia and high ASO titer."
+      },
+      {
+        "id": "subcutaneous-nodules-and-high-aso-titer",
+        "text": "Subcutaneous nodules and high ASO titer."
+      }
+    ],
+    "correctOptionId": "carditis-arthralgia-and-high-esr",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q50. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-051",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Diagnosis of rheumatic fever is most probable when a child has",
+    "options": [
+      {
+        "id": "arthritis-arthralgia-and-prolonged-pr-interval",
+        "text": "Arthritis, arthralgia and prolonged PR interval."
+      },
+      {
+        "id": "arthritis-erythema-marginatum-and-prolonged-pr-i",
+        "text": "Arthritis, erythema marginatum and prolonged PR interval."
+      },
+      {
+        "id": "carditis-prolonged-pr-interval-and-high-crp",
+        "text": "Carditis, prolonged PR interval and high CRP"
+      },
+      {
+        "id": "erythema-marginatum-mono-arthralgia-and-high-aso",
+        "text": "Erythema marginatum, mono-arthralgia and high ASO titer"
+      }
+    ],
+    "correctOptionId": "arthritis-erythema-marginatum-and-prolonged-pr-i",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q51. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-052",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "In patent ductus arteriosus, which of the following is incorrect:",
+    "options": [
+      {
+        "id": "even-small-pda-should-be-closed",
+        "text": "Even small PDA should be closed."
+      },
+      {
+        "id": "early-operation-prevents-progressive-pulmonary-v",
+        "text": "Early operation prevents progressive pulmonary vessel changes."
+      },
+      {
+        "id": "if-large-heart-failure-is-common",
+        "text": "If large, heart failure is common."
+      },
+      {
+        "id": "the-commonest-congenital-acyanotic-heart-disease",
+        "text": "The commonest congenital acyanotic heart disease."
+      }
+    ],
+    "correctOptionId": "the-commonest-congenital-acyanotic-heart-disease",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q52. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-053",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "The definition of hypertension in children is:",
+    "options": [
+      {
+        "id": "average-systolic-blood-pressure-and-or-diastolic",
+        "text": "Average systolic blood pressure and/or diastolic BP that is >= 90th percentile for age and sex on >= 2 occasions"
+      },
+      {
+        "id": "average-systolic-blood-pressure-and-or-diastolic-2",
+        "text": "Average systolic blood pressure and/or diastolic BP > 95th percentile for age and sex on >= 3 occasions"
+      },
+      {
+        "id": "average-systolic-blood-pressure-and-or-diastolic-3",
+        "text": "Average systolic blood pressure and/or diastolic BP that is > 99th percentile for age, sex, and height on >= 3 occasions"
+      },
+      {
+        "id": "average-systolic-and-or-diastolic-blood-pressure",
+        "text": "Average systolic and/or diastolic blood pressure that is > 95th percentile for age, sex, and height on > 3 occasions"
+      }
+    ],
+    "correctOptionId": "average-systolic-and-or-diastolic-blood-pressure",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q53. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-054",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding childhood hypertension, which is the correct statement?",
+    "options": [
+      {
+        "id": "drug-therapy-is-not-indicated",
+        "text": "Drug therapy is not indicated"
+      },
+      {
+        "id": "essential-type-is-the-major-etiology",
+        "text": "Essential type is the major etiology"
+      },
+      {
+        "id": "hypothyroidism-may-be-the-cause",
+        "text": "Hypothyroidism may be the cause"
+      },
+      {
+        "id": "it-may-be-complicated-by-encephalopathy",
+        "text": "It may be complicated by encephalopathy"
+      }
+    ],
+    "correctOptionId": "it-may-be-complicated-by-encephalopathy",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q54. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-055",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "In rheumatic fever:",
+    "options": [
+      {
+        "id": "normal-esr-is-usually-observed-in-chorea",
+        "text": "Normal ESR is usually observed in chorea."
+      },
+      {
+        "id": "long-acting-penicillin-must-be-given-for-life-in",
+        "text": "Long acting penicillin must be given for life in some cases."
+      },
+      {
+        "id": "rheumatic-arthritis-is-treated-with-salicylates",
+        "text": "Rheumatic arthritis is treated with salicylates."
+      },
+      {
+        "id": "all-of-the-above",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "all-of-the-above",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q55. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-056",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Rheumatic arthritis is not characterized by",
+    "options": [
+      {
+        "id": "big-joints-affection",
+        "text": "Big joints affection"
+      },
+      {
+        "id": "dramatic-response-to-salicylates",
+        "text": "Dramatic response to salicylates."
+      },
+      {
+        "id": "fleeting-in-nature",
+        "text": "Fleeting in nature."
+      },
+      {
+        "id": "normal-esr",
+        "text": "Normal ESR."
+      }
+    ],
+    "correctOptionId": "normal-esr",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q56. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-057",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which is not a major criterion of rheumatic fever?",
+    "options": [
+      {
+        "id": "arthritis",
+        "text": "Arthritis."
+      },
+      {
+        "id": "chorea",
+        "text": "Chorea."
+      },
+      {
+        "id": "prolonged-p-r-interval",
+        "text": "Prolonged P-R interval."
+      },
+      {
+        "id": "subcutaneous-nodules",
+        "text": "Subcutaneous nodules."
+      }
+    ],
+    "correctOptionId": "prolonged-p-r-interval",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q57. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-058",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Minor criteria in diagnosis of rheumatic fever include:",
+    "options": [
+      {
+        "id": "mono-arthralgia",
+        "text": "Mono arthralgia."
+      },
+      {
+        "id": "high-esr-and-positive-crp",
+        "text": "High ESR and positive CRP."
+      },
+      {
+        "id": "prolonged-p-r-interval",
+        "text": "Prolonged P-R interval."
+      },
+      {
+        "id": "all-of-the-above",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "all-of-the-above",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q58. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-059",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "The radiographic finding of notching of the ribs is associated with:",
+    "options": [
+      {
+        "id": "anomalous-pulmonary-venous-return-above-the-diap",
+        "text": "Anomalous pulmonary venous return above the diaphragm"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "pulmonary-hypertension",
+        "text": "Pulmonary hypertension"
+      },
+      {
+        "id": "systemic-hypertension",
+        "text": "Systemic hypertension"
+      }
+    ],
+    "correctOptionId": "coarctation-of-the-aorta",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q59. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-060",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A 14 year old girl suddenly develops jerky movements. The diagnosis is",
+    "options": [
+      {
+        "id": "febrile-convulsion",
+        "text": "Febrile convulsion."
+      },
+      {
+        "id": "huntington-s-chorea",
+        "text": "Huntington's chorea."
+      },
+      {
+        "id": "myoclonic-epilepsy",
+        "text": "Myoclonic epilepsy"
+      },
+      {
+        "id": "rheumatic-chorea",
+        "text": "Rheumatic chorea"
+      }
+    ],
+    "correctOptionId": "rheumatic-chorea",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q60. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-061",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "In rheumatic chorea",
+    "options": [
+      {
+        "id": "acute-phase-reactants-are-usually-normal",
+        "text": "Acute phase reactants are usually normal."
+      },
+      {
+        "id": "it-is-due-to-involvement-of-the-cerebellum",
+        "text": "It is due to involvement of the cerebellum."
+      },
+      {
+        "id": "males-are-affected-more",
+        "text": "Males are affected more."
+      },
+      {
+        "id": "movements-increase-during-sleep",
+        "text": "Movements increase during sleep."
+      }
+    ],
+    "correctOptionId": "acute-phase-reactants-are-usually-normal",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q61. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-062",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which of the following is not a feature of rheumatic chorea?",
+    "options": [
+      {
+        "id": "common-in-female",
+        "text": "Common in female."
+      },
+      {
+        "id": "high-esr",
+        "text": "High ESR."
+      },
+      {
+        "id": "irregular-semi-purposive-movements",
+        "text": "Irregular semi purposive movements."
+      },
+      {
+        "id": "static-irregular-movements",
+        "text": "Static irregular movements."
+      }
+    ],
+    "correctOptionId": "high-esr",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q62. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-063",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "In rheumatic chorea, which statement is true?",
+    "options": [
+      {
+        "id": "more-common-in-males",
+        "text": "More common in males."
+      },
+      {
+        "id": "there-is-muscle-hypertrophy",
+        "text": "There is muscle hypertrophy."
+      },
+      {
+        "id": "it-is-due-to-affection-of-the-basal-ganglia",
+        "text": "It is due to affection of the basal ganglia."
+      },
+      {
+        "id": "there-is-hypertonia",
+        "text": "There is hypertonia."
+      }
+    ],
+    "correctOptionId": "it-is-due-to-affection-of-the-basal-ganglia",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q63. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-064",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding innocent murmur, which is true?",
+    "options": [
+      {
+        "id": "classic-vibratory-murmur-is-heard-below-clavicle",
+        "text": "Classic vibratory murmur is heard below clavicles."
+      },
+      {
+        "id": "physiological-pulmonary-flow-murmur-is-continuou",
+        "text": "Physiological pulmonary flow murmur is continuous murmur."
+      },
+      {
+        "id": "venous-hum-is-systolic-murmur",
+        "text": "Venous hum is systolic murmur."
+      },
+      {
+        "id": "none-of-the-above",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "none-of-the-above",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q64. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-065",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Treatment of choice to prevent recurrence of rheumatic fever",
+    "options": [
+      {
+        "id": "digoxin",
+        "text": "Digoxin"
+      },
+      {
+        "id": "haloperidol",
+        "text": "Haloperidol."
+      },
+      {
+        "id": "long-acting-penicillin",
+        "text": "Long-acting penicillin."
+      },
+      {
+        "id": "salicylates",
+        "text": "Salicylates."
+      }
+    ],
+    "correctOptionId": "long-acting-penicillin",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q65. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-066",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding innocent murmur, which is true?",
+    "options": [
+      {
+        "id": "it-is-always-diastolic-murmur",
+        "text": "It is always diastolic murmur"
+      },
+      {
+        "id": "sometimes-echocardiography-is-abnormal",
+        "text": "Sometimes, Echocardiography is abnormal"
+      },
+      {
+        "id": "soft-faint-murmur-mostly-systolic",
+        "text": "Soft faint murmur, mostly systolic"
+      },
+      {
+        "id": "usually-associated-with-mild-symptoms",
+        "text": "Usually associated with mild symptoms"
+      }
+    ],
+    "correctOptionId": "soft-faint-murmur-mostly-systolic",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q66. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-067",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Long acting penicillin for prevention of rheumatic fever is given:",
+    "options": [
+      {
+        "id": "every-day",
+        "text": "Every day."
+      },
+      {
+        "id": "every-2-3-weeks",
+        "text": "Every 2-3 weeks."
+      },
+      {
+        "id": "every-4-weeks",
+        "text": "Every 4 weeks."
+      },
+      {
+        "id": "every-6-weeks",
+        "text": "Every 6 weeks"
+      }
+    ],
+    "correctOptionId": "every-2-3-weeks",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q67. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-068",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Infective endocarditis is prevented by",
+    "options": [
+      {
+        "id": "antibiotic-prophylaxis-for-dental-extraction",
+        "text": "Antibiotic prophylaxis for dental extraction."
+      },
+      {
+        "id": "proper-general-dental-care-and-oral-hygiene",
+        "text": "Proper general dental care and oral hygiene."
+      },
+      {
+        "id": "surgical-repair-of-the-cardiac-defect",
+        "text": "Surgical repair of the cardiac defect."
+      },
+      {
+        "id": "all-ofthe-above",
+        "text": "All ofthe above."
+      }
+    ],
+    "correctOptionId": "all-ofthe-above",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q68. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-069",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Tetralogy of Fallot is not characterized by:",
+    "options": [
+      {
+        "id": "blood-is-shunted-from-left-to-right-side",
+        "text": "Blood is shunted from left-to-right side."
+      },
+      {
+        "id": "cyanosis-may-be-absent-at-birth",
+        "text": "Cyanosis may be absent at birth."
+      },
+      {
+        "id": "cyanotic-spells-may-be-treated-with-b-blockers",
+        "text": "Cyanotic spells may be treated with B-blockers."
+      },
+      {
+        "id": "cyanosis-degree-is-determined-by-severity-of-pul",
+        "text": "Cyanosis degree is determined by severity of pulmonary stenosis."
+      }
+    ],
+    "correctOptionId": "blood-is-shunted-from-left-to-right-side",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q69. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-070",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Complications of Fallot tetralogy do not include:",
+    "options": [
+      {
+        "id": "brain-abscess",
+        "text": "Brain abscess."
+      },
+      {
+        "id": "bacterial-endocarditis",
+        "text": "Bacterial endocarditis."
+      },
+      {
+        "id": "cerebral-thromboses",
+        "text": "Cerebral thromboses."
+      },
+      {
+        "id": "congestive-heart-failure",
+        "text": "Congestive heart failure."
+      }
+    ],
+    "correctOptionId": "congestive-heart-failure",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q70. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-071",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "The following sign may accompany transposition of the great arteries",
+    "options": [
+      {
+        "id": "anginal-pain-on-effort",
+        "text": "Anginal pain on effort."
+      },
+      {
+        "id": "diagnostic-x-ray-at-birth",
+        "text": "Diagnostic X ray at birth."
+      },
+      {
+        "id": "central-cyanosis",
+        "text": "Central cyanosis"
+      },
+      {
+        "id": "wide-pulse-pressure",
+        "text": "Wide pulse pressure."
+      }
+    ],
+    "correctOptionId": "wide-pulse-pressure",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q71. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-072",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which is false about transposition of the great arteries:",
+    "options": [
+      {
+        "id": "arterial-switch-procedure-is-done",
+        "text": "Arterial switch procedure is done"
+      },
+      {
+        "id": "central-cyanosis-early-after-birth",
+        "text": "Central cyanosis early after birth."
+      },
+      {
+        "id": "may-be-complicated-by-heart-failure",
+        "text": "May be complicated by heart failure."
+      },
+      {
+        "id": "the-condition-improves-when-the-ductus-arteriosu",
+        "text": "The condition improves when the ductus arteriosus closes."
+      }
+    ],
+    "correctOptionId": "the-condition-improves-when-the-ductus-arteriosu",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q72. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-073",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "The most common congenital heart disease in children is",
+    "options": [
+      {
+        "id": "asd",
+        "text": "ASD."
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta."
+      },
+      {
+        "id": "pda",
+        "text": "PDA."
+      },
+      {
+        "id": "vsd",
+        "text": "VSD."
+      }
+    ],
+    "correctOptionId": "vsd",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q73. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-074",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Find the false statement regarding VSD:",
+    "options": [
+      {
+        "id": "a-systolic-thrill-is-usually-present-over-the-le",
+        "text": "A systolic thrill is usually present over the left parasternal area."
+      },
+      {
+        "id": "the-murmur-is-a-harsh-pan-systolic-one",
+        "text": "The murmur is a harsh pan-systolic one."
+      },
+      {
+        "id": "small-vsd-of-the-muscular-type-usually-closes-sp",
+        "text": "Small VSD of the muscular type usually closes spontaneously."
+      },
+      {
+        "id": "prophylaxis-with-long-acting-penicillin-every-2-",
+        "text": "Prophylaxis with long acting penicillin every 2 weeks is indicated."
+      }
+    ],
+    "correctOptionId": "prophylaxis-with-long-acting-penicillin-every-2-",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q74. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-075",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding VSD, which of the following statements is false",
+    "options": [
+      {
+        "id": "common-association-with-down-s-syndrome-is-commo",
+        "text": "Common association with Down's syndrome is common."
+      },
+      {
+        "id": "is-associated-with-systolic-diastolic-murmur",
+        "text": "Is associated with systolic diastolic murmur."
+      },
+      {
+        "id": "may-result-in-eisenmenger-syndrome",
+        "text": "May result in Eisenmenger syndrome."
+      },
+      {
+        "id": "small-defects-may-close-spontaneously",
+        "text": "Small defects may close spontaneously."
+      }
+    ],
+    "correctOptionId": "is-associated-with-systolic-diastolic-murmur",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q75. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-076",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "The most common presentation of small muscular VSD is",
+    "options": [
+      {
+        "id": "asymptomatic-discovered-on-routine-examination",
+        "text": "Asymptomatic, discovered on routine examination."
+      },
+      {
+        "id": "cyanosis",
+        "text": "Cyanosis."
+      },
+      {
+        "id": "congestive-heart-failure",
+        "text": "Congestive heart failure."
+      },
+      {
+        "id": "infective-endocarditis",
+        "text": "Infective endocarditis."
+      }
+    ],
+    "correctOptionId": "asymptomatic-discovered-on-routine-examination",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q76. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-077",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "In a small VSD with minimal Lt-to-Rt shunt, the treatment is:",
+    "options": [
+      {
+        "id": "steroid-therapy",
+        "text": "Steroid therapy."
+      },
+      {
+        "id": "surgical-closure-before-2-years",
+        "text": "Surgical closure before 2 years."
+      },
+      {
+        "id": "long-acting-penicillin",
+        "text": "Long-acting penicillin."
+      },
+      {
+        "id": "none-of-the-above",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "none-of-the-above",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q77. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-078",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Clinical features of a moderate VSD does not include",
+    "options": [
+      {
+        "id": "feeding-difficulties-in-infancy",
+        "text": "Feeding difficulties in infancy."
+      },
+      {
+        "id": "growth-retardation",
+        "text": "Growth retardation."
+      },
+      {
+        "id": "repeated-chest-infections",
+        "text": "Repeated chest infections."
+      },
+      {
+        "id": "the-patient-prefers-the-squatting-position",
+        "text": "The patient prefers the squatting position."
+      }
+    ],
+    "correctOptionId": "the-patient-prefers-the-squatting-position",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q78. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-079",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Echocardiography can be efficiently used for:",
+    "options": [
+      {
+        "id": "determining-the-presence-of-even-small-pericardi",
+        "text": "Determining the presence of even small pericardial effusions."
+      },
+      {
+        "id": "shows-the-great-vessels-and-cardiac-chambers",
+        "text": "Shows the great vessels and cardiac chambers."
+      },
+      {
+        "id": "visualization-of-vegetations-in-cases-of-infecti",
+        "text": "Visualization of vegetations in cases of infective endocarditis."
+      },
+      {
+        "id": "all-of-the-above",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "all-of-the-above",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q79. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-080",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Cardiac lesions that can cause left-to-right shunt include:",
+    "options": [
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta."
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis."
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect."
+      },
+      {
+        "id": "all-of-the-above",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "ventricular-septal-defect",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q80. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-081",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which of the following is not true regarding atrial septal defect?",
+    "options": [
+      {
+        "id": "cardiomegaly-may-occur",
+        "text": "Cardiomegaly may occur."
+      },
+      {
+        "id": "it-may-produce-a-systolic-flow-murmur-on-the-pul",
+        "text": "It may produce a systolic flow murmur on the pulmonary area due to increased blood flow."
+      },
+      {
+        "id": "may-be-associated-with-down-syndrome",
+        "text": "May be associated with Down syndrome."
+      },
+      {
+        "id": "presence-of-erythema-marginatum",
+        "text": "Presence of erythema marginatum."
+      }
+    ],
+    "correctOptionId": "presence-of-erythema-marginatum",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q81. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-082",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Wide fixed splitting of the 2nd heart sound is the classical sign of:",
+    "options": [
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect."
+      },
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis."
+      },
+      {
+        "id": "fallot-s-tetralogy",
+        "text": "Fallot's tetralogy."
+      },
+      {
+        "id": "pulmonary-hypertension",
+        "text": "Pulmonary hypertension."
+      }
+    ],
+    "correctOptionId": "atrial-septal-defect",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q82. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-083",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A continuous murmur is most often due to:",
+    "options": [
+      {
+        "id": "aortic-incompetence",
+        "text": "Aortic incompetence."
+      },
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis."
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta."
+      },
+      {
+        "id": "patent-ductus-arteriosus",
+        "text": "Patent ductus arteriosus."
+      }
+    ],
+    "correctOptionId": "patent-ductus-arteriosus",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q83. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-084",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "What is not found in patent ductus arteriosus?",
+    "options": [
+      {
+        "id": "wide-pulse-pressure",
+        "text": "Wide pulse pressure."
+      },
+      {
+        "id": "hypertension",
+        "text": "Hypertension."
+      },
+      {
+        "id": "machinery-murmur",
+        "text": "Machinery murmur."
+      },
+      {
+        "id": "left-to-right-shunt",
+        "text": "Left-to-right shunt."
+      }
+    ],
+    "correctOptionId": "hypertension",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q84. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-085",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Infective endocarditis may be accompanied by:",
+    "options": [
+      {
+        "id": "clubbing",
+        "text": "Clubbing"
+      },
+      {
+        "id": "hematuria",
+        "text": "Hematuria."
+      },
+      {
+        "id": "strokes",
+        "text": "Strokes"
+      },
+      {
+        "id": "all-of-the-above",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "all-of-the-above",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q85. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-086",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which sign does not accompany aortic stenosis?",
+    "options": [
+      {
+        "id": "anginal-pain-on-effort",
+        "text": "Anginal pain on effort."
+      },
+      {
+        "id": "ejection-systolic-murmur",
+        "text": "Ejection systolic murmur."
+      },
+      {
+        "id": "easy-fatigability",
+        "text": "Easy fatigability."
+      },
+      {
+        "id": "wide-pulse-pressure",
+        "text": "Wide pulse pressure."
+      }
+    ],
+    "correctOptionId": "wide-pulse-pressure",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q86. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-087",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "In infective endocarditis, what is not true:",
+    "options": [
+      {
+        "id": "a-predisposing-risk-factor-is-rarely-found",
+        "text": "A predisposing risk factor is rarely found."
+      },
+      {
+        "id": "bacteremia-is-common",
+        "text": "Bacteremia is common."
+      },
+      {
+        "id": "embolic-manifestations-are-common",
+        "text": "Embolic manifestations are common."
+      },
+      {
+        "id": "heart-failure-is-common",
+        "text": "Heart failure is common."
+      }
+    ],
+    "correctOptionId": "a-predisposing-risk-factor-is-rarely-found",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q87. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-088",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "A neonate has central cyanosis and has short systolic murmur on the 24 day of birth. The diagnosis is:",
+    "options": [
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      },
+      {
+        "id": "transposition-of-great-vessels",
+        "text": "Transposition of great vessels"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "transposition-of-great-vessels",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q88. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-089",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Signs of right sided heart failure in children do not include",
+    "options": [
+      {
+        "id": "congested-neck-veins",
+        "text": "Congested neck veins"
+      },
+      {
+        "id": "enlarged-tender-liver",
+        "text": "Enlarged tender liver."
+      },
+      {
+        "id": "increased-venous-pressure",
+        "text": "Increased venous pressure."
+      },
+      {
+        "id": "sydenham-s-chorea",
+        "text": "Sydenham's chorea."
+      }
+    ],
+    "correctOptionId": "sydenham-s-chorea",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q89. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-090",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "In infancy, the most important sign of congestive heart failure is",
+    "options": [
+      {
+        "id": "ascites",
+        "text": "Ascites"
+      },
+      {
+        "id": "congested-neck-veins",
+        "text": "Congested neck veins."
+      },
+      {
+        "id": "edema-of-lower-limbs",
+        "text": "Edema of lower limbs."
+      },
+      {
+        "id": "tender-hepatomegaly",
+        "text": "Tender hepatomegaly."
+      }
+    ],
+    "correctOptionId": "tender-hepatomegaly",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q90. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-091",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Major criteria of rheumatic fever does not include",
+    "options": [
+      {
+        "id": "carditis",
+        "text": "Carditis."
+      },
+      {
+        "id": "erythema-marginatum",
+        "text": "Erythema marginatum."
+      },
+      {
+        "id": "history-of-previous-rheumatic-fever",
+        "text": "History of previous rheumatic fever."
+      },
+      {
+        "id": "polyarthritis",
+        "text": "Polyarthritis."
+      }
+    ],
+    "correctOptionId": "history-of-previous-rheumatic-fever",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q91. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-kasr-092",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Kasr question bank",
+    "question": "Which statement concerning rheumatic polyarthritis is not true?",
+    "options": [
+      {
+        "id": "it-usually-affect-the-great-joints",
+        "text": "It usually affect the great joints"
+      },
+      {
+        "id": "joint-deformities-develop-if-the-appropriate-tre",
+        "text": "Joint deformities develop if the appropriate treatment is not introduced in time"
+      },
+      {
+        "id": "it-is-associated-with-a-high-fever",
+        "text": "It is associated with a high fever"
+      },
+      {
+        "id": "the-affected-joints-are-swollen-warm-and-movemen",
+        "text": "The affected joints are swollen, warm, and movements are painful"
+      }
+    ],
+    "correctOptionId": "joint-deformities-develop-if-the-appropriate-tre",
+    "explanation": "Kasr Al Ainy question bank, Cardiac disorders, Q92. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-cardio-liss-18-7-1",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Jack is 24 hours old and his mother notices when he is about to breastfeed that he is blue around the mouth. On examination, his tongue looks blue and there is peripheral cyanosis. His respiratory rate is 65 breaths/min. On auscultation of the chest there is no murmur. Pulses in all four limbs can be palpated and are equal in volume. He is watching you and moving his arms and legs vigorously whilst you examine him.",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "dextrocardia-with-situs-inversus",
+        "text": "Dextrocardia with situs inversus"
+      },
+      {
+        "id": "dextrocardia-with-situs-solitus",
+        "text": "Dextrocardia with situs solitus"
+      },
+      {
+        "id": "mitral-regurgitation",
+        "text": "Mitral regurgitation"
+      },
+      {
+        "id": "mitral-stenosis",
+        "text": "Mitral stenosis"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "persistent-ductus-arteriosus",
+        "text": "Persistent ductus arteriosus"
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "transposition-of-the-great-arteries",
+    "explanation": "Lissauer and Will self-assessment, matching set 18.7: which is the most likely echocardiographic finding? Printed answer: L.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-cardio-liss-18-7-2",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Sarah was born at term by spontaneous vaginal delivery and went home at 8 hours of age following a normal neonatal discharge examination. At 48 hours of age her mother found her looking pale and was unable to wake her. She was rushed to the Emergency Department. Her breathing was noted to be very shallow, her skin was cool and mottled and she was unresponsive to pain. She is resuscitated, and given intravenous fluids and broad-spectrum antibiotics. On examination, the only palpable pulse is the right brachial pulse.",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "dextrocardia-with-situs-inversus",
+        "text": "Dextrocardia with situs inversus"
+      },
+      {
+        "id": "dextrocardia-with-situs-solitus",
+        "text": "Dextrocardia with situs solitus"
+      },
+      {
+        "id": "mitral-regurgitation",
+        "text": "Mitral regurgitation"
+      },
+      {
+        "id": "mitral-stenosis",
+        "text": "Mitral stenosis"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "persistent-ductus-arteriosus",
+        "text": "Persistent ductus arteriosus"
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "coarctation-of-the-aorta",
+    "explanation": "Lissauer and Will self-assessment, matching set 18.7: which is the most likely echocardiographic finding? Printed answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-cardio-liss-18-7-3",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Azam, a 5-year-old boy, presents with frequent chest infections. On examination of the chest there are bilateral crackles at the bases. His heart sounds can be heard throughout the praecordium but are louder on the right. His apex beat is palpable on the right.",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "dextrocardia-with-situs-inversus",
+        "text": "Dextrocardia with situs inversus"
+      },
+      {
+        "id": "dextrocardia-with-situs-solitus",
+        "text": "Dextrocardia with situs solitus"
+      },
+      {
+        "id": "mitral-regurgitation",
+        "text": "Mitral regurgitation"
+      },
+      {
+        "id": "mitral-stenosis",
+        "text": "Mitral stenosis"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "persistent-ductus-arteriosus",
+        "text": "Persistent ductus arteriosus"
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "dextrocardia-with-situs-inversus",
+    "explanation": "Lissauer and Will self-assessment, matching set 18.7: which is the most likely echocardiographic finding? Printed answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-cardio-liss-18-7-4",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Jane, a previously fit and well 18-month-old girl, presents with frequent respiratory tract infections and wheeze. On examination there is a fixed and widely split second heart sound and an ejection systolic murmur best heard at the upper left sternal edge.",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "dextrocardia-with-situs-inversus",
+        "text": "Dextrocardia with situs inversus"
+      },
+      {
+        "id": "dextrocardia-with-situs-solitus",
+        "text": "Dextrocardia with situs solitus"
+      },
+      {
+        "id": "mitral-regurgitation",
+        "text": "Mitral regurgitation"
+      },
+      {
+        "id": "mitral-stenosis",
+        "text": "Mitral stenosis"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "persistent-ductus-arteriosus",
+        "text": "Persistent ductus arteriosus"
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "atrial-septal-defect",
+    "explanation": "Lissauer and Will self-assessment, matching set 18.7: which is the most likely echocardiographic finding? Printed answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-cardio-liss-18-8-1",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Anoushka, a 1-year-old girl, presents to the Emergency Department with a respiratory tract infection. She is pink and well-perfused. There is a thrill and a pansystolic murmur at the lower left sternal edge.",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "dextrocardia-with-situs-inversus",
+        "text": "Dextrocardia with situs inversus"
+      },
+      {
+        "id": "dextrocardia-with-situs-solitus",
+        "text": "Dextrocardia with situs solitus"
+      },
+      {
+        "id": "mitral-regurgitation",
+        "text": "Mitral regurgitation"
+      },
+      {
+        "id": "mitral-stenosis",
+        "text": "Mitral stenosis"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "persistent-ductus-arteriosus",
+        "text": "Persistent ductus arteriosus"
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "ventricular-septal-defect",
+    "explanation": "Lissauer and Will self-assessment, matching set 18.8: which is the most likely echocardiographic finding? Printed answer: M.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-cardio-liss-18-8-2",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Debbie, a 3-month-old female infant is being reviewed in the paediatric outpatient clinic. She was referred as on her 6-week check the general practitioner heard a continuous murmur throughout the praecordium. She is well and thriving. All peripheral pulses are present and easily palpable. Oxygen saturation is 96% post-ductal.",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "dextrocardia-with-situs-inversus",
+        "text": "Dextrocardia with situs inversus"
+      },
+      {
+        "id": "dextrocardia-with-situs-solitus",
+        "text": "Dextrocardia with situs solitus"
+      },
+      {
+        "id": "mitral-regurgitation",
+        "text": "Mitral regurgitation"
+      },
+      {
+        "id": "mitral-stenosis",
+        "text": "Mitral stenosis"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "persistent-ductus-arteriosus",
+        "text": "Persistent ductus arteriosus"
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "persistent-ductus-arteriosus",
+    "explanation": "Lissauer and Will self-assessment, matching set 18.8: which is the most likely echocardiographic finding? Printed answer: I.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-cardio-liss-18-8-3",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Nada, a 5-month-old female infant has had a fever and runny nose for 2 days. On examination she has a fever of 38.3 C and a runny nose. Her tongue is pink. Her breathing is normal. Pulse is 160 beats/min. Her heart sounds are normal but she has a soft systolic murmur at the left sternal edge. Pulses are normal.",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "dextrocardia-with-situs-inversus",
+        "text": "Dextrocardia with situs inversus"
+      },
+      {
+        "id": "dextrocardia-with-situs-solitus",
+        "text": "Dextrocardia with situs solitus"
+      },
+      {
+        "id": "mitral-regurgitation",
+        "text": "Mitral regurgitation"
+      },
+      {
+        "id": "mitral-stenosis",
+        "text": "Mitral stenosis"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "persistent-ductus-arteriosus",
+        "text": "Persistent ductus arteriosus"
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "normal",
+    "explanation": "Lissauer and Will self-assessment, matching set 18.8: which is the most likely echocardiographic finding? Printed answer: H.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-cardio-liss-18-8-4",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Cardiac disorders",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Robert, a 3-year-old boy, has had a runny nose and wheeze for 3 days. On examination his pulse is 100 beats/min. Pulses are normal. There is an ejection systolic murmur heard loudest at the upper right sternal edge, which can also be heard over the carotid arteries but not at the back.",
+    "options": [
+      {
+        "id": "aortic-stenosis",
+        "text": "Aortic stenosis"
+      },
+      {
+        "id": "atrial-septal-defect",
+        "text": "Atrial septal defect"
+      },
+      {
+        "id": "coarctation-of-the-aorta",
+        "text": "Coarctation of the aorta"
+      },
+      {
+        "id": "dextrocardia-with-situs-inversus",
+        "text": "Dextrocardia with situs inversus"
+      },
+      {
+        "id": "dextrocardia-with-situs-solitus",
+        "text": "Dextrocardia with situs solitus"
+      },
+      {
+        "id": "mitral-regurgitation",
+        "text": "Mitral regurgitation"
+      },
+      {
+        "id": "mitral-stenosis",
+        "text": "Mitral stenosis"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "persistent-ductus-arteriosus",
+        "text": "Persistent ductus arteriosus"
+      },
+      {
+        "id": "pulmonary-stenosis",
+        "text": "Pulmonary stenosis"
+      },
+      {
+        "id": "tetralogy-of-fallot",
+        "text": "Tetralogy of Fallot"
+      },
+      {
+        "id": "transposition-of-the-great-arteries",
+        "text": "Transposition of the great arteries"
+      },
+      {
+        "id": "ventricular-septal-defect",
+        "text": "Ventricular septal defect"
+      }
+    ],
+    "correctOptionId": "aortic-stenosis",
+    "explanation": "Lissauer and Will self-assessment, matching set 18.8: which is the most likely echocardiographic finding? Printed answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Cardiac disorders - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-nutrition-kasr-001",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 3-week-old baby girl is brought to her pediatrician for checkup. She was born at term with a birth weight of 3400 g. The infant is exclusively breast fed, nurses every 2 to 3 hours, and has 6 to 8 wet diapers and 2 to 4 seedy stools daily. At the time of her examination, she weighs 3450 g. Results of the physical examination are normal. The most appropriate next step is:",
+    "options": [
+      {
+        "id": "continue-breast-feeding-only",
+        "text": "Continue breast feeding only"
+      },
+      {
+        "id": "continue-breast-feeding-with-supplemental-cow-s-",
+        "text": "Continue breast feeding with supplemental cow's milk formula between feeds"
+      },
+      {
+        "id": "continue-breast-feeding-with-supplemental-soy-fo",
+        "text": "Continue breast feeding with supplemental soy formula between feeds"
+      },
+      {
+        "id": "continue-breast-feeding-and-add-rice-cereal-to-h",
+        "text": "Continue breast feeding and add rice cereal to her diet"
+      }
+    ],
+    "correctOptionId": "continue-breast-feeding-only",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q1. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-002",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A family arrives to your clinic for their first newborn. You are counseling the mother on breast feeding. One of the following is a contraindication to breast feeding?",
+    "options": [
+      {
+        "id": "a-newborn-screening-that-is-positive-for-phenylk",
+        "text": "A newborn screening that is positive for phenylketonuria"
+      },
+      {
+        "id": "a-newborn-screening-that-is-positive-for-hypothy",
+        "text": "A newborn screening that is positive for hypothyroidism"
+      },
+      {
+        "id": "maternal-hepatitis-b-infection",
+        "text": "Maternal hepatitis B infection"
+      },
+      {
+        "id": "maternal-smoking",
+        "text": "Maternal smoking"
+      }
+    ],
+    "correctOptionId": "a-newborn-screening-that-is-positive-for-phenylk",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q2. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-003",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "An 8-week-old boy is brought by his mother for a routine checkup. He was delivered at 38 weeks. He is exclusively breastfed, and his mother has a balanced diet. Which one of the following nutritional supplements should you recommend for the baby at the present time?",
+    "options": [
+      {
+        "id": "fluoride",
+        "text": "Fluoride"
+      },
+      {
+        "id": "iron",
+        "text": "Iron"
+      },
+      {
+        "id": "vitamin-c",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "vitamin-d",
+        "text": "Vitamin D"
+      }
+    ],
+    "correctOptionId": "vitamin-d",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q3. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-004",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 3-week-old infant is brought for checkup, he sleeps 16 hours a day, weighs 3600 gram and takes 60 ml of humanized milk four times /day, no vitamin or iron supplementations. He did not take any vaccine yet. Which of the following is the most appropriate first step in the care of this patient?",
+    "options": [
+      {
+        "id": "advise-the-mother-regarding-the-proper-amount-an",
+        "text": "Advise the mother regarding the proper amount and frequency of feeds"
+      },
+      {
+        "id": "advise-the-mother-to-arouse-her-infant-frequentl",
+        "text": "Advise the mother to arouse her infant frequently, as he sleeps much"
+      },
+      {
+        "id": "give-vitamin-c-and-iron-supplementation",
+        "text": "Give vitamin C and iron supplementation"
+      },
+      {
+        "id": "start-vaccination",
+        "text": "Start vaccination"
+      }
+    ],
+    "correctOptionId": "advise-the-mother-regarding-the-proper-amount-an",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q4. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-005",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A mother arrives to your clinic for her first baby. You are counseling the mother on breast feeding. Which one of the following items is appropriate for breast milk?",
+    "options": [
+      {
+        "id": "better-given-without-any-additional-feeds-only-f",
+        "text": "Better given without any additional feeds only for the 2-3 months of life"
+      },
+      {
+        "id": "demand-feeding-is-preferred",
+        "text": "Demand feeding is preferred"
+      },
+      {
+        "id": "don-t-feed-for-more-than-5-minutes-for-each-brea",
+        "text": "Don't feed for more than 5 minutes for each breast"
+      },
+      {
+        "id": "should-start-2-hours-after-birth",
+        "text": "Should start 2 hours after birth"
+      }
+    ],
+    "correctOptionId": "demand-feeding-is-preferred",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q5. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-006",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 6-day-old girl is brought for a routine follow-up visit. The mother is concerned that the baby is not eating enough. The baby drinks humanized milk 60 ml every 2-3 hours in addition to breast feeding. The mother complains that her breasts are full and tender. Which of the following is the correct advice?",
+    "options": [
+      {
+        "id": "reassurance",
+        "text": "Reassurance"
+      },
+      {
+        "id": "stop-formula-feeding",
+        "text": "Stop formula feeding"
+      },
+      {
+        "id": "stop-breast-feeding",
+        "text": "Stop breast feeding"
+      },
+      {
+        "id": "stop-formula-feeding-and-frequent-breast-evacuat",
+        "text": "Stop formula feeding and frequent breast evacuation"
+      }
+    ],
+    "correctOptionId": "stop-formula-feeding-and-frequent-breast-evacuat",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q6. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-007",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A mother brings her two weeks old son for follow up. She will be returning to work in one week. She is seeking your advice concerning her infant's nutrition. The best regimen for this mother will be?",
+    "options": [
+      {
+        "id": "complementary-feeding",
+        "text": "Complementary feeding"
+      },
+      {
+        "id": "supplementary-feeding",
+        "text": "Supplementary feeding"
+      },
+      {
+        "id": "substitutive-feeding",
+        "text": "Substitutive feeding"
+      },
+      {
+        "id": "start-weaning-with-iron-fortified-cereals",
+        "text": "Start weaning with iron-fortified cereals"
+      }
+    ],
+    "correctOptionId": "supplementary-feeding",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q7. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-008",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "An 8-months old infant presenting with gastroenteritis, He is on diet with the following contents for the last 5 months: Carbohydrates 55%, fat 40% and protein 5 % with total calories 100 kcal/kg/day. Which one of the following manifestations would you expect to find?",
+    "options": [
+      {
+        "id": "broadening-of-the-ends-of-long-bones",
+        "text": "Broadening of the ends of long bones."
+      },
+      {
+        "id": "edema-of-the-dorsum-of-the-feet",
+        "text": "Edema of the dorsum of the feet."
+      },
+      {
+        "id": "loss-of-fat-from-the-abdominal-wall",
+        "text": "Loss of fat from the abdominal wall."
+      },
+      {
+        "id": "wheezy-chest",
+        "text": "Wheezy chest."
+      }
+    ],
+    "correctOptionId": "edema-of-the-dorsum-of-the-feet",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q8. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-009",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 6-month-old infant presenting with 1 day history of diarrhea 5 motions/day. He is on diet with the following contents for the last 4 months: Carbohydrates 50%, fat 35% and protein 15% with total calories 70 kcal/kg/day. Which one of the following findings would you expect to find?",
+    "options": [
+      {
+        "id": "edema-of-the-dorsum-of-the-feet",
+        "text": "Edema of the dorsum of the feet"
+      },
+      {
+        "id": "hypovolemic-shock-because-of-diarrhea",
+        "text": "Hypovolemic shock because of diarrhea."
+      },
+      {
+        "id": "increased-muscle-fat-ratio",
+        "text": "Increased muscle fat ratio."
+      },
+      {
+        "id": "loss-of-fat-from-the-abdominal-wall-and-buttock",
+        "text": "Loss of fat from the abdominal wall and buttock"
+      }
+    ],
+    "correctOptionId": "loss-of-fat-from-the-abdominal-wall-and-buttock",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q9. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-010",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "You are counseling a mother about the value of breast milk in preventing enteric infections. Which one of the following statements is correct?",
+    "options": [
+      {
+        "id": "more-alkaline-stool-ph-in-breastfed-infants",
+        "text": "More alkaline stool pH in breastfed infants"
+      },
+      {
+        "id": "more-acidic-ph-of-the-git-in-breast-fed-infant",
+        "text": "More acidic pH of the GIT in breast fed infant."
+      },
+      {
+        "id": "predominance-of-clostridium-in-the-gut-of-breast",
+        "text": "Predominance of Clostridium in the gut of breast fed infants"
+      },
+      {
+        "id": "the-presence-of-ige-in-breast-milk",
+        "text": "The presence of IgE in breast milk"
+      }
+    ],
+    "correctOptionId": "more-acidic-ph-of-the-git-in-breast-fed-infant",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q10. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-011",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A mother brings her 1-year-old boy for follow up. He is pale, on the 75th percentile for weight; otherwise he is completely normal. Which item in the history may explain the condition?",
+    "options": [
+      {
+        "id": "family-history-of-chronic-anemia",
+        "text": "Family history of chronic anemia."
+      },
+      {
+        "id": "family-history-bleeding-disorders",
+        "text": "Family history bleeding disorders."
+      },
+      {
+        "id": "nutritional-history-with-stress-on-the-type-of-w",
+        "text": "Nutritional history with stress on the type of weaning food."
+      },
+      {
+        "id": "neonatal-history",
+        "text": "Neonatal history"
+      }
+    ],
+    "correctOptionId": "nutritional-history-with-stress-on-the-type-of-w",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q11. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-012",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "You are examining a preterm newborn in the nursery. You recommend the use of preterm infant formula because?",
+    "options": [
+      {
+        "id": "preterm-formulas-have-lower-protein-and-calories",
+        "text": "Preterm formulas have lower protein and calories than humanized formula."
+      },
+      {
+        "id": "preterm-formulas-have-higher-protein-and-calorie",
+        "text": "Preterm formulas have higher protein and calories than humanized formula."
+      },
+      {
+        "id": "preterm-formulas-have-higher-lactose-and-calorie",
+        "text": "Preterm formulas have higher lactose and calories than other formulas"
+      },
+      {
+        "id": "preterm-formulas-have-lower-lactose-and-calories",
+        "text": "Preterm formulas have lower lactose and calories than other formulas"
+      }
+    ],
+    "correctOptionId": "preterm-formulas-have-higher-protein-and-calorie",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q12. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-013",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A mother arrives to your clinic with her 5 months old baby who is exclusively breast fed. She wants to learn more about weaning practice, she is asthmatic and her young brother has type 1 diabetes. Which instruction is the most important to tell her about?",
+    "options": [
+      {
+        "id": "avoid-excessive-breast-milk-after-6-months",
+        "text": "Avoid excessive breast milk after 6 months"
+      },
+      {
+        "id": "avoid-introduction-of-cow-milk-except-after-the-",
+        "text": "Avoid introduction of cow milk except after the first year."
+      },
+      {
+        "id": "avoid-the-use-of-spoon-in-feeding-the-baby-till-",
+        "text": "Avoid the use of spoon in feeding the baby till after the first year"
+      },
+      {
+        "id": "introducing-any-new-food-item-should-be-after-br",
+        "text": "Introducing any new food item should be after breast milk feed."
+      }
+    ],
+    "correctOptionId": "avoid-introduction-of-cow-milk-except-after-the-",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q13. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-014",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 14 months old boy presenting with recurrent chest infections, he is exclusively breast fed with no history of intake of any vitamins or minerals. Examination revealed a large head, distended abdomen. Which of the following investigation is recommended?",
+    "options": [
+      {
+        "id": "bronchoscopy",
+        "text": "Bronchoscopy."
+      },
+      {
+        "id": "calcium-phosphorus-and-alkaline-phosphatase",
+        "text": "Calcium, phosphorus and alkaline phosphatase."
+      },
+      {
+        "id": "thyroid-profile",
+        "text": "Thyroid profile"
+      },
+      {
+        "id": "serum-albumin-creatinine-and-cbc",
+        "text": "Serum albumin, creatinine and CBC."
+      }
+    ],
+    "correctOptionId": "calcium-phosphorus-and-alkaline-phosphatase",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q14. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-015",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "An 18 months old boy presenting with delayed walking, he is exclusively breast fed with no history of intake of any vitamins or minerals. Examination revealed, distended abdomen and wrist thickening. Which of the following investigations would be correct in this case?",
+    "options": [
+      {
+        "id": "low-serum-calcium-phosphorus-and-alkaline-phosph",
+        "text": "Low serum calcium, phosphorus and alkaline phosphatase."
+      },
+      {
+        "id": "normal-serum-calcium-phosphorus-and-alkaline-pho",
+        "text": "Normal serum calcium, phosphorus and alkaline phosphatase."
+      },
+      {
+        "id": "normal-phosphorus-low-serum-calcium-and-high-alk",
+        "text": "Normal phosphorus, low serum calcium and high alkaline phosphatase"
+      },
+      {
+        "id": "normal-calcium-low-serum-phosphorus-and-high-alk",
+        "text": "Normal calcium, low serum phosphorus and high alkaline phosphatase."
+      }
+    ],
+    "correctOptionId": "normal-calcium-low-serum-phosphorus-and-high-alk",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q15. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-016",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 16 months old boy presenting with delayed walking, delayed dentition and recurrent chest infections, he is exclusively breast fed. He received several medications and injections but mother cannot remember them. Recently he developed constipation, vomiting and polyuria. What is the most probable diagnosis?",
+    "options": [
+      {
+        "id": "diabetic-ketosis",
+        "text": "Diabetic ketosis"
+      },
+      {
+        "id": "hepatic-rickets",
+        "text": "Hepatic rickets"
+      },
+      {
+        "id": "renal-rickets",
+        "text": "Renal rickets"
+      },
+      {
+        "id": "rickets-with-hypervitaminosis-d",
+        "text": "Rickets with Hypervitaminosis D"
+      }
+    ],
+    "correctOptionId": "rickets-with-hypervitaminosis-d",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q16. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-017",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "An 18 months old boy who is exclusively breast fed presenting with convulsions. He has rectal temperature: 37.7 C°, BP 100/ 70, anterior fontanelle width: 1 finger not bulging. Which one of the following investigations might explain the cause of convulsions?",
+    "options": [
+      {
+        "id": "cbc",
+        "text": "CBC"
+      },
+      {
+        "id": "csf-examination",
+        "text": "CSF examination."
+      },
+      {
+        "id": "ct-brain",
+        "text": "CT brain."
+      },
+      {
+        "id": "serum-calcium",
+        "text": "Serum calcium."
+      }
+    ],
+    "correctOptionId": "serum-calcium",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q17. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-018",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 9-months old infant presenting with lower limb edema. He is on diet with following contents for the last 5 months: carbohydrates 55%, fat 40% and protein 5%, with total calories 100 kcal/kg/day. Which one of the following investigations is correct?",
+    "options": [
+      {
+        "id": "low-serum-protein-high-serum-sodium",
+        "text": "Low serum protein, high serum sodium."
+      },
+      {
+        "id": "low-serum-protein-high-serum-potassium",
+        "text": "Low serum protein, high serum potassium."
+      },
+      {
+        "id": "high-gamma-globulins-low-serum-sodium",
+        "text": "High gamma globulins, low serum sodium."
+      },
+      {
+        "id": "low-alpha-and-beta-globulins-with-high-serum-sod",
+        "text": "Low alpha and beta globulins, with high serum sodium."
+      }
+    ],
+    "correctOptionId": "high-gamma-globulins-low-serum-sodium",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q18. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-019",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "This is a 7 month old boy who is'not growing well. His birth weight was 3.5 kg and his current weight is 4.5 kg (less than the 5th percentile). Mother states that he drinks 60 ml of humanized of infant formula every 4 hours, she also feeds him a small amount of rice cereal since he was 5 months old. Which sign of the following you are expecting to find in examination?",
+    "options": [
+      {
+        "id": "ascites",
+        "text": "Ascites."
+      },
+      {
+        "id": "hepatomegaly",
+        "text": "Hepatomegaly"
+      },
+      {
+        "id": "loss-of-fat-from-the-abdomen",
+        "text": "Loss of fat from the abdomen."
+      },
+      {
+        "id": "microcephaly",
+        "text": "Microcephaly"
+      }
+    ],
+    "correctOptionId": "loss-of-fat-from-the-abdomen",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q19. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-020",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 14 months old boy who is exclusively breast fed, brought by his mother because of delayed walking, he received multiple injections for treatment of this condition. History revealed recent development of vomiting, constipation, and polyuria. One of 'following investigations might be positive in this case.",
+    "options": [
+      {
+        "id": "plain-x-ray-abdomen-showing-multiple-radio-opaqu",
+        "text": "Plain X ray abdomen showing multiple radio-opaque lesions."
+      },
+      {
+        "id": "serum-calcium-10-mg",
+        "text": "Serum calcium 10 mg%."
+      },
+      {
+        "id": "serum-calcium-8-mg",
+        "text": "Serum calcium 8 mg%."
+      },
+      {
+        "id": "serum-phosphorus-5-mg",
+        "text": "Serum phosphorus 5 mg."
+      }
+    ],
+    "correctOptionId": "plain-x-ray-abdomen-showing-multiple-radio-opaqu",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q20. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-021",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 9 months old infant presenting with edema on the dorsum of the feet. He is on diet mainly carbohydrates. Examination reveals an enlarged liver 6 cm below the costal margin. Investigations to reveal the cause of hepatomegaly is",
+    "options": [
+      {
+        "id": "doppler-to-visualize-the-portal-area",
+        "text": "Doppler to visualize the portal area."
+      },
+      {
+        "id": "liver-enzymes-alt-and-ast",
+        "text": "Liver enzymes: ALT and AST."
+      },
+      {
+        "id": "serum-protein-and-lipids",
+        "text": "Serum protein and lipids."
+      },
+      {
+        "id": "upper-git-endoscopy",
+        "text": "Upper GIT endoscopy."
+      }
+    ],
+    "correctOptionId": "serum-protein-and-lipids",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q21. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-022",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 3 year old boy presenting with chronic diarrhea and recurrent chest infections since birth. On examination he has a large head, broad wrist, deformed thoracic cage and distended abdomen. The most likely diagnosis is",
+    "options": [
+      {
+        "id": "cystic-fibrosis",
+        "text": "Cystic fibrosis"
+      },
+      {
+        "id": "chronic-hemolytic-anemia",
+        "text": "Chronic hemolytic anemia"
+      },
+      {
+        "id": "cow-milk-allergy",
+        "text": "Cow milk allergy."
+      },
+      {
+        "id": "vitamin-d-deficiency-rickets",
+        "text": "Vitamin D deficiency rickets"
+      }
+    ],
+    "correctOptionId": "vitamin-d-deficiency-rickets",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q22. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-023",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "An 18 months old boy who is exclusively breast fed presenting with convulsions and contraction of his finger and toes. He is not feverish. The best action to control convulsions in this patient is",
+    "options": [
+      {
+        "id": "iv-diazepam",
+        "text": "IV diazepam."
+      },
+      {
+        "id": "iv-phenobarbitone",
+        "text": "IV phenobarbitone."
+      },
+      {
+        "id": "im-calcium-gluconate",
+        "text": "IM calcium gluconate."
+      },
+      {
+        "id": "iv-calcium-gluconate",
+        "text": "IV calcium gluconate."
+      }
+    ],
+    "correctOptionId": "iv-calcium-gluconate",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q23. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-024",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 7 month old boy presenting with gastroenteritis. He is on diet with total calories 75 k cal/kg/day. Examination reveals weight less than the 5th percentile and a temperature 35.9°C. He has generalized fat loss and muscle wasting. The first step in the management of this patient is:",
+    "options": [
+      {
+        "id": "adequate-clothing-and-external-heating",
+        "text": "Adequate clothing and external heating."
+      },
+      {
+        "id": "iv-fluids-to-correct-dehydration",
+        "text": "IV fluids to correct dehydration."
+      },
+      {
+        "id": "iv-albumin",
+        "text": "IV albumin."
+      },
+      {
+        "id": "nasogastric-tube-placement-and-start-feeding",
+        "text": "Nasogastric tube placement and start feeding."
+      }
+    ],
+    "correctOptionId": "adequate-clothing-and-external-heating",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q24. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-025",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 6 months old boy presenting with generalized loss of fat and muscle wasting. His birth weight was 3 kg and his current weight is 4 kg. Your target caloric intake to correct this case is",
+    "options": [
+      {
+        "id": "600-k-calories-day",
+        "text": "600 k calories/day."
+      },
+      {
+        "id": "400-k-calories-day",
+        "text": "400 K calories/day."
+      },
+      {
+        "id": "150-k-calories-kg-day",
+        "text": "150 K calories/kg/day."
+      },
+      {
+        "id": "400-k-calories-k-g-day",
+        "text": "400 K calories/K g/day."
+      }
+    ],
+    "correctOptionId": "150-k-calories-kg-day",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q25. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-026",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 17 months old baby has been irritable over the past month. She now refuses to walk and seems to have tenderness in both of her legs. She has a low grade fever and petechiae on her skin and mucous membranes. Manifestations are due to deficiency of vitamin?",
+    "options": [
+      {
+        "id": "vitamin-a",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "vitamin-c",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "vitamin-d",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "vitamin-e",
+        "text": "Vitamin E"
+      }
+    ],
+    "correctOptionId": "vitamin-c",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q26. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-027",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 3 years old baby whose diet consists mostly of cheese and cola begins to have a problem on walking at night, complaining that he cannot see well. In addition, his skin has become dry and scaly. Manifestations are due to deficiency of:",
+    "options": [
+      {
+        "id": "vitamin-a",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "vitamin-c",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "vitamin-d",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "vitamin-e",
+        "text": "Vitamin E"
+      }
+    ],
+    "correctOptionId": "vitamin-a",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q27. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-028",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 14-month-old baby has had diarrhea with vomiting for 3 wks. She also had measles a month back. On examination she is wasted, irritable, skin can be pinched up and tongue is moist, systemic examination revealed a slightly enlarged Liver. Her weight is 6 kg. She also has pedal edema. Her grandmother who lives in same house has history of chronic cough. The most likely diagnosis:",
+    "options": [
+      {
+        "id": "gastroenteritis-with-50-dehydration",
+        "text": "Gastroenteritis with 50% dehydration"
+      },
+      {
+        "id": "hepatitis",
+        "text": "Hepatitis"
+      },
+      {
+        "id": "marasmic-kwashiorkor",
+        "text": "Marasmic kwashiorkor"
+      },
+      {
+        "id": "tb-meningitis",
+        "text": "TB meningitis"
+      }
+    ],
+    "correctOptionId": "marasmic-kwashiorkor",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q28. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-029",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 7-week old baby is referred with a 2-week H/O of vomiting. He is being formula fed (160 ml) every 2-3 hrs. On examination he is well thriving, on the 95th percentile and has a normal examination. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "gastroenteritis",
+        "text": "Gastroenteritis"
+      },
+      {
+        "id": "gastro-esophageal-reflux",
+        "text": "Gastro-esophageal reflux"
+      },
+      {
+        "id": "over-feeding",
+        "text": "Over-feeding"
+      },
+      {
+        "id": "pyloric-stenosis",
+        "text": "Pyloric stenosis"
+      }
+    ],
+    "correctOptionId": "over-feeding",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q29. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-030",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A male child 1.5 years old presented with delayed walking. He is breast fed. Mum started weaning at the age of 1 year,and she mentioned that he has cough for the last 2 days. Examination showed broad ends of bones at wrists and ankles. Chest examination revealed respiratory rate 30 per min without specific findings over the chest Liver and spleen are palpable. To treat this case you will give:",
+    "options": [
+      {
+        "id": "oral-calcium",
+        "text": "Oral calcium"
+      },
+      {
+        "id": "oral-vitamin-d3",
+        "text": "Oral vitamin D3"
+      },
+      {
+        "id": "orthopedic-surgery-consultation",
+        "text": "Orthopedic surgery consultation"
+      },
+      {
+        "id": "physiotherapy",
+        "text": "Physiotherapy"
+      }
+    ],
+    "correctOptionId": "oral-vitamin-d3",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q30. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-031",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Male infant 6 months was breast fed till the age of 4 months, then weaned gradually, the mother is complaining of failure to thrive of her child. Examination revealed marked wasting of his muscles and loss of subcutaneous fat with senile facies and continuous crying. Which of these data is correct?",
+    "options": [
+      {
+        "id": "chronic-diarrhea-is-uncommon",
+        "text": "Chronic diarrhea is uncommon"
+      },
+      {
+        "id": "iron-deficiency-anemia-is-uncommon",
+        "text": "Iron deficiency anemia is uncommon"
+      },
+      {
+        "id": "the-patient-has-3rd-degree-marasmus",
+        "text": "The patient has 3rd degree marasmus"
+      },
+      {
+        "id": "the-patient-has-kwo",
+        "text": "The patient has KWO"
+      }
+    ],
+    "correctOptionId": "the-patient-has-3rd-degree-marasmus",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q31. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-032",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Female child aged 1 year is referred to the ER due to delayed motor milestones. Examination reveals macrocephaly, broad lower ends of radius and ulna, bow legs and pigeon chest, Which of the flowing is false?",
+    "options": [
+      {
+        "id": "pathologic-fracture-may-occur",
+        "text": "Pathologic fracture may occur"
+      },
+      {
+        "id": "the-child-has-cerebral-palsy",
+        "text": "The child has cerebral palsy"
+      },
+      {
+        "id": "tetany-may-occur",
+        "text": "Tetany may occur"
+      },
+      {
+        "id": "x-ray-of-wrists-or-ankle-is-diagnostic",
+        "text": "X-ray of wrists or ankle is diagnostic"
+      }
+    ],
+    "correctOptionId": "the-child-has-cerebral-palsy",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q32. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-033",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A male infant aged 8 months old presents with failure to thrive associated with excessive vomiting and recurrent cough and wheezing. One of the following statements is incorrect:",
+    "options": [
+      {
+        "id": "pneumonia-is-a-complication",
+        "text": "Pneumonia is a complication"
+      },
+      {
+        "id": "24-hours-esophageal-ph-monitoring-is-diagnostic",
+        "text": "24 hours esophageal PH monitoring is diagnostic"
+      },
+      {
+        "id": "the-patient-has-gerd",
+        "text": "The patient has GERD"
+      },
+      {
+        "id": "the-patient-has-esophageal-atresia",
+        "text": "The patient has esophageal atresia"
+      }
+    ],
+    "correctOptionId": "the-patient-has-esophageal-atresia",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q33. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-034",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "An 18-month-old boy is brought to the clinic for evaluation. The mother complains that he is always sick with cough and diarrhea. On examination, the toddler is anxious, and appears thin. Vital signs are appropriate for age. Weight is 9 kg (<3rd percentile); height is 72 cm (<3rd percentile); head circumference is 47 cm (10th percentile). Examination is significant for subcutaneous wasting, sparse hair, dry skin, and a red oozy rash in the diaper area. What is the initial management step of such a child?",
+    "options": [
+      {
+        "id": "correct-dehydration-and-manage-infection",
+        "text": "Correct dehydration and manage infection"
+      },
+      {
+        "id": "give-proper-supplements",
+        "text": "Give proper supplements"
+      },
+      {
+        "id": "nutritional-management",
+        "text": "Nutritional management"
+      },
+      {
+        "id": "topical-cream-for-napkin-dermatitis",
+        "text": "Topical cream for napkin dermatitis"
+      }
+    ],
+    "correctOptionId": "correct-dehydration-and-manage-infection",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q34. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-035",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "The most important cause of mortality in such infants is:",
+    "options": [
+      {
+        "id": "anemia",
+        "text": "Anemia"
+      },
+      {
+        "id": "infection",
+        "text": "Infection"
+      },
+      {
+        "id": "mineral-deficiency",
+        "text": "Mineral deficiency"
+      },
+      {
+        "id": "vitamin-deficiency",
+        "text": "Vitamin deficiency"
+      }
+    ],
+    "correctOptionId": "infection",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q35. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-036",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "An 18 months old infant presents to the ER with generalized edema affecting the dorsum of the hands and feet, yet no puffiness of the eyelids. He has been breast fed till the age of 1 year then weaned on starchy food. The possible diagnosis is:",
+    "options": [
+      {
+        "id": "heart-failure",
+        "text": "Heart failure."
+      },
+      {
+        "id": "kwashiorkor",
+        "text": "Kwashiorkor."
+      },
+      {
+        "id": "marasmus",
+        "text": "Marasmus"
+      },
+      {
+        "id": "nephrotic-syndrome",
+        "text": "Nephrotic syndrome."
+      }
+    ],
+    "correctOptionId": "kwashiorkor",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q36. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-037",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A mother brought her infant aged 8 months to the ER due to delayed milestones in the form of inability to grasp objects (pincer grasp). Examination revealed body weight 8 kg, height 70 cm, good head support, social smile present, good rolling over and crawling. What is your instruction:",
+    "options": [
+      {
+        "id": "the-infant-has-rickets",
+        "text": "The infant has rickets."
+      },
+      {
+        "id": "the-infant-must-be-hospital-admitted",
+        "text": "The infant must be hospital admitted."
+      },
+      {
+        "id": "the-infant-should-receive-v-calcium",
+        "text": "The infant should receive [V calcium."
+      },
+      {
+        "id": "the-mother-should-be-reassured",
+        "text": "The mother should be reassured."
+      }
+    ],
+    "correctOptionId": "the-mother-should-be-reassured",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q37. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-038",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "A 20 month-old child is seen in clinic because of an acute respiratory infection. General examination reveals prominent forehead, distended abdomen, and thickening at the wrists and ankles. Plain X-ray film reveals widened epiphyseal plate. The most likely biochemical finding is:",
+    "options": [
+      {
+        "id": "hypercalcemia",
+        "text": "Hypercalcemia"
+      },
+      {
+        "id": "hypophosphatemia",
+        "text": "Hypophosphatemia"
+      },
+      {
+        "id": "hypophosphatasia",
+        "text": "Hypophosphatasia"
+      },
+      {
+        "id": "hyponatremia",
+        "text": "Hyponatremia"
+      }
+    ],
+    "correctOptionId": "hypophosphatemia",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q38. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-039",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "When examining an infant, you note bilateral genu varum, widening of her wrists, and frontal bossing. The mother states she noticed her child bow legs when the child started walking and it has been getting worse with time. What additional possible clinical features would you expect in this patient?",
+    "options": [
+      {
+        "id": "clinodactyly",
+        "text": "Clinodactyly"
+      },
+      {
+        "id": "delayed-posterior-fontanelle-closure",
+        "text": "Delayed posterior fontanelle closure"
+      },
+      {
+        "id": "harrison-sulcus",
+        "text": "Harrison sulcus"
+      },
+      {
+        "id": "microcephaly",
+        "text": "Microcephaly"
+      }
+    ],
+    "correctOptionId": "harrison-sulcus",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q39. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-040",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Concerning iron requirement in children, which statement is false?",
+    "options": [
+      {
+        "id": "cow-s-milk-is-a-poor-source-of-bioavailable-iron",
+        "text": "Cow's milk is a poor source of bioavailable iron"
+      },
+      {
+        "id": "iron-present-in-animal-protein-is-more-bioavaila",
+        "text": "Iron present in animal protein is more bioavailable than that found in plants"
+      },
+      {
+        "id": "iron-deficiency-is-the-most-common-mineral-defic",
+        "text": "Iron deficiency is the most common mineral deficiency"
+      },
+      {
+        "id": "iron-should-be-given-since-birth-in-all-infants",
+        "text": "Iron should be given since birth in all infants"
+      }
+    ],
+    "correctOptionId": "iron-present-in-animal-protein-is-more-bioavaila",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q40. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-041",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Concerning iron requirement in children, which statement is false?",
+    "options": [
+      {
+        "id": "cow-s-milk-is-a-poor-source-of-bioavailable-iron",
+        "text": "Cow's milk is a poor source of bioavailable iron"
+      },
+      {
+        "id": "iron-present-in-animal-protein-is-more-bioavaila",
+        "text": "Iron present in animal protein is more bioavailable than that found in plants"
+      },
+      {
+        "id": "iron-deficiency-is-the-most-common-mineral-defic",
+        "text": "Iron deficiency is the most common mineral deficiency"
+      },
+      {
+        "id": "iron-should-be-given-since-birth-in-all-infants-",
+        "text": "Iron should be given since birth in all infants Nutrition See"
+      }
+    ],
+    "correctOptionId": "iron-should-be-given-since-birth-in-all-infants-",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q41. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-042",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "The recommended daily requirement of vitamin D in the first year of life is:",
+    "options": [
+      {
+        "id": "100-iu-day",
+        "text": "100 IU/day:"
+      },
+      {
+        "id": "200-iu-day",
+        "text": "200 IU/day"
+      },
+      {
+        "id": "400-iu-day",
+        "text": "400 IU/day"
+      },
+      {
+        "id": "800-iu-day",
+        "text": "800 IU/day"
+      }
+    ],
+    "correctOptionId": "400-iu-day",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q42. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-043",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "An absolute contraindication to breastfeeding is",
+    "options": [
+      {
+        "id": "alcohol-intake",
+        "text": "Alcohol intake"
+      },
+      {
+        "id": "active-pulmonary-tuberculosis",
+        "text": "Active pulmonary tuberculosis"
+      },
+      {
+        "id": "hepatitis-c-infection-of-the-mother",
+        "text": "Hepatitis C infection of the mother"
+      },
+      {
+        "id": "herpes-simplex-lesion-of-the-lips",
+        "text": "Herpes simplex lesion of the lips"
+      }
+    ],
+    "correctOptionId": "active-pulmonary-tuberculosis",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q43. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-044",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Regarding breast engorgement; Which of the following is correct?",
+    "options": [
+      {
+        "id": "is-a-relative-contraindication-to-breastfeeding",
+        "text": "Is a relative contraindication to breastfeeding"
+      },
+      {
+        "id": "usually-associated-with-breast-milk-jaundice",
+        "text": "Usually associated with breast milk jaundice"
+      },
+      {
+        "id": "usually-happens-after-the-first-week-of-life",
+        "text": "Usually happens after the first week of life"
+      },
+      {
+        "id": "usually-happens-in-the-first-stage-of-lactogenes",
+        "text": "Usually happens in the first stage of lactogenesis"
+      }
+    ],
+    "correctOptionId": "usually-happens-in-the-first-stage-of-lactogenes",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q44. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-045",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "During treatment of malnutrition, the signal of entry to the rehabilitation phase is",
+    "options": [
+      {
+        "id": "constant-blood-sugar-level",
+        "text": "Constant blood sugar level"
+      },
+      {
+        "id": "disappearance-of-signs-of-micronutrient-deficien",
+        "text": "Disappearance of signs of micronutrient deficiency"
+      },
+      {
+        "id": "reduced-edema",
+        "text": "Reduced edema"
+      },
+      {
+        "id": "resolution-of-infection",
+        "text": "Resolution of infection"
+      }
+    ],
+    "correctOptionId": "reduced-edema",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q45. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-046",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Colostrum is Breast milk secreted in the first post-natal:",
+    "options": [
+      {
+        "id": "one-week",
+        "text": "One week."
+      },
+      {
+        "id": "one-month",
+        "text": "One month"
+      },
+      {
+        "id": "2-3-days",
+        "text": "2-3 days"
+      },
+      {
+        "id": "3-5-days",
+        "text": "3-5 days"
+      }
+    ],
+    "correctOptionId": "2-3-days",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q46. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-047",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "The fat which disappears last in marasmus is:",
+    "options": [
+      {
+        "id": "abdominal-fat",
+        "text": "Abdominal fat"
+      },
+      {
+        "id": "buccal-pads-of-fat",
+        "text": "Buccal pads of fat"
+      },
+      {
+        "id": "buttocks-fat",
+        "text": "Buttocks fat"
+      },
+      {
+        "id": "subscapular-fat",
+        "text": "Subscapular fat"
+      }
+    ],
+    "correctOptionId": "subscapular-fat",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q47. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-048",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "The fat which ears last in marasmus is 48. The fat which disappears last in marasmus is: disapn:",
+    "options": [
+      {
+        "id": "abdominal-fat",
+        "text": "Abdominal fat"
+      },
+      {
+        "id": "buccal-pads-of-fat",
+        "text": "Buccal pads of fat"
+      },
+      {
+        "id": "buttocks-fat",
+        "text": "Buttocks fat"
+      },
+      {
+        "id": "subscapular-fat",
+        "text": "Subscapular fat"
+      }
+    ],
+    "correctOptionId": "buccal-pads-of-fat",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q48. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-049",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "The active form of vitamin D is:",
+    "options": [
+      {
+        "id": "1-24-dihydroxycholecalciferol-dhcc",
+        "text": "1-24 dihydroxycholecalciferol (DHCC)"
+      },
+      {
+        "id": "1-22-dhcc",
+        "text": "1-22 DHCC"
+      },
+      {
+        "id": "1-23-dhcc",
+        "text": "1-23 DHCC"
+      },
+      {
+        "id": "1-25-dhcc",
+        "text": "1-25 DHCC"
+      }
+    ],
+    "correctOptionId": "1-25-dhcc",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q49. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-050",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Kwashiorkor is due to",
+    "options": [
+      {
+        "id": "energy-deficiency",
+        "text": "Energy deficiency."
+      },
+      {
+        "id": "malabsorption-of-vitamin",
+        "text": "Malabsorption of vitamin"
+      },
+      {
+        "id": "protein-and-energy-deficiency",
+        "text": "Protein and energy deficiency"
+      },
+      {
+        "id": "protein-deficiency",
+        "text": "Protein deficiency"
+      }
+    ],
+    "correctOptionId": "protein-deficiency",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q50. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-051",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "When weaning an infant one of the following is true:",
+    "options": [
+      {
+        "id": "cows-milk-can-be-introduced-before-the-age-of-on",
+        "text": "Cows' milk can be introduced before the age of one year"
+      },
+      {
+        "id": "excess-sugar-intake-is-advisable",
+        "text": "Excess sugar intake is advisable"
+      },
+      {
+        "id": "solids-shouldn-t-be-introduced-before-4-months-o",
+        "text": "Solids shouldn't be introduced before 4 months of age"
+      },
+      {
+        "id": "the-weaning-diet-will-fully-replace-the-milk-by-",
+        "text": "The weaning diet will fully replace the milk by 10 months of age"
+      }
+    ],
+    "correctOptionId": "solids-shouldn-t-be-introduced-before-4-months-o",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q51. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-052",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "For breastfed babies which vitamin should be supplemented early in life?",
+    "options": [
+      {
+        "id": "vitamin-a",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "vitamin-c",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "vitamin-d",
+        "text": "Vitamin D"
+      },
+      {
+        "id": "vitamin-e",
+        "text": "Vitamin E"
+      }
+    ],
+    "correctOptionId": "vitamin-d",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q52. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-053",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Which of the following may be a predisposing factor for Vitamin D deficiency rickets?",
+    "options": [
+      {
+        "id": "excessive-wrapping-of-the-infants",
+        "text": "Excessive wrapping of the infants"
+      },
+      {
+        "id": "ingestion-of-raw-milk",
+        "text": "Ingestion of raw milk"
+      },
+      {
+        "id": "lack-of-fog",
+        "text": "Lack of fog"
+      },
+      {
+        "id": "white-colored-infants",
+        "text": "White colored infants"
+      }
+    ],
+    "correctOptionId": "excessive-wrapping-of-the-infants",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q53. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-054",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Inorganic phosphorus in rickets is raised in",
+    "options": [
+      {
+        "id": "chronic-renal-failure",
+        "text": "Chronic renal failure"
+      },
+      {
+        "id": "dietary-calcium-deficiency",
+        "text": "Dietary calcium deficiency"
+      },
+      {
+        "id": "fanconi-syndrome",
+        "text": "Fanconi syndrome"
+      },
+      {
+        "id": "vitamin-d-deficiency",
+        "text": "Vitamin D deficiency"
+      }
+    ],
+    "correctOptionId": "chronic-renal-failure",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q54. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-055",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "25-hydroxy vitamin D level is reduced in",
+    "options": [
+      {
+        "id": "autosomal-recessive-hypophosphatemic-rickets",
+        "text": "Autosomal recessive hypophosphatemic rickets"
+      },
+      {
+        "id": "autosomal-dominant-hypophosphatemic-rickets",
+        "text": "Autosomal dominant hypophosphatemic rickets"
+      },
+      {
+        "id": "fanconi-syndrome",
+        "text": "Fanconi syndrome"
+      },
+      {
+        "id": "vitamin-d-deficiency",
+        "text": "Vitamin D deficiency"
+      }
+    ],
+    "correctOptionId": "vitamin-d-deficiency",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q55. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-056",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Urinary phosphorus is reduced in",
+    "options": [
+      {
+        "id": "autosomal-dominant-hypophosphatemic-rickets",
+        "text": "Autosomal dominant hypophosphatemic rickets"
+      },
+      {
+        "id": "autosomal-recessive-hypophosphatemic-rickets",
+        "text": "Autosomal recessive hypophosphatemic rickets"
+      },
+      {
+        "id": "chronic-renal-failure",
+        "text": "Chronic renal failure"
+      },
+      {
+        "id": "fanconi-syndrome",
+        "text": "Fanconi syndrome"
+      }
+    ],
+    "correctOptionId": "chronic-renal-failure",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q56. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-057",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Causes of delayed closure of anterior fontanel don't include",
+    "options": [
+      {
+        "id": "craniostenosis",
+        "text": "Craniostenosis."
+      },
+      {
+        "id": "cretinism",
+        "text": "Cretinism."
+      },
+      {
+        "id": "hydrocephalus",
+        "text": "Hydrocephalus."
+      },
+      {
+        "id": "rickets",
+        "text": "Rickets"
+      }
+    ],
+    "correctOptionId": "craniostenosis",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q57. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-058",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "The standard method for determining a patient's vitamin D status is",
+    "options": [
+      {
+        "id": "25-hydroxylase-level",
+        "text": "25-hydroxylase level"
+      },
+      {
+        "id": "25-hydroxy-vitamin-d-level",
+        "text": "25-hydroxy vitamin D level"
+      },
+      {
+        "id": "1-25-dihydroxy-vitamin-d-level",
+        "text": "1, 25-dihydroxy vitamin D level"
+      },
+      {
+        "id": "parathyroid-hormone-level",
+        "text": "Parathyroid hormone level"
+      }
+    ],
+    "correctOptionId": "25-hydroxy-vitamin-d-level",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q58. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-059",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "The baby that is least vulnerable to develop vitamin K bleeding tendency is",
+    "options": [
+      {
+        "id": "a-three-day-old-neonate-of-a-healthy-mother-that",
+        "text": "A three-day old neonate of a healthy mother that started immediate breastfeeding after birth"
+      },
+      {
+        "id": "a-three-year-old-child-who-spent-21-days-in-inte",
+        "text": "A three-year old child who spent 21 days in intensive care unit receiving total parenteral nutrition"
+      },
+      {
+        "id": "a-nine-month-old-infant-with-prolonged-history-o",
+        "text": "A nine-month old infant with prolonged history of diarrhea and multiple antibiotics therapy"
+      },
+      {
+        "id": "a-six-month-old-infant-with-cystic-fibrosis-miss",
+        "text": "A six-month old infant with cystic fibrosis missed to be diagnosed during early neonatal period"
+      }
+    ],
+    "correctOptionId": "a-three-day-old-neonate-of-a-healthy-mother-that",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q59. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-060",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Factors that increase breast milk production include:",
+    "options": [
+      {
+        "id": "demand-feeding",
+        "text": "Demand feeding."
+      },
+      {
+        "id": "feeding-babies-in-the-nursery-at-night",
+        "text": "Feeding babies in the nursery at night"
+      },
+      {
+        "id": "mother-baby-separation",
+        "text": "Mother baby separation"
+      },
+      {
+        "id": "use-of-supplemental-milk-formula",
+        "text": "Use of supplemental milk formula"
+      }
+    ],
+    "correctOptionId": "demand-feeding",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q60. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-061",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Respiratory infection in rickets can be caused by:",
+    "options": [
+      {
+        "id": "aspiration",
+        "text": "Aspiration"
+      },
+      {
+        "id": "chest-deformity",
+        "text": "Chest deformity"
+      },
+      {
+        "id": "immunodeficiency",
+        "text": "Immunodeficiency"
+      },
+      {
+        "id": "lung-anomaly",
+        "text": "Lung anomaly"
+      }
+    ],
+    "correctOptionId": "chest-deformity",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q61. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-062",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Advantages of breast feeding include:",
+    "options": [
+      {
+        "id": "decreases-colonic-lactobacilli",
+        "text": "Decreases colonic lactobacilli"
+      },
+      {
+        "id": "decrease-iq-level",
+        "text": "Decrease IQ level"
+      },
+      {
+        "id": "decreases-the-risk-of-type-1-diabetes",
+        "text": "Decreases the risk of type 1 diabetes"
+      },
+      {
+        "id": "decrease-the-risk-of-vitamin-d-deficiency",
+        "text": "Decrease the risk of vitamin D deficiency."
+      }
+    ],
+    "correctOptionId": "decreases-the-risk-of-type-1-diabetes",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q62. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-063",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Bottle feeding may be associated with:",
+    "options": [
+      {
+        "id": "less-risk-of-gastroenteritis",
+        "text": "Less risk of gastroenteritis"
+      },
+      {
+        "id": "less-risk-of-necrotizing-enterocolitis-nec",
+        "text": "Less risk of necrotizing enterocolitis (NEC)"
+      },
+      {
+        "id": "more-prolactin-production",
+        "text": "More prolactin production."
+      },
+      {
+        "id": "nipple-confusion",
+        "text": "Nipple confusion"
+      }
+    ],
+    "correctOptionId": "nipple-confusion",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q63. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-064",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Constant features of Kwashiorkor don't include",
+    "options": [
+      {
+        "id": "growth-failure",
+        "text": "Growth failure"
+      },
+      {
+        "id": "hepatomegaly",
+        "text": "Hepatomegaly"
+      },
+      {
+        "id": "mental-changes",
+        "text": "Mental changes"
+      },
+      {
+        "id": "pitting-edema",
+        "text": "Pitting edema"
+      }
+    ],
+    "correctOptionId": "pitting-edema",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q64. Printed model answer: D.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-065",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Constant features of Kwashiorkor don't include",
+    "options": [
+      {
+        "id": "growth-failure",
+        "text": "Growth failure"
+      },
+      {
+        "id": "hepatomegaly",
+        "text": "Hepatomegaly"
+      },
+      {
+        "id": "mental-changes",
+        "text": "Mental changes"
+      },
+      {
+        "id": "pitting-edema-20",
+        "text": "Pitting edema - 20"
+      }
+    ],
+    "correctOptionId": "hepatomegaly",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q65. Printed model answer: B.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-066",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Which of the following drugs is contraindicated in breastfeeding:",
+    "options": [
+      {
+        "id": "acetaminophen",
+        "text": "Acetaminophen"
+      },
+      {
+        "id": "cephalosporins",
+        "text": "Cephalosporins"
+      },
+      {
+        "id": "ergot-preparations",
+        "text": "Ergot preparations"
+      },
+      {
+        "id": "insulin",
+        "text": "Insulin"
+      }
+    ],
+    "correctOptionId": "ergot-preparations",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q66. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-067",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "As regard the mature breast milk, which is the correct statement:",
+    "options": [
+      {
+        "id": "caloric-content-is-57-kcal-100-ml",
+        "text": "Caloric content is 57 Kcal / 100 ml"
+      },
+      {
+        "id": "fat-content-is-2-5-g-100-ml",
+        "text": "Fat content is 2.5 g/100 ml"
+      },
+      {
+        "id": "protein-content-is-less-than-1-5-g-100-ml",
+        "text": "Protein content is less than 1.5 g/100 ml"
+      },
+      {
+        "id": "water-constitutes-80",
+        "text": "Water constitutes 80%"
+      }
+    ],
+    "correctOptionId": "protein-content-is-less-than-1-5-g-100-ml",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q67. Printed model answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-068",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Which of the following drugs is not a manifestation of vitamin A deficiency:",
+    "options": [
+      {
+        "id": "bleeding-gums",
+        "text": "Bleeding gums"
+      },
+      {
+        "id": "bitot-spots",
+        "text": "Bitot spots"
+      },
+      {
+        "id": "keratomalacia",
+        "text": "Keratomalacia"
+      },
+      {
+        "id": "xerophthalmia",
+        "text": "Xerophthalmia"
+      }
+    ],
+    "correctOptionId": "bleeding-gums",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q68. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-069",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Complications of rickets do not include",
+    "options": [
+      {
+        "id": "diarrhea",
+        "text": "Diarrhea."
+      },
+      {
+        "id": "kyphosis",
+        "text": "Kyphosis."
+      },
+      {
+        "id": "pathological-fractures",
+        "text": "Pathological fractures."
+      },
+      {
+        "id": "pneumonia",
+        "text": "Pneumonia."
+      }
+    ],
+    "correctOptionId": "diarrhea",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q69. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-kasr-070",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Kasr question bank",
+    "question": "Complications of marasmus do not include",
+    "options": [
+      {
+        "id": "edema",
+        "text": "Edema."
+      },
+      {
+        "id": "hypothermia",
+        "text": "Hypothermia."
+      },
+      {
+        "id": "hypoglycemia",
+        "text": "Hypoglycemia"
+      },
+      {
+        "id": "recurrent-infections",
+        "text": "Recurrent infections."
+      }
+    ],
+    "correctOptionId": "edema",
+    "explanation": "Kasr Al Ainy question bank, Nutrition, Q70. Printed model answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Kasr",
+    "setKind": "bank",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    }
+  },
+  {
+    "id": "ped402-nutrition-liss-13-7-1",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Ahmed is an 18-month-old Pakistani boy who was born in the UK with a weight of 3.2 kg. He is on a mixed diet. His height is on the 10th centile and his weight is on the 0.4th centile. He is noted to be miserable. On examination, his wrists also feel wider than normal.",
+    "options": [
+      {
+        "id": "cow-s-milk-protein-allergy",
+        "text": "Cow's milk protein allergy"
+      },
+      {
+        "id": "cystic-fibrosis",
+        "text": "Cystic fibrosis"
+      },
+      {
+        "id": "kwashiorkor",
+        "text": "Kwashiorkor"
+      },
+      {
+        "id": "marasmus",
+        "text": "Marasmus"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "obesity",
+        "text": "Obesity"
+      },
+      {
+        "id": "vitamin-a-deficiency",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "vitamin-c-deficiency",
+        "text": "Vitamin C deficiency"
+      },
+      {
+        "id": "vitamin-d-deficiency",
+        "text": "Vitamin D deficiency"
+      },
+      {
+        "id": "vitamin-k-deficiency",
+        "text": "Vitamin K deficiency"
+      }
+    ],
+    "correctOptionId": "vitamin-d-deficiency",
+    "explanation": "Lissauer and Will self-assessment, matching set 13.7: select the most likely diagnosis. Printed answer: I.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-nutrition-liss-13-7-2",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Harry is a 3-week-old infant who has been exclusively breastfed by his mother. He was born at home as his mother wanted 'everything to be natural' and declined all interventions. His birthweight was 3.4 kg. He presents to the hospital with severe rectal bleeding and shock.",
+    "options": [
+      {
+        "id": "cow-s-milk-protein-allergy",
+        "text": "Cow's milk protein allergy"
+      },
+      {
+        "id": "cystic-fibrosis",
+        "text": "Cystic fibrosis"
+      },
+      {
+        "id": "kwashiorkor",
+        "text": "Kwashiorkor"
+      },
+      {
+        "id": "marasmus",
+        "text": "Marasmus"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "obesity",
+        "text": "Obesity"
+      },
+      {
+        "id": "vitamin-a-deficiency",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "vitamin-c-deficiency",
+        "text": "Vitamin C deficiency"
+      },
+      {
+        "id": "vitamin-d-deficiency",
+        "text": "Vitamin D deficiency"
+      },
+      {
+        "id": "vitamin-k-deficiency",
+        "text": "Vitamin K deficiency"
+      }
+    ],
+    "correctOptionId": "vitamin-k-deficiency",
+    "explanation": "Lissauer and Will self-assessment, matching set 13.7: select the most likely diagnosis. Printed answer: J.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-nutrition-liss-13-7-3",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Jonas is an 18-month-old black African boy in KwaZulu Natal, South Africa. He was born weighing 3.2 kg. He was breastfed until 9 months of age when his sibling was born. He now mainly eats the traditional maize-based porridge, which is grown on the family farm. His weight is just below the 0.4th centile. He looks thin but has a distended abdomen. There is oedema around his eyes and the top of his feet. His hair has a red tinge.",
+    "options": [
+      {
+        "id": "cow-s-milk-protein-allergy",
+        "text": "Cow's milk protein allergy"
+      },
+      {
+        "id": "cystic-fibrosis",
+        "text": "Cystic fibrosis"
+      },
+      {
+        "id": "kwashiorkor",
+        "text": "Kwashiorkor"
+      },
+      {
+        "id": "marasmus",
+        "text": "Marasmus"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "obesity",
+        "text": "Obesity"
+      },
+      {
+        "id": "vitamin-a-deficiency",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "vitamin-c-deficiency",
+        "text": "Vitamin C deficiency"
+      },
+      {
+        "id": "vitamin-d-deficiency",
+        "text": "Vitamin D deficiency"
+      },
+      {
+        "id": "vitamin-k-deficiency",
+        "text": "Vitamin K deficiency"
+      }
+    ],
+    "correctOptionId": "kwashiorkor",
+    "explanation": "Lissauer and Will self-assessment, matching set 13.7: select the most likely diagnosis. Printed answer: C.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-nutrition-liss-13-7-4",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Jamie is a 5-month-old male infant who was born with a weight of 3.5 kg (25th centile). He was initially breastfed and was growing well. His mother developed mastitis and so he was changed to formula milk feeds. He now weighs 5.0 kg (<0.4th centile). He has frequent loose stools and eczema.",
+    "options": [
+      {
+        "id": "cow-s-milk-protein-allergy",
+        "text": "Cow's milk protein allergy"
+      },
+      {
+        "id": "cystic-fibrosis",
+        "text": "Cystic fibrosis"
+      },
+      {
+        "id": "kwashiorkor",
+        "text": "Kwashiorkor"
+      },
+      {
+        "id": "marasmus",
+        "text": "Marasmus"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "obesity",
+        "text": "Obesity"
+      },
+      {
+        "id": "vitamin-a-deficiency",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "vitamin-c-deficiency",
+        "text": "Vitamin C deficiency"
+      },
+      {
+        "id": "vitamin-d-deficiency",
+        "text": "Vitamin D deficiency"
+      },
+      {
+        "id": "vitamin-k-deficiency",
+        "text": "Vitamin K deficiency"
+      }
+    ],
+    "correctOptionId": "cow-s-milk-protein-allergy",
+    "explanation": "Lissauer and Will self-assessment, matching set 13.7: select the most likely diagnosis. Printed answer: A.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Lissauer",
+    "setKind": "training"
+  },
+  {
+    "id": "ped402-nutrition-liss-13-7-5",
+    "moduleId": "ped402",
+    "lectureIds": [],
+    "topic": "Nutrition",
+    "subtopic": "Lissauer self-assessment",
+    "question": "Tanya, an 11-month-old Caucasian girl, is being monitored by her health visitor. Her birthweight was 2.4 kg (0.4th centile) and she has remained on the 2nd centile, now weighing 7.0 kg. Her mother is on the 5th centile and her father is on the 40th centile for height. She is well, has a good appetite and has never needed to visit her doctor. She has no abnormal signs on examination and her development is normal.",
+    "options": [
+      {
+        "id": "cow-s-milk-protein-allergy",
+        "text": "Cow's milk protein allergy"
+      },
+      {
+        "id": "cystic-fibrosis",
+        "text": "Cystic fibrosis"
+      },
+      {
+        "id": "kwashiorkor",
+        "text": "Kwashiorkor"
+      },
+      {
+        "id": "marasmus",
+        "text": "Marasmus"
+      },
+      {
+        "id": "normal",
+        "text": "Normal"
+      },
+      {
+        "id": "obesity",
+        "text": "Obesity"
+      },
+      {
+        "id": "vitamin-a-deficiency",
+        "text": "Vitamin A deficiency"
+      },
+      {
+        "id": "vitamin-c-deficiency",
+        "text": "Vitamin C deficiency"
+      },
+      {
+        "id": "vitamin-d-deficiency",
+        "text": "Vitamin D deficiency"
+      },
+      {
+        "id": "vitamin-k-deficiency",
+        "text": "Vitamin K deficiency"
+      }
+    ],
+    "correctOptionId": "normal",
+    "explanation": "Lissauer and Will self-assessment, matching set 13.7: select the most likely diagnosis. Printed answer: E.",
+    "showInExamPractice": true,
+    "importance": 2,
+    "setName": "Nutrition - Lissauer",
+    "setKind": "training"
   }
 ];
