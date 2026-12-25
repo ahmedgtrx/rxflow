@@ -119,6 +119,49 @@ test("a SharePoint recording is its own type, on any tenant", () => {
   assert.ok(canon("drive", "https://mustedueg.sharepoint.com/x").error);
 });
 
+test("the form boxes take the four old columns and the two plain links", () => {
+  const topic = {
+    links: [
+      { kind: "drive", url: "https://docs.google.com/presentation/d/1A/edit", label: "Slides" },
+      { kind: "telegram", url: "https://t.me/rxflowinfographics/266" },
+      { kind: "drive", url: "https://drive.google.com/file/d/1B/view", label: "Audio" },
+      { kind: "telegram", url: "https://t.me/rxflowinfographics/267", label: "Audio" },
+      { kind: "youtube", url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ" },
+      { kind: "sharepoint", url: "https://mustedueg.sharepoint.com/:v:/s/x/IQ", label: "Audio" }
+    ]
+  };
+  const { slots, extras } = app.topicLinkSlots(topic);
+  assert.deepEqual(plain(extras), []);
+  assert.equal(slots.driveLecture.url, "https://docs.google.com/presentation/d/1A/edit");
+  assert.equal(slots.driveLecture.label, "Slides");
+  assert.equal(slots.driveAudio.url, "https://drive.google.com/file/d/1B/view");
+  assert.equal(slots.telegramLecture.url, "https://t.me/rxflowinfographics/266");
+  assert.equal(slots.telegramAudio.url, "https://t.me/rxflowinfographics/267");
+  assert.equal(slots.youtube.url, "https://www.youtube.com/watch?v=dQw4w9WgXcQ");
+  assert.equal(slots.sharepoint.url, "https://mustedueg.sharepoint.com/:v:/s/x/IQ");
+  assert.deepEqual(plain(app.topicLinksFromSlots(slots, extras).map(link => link.kind)),
+    ["drive", "telegram", "drive", "telegram", "youtube", "sharepoint"]);
+});
+
+test("a link with no box of its own is kept, not dropped", () => {
+  const topic = {
+    links: [
+      { kind: "drive", url: "https://drive.google.com/file/d/1A/view" },
+      { kind: "drive", url: "https://drive.google.com/file/d/1B/view", label: "Audio" },
+      { kind: "drive", url: "https://drive.google.com/file/d/1C/view", label: "Notes" }
+    ]
+  };
+  const { slots, extras } = app.topicLinkSlots(topic);
+  assert.equal(plain(extras).length, 1);
+  assert.equal(extras[0].url, "https://drive.google.com/file/d/1C/view");
+  const back = plain(app.topicLinksFromSlots(slots, extras));
+  assert.deepEqual(back.map(link => link.url), [
+    "https://drive.google.com/file/d/1A/view",
+    "https://drive.google.com/file/d/1B/view",
+    "https://drive.google.com/file/d/1C/view"
+  ]);
+});
+
 test("a stored list wins, and an older column it does not hold is still shown", () => {
   const links = app.topicLinks({
     links: [{ kind: "youtube", url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ" }],
