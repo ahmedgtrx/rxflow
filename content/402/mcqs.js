@@ -9799,7 +9799,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -9841,7 +9841,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -9883,7 +9883,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -9925,7 +9925,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -9967,7 +9967,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10009,7 +10009,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10051,7 +10051,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10093,7 +10093,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10135,7 +10135,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10177,7 +10177,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10219,7 +10219,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10261,7 +10261,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10303,7 +10303,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10345,7 +10345,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10387,7 +10387,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10429,7 +10429,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10471,7 +10471,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10513,7 +10513,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10555,7 +10555,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10597,7 +10597,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10639,7 +10639,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10681,7 +10681,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10723,7 +10723,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10765,7 +10765,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10807,7 +10807,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10849,7 +10849,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10891,7 +10891,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10933,7 +10933,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -10941,48 +10941,6 @@ window.practiceQuestions = [
       "size": 25
     },
     "paperNumber": 28
-  },
-  {
-    "id": "kasr01q029",
-    "moduleId": "gyna402",
-    "lectureIds": [],
-    "topic": "Basic Obstetrics",
-    "subtopic": "Basic Obstetrics",
-    "question": "Changes that occur in the cervix during pregnancy include which of the following?",
-    "options": [
-      {
-        "id": "a",
-        "text": "Generalized erythema with punctuations."
-      },
-      {
-        "id": "b",
-        "text": "(no option printed in the book)"
-      },
-      {
-        "id": "c",
-        "text": "Retraction of the squamo-columnar junction into the cervical canal."
-      },
-      {
-        "id": "d",
-        "text": "Some atypical cells may be present normally on Pap smear."
-      },
-      {
-        "id": "e",
-        "text": "Progressive shortening of the cervical canal."
-      }
-    ],
-    "correctOptionId": "d",
-    "explanation": "",
-    "showInExamPractice": true,
-    "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
-    "setKind": "bank",
-    "setSubject": "Kasr El-Aini",
-    "setPart": {
-      "index": 2,
-      "size": 25
-    },
-    "paperNumber": 29
   },
   {
     "id": "kasr01q030",
@@ -11017,7 +10975,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11059,7 +11017,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11101,7 +11059,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11143,7 +11101,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11185,7 +11143,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11227,7 +11185,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11269,7 +11227,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11311,7 +11269,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11353,7 +11311,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11395,7 +11353,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11437,7 +11395,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11479,7 +11437,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11521,7 +11479,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11563,7 +11521,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11605,7 +11563,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11647,7 +11605,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11689,7 +11647,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11731,7 +11689,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11773,7 +11731,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11815,7 +11773,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11857,7 +11815,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11899,7 +11857,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11941,7 +11899,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -11983,7 +11941,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -12025,7 +11983,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -12067,7 +12025,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -12109,7 +12067,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -12151,7 +12109,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -12193,7 +12151,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
@@ -12235,7 +12193,7 @@ window.practiceQuestions = [
     "explanation": "",
     "showInExamPractice": true,
     "importance": 0,
-    "setName": "Kasr El-Aini - Basic Obstetrics",
+    "setName": "Basic Obstetrics",
     "setKind": "bank",
     "setSubject": "Kasr El-Aini",
     "setPart": {
