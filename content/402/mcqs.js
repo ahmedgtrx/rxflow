@@ -15225,5 +15225,5381 @@ window.practiceQuestions = [
       "size": 25
     },
     "paperNumber": 73
+  },
+  {
+    "id": "kasr03q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The relation of the fetal parts to one another determines which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Presentation of the fetus."
+      },
+      {
+        "id": "b",
+        "text": "Lie of the fetus."
+      },
+      {
+        "id": "c",
+        "text": "Attitude of the fetus."
+      },
+      {
+        "id": "d",
+        "text": "Position of the fetus."
+      },
+      {
+        "id": "e",
+        "text": "Intention of the fetus."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr03q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding physiology of labor, all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prodromal stage and latent phase of true labor are overlapping and difficult to distinguish clearly."
+      },
+      {
+        "id": "b",
+        "text": "Braxton Hicks contractions are present in late pregnancy and continue to false labor pains then true labor pains."
+      },
+      {
+        "id": "c",
+        "text": "False labor pains are relieved by analgesics and antispasmodics."
+      },
+      {
+        "id": "d",
+        "text": "Progesterone withdrawal is the main cause of onset of labor in human."
+      },
+      {
+        "id": "e",
+        "text": "Show of labor denotes starting shearing movement between lower segment and amniotic membranes."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr03q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A sure evidence of onset of labor is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abdominal pain."
+      },
+      {
+        "id": "b",
+        "text": "Expulsion of mucus streaked with blood (Show)."
+      },
+      {
+        "id": "c",
+        "text": "Rupture of membranes."
+      },
+      {
+        "id": "d",
+        "text": "Head engagement."
+      },
+      {
+        "id": "e",
+        "text": "Progressive cervical dilatation."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr03q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following is characteristic of true labor pains:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increasing in frequency, duration and strength."
+      },
+      {
+        "id": "b",
+        "text": "Starts after fetal head engagement."
+      },
+      {
+        "id": "c",
+        "text": "Starts when the cervix is 3 cm dilated."
+      },
+      {
+        "id": "d",
+        "text": "Usually coincide with rupture of membranes."
+      },
+      {
+        "id": "e",
+        "text": "Pains are relieved by sedatives and antispasmodics."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr03q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Prodromal stage of labor is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Regular abdominal pains."
+      },
+      {
+        "id": "b",
+        "text": "Rupture of membranes."
+      },
+      {
+        "id": "c",
+        "text": "Decreased quickening."
+      },
+      {
+        "id": "d",
+        "text": "Pelvic pressure symptoms."
+      },
+      {
+        "id": "e",
+        "text": "Cervical dilatation up to 3 cm."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr03q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A partogram is used for assessment of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal wellbeing."
+      },
+      {
+        "id": "b",
+        "text": "Fetal wellbeing during labor."
+      },
+      {
+        "id": "c",
+        "text": "Fetal condition after delivery."
+      },
+      {
+        "id": "d",
+        "text": "Placental insufficiency."
+      },
+      {
+        "id": "e",
+        "text": "Progress of labor."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr03q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "External cardiotocography (CTG) is used for assessment of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal wellbeing during labor."
+      },
+      {
+        "id": "b",
+        "text": "Fetal wellbeing during labor."
+      },
+      {
+        "id": "c",
+        "text": "Fetal condition after delivery."
+      },
+      {
+        "id": "d",
+        "text": "Engagement of presenting part."
+      },
+      {
+        "id": "e",
+        "text": "Progress of cervical dilatation."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr03q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Progress of first stage of normal labor is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Engagement of fetal head must occur before full cervical dilatation."
+      },
+      {
+        "id": "b",
+        "text": "Rate of cervical dilatation is the same through 1st stage."
+      },
+      {
+        "id": "c",
+        "text": "In primipara, effacement of the cervix occurs before dilatation."
+      },
+      {
+        "id": "d",
+        "text": "Duration till full cervical dilatation is usually less than 3 hours."
+      },
+      {
+        "id": "e",
+        "text": "Membranes should be intact till full cervical dilatation."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr03q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "In management of 2nd stage of normal labor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Patient should be instructed not to push down."
+      },
+      {
+        "id": "b",
+        "text": "Posterior shoulder is delivered 1st after head expulsion."
+      },
+      {
+        "id": "c",
+        "text": "General anesthesia is a must."
+      },
+      {
+        "id": "d",
+        "text": "Head is allowed to extend before crowning."
+      },
+      {
+        "id": "e",
+        "text": "Episiotomy is routinely done in primipara."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr03q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following is best used in intra-partum assessment of fetal wellbeing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Doppler study."
+      },
+      {
+        "id": "b",
+        "text": "Non stress test."
+      },
+      {
+        "id": "c",
+        "text": "External cardiotocography (CTG)."
+      },
+      {
+        "id": "d",
+        "text": "Biophysical profile."
+      },
+      {
+        "id": "e",
+        "text": "Amniocentesis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr03q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Head is delivered by extension in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Face mento posterior."
+      },
+      {
+        "id": "b",
+        "text": "Direct occipito anterior."
+      },
+      {
+        "id": "c",
+        "text": "After coming head in breech sacro anterior position."
+      },
+      {
+        "id": "d",
+        "text": "Direct Occipito Posterior."
+      },
+      {
+        "id": "e",
+        "text": "Direct Occipito transverse."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr03q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Head is delivered by flexion in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Face mento posterior."
+      },
+      {
+        "id": "b",
+        "text": "Direct occipito anterior."
+      },
+      {
+        "id": "c",
+        "text": "Complex presentation."
+      },
+      {
+        "id": "d",
+        "text": "Direct Occipito posterior."
+      },
+      {
+        "id": "e",
+        "text": "Direct Occipito transverse."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr03q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The second stage of labor is defined as which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The interval from onset of contractions to the beginning of cervical dilation."
+      },
+      {
+        "id": "b",
+        "text": "The time from full cervical dilation to delivery of the fetus."
+      },
+      {
+        "id": "c",
+        "text": "The duration of maternal pushing efforts."
+      },
+      {
+        "id": "d",
+        "text": "The time from delivery of the fetus until delivery of the placenta."
+      },
+      {
+        "id": "e",
+        "text": "The time from delivery of the placenta to discharge from the hospital."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr03q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A sure diagnosis of 2nd stage of labor is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Full cervical dilatation."
+      },
+      {
+        "id": "b",
+        "text": "Abdominal pains are more frequent."
+      },
+      {
+        "id": "c",
+        "text": "Involuntary bearing down."
+      },
+      {
+        "id": "d",
+        "text": "Rupture of membranes."
+      },
+      {
+        "id": "e",
+        "text": "Head engagement."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr03q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following is true about normal labor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The active phase of labor starts at 2 cm dilatation."
+      },
+      {
+        "id": "b",
+        "text": "The rate of cervical dilatation is 1 cm / hour in multigravidas."
+      },
+      {
+        "id": "c",
+        "text": "The average duration of the third stage of labor is 1-2 hours."
+      },
+      {
+        "id": "d",
+        "text": "The duration of the latent phase is 4 hours in primigravidas."
+      },
+      {
+        "id": "e",
+        "text": "The rate of cervical dilatation is 1 cm / hour in primigravidas."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr03q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "During labor, station ( + 1 ) means:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Biparietal diameter is at level of ischial spines."
+      },
+      {
+        "id": "b",
+        "text": "The head is not engaged."
+      },
+      {
+        "id": "c",
+        "text": "Cervix is dilated 1 cm."
+      },
+      {
+        "id": "d",
+        "text": "Vault is felt below ischial tuberosity."
+      },
+      {
+        "id": "e",
+        "text": "Biparietal diameter is below level of pelvic inlet."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr03q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Which of the following is not used to calculate the Bishop score?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical consistency."
+      },
+      {
+        "id": "b",
+        "text": "Effacement."
+      },
+      {
+        "id": "c",
+        "text": "Fetal station."
+      },
+      {
+        "id": "d",
+        "text": "Cervical dilatation."
+      },
+      {
+        "id": "e",
+        "text": "Parity."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr03q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "On auscultating maternal abdomen during pregnancy/labor, all the followings sounds could be present EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal heart sounds."
+      },
+      {
+        "id": "b",
+        "text": "Umbilical vessels pulsations coinciding with fetal heart rate."
+      },
+      {
+        "id": "c",
+        "text": "Uterine vessels pulsations coinciding with maternal pulse rate."
+      },
+      {
+        "id": "d",
+        "text": "Maternal heart sounds."
+      },
+      {
+        "id": "e",
+        "text": "Maternal intestinal sounds."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr03q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding management of 1st stage of labor, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Analgesics should be prohibited."
+      },
+      {
+        "id": "b",
+        "text": "Nutrition by IV fluids in active phase of labor."
+      },
+      {
+        "id": "c",
+        "text": "Bearing down should be encouraged."
+      },
+      {
+        "id": "d",
+        "text": "Dorsal position is encouraged."
+      },
+      {
+        "id": "e",
+        "text": "Rectal enema is avoided to prevent contamination."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr03q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Complication of epidural anesthesia during labor include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertonic inertia."
+      },
+      {
+        "id": "b",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "c",
+        "text": "Maternal hypertension."
+      },
+      {
+        "id": "d",
+        "text": "Loss of auxiliary force of labor."
+      },
+      {
+        "id": "e",
+        "text": "Retained placenta."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr03q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following is considered an alarming sign during labor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Escape of a thick mucus plug streaked with blood in early labor."
+      },
+      {
+        "id": "b",
+        "text": "Passage of thick meconium after membranes rupture in cephalic presentation."
+      },
+      {
+        "id": "c",
+        "text": "Increased fetal movements."
+      },
+      {
+        "id": "d",
+        "text": "Fetal heart rate 120-140 beats/minute."
+      },
+      {
+        "id": "e",
+        "text": "Maternal pulse 95/minute."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr03q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A primipara during labor with a 4cm dilated cervix, 60 % effaced, intact membranes and fetal head at 0 station, occipito-anterior position. After 1 hour, cervix becomes 6 cm dilated, 90% effaced, still intact membranes and head at same station. How can you describe this labor course?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypotonic inertia."
+      },
+      {
+        "id": "b",
+        "text": "Obstructed labor."
+      },
+      {
+        "id": "c",
+        "text": "Latent phase of labor."
+      },
+      {
+        "id": "d",
+        "text": "Normal progress."
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr03q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "During management of the 2nd stage of normal labor, if the head is allowed to extend after crowning, vulva will be maximally distended by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Suboccipito-bregmatic diameter."
+      },
+      {
+        "id": "b",
+        "text": "Suboccipito-frontal diameter."
+      },
+      {
+        "id": "c",
+        "text": "Occipito-bregmatic diameter."
+      },
+      {
+        "id": "d",
+        "text": "Occipito-frontal diameter."
+      },
+      {
+        "id": "e",
+        "text": "Biparietal diameter."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr03q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "During management of 2nd stage of normal labor, if the head is allowed to extend before crowning, vulva will be maximally distended by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Suboccipito-bregmatic diameter."
+      },
+      {
+        "id": "b",
+        "text": "Suboccipito-frontal diameter."
+      },
+      {
+        "id": "c",
+        "text": "Occipito-bregmatic diameter."
+      },
+      {
+        "id": "d",
+        "text": "Occipito-frontal diameter."
+      },
+      {
+        "id": "e",
+        "text": "Biparietal diameter."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr03q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "All of the following are indications for episiotomy during labor EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Face to pubis malposition."
+      },
+      {
+        "id": "b",
+        "text": "Face direct mentoposterior"
+      },
+      {
+        "id": "c",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "d",
+        "text": "Rigid perineum."
+      },
+      {
+        "id": "e",
+        "text": "Previous recto-vaginal fistula."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr03q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding management of second stage of normal labor;",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fundal pressure is mandatory to help fetal head expulsion."
+      },
+      {
+        "id": "b",
+        "text": "Bearing down is prohibited."
+      },
+      {
+        "id": "c",
+        "text": "Episiotomy is routinely done."
+      },
+      {
+        "id": "d",
+        "text": "Head is allowed to extend after crowning."
+      },
+      {
+        "id": "e",
+        "text": "Perineal support should be maintained till full fetal body extraction."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr03q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A transverse groove seen on the lower abdomen in a woman during labor could be due to any of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Full urinary bladder"
+      },
+      {
+        "id": "b",
+        "text": "Bandl's ring (pathological retraction ring) in obstructed labor"
+      },
+      {
+        "id": "c",
+        "text": "Associated ovarian tumor."
+      },
+      {
+        "id": "d",
+        "text": "Associated uterine fibroid"
+      },
+      {
+        "id": "e",
+        "text": "Constriction (contraction) ring."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr03q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "During 3rd stage of normal labor, signs of placental separation include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More marked uterine contractions."
+      },
+      {
+        "id": "b",
+        "text": "Patient had a reflex bearing down."
+      },
+      {
+        "id": "c",
+        "text": "Elongation of the cord."
+      },
+      {
+        "id": "d",
+        "text": "Distension of uterine fundus."
+      },
+      {
+        "id": "e",
+        "text": "Perineum is maximally distended."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr03q029",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "In management of third stage of normal labor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conservative management is associated with less risk of post-partum hemorrhage."
+      },
+      {
+        "id": "b",
+        "text": "Duration till placental delivery should not exceed 1/2 an hour."
+      },
+      {
+        "id": "c",
+        "text": "Estimated blood loss from placental site is about 1 liter."
+      },
+      {
+        "id": "d",
+        "text": "Ritgen maneuver may be used to enhance placental separation."
+      },
+      {
+        "id": "e",
+        "text": "Manual separation of placenta is routinely done."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29
+  },
+  {
+    "id": "kasr03q030",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "In active management of third stage of normal labor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retained undiagnosed 2nd twin pregnancy may occur."
+      },
+      {
+        "id": "b",
+        "text": "Duration till placental delivery should not exceed 1 hour."
+      },
+      {
+        "id": "c",
+        "text": "Estimated blood loss from placental site is about 1 liter."
+      },
+      {
+        "id": "d",
+        "text": "Steady cord traction is done before uterine contraction to enhance placental separation."
+      },
+      {
+        "id": "e",
+        "text": "Manual separation of placenta is routinely done."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30
+  },
+  {
+    "id": "kasr03q031",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "During the 3rd stage of normal labor, signs of placental separation include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine muscle relaxation."
+      },
+      {
+        "id": "b",
+        "text": "Patient had an involuntary bearing down."
+      },
+      {
+        "id": "c",
+        "text": "Elongation of the cord that recedes back."
+      },
+      {
+        "id": "d",
+        "text": "Fundal uterine bulge."
+      },
+      {
+        "id": "e",
+        "text": "Vaginal bleeding."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31
+  },
+  {
+    "id": "kasr03q032",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following sign is related to placental separation in the third stage of labor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervix becomes closed."
+      },
+      {
+        "id": "b",
+        "text": "Uterus becomes softer."
+      },
+      {
+        "id": "c",
+        "text": "Suprapubic bulge."
+      },
+      {
+        "id": "d",
+        "text": "Patient feels desire to defecate."
+      },
+      {
+        "id": "e",
+        "text": "Recession of the umbilical cord occurs."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32
+  },
+  {
+    "id": "kasr03q033",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A healthy 23yrs old G1P0 has had an uncomplicated pregnancy to date, presents as she is 40 weeks and still hasn't delivered. She reports good fetal movements. On PV, her cervix was firm, posterior, 50% effaced, and 1cm dilated, the vertex is station -1. Estimated fetal weight is 3200 gm. The recommended immediate management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caesarian section."
+      },
+      {
+        "id": "b",
+        "text": "Induction of labor by vaginal misoprostol."
+      },
+      {
+        "id": "c",
+        "text": "Start oxytocin infusion after artificial rupture of membranes."
+      },
+      {
+        "id": "d",
+        "text": "Continue fetal kick count monitoring and recheck after 1 week."
+      },
+      {
+        "id": "e",
+        "text": "Check fetal lung maturation before making an action."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 33
+  },
+  {
+    "id": "kasr03q034",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Administration of pethidine injections less than two hours before delivery may be complicated by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prolonged Labor."
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine fetal death."
+      },
+      {
+        "id": "c",
+        "text": "Neonatal jaundice."
+      },
+      {
+        "id": "d",
+        "text": "Motor block with weakness of lower limbs."
+      },
+      {
+        "id": "e",
+        "text": "Neonatal respiratory depression."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34
+  },
+  {
+    "id": "kasr03q035",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following is best used in intra-partum assessment of fetal wellbeing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Doppler study."
+      },
+      {
+        "id": "b",
+        "text": "Non stress test."
+      },
+      {
+        "id": "c",
+        "text": "Fetal scalp pH."
+      },
+      {
+        "id": "d",
+        "text": "Biophysical profile."
+      },
+      {
+        "id": "e",
+        "text": "Amniocentesis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35
+  },
+  {
+    "id": "kasr03q036",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "All the following are possible complications of artificial rupture of membranes during labor EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Meconium aspiration."
+      },
+      {
+        "id": "b",
+        "text": "Cord prolapse."
+      },
+      {
+        "id": "c",
+        "text": "Fetal injury."
+      },
+      {
+        "id": "d",
+        "text": "Accidental hemorrhage."
+      },
+      {
+        "id": "e",
+        "text": "Infection."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36
+  },
+  {
+    "id": "kasr03q037",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Elderly primigravida is at increased risk of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Malpresentations."
+      },
+      {
+        "id": "b",
+        "text": "Preeclampsia."
+      },
+      {
+        "id": "c",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "d",
+        "text": "Placenta previa."
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37
+  },
+  {
+    "id": "kasr03q038",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Grand multipara is at increased risk of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hyperemesis gravidarum."
+      },
+      {
+        "id": "b",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "c",
+        "text": "Accidental hemorrhage."
+      },
+      {
+        "id": "d",
+        "text": "Cervical and perineal tears."
+      },
+      {
+        "id": "e",
+        "text": "Past date pregnancy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38
+  },
+  {
+    "id": "kasr03q039",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A primipara during labor, cervix is 1cm dilated , 60 % effaced. Membranes are intact and head is occipito-anterior position at 0 station. After 2 hours, cervical dilatation is the same, 90% effaced, still intact membranes and head at same station. How can you describe this labor course?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypotonic inertia."
+      },
+      {
+        "id": "b",
+        "text": "Obstructed labor."
+      },
+      {
+        "id": "c",
+        "text": "False labor."
+      },
+      {
+        "id": "d",
+        "text": "Normal progress."
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39
+  },
+  {
+    "id": "kasr03q040",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A 23years old G2P2 has had an uncomplicated pregnancy to date. She is 42wks and still had not delivered. She reports good fetal movements. Cervix is soft, central, 50%effaced, and 2 cm dilated. The vertex is at zero station and estimated fetal weight is 3200 gm. What is the recommended management for this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate caesarian section."
+      },
+      {
+        "id": "b",
+        "text": "Induction of labor by vaginal misoprostol."
+      },
+      {
+        "id": "c",
+        "text": "Oxytocin infusion and artificial rupture of membranes."
+      },
+      {
+        "id": "d",
+        "text": "Continue fetal kick count monitoring and recheck after 1 week."
+      },
+      {
+        "id": "e",
+        "text": "Check fetal lung maturation before making an action."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40
+  },
+  {
+    "id": "kasr03q041",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The average blood loss during normal deliveries is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "700 ml."
+      },
+      {
+        "id": "b",
+        "text": "500 ml."
+      },
+      {
+        "id": "c",
+        "text": "250 ml."
+      },
+      {
+        "id": "d",
+        "text": "100 ml."
+      },
+      {
+        "id": "e",
+        "text": "50 ml."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41
+  },
+  {
+    "id": "kasr03q042",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The average blood loss during uncomplicated cesarean section is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "250 ml."
+      },
+      {
+        "id": "b",
+        "text": "500 ml."
+      },
+      {
+        "id": "c",
+        "text": "700 ml."
+      },
+      {
+        "id": "d",
+        "text": "1000 ml."
+      },
+      {
+        "id": "e",
+        "text": "The same as normal vaginal delivery with episiotomy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42
+  },
+  {
+    "id": "kasr03q043",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The most important hemostatic mechanism to control blood loss after vaginal delivery:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tourniquet effect of interlacing oblique uterine muscle bundles."
+      },
+      {
+        "id": "b",
+        "text": "Fibrinolysin inhibition."
+      },
+      {
+        "id": "c",
+        "text": "Increased blood clotting factors in pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Vasoconstriction of intra-myometrial vessels."
+      },
+      {
+        "id": "e",
+        "text": "Markedly decreased blood pressure in uterine venules."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43
+  },
+  {
+    "id": "kasr03q044",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Which options describes the proper order of the cardinal movements of labor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Engagement, internal rotation, descent, flexion."
+      },
+      {
+        "id": "b",
+        "text": "Engagement, external rotation, descent, extension."
+      },
+      {
+        "id": "c",
+        "text": "Engagement, extension, internal rotation, flexion."
+      },
+      {
+        "id": "d",
+        "text": "Engagement, extension, descent, flexion."
+      },
+      {
+        "id": "e",
+        "text": "Engagement, flexion, internal rotation, extension."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44
+  },
+  {
+    "id": "kasr03q045",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A 31-year old primigravida at 39 weeks gestation complains of painful uterine contractions that are occurring every 3 to 4 minutes. Her cervix has changed from 1 cm to 2 cm dilatation over 1 hour. The following management plans is most appropriate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caesarean delivery."
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "c",
+        "text": "Vaginal prostaglandins."
+      },
+      {
+        "id": "d",
+        "text": "Observation for uterine contractions."
+      },
+      {
+        "id": "e",
+        "text": "Fetal scalp PH monitoring."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45
+  },
+  {
+    "id": "kasr03q046",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A 24 year old G2P1 woman at 39 weeks gestation presents with painful uterine contractions and passage of dark vaginal blood mixed with some mucous. What is the most likely cause of this blood?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placenta previa."
+      },
+      {
+        "id": "b",
+        "text": "Placental abruption."
+      },
+      {
+        "id": "c",
+        "text": "Bloody show."
+      },
+      {
+        "id": "d",
+        "text": "Vasa previa."
+      },
+      {
+        "id": "e",
+        "text": "Cervical lacerations."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46
+  },
+  {
+    "id": "kasr03q047",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "How you describe cervical dilatation of 1 cm/h in nulliparous women and 1.5 cm/h in multiparous women?",
+    "options": [
+      {
+        "id": "a",
+        "text": "False Labor."
+      },
+      {
+        "id": "b",
+        "text": "Latent phase of true labor."
+      },
+      {
+        "id": "c",
+        "text": "Active phase of true labor."
+      },
+      {
+        "id": "d",
+        "text": "Hypotonic inertia."
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47
+  },
+  {
+    "id": "kasr03q048",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding moulding of fetal head, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parietal bones do not overlap each other."
+      },
+      {
+        "id": "b",
+        "text": "Parietal bones may overlap frontal bones."
+      },
+      {
+        "id": "c",
+        "text": "Should be associated with caput succedaneum."
+      },
+      {
+        "id": "d",
+        "text": "Occurs rapidly in after-coming head of breech presentation."
+      },
+      {
+        "id": "e",
+        "text": "Marked degree increases fetal risk of intracranial hemorrhage."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48
+  },
+  {
+    "id": "kasr03q049",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Cervical caput during labor denotes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical dystocia."
+      },
+      {
+        "id": "b",
+        "text": "Infrequent uterine contractions."
+      },
+      {
+        "id": "c",
+        "text": "Cephalo-pelvic disproportion."
+      },
+      {
+        "id": "d",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "e",
+        "text": "Maternal dehydration."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49
+  },
+  {
+    "id": "kasr03q050",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding meconium stained liquor; all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal finding in breech presentation due to mechanical compression."
+      },
+      {
+        "id": "b",
+        "text": "Thin meconium stained liquor in cephalic presentation indicates fetal monitoring."
+      },
+      {
+        "id": "c",
+        "text": "Thick meconium stained liquor in cephalic presentation indicates fetal distress."
+      },
+      {
+        "id": "d",
+        "text": "Fetal hypoxia induces vagal stimulation with increased intestinal peristaltic movement and relaxation of anal sphincter."
+      },
+      {
+        "id": "e",
+        "text": "Once delivery occurs; no neonatal hazards."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50
+  },
+  {
+    "id": "kasr03q051",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Immediate therapy for infants with suspected meconium aspiration should be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Corticosteroids."
+      },
+      {
+        "id": "b",
+        "text": "Antibiotics."
+      },
+      {
+        "id": "c",
+        "text": "Sodium bicarbonate."
+      },
+      {
+        "id": "d",
+        "text": "Clearing of the airway."
+      },
+      {
+        "id": "e",
+        "text": "Surfactant."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51
+  },
+  {
+    "id": "kasr03q052",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The incidence of occipto-posterior at time of delivery is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "15%."
+      },
+      {
+        "id": "b",
+        "text": "25 %."
+      },
+      {
+        "id": "c",
+        "text": "40 %."
+      },
+      {
+        "id": "d",
+        "text": "50%."
+      },
+      {
+        "id": "e",
+        "text": "60 %."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52
+  },
+  {
+    "id": "kasr03q053",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The commonest cause of occipto-posterior position is",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal kyphosis."
+      },
+      {
+        "id": "b",
+        "text": "Placenta previa."
+      },
+      {
+        "id": "c",
+        "text": "Pelvis with narrow fore pelvis."
+      },
+      {
+        "id": "d",
+        "text": "Pendulous abdomen."
+      },
+      {
+        "id": "e",
+        "text": "Flat pelvis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53
+  },
+  {
+    "id": "kasr03q054",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Which of the following suggests occipito-posterior malposition in examination?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abdomen looks flattened below the umbilicus."
+      },
+      {
+        "id": "b",
+        "text": "Fetal head tends to be smaller in pelvic grip."
+      },
+      {
+        "id": "c",
+        "text": "Fetal limbs are felt in midline."
+      },
+      {
+        "id": "d",
+        "text": "Fetal heart is auscultated in flanks away from midline."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 54
+  },
+  {
+    "id": "kasr03q055",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Watchful expectancy in occipito-posterior malposition up to 2 hours in the 2nd stage of labor aims to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Long anterior rotation of occiput 3/8 of a circle occurs."
+      },
+      {
+        "id": "b",
+        "text": "Excessive head moulding to pass the pelvis with the larger diameter."
+      },
+      {
+        "id": "c",
+        "text": "Yielding of the pelvis with increased pelvic inlet diameter."
+      },
+      {
+        "id": "d",
+        "text": "Correction of asynclitism."
+      },
+      {
+        "id": "e",
+        "text": "Correction of presentation and denominator."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 55
+  },
+  {
+    "id": "kasr03q056",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "All the following regarding occipito posterior position are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "During face to pubis delivery, the perineum is distended by the occipito-frontal."
+      },
+      {
+        "id": "b",
+        "text": "Deep transverse arrest can be managed by vacuum extraction."
+      },
+      {
+        "id": "c",
+        "text": "The progress of labor depends on the degree of head flexion."
+      },
+      {
+        "id": "d",
+        "text": "Android pelvis is a rare cause."
+      },
+      {
+        "id": "e",
+        "text": "During labor, 90% of the cases deliver spontaneously as occipito anterior."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 56
+  },
+  {
+    "id": "kasr03q057",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Correction of head deflexion in occipito-posterior position is favored by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unengaged fetal head."
+      },
+      {
+        "id": "b",
+        "text": "Lax pelvic floor muscles."
+      },
+      {
+        "id": "c",
+        "text": "Android pelvis."
+      },
+      {
+        "id": "d",
+        "text": "Strong uterine contractions."
+      },
+      {
+        "id": "e",
+        "text": "Premature rupture of membranes."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 57
+  },
+  {
+    "id": "kasr03q058",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "In occipito-posterior malposition in labor, deflexion of fetal head is due to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Biparietal diameter occupies sacro-cotyloid pelvic diameter."
+      },
+      {
+        "id": "b",
+        "text": "Biparietal diameter occupies oblique pelvic diameter."
+      },
+      {
+        "id": "c",
+        "text": "Bitemporal diameter occupies transverse pelvic diameter."
+      },
+      {
+        "id": "d",
+        "text": "Bitemporal diameter occupies sacro-cotyloid pelvic diameter."
+      },
+      {
+        "id": "e",
+        "text": "Hypertonicity of fetal neck extensor muscles."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 58
+  },
+  {
+    "id": "kasr03q059",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding mechanism of delivery in occipito anterior position:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Descent through the birth canal occurs in the 2nd stage only."
+      },
+      {
+        "id": "b",
+        "text": "Bitemporal diameter is the engaging diameter."
+      },
+      {
+        "id": "c",
+        "text": "Long internal rotation of occiput occurs before correction of deflexion."
+      },
+      {
+        "id": "d",
+        "text": "Long internal rotation of shoulders should follows long head rotation."
+      },
+      {
+        "id": "e",
+        "text": "Flexion is the movement by which the head is delivered in most cases."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 59
+  },
+  {
+    "id": "kasr03q060",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A primigravida in the 2nd stage of labor for the past 2 hours with adequate uterine contractions with the fetus in left occipito-posterior position at station-1. The best way to manage would be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "b",
+        "text": "Vacuum extraction."
+      },
+      {
+        "id": "c",
+        "text": "Forceps application."
+      },
+      {
+        "id": "d",
+        "text": "Watchful expectancy for another 30 minutes."
+      },
+      {
+        "id": "e",
+        "text": "Cesarean delivery."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 60
+  },
+  {
+    "id": "kasr03q061",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following factors favors long internal rotation of the fetal head in occipito- posterior EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gynecoid pelvis."
+      },
+      {
+        "id": "b",
+        "text": "Average sized head."
+      },
+      {
+        "id": "c",
+        "text": "Strong uterine contractions."
+      },
+      {
+        "id": "d",
+        "text": "Ripped cervix."
+      },
+      {
+        "id": "e",
+        "text": "Multiparity."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 61
+  },
+  {
+    "id": "kasr03q062",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Which of the followings prevents long internal rotation of fetal occiput in occipito-posterior malposition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gynecoid pelvis."
+      },
+      {
+        "id": "b",
+        "text": "Intact membranes."
+      },
+      {
+        "id": "c",
+        "text": "Slow cervical dilatation"
+      },
+      {
+        "id": "d",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "e",
+        "text": "Epidural anesthesia."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 62
+  },
+  {
+    "id": "kasr03q063",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A 28 year-old primigravida, 37week's gestation in the second stage of labor for 45 minutes. Pelvis is adequate, membranes are ruptured, foetal head is in ROP position, +2 station. The foetal heart rate is 120/min and the mother is exhausted. The most appropriate management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rehydrate and observe labor."
+      },
+      {
+        "id": "b",
+        "text": "Outlet forceps."
+      },
+      {
+        "id": "c",
+        "text": "Oxytocin and fundal pressure."
+      },
+      {
+        "id": "d",
+        "text": "Vacuum extraction."
+      },
+      {
+        "id": "e",
+        "text": "Mc Robert's manoeuvre."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 63
+  },
+  {
+    "id": "kasr03q064",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A primigravida with occipito-posterior malposition during labor. Cervix is fully dilated; head is 0 station, ruptured membranes with clear liquor. uterine contractions are infrequent. The best management would be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caesarian section."
+      },
+      {
+        "id": "b",
+        "text": "Forceps application."
+      },
+      {
+        "id": "c",
+        "text": "Vaccum delivery."
+      },
+      {
+        "id": "d",
+        "text": "Avoid bearing down and give sedation."
+      },
+      {
+        "id": "e",
+        "text": "Oxytocin and wait for spontaneous rotation."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 64
+  },
+  {
+    "id": "kasr03q065",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A primigravida with occipito-posterior malposition during labor. Cervix is 8cm dilated, head at -2 station with mild pelvic caput. Membranes ruptured spontaneously with thick green liquor and uterine contractions are infrequent. The best management would be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oxytocin injections."
+      },
+      {
+        "id": "b",
+        "text": "Caesarian section."
+      },
+      {
+        "id": "c",
+        "text": "Forceps application."
+      },
+      {
+        "id": "d",
+        "text": "Vaccum delivery."
+      },
+      {
+        "id": "e",
+        "text": "Epidural anesthesia."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 65
+  },
+  {
+    "id": "kasr03q066",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A primigravida with occipito-posterior malposition during labor. Cervix is 7cm dilated, head at 0 station, membranes ruptured spontaneously with clear liquor and uterine contractions are infrequent. What is the best management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "b",
+        "text": "Caesarian section."
+      },
+      {
+        "id": "c",
+        "text": "Forceps application."
+      },
+      {
+        "id": "d",
+        "text": "Vaccum delivery."
+      },
+      {
+        "id": "e",
+        "text": "Epidural anesthesia."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 66
+  },
+  {
+    "id": "kasr03q067",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding direct occipito posterior malposition during labor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Occurs in 10% of occipito-posterior malposition"
+      },
+      {
+        "id": "b",
+        "text": "Marked deflexion causes the sinciput to reach the pelvic floor first."
+      },
+      {
+        "id": "c",
+        "text": "Occiput rotates 1/8 of a circle anteriorly."
+      },
+      {
+        "id": "d",
+        "text": "Head is delivered in extension."
+      },
+      {
+        "id": "e",
+        "text": "Vulva is distended with suboccipito-frontal diameter."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 67
+  },
+  {
+    "id": "kasr03q068",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding direct occipito posterior malposition during labor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More common to occur in preterm labors."
+      },
+      {
+        "id": "b",
+        "text": "Sudden head compression and decompression may occur."
+      },
+      {
+        "id": "c",
+        "text": "Head is delivered in extension."
+      },
+      {
+        "id": "d",
+        "text": "Vulval lacerations are common."
+      },
+      {
+        "id": "e",
+        "text": "Preferably delivered by vacuum extraction."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 68
+  },
+  {
+    "id": "kasr03q069",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Indications of caesarean section in occipito-posterior position include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Persistent oblique Occipito-posterior."
+      },
+      {
+        "id": "b",
+        "text": "Deep transverse arrest."
+      },
+      {
+        "id": "c",
+        "text": "Previous caesarean section."
+      },
+      {
+        "id": "d",
+        "text": "Face to pubis."
+      },
+      {
+        "id": "e",
+        "text": "Fetal distress."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 69
+  },
+  {
+    "id": "kasr03q070",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding face malpresentation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anencephaly and cystic hygroma should be excluded in 1ry face presentation."
+      },
+      {
+        "id": "b",
+        "text": "Direct mento-posterior is delivered in flexion."
+      },
+      {
+        "id": "c",
+        "text": "In mento-anterior position, fetal back is directed anterior either to Lt or Rt side."
+      },
+      {
+        "id": "d",
+        "text": "90% of mento-posterior cases rotate anterior."
+      },
+      {
+        "id": "e",
+        "text": "By PV, it could be confused with cases of complete breech."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 70
+  },
+  {
+    "id": "kasr03q071",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding face malpresentation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Direct mento-anterior is delivered in extension."
+      },
+      {
+        "id": "b",
+        "text": "Mento-anterior delivery is considered normal delivery"
+      },
+      {
+        "id": "c",
+        "text": "Direct mento-posterior should be managed by cesarean section."
+      },
+      {
+        "id": "d",
+        "text": "Correction to vertex presentation may be tried in some cases."
+      },
+      {
+        "id": "e",
+        "text": "Vaccum extraction could be used if labor is prolonged."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 71
+  },
+  {
+    "id": "kasr03q072",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding face presentation, choose the correct answer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Most cases are mentoposterior."
+      },
+      {
+        "id": "b",
+        "text": "Denominator is the fetal nose."
+      },
+      {
+        "id": "c",
+        "text": "The engaging diameter is the mento -vertical diameter."
+      },
+      {
+        "id": "d",
+        "text": "Increased risk of fetal congenital anomalies."
+      },
+      {
+        "id": "e",
+        "text": "The diameter distending the vulva is the submento -bregmatic diameter."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 72
+  },
+  {
+    "id": "kasr03q073",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Which of the following describes a frank breech?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flexion of the hips and extension of the knees."
+      },
+      {
+        "id": "b",
+        "text": "Flexion of the hips and flexion of the knees."
+      },
+      {
+        "id": "c",
+        "text": "Extension of the hips and flexion of the knees."
+      },
+      {
+        "id": "d",
+        "text": "Extension of the hips and extension of the knees."
+      },
+      {
+        "id": "e",
+        "text": "Lower extremities flexed at the hips and knees flexed."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 73
+  },
+  {
+    "id": "kasr03q074",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "In which of the following condition vaginal delivery is contraindicated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Extended breech head."
+      },
+      {
+        "id": "b",
+        "text": "Breech with extended legs."
+      },
+      {
+        "id": "c",
+        "text": "Twins with 1st vertex and 2nd breech."
+      },
+      {
+        "id": "d",
+        "text": "Direct occipito-posterior."
+      },
+      {
+        "id": "e",
+        "text": "Premature rupture of membranes."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 74
+  },
+  {
+    "id": "kasr03q075",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Which of the following is an indication of C.S in breech delivery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Breech with extended legs (frank breech)."
+      },
+      {
+        "id": "b",
+        "text": "Complete breech."
+      },
+      {
+        "id": "c",
+        "text": "Estimated fetal weight is between 2.5 kg to 3.5 kg."
+      },
+      {
+        "id": "d",
+        "text": "Sacro-anterior position."
+      },
+      {
+        "id": "e",
+        "text": "Extended fetal neck as detected by ultrasound."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 75
+  },
+  {
+    "id": "kasr03q076",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following is encouraging for a trial of vaginal delivery in breech presentation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Previous breech delivery."
+      },
+      {
+        "id": "b",
+        "text": "Footling presentation."
+      },
+      {
+        "id": "c",
+        "text": "Estimated fetal weight is between1.5 kg to 2 kg."
+      },
+      {
+        "id": "d",
+        "text": "Buttocks are felt at level of pelvic brim."
+      },
+      {
+        "id": "e",
+        "text": "Extended fetal head as detected by ultrasound."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 76
+  },
+  {
+    "id": "kasr03q077",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A P2+2 with previous precipitate vaginal deliveries, 38 weeks gestation presents for ANC. Examination and US show complete breech presentation +/- 3 kg, fundal posterior placenta and AFI: 15. What is your suggested management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wait for spontaneous onset of labor."
+      },
+      {
+        "id": "b",
+        "text": "Induction of labor."
+      },
+      {
+        "id": "c",
+        "text": "Cesarean delivery."
+      },
+      {
+        "id": "d",
+        "text": "Spontaneous correction is the rule."
+      },
+      {
+        "id": "e",
+        "text": "Council for external cephalic version."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 77
+  },
+  {
+    "id": "kasr03q078",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "In Assisted Breech delivery:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Traction on fetal trunk should be done to assist fetal head delivery."
+      },
+      {
+        "id": "b",
+        "text": "Prague maneuver is routinely used to deliver the after coming head."
+      },
+      {
+        "id": "c",
+        "text": "Fetal back should be kept anterior."
+      },
+      {
+        "id": "d",
+        "text": "Once the fetal neck appears under symphysis, fetal body should be lifted towards mother's abdomen."
+      },
+      {
+        "id": "e",
+        "text": "Episiotomy is usually done after delivering the fetal body."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 78
+  },
+  {
+    "id": "kasr03q079",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding assisted breech delivery:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Baby is delivered spontaneously till the fetal head."
+      },
+      {
+        "id": "b",
+        "text": "Fetal body should be covered with warm towels to avoid premature respiration."
+      },
+      {
+        "id": "c",
+        "text": "Moulding of the fetal head is delayed."
+      },
+      {
+        "id": "d",
+        "text": "After-coming head is delivered in extension."
+      },
+      {
+        "id": "e",
+        "text": "Cord prolapse is more common in frank breech."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 79
+  },
+  {
+    "id": "kasr03q080",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Which type of breech presentation with highest incidence of cord prolapse?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complete breech."
+      },
+      {
+        "id": "b",
+        "text": "Frank breech."
+      },
+      {
+        "id": "c",
+        "text": "Preterm breech."
+      },
+      {
+        "id": "d",
+        "text": "Sacro-posterior presentation."
+      },
+      {
+        "id": "e",
+        "text": "Footling presentation."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 80
+  },
+  {
+    "id": "kasr03q081",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Which type of breech presentation with least incidence of cord prolapse?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complete breech."
+      },
+      {
+        "id": "b",
+        "text": "Frank breech."
+      },
+      {
+        "id": "c",
+        "text": "Preterm breech."
+      },
+      {
+        "id": "d",
+        "text": "Sacro-posterior presentation."
+      },
+      {
+        "id": "e",
+        "text": "Footling presentation."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 81
+  },
+  {
+    "id": "kasr03q082",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding retained after-coming head of breech presentation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More common in complete breech."
+      },
+      {
+        "id": "b",
+        "text": "More common in primipara."
+      },
+      {
+        "id": "c",
+        "text": "In preterm breech, the head may be entrapped in incompletely dilated cervix."
+      },
+      {
+        "id": "d",
+        "text": "Previous cephalic delivery minimizes the risk of retained after-coming head."
+      },
+      {
+        "id": "e",
+        "text": "Urgent cesarean delivery is the suitable management."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 82
+  },
+  {
+    "id": "kasr03q083",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following can predispose to retained after-coming head in breech presentation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complete breech."
+      },
+      {
+        "id": "b",
+        "text": "Frank breech."
+      },
+      {
+        "id": "c",
+        "text": "Well flexed fetal head."
+      },
+      {
+        "id": "d",
+        "text": "Associated placenta previa."
+      },
+      {
+        "id": "e",
+        "text": "Traction on fetal body during assisted breech delivery."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 83
+  },
+  {
+    "id": "kasr03q084",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "What is commonest type of monozygotic twins?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dichorionic diamniotic."
+      },
+      {
+        "id": "b",
+        "text": "Dichorionic monoamniotic."
+      },
+      {
+        "id": "c",
+        "text": "Monochorionic diamniotic."
+      },
+      {
+        "id": "d",
+        "text": "Monochorionic monoamniotic."
+      },
+      {
+        "id": "e",
+        "text": "Conjoined twins."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 84
+  },
+  {
+    "id": "kasr03q085",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding monozygotic twins, if splitting of the fertilized ovum occurs during 1st 2 days of fertilization, the resultant twins will be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Monochorionic monoamniotic."
+      },
+      {
+        "id": "b",
+        "text": "Monochorionic diamniotic."
+      },
+      {
+        "id": "c",
+        "text": "Dichorionic monoamniotic."
+      },
+      {
+        "id": "d",
+        "text": "Dichorionic diamniotic."
+      },
+      {
+        "id": "e",
+        "text": "Conjoined twins."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 85
+  },
+  {
+    "id": "kasr03q086",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A patient had just delivered her first twin vaginally at 37 weeks. PV examination reveals a fully dilated cervix and a shoulder presenting second twin with bulging amniotic sac. Fetal heart rate is reassuring. The appropriate management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amniotomy & oxytocin."
+      },
+      {
+        "id": "b",
+        "text": "External cephalic version and wait for spontaneous cephalic delivery."
+      },
+      {
+        "id": "c",
+        "text": "Amniotomy, internal podalic version & breech extraction."
+      },
+      {
+        "id": "d",
+        "text": "Immediate cesarean section."
+      },
+      {
+        "id": "e",
+        "text": "No action & wait for spontaneous expulsion."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 86
+  },
+  {
+    "id": "kasr03q087",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Obstetric ultrasound in twin pregnancy can identify all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Differentiate monochorionic from dichorionic type."
+      },
+      {
+        "id": "b",
+        "text": "Differentiate monoamniotic from diamniotic type."
+      },
+      {
+        "id": "c",
+        "text": "Diagnosis of conjoined twins."
+      },
+      {
+        "id": "d",
+        "text": "Diagnosis of discordant twins."
+      },
+      {
+        "id": "e",
+        "text": "Diagnosis of contracted pelvis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 87
+  },
+  {
+    "id": "kasr03q088",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Multifetal gestations have a higher risk of all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preeclampsia."
+      },
+      {
+        "id": "b",
+        "text": "Atonic postpartum hemorrhage."
+      },
+      {
+        "id": "c",
+        "text": "Maternal anemia."
+      },
+      {
+        "id": "d",
+        "text": "Post term pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Hyperemesis gravidarum."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 88
+  },
+  {
+    "id": "kasr03q089",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A full term primipara with twin pregnancy presents after delivery of first twin vaginally at home an hour ago. PV reveals a fully dilated cervix and a shoulder presenting second twin with drained liquor. The appropriate management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oxytocin."
+      },
+      {
+        "id": "b",
+        "text": "External cephalic version and wait for spontaneous cephalic delivery."
+      },
+      {
+        "id": "c",
+        "text": "internal podalic version & breech extraction."
+      },
+      {
+        "id": "d",
+        "text": "Cesarean section."
+      },
+      {
+        "id": "e",
+        "text": "No action & wait for spontaneous expulsion."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 89
+  },
+  {
+    "id": "kasr03q090",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Transverse lie in a full-term multipara in labor, is most commonly managed by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "External cephalic version."
+      },
+      {
+        "id": "b",
+        "text": "Wait for spontaneous vaginal delivery."
+      },
+      {
+        "id": "c",
+        "text": "Cesarean delivery."
+      },
+      {
+        "id": "d",
+        "text": "Oxytocin induction."
+      },
+      {
+        "id": "e",
+        "text": "Internal podalic version and breech extraction."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 90
+  },
+  {
+    "id": "kasr03q091",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "In a multipara at 32 weeks; transverse lie is diagnosed by US during routine ANC. Best management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "External cephalic version."
+      },
+      {
+        "id": "b",
+        "text": "Wait for spontaneous correction."
+      },
+      {
+        "id": "c",
+        "text": "Cesarean delivery."
+      },
+      {
+        "id": "d",
+        "text": "Oxytocin induction."
+      },
+      {
+        "id": "e",
+        "text": "Internal podalic version and breech extraction."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 91
+  },
+  {
+    "id": "kasr03q092",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding a case of neglected shoulder:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More common in preterm labor."
+      },
+      {
+        "id": "b",
+        "text": "External cephalic version is a safe option."
+      },
+      {
+        "id": "c",
+        "text": "Internal podalic version may be done in selected cases."
+      },
+      {
+        "id": "d",
+        "text": "Low vertical cesarean section is preferably done."
+      },
+      {
+        "id": "e",
+        "text": "Easy fetal extraction in transverse lower segment incision."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 92
+  },
+  {
+    "id": "kasr03q093",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Which of the followings predisposes to cord prolapse:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coiling of the cord around fetal neck."
+      },
+      {
+        "id": "b",
+        "text": "True knot of the cord."
+      },
+      {
+        "id": "c",
+        "text": "Major placenta previa (centralis)."
+      },
+      {
+        "id": "d",
+        "text": "Oligohydramnios."
+      },
+      {
+        "id": "e",
+        "text": "Malpositions and malpresentations."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 93
+  },
+  {
+    "id": "kasr03q094",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding cord prolapse, one of the following is correct:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Usually associated with polyhydramnios."
+      },
+      {
+        "id": "b",
+        "text": "In breech presentation, it is most likely with frank breech."
+      },
+      {
+        "id": "c",
+        "text": "Urgent cesarean delivery is indicated regardless pulsations."
+      },
+      {
+        "id": "d",
+        "text": "Reposition of the cord in the vagina has no value in decreasing fetal mortality."
+      },
+      {
+        "id": "e",
+        "text": "Patient should be positioned in semi-sitting position."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 94
+  },
+  {
+    "id": "kasr03q095",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding occult cord prolapse, all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Membranes are intact."
+      },
+      {
+        "id": "b",
+        "text": "Cord is not seen outside the vulva."
+      },
+      {
+        "id": "c",
+        "text": "Cord is not felt by PV examination."
+      },
+      {
+        "id": "d",
+        "text": "Variable deceleration is present on continuous CTG monitoring."
+      },
+      {
+        "id": "e",
+        "text": "It can kill the baby without leaving any trace of evidence."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 95
+  },
+  {
+    "id": "kasr03q097",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A multipara with polyhydramnios has a pulsating cord prolapse following uncontrolled artificial rupture of membranes during 2nd stage of labor. Fetus is cephalic, occipito-anterior and descended to +2 station after rupture membranes. What is your suggested management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caesarean delivery."
+      },
+      {
+        "id": "b",
+        "text": "Forceps application not including the cord between blades."
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction including the cord in the cup."
+      },
+      {
+        "id": "d",
+        "text": "Reposit the cord in vagina and follow labor progress."
+      },
+      {
+        "id": "e",
+        "text": "Put the patient on Lt Lateral position."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 97
+  },
+  {
+    "id": "kasr03q098",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Cord presentation denotes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only umbilical cord is felt with no presenting part."
+      },
+      {
+        "id": "b",
+        "text": "Umbilical cord will be delivered 1st."
+      },
+      {
+        "id": "c",
+        "text": "Membranes are intact with cord felt below the presenting part,"
+      },
+      {
+        "id": "d",
+        "text": "Cord is protruding outside the vulva."
+      },
+      {
+        "id": "e",
+        "text": "Tight coiling of the cord around fetal neck."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 98
+  },
+  {
+    "id": "kasr03q099",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A full-term multipara during labor with a cord felt below the fetal head at -2 station. Cervix is 3 cm 80% effaced, membranes are intact and fetal heart is reassuring. What is your recommended management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artificial rupture of membranes."
+      },
+      {
+        "id": "b",
+        "text": "Cesarean delivery."
+      },
+      {
+        "id": "c",
+        "text": "Observe progress of labor so long membranes are intact."
+      },
+      {
+        "id": "d",
+        "text": "Oxytocin to enhance labor."
+      },
+      {
+        "id": "e",
+        "text": "By vaginal examination try to elevate the cord above the presenting part."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 99
+  },
+  {
+    "id": "kasr03q100",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A P3+0 cephalic presentation had ROM and a fully dilated cervix for 1/2 an hour. She has uterine contraction 1/10 minutes and PV shows a fetal head station -2. The most probable diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obstructed labor."
+      },
+      {
+        "id": "b",
+        "text": "Hypotonic uterine inertia."
+      },
+      {
+        "id": "c",
+        "text": "Hypertonic uterine inertia."
+      },
+      {
+        "id": "d",
+        "text": "Constriction ring."
+      },
+      {
+        "id": "e",
+        "text": "Cervical dystocia."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 100
+  },
+  {
+    "id": "kasr03q101",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding the previous case, what is your suggested management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Watchful expectancy for another 1 hour."
+      },
+      {
+        "id": "b",
+        "text": "Instrumental delivery."
+      },
+      {
+        "id": "c",
+        "text": "Cesarean section."
+      },
+      {
+        "id": "d",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "e",
+        "text": "Vaginal misoprostol."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 101
+  },
+  {
+    "id": "kasr03q102",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Contraindications for oxytocin during labor include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Past date pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Pathological retraction ring."
+      },
+      {
+        "id": "c",
+        "text": "Maternal hypertension."
+      },
+      {
+        "id": "d",
+        "text": "Premature rupture of membranes."
+      },
+      {
+        "id": "e",
+        "text": "Fetal malpositions."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 102
+  },
+  {
+    "id": "kasr03q103",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The leading cause of maternal mortality in Egypt is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Postpartum hemorrhage."
+      },
+      {
+        "id": "b",
+        "text": "Puerperal sepsis."
+      },
+      {
+        "id": "c",
+        "text": "Eclampsia."
+      },
+      {
+        "id": "d",
+        "text": "Amniotic fluid embolism."
+      },
+      {
+        "id": "e",
+        "text": "Anesthesia complications."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 103
+  },
+  {
+    "id": "kasr03q104",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Complications of precipitate labor include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "b",
+        "text": "Cervical tears."
+      },
+      {
+        "id": "c",
+        "text": "Perineal tears"
+      },
+      {
+        "id": "d",
+        "text": "Intracranial hemorrhage."
+      },
+      {
+        "id": "e",
+        "text": "Post-partum hemorrhage."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 104
+  },
+  {
+    "id": "kasr03q105",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Contraindications of use of oxytocin include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transverse lie."
+      },
+      {
+        "id": "b",
+        "text": "Occipito posterior position."
+      },
+      {
+        "id": "c",
+        "text": "Hypertonic inertia."
+      },
+      {
+        "id": "d",
+        "text": "Cervical dystocia."
+      },
+      {
+        "id": "e",
+        "text": "Fetal distress."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 105
+  },
+  {
+    "id": "kasr03q106",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Complications of oxytocin include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "b",
+        "text": "Hypertonic inertia."
+      },
+      {
+        "id": "c",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "d",
+        "text": "Maternal hypertension."
+      },
+      {
+        "id": "e",
+        "text": "Neonatal hyperbilirubinemia."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 106
+  },
+  {
+    "id": "kasr03q107",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following drugs is contraindicated in cases of hypertonic uterine inertia:",
+    "options": [
+      {
+        "id": "a",
+        "text": "IV fluids."
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin."
+      },
+      {
+        "id": "c",
+        "text": "Sedatives"
+      },
+      {
+        "id": "d",
+        "text": "Hyoscine."
+      },
+      {
+        "id": "e",
+        "text": "Analgesics."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 107
+  },
+  {
+    "id": "kasr03q108",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Contraindications for oxytocin to augment labor include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Premature fetus."
+      },
+      {
+        "id": "b",
+        "text": "Hypertonic uterine inertia."
+      },
+      {
+        "id": "c",
+        "text": "Maternal hypertension."
+      },
+      {
+        "id": "d",
+        "text": "Premature rupture of membranes."
+      },
+      {
+        "id": "e",
+        "text": "All cases with antepartum hemorrhage."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 108
+  },
+  {
+    "id": "kasr03q109",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A 35-year-old G4P3, 36 weeks gestation presents with frequent painful contractions of 8 hours duration. On examination, the cervix is fully dilated and the head is felt at +2 station. This course of labor may be associated with all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Higher incidence of Cesarean section."
+      },
+      {
+        "id": "b",
+        "text": "Fetal intracranial haemorrhage."
+      },
+      {
+        "id": "c",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "d",
+        "text": "Atonic postpartum haemorrhage."
+      },
+      {
+        "id": "e",
+        "text": "Traumatic postpartum haemorrhage."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 109
+  },
+  {
+    "id": "kasr03q110",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding a constriction ring, all of the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is felt vaginally."
+      },
+      {
+        "id": "b",
+        "text": "It is seen abdominally."
+      },
+      {
+        "id": "c",
+        "text": "It is relieved by deep anaesthesia."
+      },
+      {
+        "id": "d",
+        "text": "It is associated with retained placenta."
+      },
+      {
+        "id": "e",
+        "text": "It can occur at any part of the uterus."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 110
+  },
+  {
+    "id": "kasr03q111",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A full term pregnant, obese, multipara presented late in labor with a fully dilated cervix and involuntary bearing down. Head was delivered spontaneously but arrest of the shoulder delivery occurred. What would be your next step in the management of this patient:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cesarean section."
+      },
+      {
+        "id": "b",
+        "text": "Traction on fetal head."
+      },
+      {
+        "id": "c",
+        "text": "Hyper flex both hips with abduction and suprapubic pressure."
+      },
+      {
+        "id": "d",
+        "text": "Introduce your hand vaginally to bring down an arm."
+      },
+      {
+        "id": "e",
+        "text": "Cover the head with warm towel and wait for spontaneous expulsion."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 111
+  },
+  {
+    "id": "kasr03q112",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "The following are possible causes for an obstructed labor EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal diabetes."
+      },
+      {
+        "id": "b",
+        "text": "Malpresentations."
+      },
+      {
+        "id": "c",
+        "text": "Contracted pelvis."
+      },
+      {
+        "id": "d",
+        "text": "Placenta previa."
+      },
+      {
+        "id": "e",
+        "text": "Pendulous abdomen."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 112
+  },
+  {
+    "id": "kasr03q113",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A diabetic primipara with a short stature presents with a fully dilated cervix for 2 hours. FHR is reassuring but contractions become very infrequent. Fetus is cephalic, -2 station with ruptured membranes. Your likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1ry hypotonic uterine inertia."
+      },
+      {
+        "id": "b",
+        "text": "Obstructed labor."
+      },
+      {
+        "id": "c",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "d",
+        "text": "Cervical dystocia."
+      },
+      {
+        "id": "e",
+        "text": "Shoulder dystocia."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 113
+  },
+  {
+    "id": "kasr03q114",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A full-term multipara was referred to the hospital after a prolonged labor in a private clinic. A fetal arm was seen coming out from the vulva, cervix was 9 cm dilated and fetal heart was absent. Best management will be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "External cephalic version to allow normal cephalic delivery."
+      },
+      {
+        "id": "b",
+        "text": "External podalic version and breech extraction."
+      },
+      {
+        "id": "c",
+        "text": "Internal podalic version and breech extraction."
+      },
+      {
+        "id": "d",
+        "text": "Wait for full cervical dilatation."
+      },
+      {
+        "id": "e",
+        "text": "Upper segment caesarian section."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 114
+  },
+  {
+    "id": "kasr03q115",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A rising transverse groove seen on the lower abdomen in a woman during labor could be due to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Full urinary bladder."
+      },
+      {
+        "id": "b",
+        "text": "Obstructed labor."
+      },
+      {
+        "id": "c",
+        "text": "Constriction ring."
+      },
+      {
+        "id": "d",
+        "text": "Associated uterine fibroid."
+      },
+      {
+        "id": "e",
+        "text": "(a) and (b)."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 115
+  },
+  {
+    "id": "kasr03q116",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Commonest complication of shoulder dystocia is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cerebral palsy."
+      },
+      {
+        "id": "b",
+        "text": "Clavicular fracture."
+      },
+      {
+        "id": "c",
+        "text": "Intracranial hemorrhage."
+      },
+      {
+        "id": "d",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "e",
+        "text": "Brachial plexus injury."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 116
+  },
+  {
+    "id": "kasr03q117",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "All the followings are alarming for shoulder dystocia EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estimated fetal weight >4 kg."
+      },
+      {
+        "id": "b",
+        "text": "Slow fetal descent during labor."
+      },
+      {
+        "id": "c",
+        "text": "Prolonged 2nd stage with slow head extension (turtle sign)."
+      },
+      {
+        "id": "d",
+        "text": "Maternal diabetes."
+      },
+      {
+        "id": "e",
+        "text": "Premature rupture of membranes."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 117
+  },
+  {
+    "id": "kasr03q118",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A 38-year-old G4P3 of 41 week's gestation is delivering an infant with an estimated foetal weight of 3800gm. After delivery of the head, you note a turtle sign. What is your next procedure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cesarean section."
+      },
+      {
+        "id": "b",
+        "text": "Lovset'smanoeuvre."
+      },
+      {
+        "id": "c",
+        "text": "Mauricau-Smellie-Viet manoeuvre."
+      },
+      {
+        "id": "d",
+        "text": "Delivery of the posterior arm."
+      },
+      {
+        "id": "e",
+        "text": "McRobert's manoeuvre."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 118
+  },
+  {
+    "id": "kasr03q119",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Mc Robert's manoeuvre entails:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delivery of the posterior arm."
+      },
+      {
+        "id": "b",
+        "text": "Internal rotation of the foetal shoulders to the oblique plane."
+      },
+      {
+        "id": "c",
+        "text": "Fundal pressure."
+      },
+      {
+        "id": "d",
+        "text": "Jaw flexion."
+      },
+      {
+        "id": "e",
+        "text": "Maternal thigh flexion and suprapubic pressure."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 119
+  },
+  {
+    "id": "kasr03q120",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "After performing the appropriate manoeuvres, a 35-year-old G4P3 finally delivered a 4000gm baby. The attending paediatrician notes that the right arm is hanging to the baby's side with the forearm extended and internally rotated. Which of the following is the baby's most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clavicle fracture."
+      },
+      {
+        "id": "b",
+        "text": "Humerus fracture."
+      },
+      {
+        "id": "c",
+        "text": "Klumpke's palsy."
+      },
+      {
+        "id": "d",
+        "text": "Erb's palsy."
+      },
+      {
+        "id": "e",
+        "text": "Shoulder dislocation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 120
+  },
+  {
+    "id": "kasr03q121",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A pathological retraction ring ( Bandl ring) is commonly associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preterm labour."
+      },
+      {
+        "id": "b",
+        "text": "Precipitate labour."
+      },
+      {
+        "id": "c",
+        "text": "Obstructed labour."
+      },
+      {
+        "id": "d",
+        "text": "Twin pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Functional ovarian cysts."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 121
+  },
+  {
+    "id": "kasr03q122",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "All the followings describe pathological retraction ring EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It represents an exaggerated physiologic retraction."
+      },
+      {
+        "id": "b",
+        "text": "Felt and seen abdominally."
+      },
+      {
+        "id": "c",
+        "text": "Present between the upper uterine segment and the lower uterine segment,"
+      },
+      {
+        "id": "d",
+        "text": "Associated with foetal distress."
+      },
+      {
+        "id": "e",
+        "text": "Relieved by deep anaesthesia."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 122
+  },
+  {
+    "id": "kasr03q123",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A 32-year-old woman G2P1 of 38 week's gestation is having regular contractions. The cervix has been fully dilated for one hour and on examination the head is felt at -1 station with caput succedaneum and severe moulding. The most probable cause for her condition is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertonic inertia."
+      },
+      {
+        "id": "b",
+        "text": "Constriction ring."
+      },
+      {
+        "id": "c",
+        "text": "Full bladder and rectum."
+      },
+      {
+        "id": "d",
+        "text": "Cervical dystocia."
+      },
+      {
+        "id": "e",
+        "text": "Cephalo-pelvic disproportion."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 123
+  },
+  {
+    "id": "kasr03q124",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "An obstructed labor in a primipara will eventually leads to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "2ry hypotonic inertia."
+      },
+      {
+        "id": "b",
+        "text": "Hypertonic inertia."
+      },
+      {
+        "id": "c",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "d",
+        "text": "Constriction ring."
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 124
+  },
+  {
+    "id": "kasr03q125",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Obstructed labor in a multipara will eventually leads to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "2ry hypotonic inertia."
+      },
+      {
+        "id": "b",
+        "text": "Hypertonic inertia."
+      },
+      {
+        "id": "c",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "d",
+        "text": "Constriction ring."
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 125
+  },
+  {
+    "id": "kasr03q126",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "A 34-year-old G5 P4 is referred with a prolonged 2nd stage of labor. Cervix is fully dilated, LOA position; -2 station. Increasing Pelvic caput that is seen protruding out till the introitus and marked moulding are present. FHR is absent. The most appropriate management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trial for forceps application."
+      },
+      {
+        "id": "b",
+        "text": "Vacuum extraction."
+      },
+      {
+        "id": "c",
+        "text": "Emergency Caesarean section."
+      },
+      {
+        "id": "d",
+        "text": "Start oxytocin infusion."
+      },
+      {
+        "id": "e",
+        "text": "Rehydration and observe."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 126
+  },
+  {
+    "id": "kasr03q127",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "All of the following cause labor dystocia EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hydrocephalus."
+      },
+      {
+        "id": "b",
+        "text": "Occipito-anterior."
+      },
+      {
+        "id": "c",
+        "text": "Face presentation."
+      },
+      {
+        "id": "d",
+        "text": "Occipito-posterior."
+      },
+      {
+        "id": "e",
+        "text": "Ovarian mass."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 127
+  },
+  {
+    "id": "kasr03q128",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Management of shoulder dystocia include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mc Robert's manoeuvre."
+      },
+      {
+        "id": "b",
+        "text": "Episiotomy."
+      },
+      {
+        "id": "c",
+        "text": "Fundal pressure."
+      },
+      {
+        "id": "d",
+        "text": "Woods screw manoeuvre."
+      },
+      {
+        "id": "e",
+        "text": "Delivery of the posterior arm."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 128
+  },
+  {
+    "id": "kasr03q129",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Labor and Delivery",
+    "subtopic": "Labor and Delivery",
+    "question": "Regarding shoulder dystocia; all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It could be predicted in most of cases."
+      },
+      {
+        "id": "b",
+        "text": "More common in diabetic mothers."
+      },
+      {
+        "id": "c",
+        "text": "Fundal pressure should be avoided."
+      },
+      {
+        "id": "d",
+        "text": "Avoid lateral flexion of the head on the neck."
+      },
+      {
+        "id": "e",
+        "text": "Caesarean delivery is the gold standard treatment."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Labor and Delivery",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 129
   }
 ];
