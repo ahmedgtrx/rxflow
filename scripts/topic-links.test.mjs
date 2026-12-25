@@ -1,0 +1,127 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+import vm from "node:vm";
+
+const app = vm.createContext({ window: {}, document: { addEventListener() {} }, URL });
+for (const file of ["shared/topic-links", "news/news-store"]) {
+  vm.runInContext(readFileSync(new URL("../js/" + file + ".js", import.meta.url), "utf8"), app);
+}
+
+const canon = (kind, raw, label) => app.canonicalTopicLink(kind, raw, label);
+// Values built inside the sandbox carry its own Array prototype, so compare
+// them as plain JSON.
+const plain = value => JSON.parse(JSON.stringify(value));
+
+test("every YouTube shape becomes one watch address", () => {
+  const watch = "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+  for (const raw of [
+    "https://youtu.be/dQw4w9WgXcQ",
+    "youtu.be/dQw4w9WgXcQ",
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=42s&list=PL123",
+    "https://m.youtube.com/watch?v=dQw4w9WgXcQ",
+    "https://music.youtube.com/watch?v=dQw4w9WgXcQ",
+    "https://www.youtube.com/shorts/dQw4w9WgXcQ",
+    "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "http://youtube.com/watch?v=dQw4w9WgXcQ",
+    "  https://youtu.be/dQw4w9WgXcQ  "
+  ]) {
+    assert.deepEqual(plain({ ...canon("youtube", raw) }), { kind: "youtube", url: watch }, raw);
+  }
+});
+
+test("a YouTube address with no video is refused", () => {
+  for (const raw of [
+    "https://www.youtube.com/@rxflowlessons",
+    "https://www.youtube.com/playlist?list=PL123",
+    "https://www.youtube.com/watch?v=short",
+    "https://vimeo.com/123456",
+    "https://youtube.com.evil.example/watch?v=dQw4w9WgXcQ"
+  ]) {
+    assert.ok(canon("youtube", raw).error, raw);
+  }
+});
+
+test("only http and https get through, and only on the kind's own hosts", () => {
+  assert.ok(canon("drive", "javascript:alert(1)").error);
+  assert.ok(canon("drive", "data:text/html,hi").error);
+  assert.ok(canon("drive", "https://example.com/file/d/1").error);
+  assert.ok(canon("telegram", "https://drive.google.com/file/d/1").error);
+  assert.ok(canon("drive", "https://drive.google.com@evil.example/file/d/1").error);
+  assert.ok(canon("drive", "https://drive.google.com:8443/file/d/1").error);
+  assert.ok(canon("", "https://drive.google.com/file/d/1").error);
+  assert.ok(canon("youtube", "").error);
+});
+
+test("Drive and Telegram keep what identifies the file and drop the tracking", () => {
+  assert.deepEqual(plain({ ...canon("drive", "https://docs.google.com/presentation/d/1AbC/edit?usp=sharing") }),
+    { kind: "drive", url: "https://docs.google.com/presentation/d/1AbC/edit" });
+  assert.deepEqual(plain({ ...canon("drive", "https://drive.google.com/file/d/1XyZ/view?resourcekey=0-abc&utm_source=chat") }),
+    { kind: "drive", url: "https://drive.google.com/file/d/1XyZ/view?resourcekey=0-abc" });
+  assert.deepEqual(plain({ ...canon("telegram", "https://telegram.me/rxflowinfographics/266?single") }),
+    { kind: "telegram", url: "https://t.me/rxflowinfographics/266" });
+  assert.deepEqual(plain({ ...canon("telegram", "t.me/+AbCdEf123/") }),
+    { kind: "telegram", url: "https://t.me/+AbCdEf123" });
+  assert.ok(canon("telegram", "https://t.me/").error);
+});
+
+test("a name is kept, trimmed, and capped", () => {
+  assert.equal(canon("youtube", "youtu.be/dQw4w9WgXcQ", "  Shock  ").label, "Shock");
+  assert.equal(canon("youtube", "youtu.be/dQw4w9WgXcQ", "x".repeat(80)).label.length, 40);
+  assert.equal("label" in canon("youtube", "youtu.be/dQw4w9WgXcQ"), false);
+});
+
+test("the older columns still produce links, in the order the row showed them", () => {
+  const topic = {
+    sheetUrl: "https://docs.google.com/presentation/d/1Slides/edit", sheetLabel: "Slides",
+    audioUrl: "https://drive.google.com/file/d/1Audio/view",
+    telegramSheetUrl: "https://t.me/rxflowinfographics/266",
+    telegramUrl: "https://t.me/rxflowinfographics/267"
+  };
+  assert.deepEqual(plain(app.topicLinks(topic).map(link => [link.kind, link.label ?? ""])), [
+    ["drive", "Slides"], ["telegram", ""], ["drive", "Audio"], ["telegram", "Audio"]
+  ]);
+});
+
+test("201-era rows that put Telegram posts in the Drive columns are read by host", () => {
+  const links = app.topicLinks({ sheetUrl: "https://t.me/rxflowinfographics/12", audioUrl: "https://t.me/rxflowinfographics/13" });
+  assert.deepEqual(plain(links.map(link => link.kind)), ["telegram", "telegram"]);
+});
+
+test("a stored list wins, and an older column it does not hold is still shown", () => {
+  const links = app.topicLinks({
+    links: [{ kind: "youtube", url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ" }],
+    sheetUrl: "https://drive.google.com/file/d/1Old/view"
+  });
+  assert.deepEqual(plain(links.map(link => link.kind)), ["youtube", "drive"]);
+});
+
+test("saving writes both shapes, so a build without the list still shows the links", () => {
+  const topic = {
+    id: "402-x", title: "x", kind: "lecture",
+    links: [
+      { kind: "drive", url: "https://docs.google.com/presentation/d/1A/edit", label: "Slides" },
+      { kind: "drive", url: "https://drive.google.com/file/d/1B/view", label: "Audio" },
+      { kind: "telegram", url: "https://t.me/rxflowinfographics/266" },
+      { kind: "telegram", url: "https://t.me/rxflowinfographics/267", label: "Audio" },
+      { kind: "youtube", url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ", label: "Video" }
+    ]
+  };
+  const row = app.topicToRow(topic, "402");
+  assert.equal(row.sheet_url, "https://docs.google.com/presentation/d/1A/edit");
+  assert.equal(row.sheet_label, "Slides");
+  assert.equal(row.audio_url, "https://drive.google.com/file/d/1B/view");
+  assert.equal(row.telegram_sheet_url, "https://t.me/rxflowinfographics/266");
+  assert.equal(row.telegram_url, "https://t.me/rxflowinfographics/267");
+  assert.equal(row.links.length, 5);
+  const back = app.topicFromRow(row);
+  assert.deepEqual(plain(back.links.map(link => link.kind)), ["drive", "drive", "telegram", "telegram", "youtube"]);
+});
+
+test("removing every link clears the older columns instead of restoring them", () => {
+  const row = app.topicToRow({ id: "402-x", title: "x", links: [], sheetUrl: "", audioUrl: "", telegramUrl: "" }, "402");
+  assert.equal(row.sheet_url, null);
+  assert.equal(row.audio_url, null);
+  assert.equal(row.telegram_url, null);
+  assert.deepEqual(plain(row.links), []);
+});
