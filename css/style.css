@@ -504,50 +504,157 @@ a.segment-button {
 .mcq-question label input { flex: none; margin: 0; }
 .mcq-question label:hover { border-color: var(--accent); }
 .mcq-question label:has(input:checked) { border-color: var(--accent); background-color: var(--soft); }
-.mcq-question label.answer-correct {
-    border-color: var(--success);
-    color: var(--success);
-    background-color: color-mix(in srgb, var(--success) 7%, var(--surface));
+/* Answer feedback. The verdict is carried three ways at once: the row is filled,
+   it carries an icon, and it says the words. Right and wrong are never told
+   apart by colour alone, and the wrong fill is the darker of the two, so the
+   rows still separate in greyscale and for a colour-blind reader. */
+.mcq-question {
+    --answer-good-fill: #14724a;
+    --answer-bad-fill: #8c1d2e;
+    --answer-good-ink: #ffffff;
+    --answer-bad-ink: #ffffff;
 }
-.mcq-question label.answer-incorrect {
-    border-color: var(--error);
-    color: var(--error);
-    background-color: color-mix(in srgb, var(--error) 7%, var(--surface));
+:root[data-theme="night"] .mcq-question {
+    --answer-good-fill: #1d7f52;
+    --answer-bad-fill: #a1263b;
 }
-/* Once the answer is out, the pick's own tint stops competing with the verdict:
-   only the right answer keeps a green outline, and a wrong pick is outlined red
-   and marked with a cross. When the pick was right, one box is outlined. */
+.mcq-question label {
+    flex-wrap: wrap;
+    row-gap: 6px;
+}
+/* Once the answer is out, the pick's own tint stops competing with the verdict. */
 .mcq-question.answered label:has(input:checked) {
     border-color: var(--line);
     background-color: var(--inset);
 }
 .mcq-question.answered label.answer-correct,
 .mcq-question.answered label.answer-correct:has(input:checked) {
-    border-color: var(--success);
-    color: var(--success);
-    background-color: color-mix(in srgb, var(--success) 9%, var(--surface));
+    border-color: var(--answer-good-fill);
+    background-color: var(--answer-good-fill);
+    color: var(--answer-good-ink);
 }
 .mcq-question.answered label.answer-incorrect,
 .mcq-question.answered label.answer-incorrect:has(input:checked) {
-    border-color: var(--error);
-    color: var(--error);
-    background-color: color-mix(in srgb, var(--error) 9%, var(--surface));
+    border-color: var(--answer-bad-fill);
+    background-color: var(--answer-bad-fill);
+    color: var(--answer-bad-ink);
 }
-.mcq-question.answered label.answer-correct::after,
-.mcq-question.answered label.answer-incorrect::after {
+/* The chip repeats the verdict in words, so the row reads without the colour. */
+.mcq-question .answer-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     margin-inline-start: auto;
-    padding-inline-start: 8px;
-    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background-color: #fff;
+    font-size: .82rem;
+    font-weight: 750;
+    letter-spacing: .01em;
+    white-space: nowrap;
 }
-.mcq-question.answered label.answer-correct::after { content: "✓"; }
-.mcq-question.answered label.answer-incorrect::after { content: "✗"; }
+.mcq-question .answer-tag-icon { font-weight: 700; }
+.mcq-question label.answer-correct .answer-tag { color: var(--answer-good-fill); }
+.mcq-question label.answer-incorrect .answer-tag { color: var(--answer-bad-fill); }
 .mcq-question .primary-button { margin-top: 14px; }
+/* The Correct/Incorrect line. It used to be the same small grey type as the
+   card's other notes, so a student could read the screen and still not tell
+   which answer was which. It is now a line of its own: a round icon, the word
+   at heading weight, and the reason under it in normal text colour. */
 .mcq-feedback { margin: 0; }
 .mcq-feedback:not(:empty) {
-    margin-top: 12px;
-    padding: 12px;
-    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    margin-top: 14px;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
     background-color: var(--inset);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+.mcq-verdict {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.08rem;
+    font-weight: 750;
+    letter-spacing: .01em;
+}
+.mcq-verdict-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 1.7rem;
+    height: 1.7rem;
+    border-radius: 999px;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1;
+}
+.mcq-feedback.is-correct {
+    border-color: color-mix(in srgb, var(--success) 38%, var(--line));
+    background-color: color-mix(in srgb, var(--success) 9%, var(--surface));
+}
+.mcq-feedback.is-correct .mcq-verdict { color: var(--success); }
+.mcq-feedback.is-correct .mcq-verdict-icon { background-color: var(--answer-good-fill); }
+.mcq-feedback.is-incorrect {
+    border-color: color-mix(in srgb, var(--error) 38%, var(--line));
+    background-color: color-mix(in srgb, var(--error) 9%, var(--surface));
+}
+.mcq-feedback.is-incorrect .mcq-verdict { color: var(--error); }
+.mcq-feedback.is-incorrect .mcq-verdict-icon { background-color: var(--answer-bad-fill); }
+.mcq-explanation { flex: 1 1 100%; color: var(--text); font-size: .98rem; }
+
+/* The end of a part: where they ended, and the way on to the next part of the
+   same set. The panel only shows when there is a next part, so the last part
+   simply ends with its questions. */
+.mcq-part-end {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 16px;
+    margin: 22px 0 8px;
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background-color: var(--surface);
+    box-shadow: var(--shadow);
+}
+.mcq-part-end-score {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 650;
+    color: var(--text);
+}
+.mcq-part-end .primary-button { margin-inline-start: auto; }
+/* The same line on the results card, without a second panel inside the card. */
+.mcq-next-part {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 16px;
+    margin: 18px 0 6px;
+}
+.mcq-next-part p {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 650;
+    color: var(--text);
+}
+.mcq-next-part .primary-button { margin-inline-start: auto; }
+/* The results card centres its own content, so this line centres with it. */
+.quiz-summary .mcq-next-part { justify-content: center; }
+.quiz-summary .mcq-next-part .primary-button { margin-inline-start: 0; }
+/* On a phone the button gets its own line, full width: easier to hit than a
+   button pushed to the right edge under the score. */
+@media (max-width: 560px) {
+    .mcq-part-end .primary-button,
+    .quiz-summary .mcq-next-part .primary-button { margin-inline-start: 0; width: 100%; }
 }
 
 .written-prompt {
