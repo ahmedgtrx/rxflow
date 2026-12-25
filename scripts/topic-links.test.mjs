@@ -240,3 +240,28 @@ test("a new topic asks for its link rows before the topic exists", () => {
   assert.deepEqual(plain(app.topicLinks(undefined)), []);
   assert.deepEqual(plain(app.topicLinks({})), []);
 });
+
+test("a pasted address names the box that owns it", () => {
+  // What the admin form uses to move a link into the right box, whatever box
+  // it was pasted into.
+  const kindOf = raw => app.topicLinkKindOfUrl(raw);
+  assert.equal(kindOf("https://www.youtube.com/watch?v=dQw4w9WgXcQ"), "youtube");
+  assert.equal(kindOf("youtu.be/dQw4w9WgXcQ"), "youtube");
+  assert.equal(kindOf("https://m.youtube.com/watch?v=dQw4w9WgXcQ&t=10"), "youtube");
+  assert.equal(kindOf("https://rxflow.sharepoint.com/:b:/s/slides/IQAbc123"), "sharepoint");
+  assert.equal(kindOf("https://1drv.ms/b/s!AbCdEf"), "sharepoint");
+  assert.equal(kindOf("https://drive.google.com/file/d/1B/view?usp=sharing"), "drive");
+  assert.equal(kindOf("https://docs.google.com/presentation/d/1A/edit"), "drive");
+  assert.equal(kindOf("https://t.me/rxflowinfographics/267"), "telegram");
+  assert.equal(kindOf("telegram.me/rxflowinfographics"), "telegram");
+});
+
+test("a pasted address no link type owns stays where it is", () => {
+  for (const raw of [
+    "", "   ", "vimeo.com/123456", "https://example.com/lecture.pdf",
+    "javascript:alert(1)", "https://youtube.com.evil.example/watch?v=dQw4w9WgXcQ",
+    "see the notes in the folder"
+  ]) {
+    assert.equal(app.topicLinkKindOfUrl(raw), "", raw);
+  }
+});
