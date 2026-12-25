@@ -732,6 +732,39 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .news-app .topic-link-icon svg { display: block; width: 15px; height: 15px; }
 .news-app .topic-link:has(.topic-link-icon)::after { display: none; }
 .news-app .topic-link:hover { border-color: var(--accent); background: var(--soft); }
+/* A topic with several videos shows one chip carrying the count; the list opens
+   under the row, one line per video, and every line opens on YouTube. */
+.news-app .topic-link-videos { cursor: pointer; font: inherit; color: var(--accent); }
+.news-app .topic-link-videos[aria-expanded=true] { border-color: var(--accent); background: var(--soft); }
+.news-app .topic-video-list {
+  list-style: none;
+  display: grid;
+  gap: 2px;
+  margin: 8px 0 0 28px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.news-app .topic-video-list[hidden] { display: none; }
+.news-app .topic-video {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 40px;
+  padding: 0 10px;
+  border-radius: 8px;
+  color: var(--text);
+  font-size: .875rem;
+  font-weight: 560;
+  text-decoration: none;
+}
+.news-app .topic-video:hover { background: var(--soft); }
+.news-app .topic-video .topic-link-icon { margin-right: 0; }
+@media (max-width: 700px) {
+  .news-app .topic-video-list { margin-left: 0; }
+  .news-app .topic-video { min-height: 46px; }
+}
 .news-app .news-details > summary.news-summary {
   display: flex;
   align-items: center;
@@ -1007,6 +1040,14 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   .news-app .admin-link-add .admin-button { grid-column: 1 / -1; justify-content: center; }
 }
 .news-app .admin-field-label { color: var(--muted); font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+/* The YouTube box is a list now: one row per video, with its own remove. */
+.news-app .admin-video-fields { display: grid; gap: 6px; min-width: 0; }
+.news-app .admin-video-rows { display: grid; gap: 6px; min-width: 0; }
+.news-app .admin-video-row { display: flex; gap: 6px; align-items: center; min-width: 0; }
+.news-app .admin-video-row input { flex: 1 1 auto; min-width: 0; }
+.news-app .admin-video-row .admin-button,
+.news-app .admin-video-add { min-height: 38px; padding: 0 10px; white-space: nowrap; }
+.news-app .admin-video-add { justify-self: start; }
 .news-app .admin-form input,
 .news-app .admin-form select,
 .news-app .admin-form textarea,
@@ -1140,6 +1181,7 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   min-height: 36px;
 }
 .module-progress .topic-title, .module-progress .topic-note { overflow-wrap: anywhere; }
+.module-progress .topic-video-list { margin: 6px 0 0; }
 @media (max-width: 800px) {
   .coverage-subjects { display: none; }
   .coverage-heading { padding: 9px; gap: 6px; }
