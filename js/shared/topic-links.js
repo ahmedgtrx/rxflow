@@ -4,15 +4,23 @@
 //
 // Stored as news_topics.links (jsonb array of {kind, url, label}). The four
 // older columns stay for a build that predates this file; see topicToRow.
-const TOPIC_LINK_KINDS = ["drive", "telegram", "youtube"];
+const TOPIC_LINK_KINDS = ["drive", "telegram", "youtube", "sharepoint"];
 
+// A leading dot means "this host and its own subdomains", which is how every
+// university's SharePoint sits.
 const TOPIC_LINK_HOSTS = {
   drive: ["drive.google.com", "docs.google.com"],
   telegram: ["t.me", "telegram.me", "telegram.org"],
-  youtube: ["youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"]
+  youtube: ["youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"],
+  sharepoint: ["sharepoint.com", ".sharepoint.com", "1drv.ms"]
 };
 
-const TOPIC_LINK_NAMES = { drive: "Drive", telegram: "Telegram", youtube: "YouTube" };
+const TOPIC_LINK_NAMES = { drive: "Drive", telegram: "Telegram", youtube: "YouTube", sharepoint: "SharePoint" };
+
+function topicLinkHostAllowed(kind, host) {
+  return (TOPIC_LINK_HOSTS[kind] ?? []).some(allowed =>
+    allowed.startsWith(".") ? host.endsWith(allowed) || host === allowed.slice(1) : host === allowed);
+}
 
 function topicLinkKind(value) {
   const kind = String(value ?? "").trim().toLowerCase();
@@ -53,8 +61,9 @@ function canonicalTopicLink(kind, raw, label = "") {
   }
   url.protocol = "https:";
   const host = url.hostname.toLowerCase().replace(/^www\./, "");
-  if (!TOPIC_LINK_HOSTS[kind].includes(host)) {
-    return { error: `That is not a ${name} link. ${name} links start with ${TOPIC_LINK_HOSTS[kind][0]}.` };
+  if (!topicLinkHostAllowed(kind, host)) {
+    const first = TOPIC_LINK_HOSTS[kind][0].replace(/^\./, "");
+    return { error: `That is not a ${name} link. ${name} links start with ${first}.` };
   }
   const clean = String(label ?? "").trim().slice(0, 40);
   if (kind === "youtube") {
@@ -70,6 +79,12 @@ function canonicalTopicLink(kind, raw, label = "") {
       return { error: "That Telegram link has no channel or post in it." };
     }
     return { kind, url: `https://t.me${path}`, ...(clean && { label: clean }) };
+  }
+  // SharePoint keeps its query: the personal and sharing links carry the file
+  // in it, so dropping anything there would break the link.
+  if (kind === "sharepoint") {
+    const search = url.searchParams.toString();
+    return { kind, url: `https://${url.hostname}${url.pathname}${search ? "?" + search : ""}`, ...(clean && { label: clean }) };
   }
   // Drive: drop the share-tracking parameter, keep everything that identifies
   // the file, resourcekey included, because a file shared that way needs it.
@@ -108,7 +123,10 @@ function topicLinksNormalise(list) {
 function topicLinksFromLegacy(topic) {
   const telegramHost = /^https?:\/\/(?:www\.)?(?:t\.me|telegram\.me|telegram\.org)\//i;
   const youtubeHost = /^https?:\/\/(?:www\.|m\.|music\.)?(?:youtube\.com|youtu\.be)\//i;
-  const kindOf = url => (telegramHost.test(url) ? "telegram" : youtubeHost.test(url) ? "youtube" : "drive");
+  const sharepointHost = /^https?:\/\/(?:[a-z0-9-]+\.)?sharepoint\.com\/|^https?:\/\/1drv\.ms\//i;
+  const kindOf = url => (telegramHost.test(url) ? "telegram"
+    : youtubeHost.test(url) ? "youtube"
+      : sharepointHost.test(url) ? "sharepoint" : "drive");
   // The order the row has always shown them in: slides, the Telegram post,
   // then the recordings.
   const source = [
