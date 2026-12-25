@@ -158,6 +158,45 @@ function createCitations(question) {
 // card, and the radio group keeps its name through aria-labelledby.
 let renderedQuestionCount = 0;
 
+// An EMQ block shares one option list between several stems. The list is drawn
+// once, at the head of the block, and each stem below it answers with the letter
+// alone, so the same options are not reprinted under every stem. The rows keep
+// the shared option ids, so scoring, saved answers and the wrong-answers bank
+// work exactly as they do for a normal question.
+function renderSharedOptions(shared) {
+  const box = document.createElement("div");
+  box.className = "mcq-shared-options";
+  if (shared.title) {
+    const title = createTextElement("p", shared.title);
+    title.className = "mcq-shared-title";
+    box.append(title);
+  }
+  const list = document.createElement("ol");
+  list.className = "mcq-shared-list";
+  for (const option of shared.options ?? []) {
+    const item = createTextElement("li", option.text ?? "");
+    item.dataset.optionId = option.id ?? "";
+    list.append(item);
+  }
+  box.append(list);
+  return box;
+}
+
+// A question that carries a picture (an ECG, a slide, a photo) shows it with the
+// stem, above the answer rows.
+function renderQuestionImage(image) {
+  if (!image || !image.url) return null;
+  const figure = document.createElement("figure");
+  figure.className = "mcq-figure";
+  const img = document.createElement("img");
+  img.src = image.url;
+  img.alt = image.alt || "Figure for this question";
+  img.loading = "lazy";
+  figure.append(img);
+  if (image.caption) figure.append(createTextElement("figcaption", image.caption));
+  return figure;
+}
+
 function renderQuestion(question, index, session) {
   const card = document.createElement("section");
   const prompt = createTextElement("h3", `${questionNumber(question, index)}. ${question.question}`);
@@ -176,9 +215,16 @@ function renderQuestion(question, index, session) {
   feedback.setAttribute("role", "status");
   // The chip sits above the stem as a quiet label: after it, it read as part of
   // the question and crowded the first line.
+  // A shared option list is drawn above the first stem of its block.
+  const shared = question.sharedOptions && Array.isArray(question.sharedOptions.options) && question.sharedOptions.options.length
+    ? question.sharedOptions
+    : null;
+  if (shared && shared.showOn) card.append(renderSharedOptions(shared));
   const badge = createQuestionBadge(question);
   if (badge) card.append(badge);
   card.append(prompt);
+  const figure = renderQuestionImage(question.image);
+  if (figure) card.append(figure);
 
   function revealAnswer(value, { silent = false } = {}) {
     const hasKey = Boolean(question.correctOptionId);
@@ -237,7 +283,8 @@ function renderQuestion(question, index, session) {
   }
 
   let check;
-  for (const option of question.options) {
+  const rowOptions = shared ? shared.options : question.options;
+  for (const option of rowOptions) {
     const label = document.createElement("label");
     const input = document.createElement("input");
     input.type = "radio";
@@ -254,7 +301,9 @@ function renderQuestion(question, index, session) {
     const tag = document.createElement("span");
     tag.className = "answer-tag";
     tag.hidden = true;
-    label.append(input, createTextElement("span", option.text), tag);
+    const optionLabel = shared ? String(option.letter || option.id || "") : option.text;
+    if (shared) label.classList.add("is-shared");
+    label.append(input, createTextElement("span", optionLabel), tag);
     options.push(input);
     card.append(label);
   }
