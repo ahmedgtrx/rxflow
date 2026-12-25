@@ -45,12 +45,34 @@ function newId(semester, prefix) {
   return `${semester}-${prefix}-${stamp}${salt}`;
 }
 
+// A <details> clips its open content through ::details-content. That box is a
+// pseudo-element, so the walk below cannot see it, and a module card is a
+// <details>: without this the last row of a card opened its menu past the
+// card's bottom edge and the card cut the menu off. The pseudo box is the
+// details element's own content box.
+function detailsContentRoom(node) {
+  if (node.tagName !== "DETAILS") return null;
+  const content = getComputedStyle(node, "::details-content");
+  if (content.overflowX === "visible" && content.overflowY === "visible") return null;
+  const style = getComputedStyle(node);
+  const box = node.getBoundingClientRect();
+  return {
+    top: box.top + parseFloat(style.borderTopWidth) + parseFloat(style.paddingTop),
+    bottom: box.bottom - parseFloat(style.borderBottomWidth) - parseFloat(style.paddingBottom)
+  };
+}
+
 // The edges the menu has to stay inside: the nearest ancestor that clips its
 // children (the module card) and the window. Anything past them is cut off.
 function menuRoom(host) {
   let floor = window.innerHeight;
   let ceiling = 0;
   for (let node = host.parentElement; node; node = node.parentElement) {
+    const content = detailsContentRoom(node);
+    if (content) {
+      floor = Math.min(floor, content.bottom);
+      ceiling = Math.max(ceiling, content.top);
+    }
     const style = getComputedStyle(node);
     if (style.overflowX === "visible" && style.overflowY === "visible") continue;
     const box = node.getBoundingClientRect();
