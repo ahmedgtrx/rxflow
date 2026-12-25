@@ -206,7 +206,26 @@ function createPartedCollectionRow(collection, moduleTitle, quiz, onExit, onStar
   if (chip) row.heading.append(" ", chip);
   const list = document.createElement("ul");
   list.className = "outline-lectures collection-list";
-  for (const part of collection.parts) {
+  // A part opens the one after it from its own last screen, so the whole set can
+  // be worked straight through without going back to this list between parts.
+  function openPart(position) {
+    const part = collection.parts[position];
+    if (!part) return;
+    const next = collection.parts[position + 1];
+    onStart();
+    openModuleQuiz(quiz, `${moduleTitle} · ${collection.name} · ${part.label}`, scorable(part.questions), onExit, {
+      storeKey: `${moduleTitle}|${collection.key}|${part.key}`,
+      partLabel: part.label,
+      // Nothing on the last part: there is nothing to carry on into.
+      // The button names the part by its question range, the way the set list
+      // does: "Next part · Q26–Q51".
+      nextPart: next ? {
+        label: next.range,
+        open: () => openPart(position + 1),
+      } : null,
+    });
+  }
+  collection.parts.forEach((part, position) => {
     const item = document.createElement("li");
     const button = document.createElement("button");
     button.type = "button";
@@ -220,15 +239,10 @@ function createPartedCollectionRow(collection, moduleTitle, quiz, onExit, onStar
     count.className = "collection-count";
     main.append(name);
     button.append(main, count);
-    button.addEventListener("click", () => {
-      onStart();
-      openModuleQuiz(quiz, `${moduleTitle} · ${collection.name} · ${part.label}`, scorable(part.questions), onExit, {
-        storeKey: `${moduleTitle}|${collection.key}|${part.key}`,
-      });
-    });
+    button.addEventListener("click", () => openPart(position));
     item.append(button);
     list.append(item);
-  }
+  });
   row.content.append(list);
   return row.details;
 }
@@ -337,6 +351,12 @@ function displayPracticeList(panel, groups, moduleTitle, quiz, { makeDisclosure,
 function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
   let questions = selection;
   const storeKey = options.storeKey ?? "";
+  // The part this session is, and the one after it in the same set.
+  const partLabel = options.partLabel ?? "";
+  const nextPart = options.nextPart ?? null;
+  // Cleared for a retry drill: its score is over the missed questions, not the
+  // part, so there is nothing to carry on into until the part is started again.
+  let onward = nextPart;
   let retrying = false;
   // Coming back to a set picks up where it was left: the answers saved against
   // this row are put back before the first question renders.
@@ -384,6 +404,27 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     return Boolean(question.correctOptionId) && question.correctOptionId === answers.get(question);
   }
 
+  // The score carried to the next part: what this part came to before it ended.
+  let partEndScore = null;
+
+  function partScoreText() {
+    const total = questions.length;
+    const correct = questions.filter(isCorrect).length;
+    const answered = questions.filter(question => answers.has(question)).length;
+    const name = partLabel || "This part";
+    if (!total) return name;
+    if (answered >= total) return `${name} · ${correct} of ${total} correct`;
+    return `${name} · ${answered} of ${total} answered · ${correct} correct`;
+  }
+
+  function updatePartScore() {
+    if (partEndScore) partEndScore.textContent = partScoreText();
+  }
+
+  function nextPartButton(className = "primary-button") {
+    return button(`Next part · ${onward.label}`, onward.open, className);
+  }
+
   function showSummary() {
     disconnectFeed();
     const heading = openHeading("Practice complete");
@@ -416,6 +457,12 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
       results.append(result);
     }
     card.append(results);
+    if (onward) {
+      const nextBox = document.createElement("div");
+      nextBox.className = "mcq-next-part";
+      nextBox.append(createTextElement("p", partScoreText()), nextPartButton());
+      card.append(nextBox);
+    }
     const retry = questions.filter(question => question.correctOptionId && answers.has(question) && !isCorrect(question));
     if (retry.length) card.append(button("Retry missed questions", () => restart(retry, true), "primary-button"));
     card.append(button("Practice again", () => restart(selection)));
@@ -428,6 +475,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     answers = new Map();
     // Retries are a separate drill. Only an explicit full restart resets the saved set.
     retrying = isRetry;
+    onward = isRetry ? null : nextPart;
     remember();
     showFeed();
   }
@@ -466,6 +514,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
           answers.set(question, value);
           setProgressValue(progress, answers.size);
           count.textContent = `${answers.size} of ${questions.length} answered`;
+          updatePartScore();
           remember();
         }
       });
@@ -496,6 +545,17 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
 
     bar.append(warning);
     quiz.append(top, bar, feed, sentinel);
+    if (onward) {
+      // The end of the part: where they ended, and the way on to the next one.
+      const end = document.createElement("section");
+      end.className = "mcq-part-end";
+      const score = createTextElement("p", partScoreText());
+      score.className = "mcq-part-end-score";
+      partEndScore = score;
+      end.append(score, nextPartButton());
+      quiz.append(end);
+      updatePartScore();
+    }
     renderChunk();
 
     if (rendered < questions.length && typeof IntersectionObserver === "function") {
