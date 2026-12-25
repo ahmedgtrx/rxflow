@@ -165,3 +165,39 @@ function topicLinks(topic) {
   }
   return links;
 }
+
+// The six boxes the admin form shows, in the order the row shows its buttons.
+const TOPIC_LINK_SLOTS = ["driveLecture", "telegramLecture", "driveAudio", "telegramAudio", "youtube", "sharepoint"];
+
+// Splits a topic's links into those boxes. A recording is the link whose name
+// is "Audio", which is the word the old columns gave them. Anything that fits
+// no box comes back as an extra, so a save never drops a link the form cannot
+// show.
+function topicLinkSlots(topic) {
+  const rest = topicLinks(topic);
+  const take = (kind, audio) => {
+    const index = rest.findIndex(link => link.kind === kind && /^audio$/i.test(link.label ?? "") === audio);
+    return index === -1 ? null : rest.splice(index, 1)[0];
+  };
+  const slots = {
+    driveLecture: take("drive", false),
+    driveAudio: take("drive", true),
+    telegramLecture: take("telegram", false),
+    telegramAudio: take("telegram", true),
+    youtube: take("youtube", false) || take("youtube", true),
+    sharepoint: take("sharepoint", false) || take("sharepoint", true)
+  };
+  return { slots, extras: rest };
+}
+
+function topicLinksFromSlots(slots, extras = []) {
+  const links = [];
+  for (const key of TOPIC_LINK_SLOTS) {
+    const link = slots[key];
+    if (link) links.push(link);
+  }
+  for (const link of extras) {
+    if (!links.some(kept => kept.url === link.url)) links.push(link);
+  }
+  return links;
+}
