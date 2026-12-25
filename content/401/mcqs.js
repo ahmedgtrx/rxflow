@@ -7,6 +7,7 @@
 window.practiceQuestions = [
   {
     "id": "l2shock-q001",
+    "paperNumber": 1,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -43,11 +44,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "increased-lung-compliance",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q1. The answer marked in ink on the paper."
+    "correctOptionId": "increased-lung-compliance"
   },
   {
     "id": "l2shock-q002",
+    "paperNumber": 2,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -84,11 +85,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "renal-failure-is-irreversible",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q2. The answer marked in ink on the paper."
+    "correctOptionId": "renal-failure-is-irreversible"
   },
   {
     "id": "l2shock-q003",
+    "paperNumber": 3,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -125,11 +126,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "the-neck-veins-are-collapsed",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q3. The answer marked in ink on the paper."
+    "correctOptionId": "the-neck-veins-are-collapsed"
   },
   {
     "id": "l2shock-q004",
+    "paperNumber": 4,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -166,11 +167,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "low-fibrin-degradation-product-fdp",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q4. The answer marked in ink on the paper."
+    "correctOptionId": "low-fibrin-degradation-product-fdp"
   },
   {
     "id": "l2shock-q005",
+    "paperNumber": 5,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -207,11 +208,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "neurogenic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q5. The answer marked in ink on the paper."
+    "correctOptionId": "neurogenic-shock"
   },
   {
     "id": "l2shock-q006",
+    "paperNumber": 6,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -248,11 +249,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "septic-shock-is-a-maldistribution-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q6. The answer marked in ink on the paper."
+    "correctOptionId": "septic-shock-is-a-maldistribution-shock"
   },
   {
     "id": "l2shock-q007",
+    "paperNumber": 7,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -289,11 +290,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "consumption-of-coagulation-factors",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q7. The answer marked in ink on the paper."
+    "correctOptionId": "consumption-of-coagulation-factors"
   },
   {
     "id": "l2shock-q008",
+    "paperNumber": 8,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -330,11 +331,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "the-earliest-mechanism-is-the-secretion-",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q8. The answer marked in ink on the paper."
+    "correctOptionId": "the-earliest-mechanism-is-the-secretion-"
   },
   {
     "id": "l2shock-q009",
+    "paperNumber": 9,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -371,11 +372,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "dopamine-reduces-renal-blood-flow",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q9. The answer marked in ink on the paper."
+    "correctOptionId": "dopamine-reduces-renal-blood-flow"
   },
   {
     "id": "l2shock-q010",
+    "paperNumber": 10,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -412,11 +413,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "cardiogenic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q10. The answer marked in ink on the paper."
+    "correctOptionId": "cardiogenic-shock"
   },
   {
     "id": "l2shock-q011",
+    "paperNumber": 11,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -453,11 +454,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "cardiac-output-is-reduced-in-cardiogenic",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q11. The answer marked in ink on the paper."
+    "correctOptionId": "cardiac-output-is-reduced-in-cardiogenic"
   },
   {
     "id": "l2shock-q012",
+    "paperNumber": 12,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -494,11 +495,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "marked-anaemia",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q12. The answer marked in ink on the paper."
+    "correctOptionId": "marked-anaemia"
   },
   {
     "id": "l2shock-q013",
+    "paperNumber": 13,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -535,11 +536,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "excess-sodium-leaks-out-of-cells",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q13. The answer marked in ink on the paper."
+    "correctOptionId": "excess-sodium-leaks-out-of-cells"
   },
   {
     "id": "l2shock-q014",
+    "paperNumber": 14,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -576,11 +577,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "there-is-impairment-of-ventilation-and-p",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q14. The answer marked in ink on the paper."
+    "correctOptionId": "there-is-impairment-of-ventilation-and-p"
   },
   {
     "id": "l2shock-q015",
+    "paperNumber": 15,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -617,11 +618,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "compensated-metabolic-acidosis",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q15. The answer marked in ink on the paper."
+    "correctOptionId": "compensated-metabolic-acidosis"
   },
   {
     "id": "l2shock-q016",
+    "paperNumber": 16,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -658,11 +659,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "antihistamine-is-given-in-all-types-of-s",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q16. The answer marked in ink on the paper."
+    "correctOptionId": "antihistamine-is-given-in-all-types-of-s"
   },
   {
     "id": "l2shock-q017",
+    "paperNumber": 17,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -699,11 +700,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "peripheral-pooling-of-the-blood",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q17. The answer marked in ink on the paper."
+    "correctOptionId": "peripheral-pooling-of-the-blood"
   },
   {
     "id": "l2shock-q018",
+    "paperNumber": 18,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -740,11 +741,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "urine-output-20-30",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q18. The answer marked in ink on the paper."
+    "correctOptionId": "urine-output-20-30"
   },
   {
     "id": "l2shock-q019",
+    "paperNumber": 19,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -781,11 +782,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "there-s-metabolic-acidosis",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q19. The answer marked in ink on the paper."
+    "correctOptionId": "there-s-metabolic-acidosis"
   },
   {
     "id": "l2shock-q020",
+    "paperNumber": 20,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -822,11 +823,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "excess-na-leake-outside-the-cell",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q20. The answer marked in ink on the paper."
+    "correctOptionId": "excess-na-leake-outside-the-cell"
   },
   {
     "id": "l2shock-q021",
+    "paperNumber": 21,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -859,11 +860,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "norepinephrine",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q21. The answer marked in ink on the paper."
+    "correctOptionId": "norepinephrine"
   },
   {
     "id": "l2shock-q022",
+    "paperNumber": 22,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -896,11 +897,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "30-of-the-total-body-water",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q22. The answer marked in ink on the paper."
+    "correctOptionId": "30-of-the-total-body-water"
   },
   {
     "id": "l2shock-q023",
+    "paperNumber": 23,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -933,11 +934,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "hypoperfusion-of-tissues",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q23. The answer marked in ink on the paper."
+    "correctOptionId": "hypoperfusion-of-tissues"
   },
   {
     "id": "l2shock-q024",
+    "paperNumber": 24,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -974,11 +975,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "decreased-partial-thromboplastin-time-pt",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q24. The answer marked in ink on the paper."
+    "correctOptionId": "decreased-partial-thromboplastin-time-pt"
   },
   {
     "id": "l2shock-q025",
+    "paperNumber": 25,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1015,11 +1016,11 @@ window.practiceQuestions = [
       "index": 1,
       "size": 25
     },
-    "correctOptionId": "urine-output",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q25. The answer marked in ink on the paper."
+    "correctOptionId": "urine-output"
   },
   {
     "id": "l2shock-q026",
+    "paperNumber": 26,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1056,11 +1057,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "drainage-of-septic-collections",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q26. The answer marked in ink on the paper."
+    "correctOptionId": "drainage-of-septic-collections"
   },
   {
     "id": "l2shock-q027",
+    "paperNumber": 27,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1097,11 +1098,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "osmolarity-tonicity",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q27. The answer marked in ink on the paper."
+    "correctOptionId": "osmolarity-tonicity"
   },
   {
     "id": "l2shock-q029",
+    "paperNumber": 29,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1138,11 +1139,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "60-70",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q29. The answer marked in ink on the paper."
+    "correctOptionId": "60-70"
   },
   {
     "id": "l2shock-q030",
+    "paperNumber": 30,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1179,11 +1180,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "peripheral-pooling",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q30. The answer marked in ink on the paper."
+    "correctOptionId": "peripheral-pooling"
   },
   {
     "id": "l2shock-q031",
+    "paperNumber": 31,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1220,11 +1221,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "urine-output-20-30-ml-hr",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q31. The answer marked in ink on the paper."
+    "correctOptionId": "urine-output-20-30-ml-hr"
   },
   {
     "id": "l2shock-q032",
+    "paperNumber": 32,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1261,11 +1262,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "treat-the-underlying-disease-process",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q32. The answer marked in ink on the paper."
+    "correctOptionId": "treat-the-underlying-disease-process"
   },
   {
     "id": "l2shock-q033",
+    "paperNumber": 33,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1302,11 +1303,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "may-occur-due-to-infection-eroding-the-v",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q33. The answer marked in ink on the paper."
+    "correctOptionId": "may-occur-due-to-infection-eroding-the-v"
   },
   {
     "id": "l2shock-q034",
+    "paperNumber": 34,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1343,11 +1344,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "all-of-the-above",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q34. The answer marked in ink on the paper."
+    "correctOptionId": "all-of-the-above"
   },
   {
     "id": "l2shock-q035",
+    "paperNumber": 35,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1384,11 +1385,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "increased-respiratory-rate",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q35. The answer marked in ink on the paper."
+    "correctOptionId": "increased-respiratory-rate"
   },
   {
     "id": "l2shock-q036",
+    "paperNumber": 36,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1425,11 +1426,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "gram-negative-sepsis",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q36. The answer marked in ink on the paper."
+    "correctOptionId": "gram-negative-sepsis"
   },
   {
     "id": "l2shock-q037",
+    "paperNumber": 37,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1466,11 +1467,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "protein-content",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q37. The answer marked in ink on the paper."
+    "correctOptionId": "protein-content"
   },
   {
     "id": "l2shock-q038",
+    "paperNumber": 38,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1503,11 +1504,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "increased-peripheral-resistance",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q38. The answer marked in ink on the paper."
+    "correctOptionId": "increased-peripheral-resistance"
   },
   {
     "id": "l2shock-q039",
+    "paperNumber": 39,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1540,11 +1541,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "high-pulse-pressure",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q39. The answer marked in ink on the paper."
+    "correctOptionId": "high-pulse-pressure"
   },
   {
     "id": "l2shock-q040",
+    "paperNumber": 40,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1577,11 +1578,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "decreased-peripheral-vascular-resistance",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q40. The answer marked in ink on the paper."
+    "correctOptionId": "decreased-peripheral-vascular-resistance"
   },
   {
     "id": "l2shock-q041",
+    "paperNumber": 41,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1614,11 +1615,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "epinephrine",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q41. The answer marked in ink on the paper."
+    "correctOptionId": "epinephrine"
   },
   {
     "id": "l2shock-q042",
+    "paperNumber": 42,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1651,11 +1652,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "cardiac-output-is-reduced-in-cardiogenic",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q42. The answer marked in ink on the paper."
+    "correctOptionId": "cardiac-output-is-reduced-in-cardiogenic"
   },
   {
     "id": "l2shock-q043",
+    "paperNumber": 43,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1688,11 +1689,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "excess-na-leakage",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q43. The answer marked in ink on the paper."
+    "correctOptionId": "excess-na-leakage"
   },
   {
     "id": "l2shock-q044",
+    "paperNumber": 44,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1725,11 +1726,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "administration-of-fluid-and-vasoconstric",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q44. The answer marked in ink on the paper."
+    "correctOptionId": "administration-of-fluid-and-vasoconstric"
   },
   {
     "id": "l2shock-q045",
+    "paperNumber": 45,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1762,11 +1763,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "reduced-insulin-level",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q45. The answer marked in ink on the paper."
+    "correctOptionId": "reduced-insulin-level"
   },
   {
     "id": "l2shock-q046",
+    "paperNumber": 46,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1799,11 +1800,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "marked-anemia",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q46. The answer marked in ink on the paper."
+    "correctOptionId": "marked-anemia"
   },
   {
     "id": "l2shock-q047",
+    "paperNumber": 47,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1836,11 +1837,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "cold-hypotension-with-low-mortality",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q47. The answer marked in ink on the paper."
+    "correctOptionId": "cold-hypotension-with-low-mortality"
   },
   {
     "id": "l2shock-q048",
+    "paperNumber": 48,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1873,11 +1874,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "mild-no-tachycardia",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q48. The answer marked in ink on the paper."
+    "correctOptionId": "mild-no-tachycardia"
   },
   {
     "id": "l2shock-q049",
+    "paperNumber": 49,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1914,11 +1915,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "septic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q49. The answer marked in ink on the paper."
+    "correctOptionId": "septic-shock"
   },
   {
     "id": "l2shock-q050",
+    "paperNumber": 50,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1955,11 +1956,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "obstructive-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q50. The answer marked in ink on the paper."
+    "correctOptionId": "obstructive-shock"
   },
   {
     "id": "l2shock-q051",
+    "paperNumber": 51,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -1996,11 +1997,11 @@ window.practiceQuestions = [
       "index": 2,
       "size": 25
     },
-    "correctOptionId": "cardiogenic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q51. The answer marked in ink on the paper."
+    "correctOptionId": "cardiogenic-shock"
   },
   {
     "id": "l2shock-q052",
+    "paperNumber": 52,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2037,11 +2038,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "hypovolemic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q52. The answer marked in ink on the paper."
+    "correctOptionId": "hypovolemic-shock"
   },
   {
     "id": "l2shock-q053",
+    "paperNumber": 53,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2078,11 +2079,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "distributive-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q53. The answer marked in ink on the paper."
+    "correctOptionId": "distributive-shock"
   },
   {
     "id": "l2shock-q054",
+    "paperNumber": 54,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2119,11 +2120,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "increased-cardiac-output",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q54. The answer marked in ink on the paper."
+    "correctOptionId": "increased-cardiac-output"
   },
   {
     "id": "l2shock-q055",
+    "paperNumber": 55,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2160,11 +2161,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "neurogenic",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q55. The answer marked in ink on the paper."
+    "correctOptionId": "neurogenic"
   },
   {
     "id": "l2shock-q056",
+    "paperNumber": 56,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2201,11 +2202,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "it-is-associated-with-infection",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q56. The answer marked in ink on the paper."
+    "correctOptionId": "it-is-associated-with-infection"
   },
   {
     "id": "l2shock-q057",
+    "paperNumber": 57,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2238,11 +2239,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "prevent-gut-permeability-and-mucosal-tra",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q57. The answer marked in ink on the paper."
+    "correctOptionId": "prevent-gut-permeability-and-mucosal-tra"
   },
   {
     "id": "l2shock-q058",
+    "paperNumber": 58,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2275,11 +2276,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "the-sympatho-adrenal-response-is-mediate",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q58. The answer marked in ink on the paper."
+    "correctOptionId": "the-sympatho-adrenal-response-is-mediate"
   },
   {
     "id": "l2shock-q059",
+    "paperNumber": 59,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2316,11 +2317,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "hypocapnea",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q59. The answer marked in ink on the paper."
+    "correctOptionId": "hypocapnea"
   },
   {
     "id": "l2shock-q060",
+    "paperNumber": 60,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2353,11 +2354,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "hemoconcentration",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q60. The answer marked in ink on the paper."
+    "correctOptionId": "hemoconcentration"
   },
   {
     "id": "l2shock-q061",
+    "paperNumber": 61,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2390,11 +2391,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "septic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q61. The answer marked in ink on the paper."
+    "correctOptionId": "septic-shock"
   },
   {
     "id": "l2shock-q062",
+    "paperNumber": 62,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2427,11 +2428,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "lactated-ringer-solution",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q62. The answer marked in ink on the paper."
+    "correctOptionId": "lactated-ringer-solution"
   },
   {
     "id": "l2shock-q063",
+    "paperNumber": 63,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2464,11 +2465,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "delay-management-of-the-septic-focus-til",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q63. The answer marked in ink on the paper."
+    "correctOptionId": "delay-management-of-the-septic-focus-til"
   },
   {
     "id": "l2shock-q064",
+    "paperNumber": 64,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2501,11 +2502,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "when-the-vital-signs-fail-to-improve-ins",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q64. The answer marked in ink on the paper."
+    "correctOptionId": "when-the-vital-signs-fail-to-improve-ins"
   },
   {
     "id": "l2shock-q065",
+    "paperNumber": 65,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2538,11 +2539,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "activate-the-rennin-angiotensin-system",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q65. The answer marked in ink on the paper."
+    "correctOptionId": "activate-the-rennin-angiotensin-system"
   },
   {
     "id": "l2shock-q066",
+    "paperNumber": 66,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2579,11 +2580,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "polyuria",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q66. The answer marked in ink on the paper."
+    "correctOptionId": "polyuria"
   },
   {
     "id": "l2shock-q067",
+    "paperNumber": 67,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2616,11 +2617,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "is-arterial-if-bright-red-and-spurting-i",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q67. The answer marked in ink on the paper."
+    "correctOptionId": "is-arterial-if-bright-red-and-spurting-i"
   },
   {
     "id": "l2shock-q068",
+    "paperNumber": 68,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2653,11 +2654,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "febrile-reaction-to-blood-transfusion-is",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q68. The answer marked in ink on the paper."
+    "correctOptionId": "febrile-reaction-to-blood-transfusion-is"
   },
   {
     "id": "l2shock-q069",
+    "paperNumber": 69,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2694,11 +2695,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "impaired-tissue-perfusion",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q69. The answer marked in ink on the paper."
+    "correctOptionId": "impaired-tissue-perfusion"
   },
   {
     "id": "l2shock-q070",
+    "paperNumber": 70,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2735,11 +2736,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "lactated-ringer-s-solution",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q70. The answer marked in ink on the paper."
+    "correctOptionId": "lactated-ringer-s-solution"
   },
   {
     "id": "l2shock-q071",
+    "paperNumber": 71,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2776,11 +2777,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "oliguria",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q71. The answer marked in ink on the paper."
+    "correctOptionId": "oliguria"
   },
   {
     "id": "l2shock-q072",
+    "paperNumber": 72,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2817,11 +2818,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "drainage-of-septic-collections",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q72. The answer marked in ink on the paper."
+    "correctOptionId": "drainage-of-septic-collections"
   },
   {
     "id": "l2shock-q073",
+    "paperNumber": 73,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2858,11 +2859,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "central-venous-pressure-cvp",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q73. The answer marked in ink on the paper."
+    "correctOptionId": "central-venous-pressure-cvp"
   },
   {
     "id": "l2shock-q074",
+    "paperNumber": 74,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2899,11 +2900,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "mechanical-ventilation",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q74. The answer marked in ink on the paper."
+    "correctOptionId": "mechanical-ventilation"
   },
   {
     "id": "l2shock-q075",
+    "paperNumber": 75,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2940,11 +2941,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "cells-change-from-aerobic-to-anaerobic-m",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q75. The answer marked in ink on the paper."
+    "correctOptionId": "cells-change-from-aerobic-to-anaerobic-m"
   },
   {
     "id": "l2shock-q081",
+    "paperNumber": 81,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -2981,11 +2982,11 @@ window.practiceQuestions = [
       "index": 3,
       "size": 25
     },
-    "correctOptionId": "it-is-associated-with-infection",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q81. The answer marked in ink on the paper."
+    "correctOptionId": "it-is-associated-with-infection"
   },
   {
     "id": "l2shock-q086",
+    "paperNumber": 86,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -3022,11 +3023,11 @@ window.practiceQuestions = [
       "index": 4,
       "size": 25
     },
-    "correctOptionId": "heart",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q86. The answer marked in ink on the paper."
+    "correctOptionId": "heart"
   },
   {
     "id": "l2shock-q087",
+    "paperNumber": 87,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -3063,11 +3064,11 @@ window.practiceQuestions = [
       "index": 4,
       "size": 25
     },
-    "correctOptionId": "ringer-s-lactate-solution",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q87. The answer marked in ink on the paper."
+    "correctOptionId": "ringer-s-lactate-solution"
   },
   {
     "id": "l2shock-q088",
+    "paperNumber": 88,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -3104,11 +3105,11 @@ window.practiceQuestions = [
       "index": 4,
       "size": 25
     },
-    "correctOptionId": "gram-negative-organisms-are-involved-exc",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q88. The answer marked in ink on the paper."
+    "correctOptionId": "gram-negative-organisms-are-involved-exc"
   },
   {
     "id": "l2shock-q089",
+    "paperNumber": 89,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -3145,11 +3146,11 @@ window.practiceQuestions = [
       "index": 4,
       "size": 25
     },
-    "correctOptionId": "administration-of-ringer-s-lactate-500-m",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q89. The answer marked in ink with a question mark beside it (he was unsure)."
+    "correctOptionId": "administration-of-ringer-s-lactate-500-m"
   },
   {
     "id": "l2shock-q090",
+    "paperNumber": 90,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -3186,11 +3187,11 @@ window.practiceQuestions = [
       "index": 4,
       "size": 25
     },
-    "correctOptionId": "cardiogenic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q90. The answer marked in ink on the paper."
+    "correctOptionId": "cardiogenic-shock"
   },
   {
     "id": "l2shock-q091",
+    "paperNumber": 91,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -3223,11 +3224,11 @@ window.practiceQuestions = [
       "index": 4,
       "size": 25
     },
-    "correctOptionId": "it-is-associated-with-decreased-fibrin-d",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q91. The answer marked in ink with a question mark beside it (he was unsure)."
+    "correctOptionId": "it-is-associated-with-decreased-fibrin-d"
   },
   {
     "id": "l2shock-q092",
+    "paperNumber": 92,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -3264,11 +3265,11 @@ window.practiceQuestions = [
       "index": 4,
       "size": 25
     },
-    "correctOptionId": "all-of-the-above",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q92. The answer marked in ink on the paper."
+    "correctOptionId": "all-of-the-above"
   },
   {
     "id": "l2shock-q094",
+    "paperNumber": 94,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -3305,11 +3306,11 @@ window.practiceQuestions = [
       "index": 4,
       "size": 25
     },
-    "correctOptionId": "epinephrine",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q94. The answer marked in ink on the paper."
+    "correctOptionId": "epinephrine"
   },
   {
     "id": "l2shock-q095",
+    "paperNumber": 95,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -3342,11 +3343,11 @@ window.practiceQuestions = [
       "index": 4,
       "size": 25
     },
-    "correctOptionId": "excess-sodium-leaks-out-of-cells",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q95. The answer marked in ink on the paper."
+    "correctOptionId": "excess-sodium-leaks-out-of-cells"
   },
   {
     "id": "l2shock-q096",
+    "paperNumber": 96,
     "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
@@ -3379,8 +3380,7 @@ window.practiceQuestions = [
       "index": 4,
       "size": 25
     },
-    "correctOptionId": "potassium-other-types-of-questions-1-sho",
-    "explanation": "L2 MCQ - SHOCK.pdf, Q96. The answer marked in ink on the paper."
+    "correctOptionId": "potassium-other-types-of-questions-1-sho"
   },
   {
     "id": "l2shock-m02",
@@ -3416,8 +3416,7 @@ window.practiceQuestions = [
     "priority": "high",
     "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
-    "correctOptionId": "septic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 3 scenario 2. He wrote \"Septic shock\" beside it."
+    "correctOptionId": "septic-shock"
   },
   {
     "id": "l2shock-m03",
@@ -3453,8 +3452,7 @@ window.practiceQuestions = [
     "priority": "high",
     "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
-    "correctOptionId": "neurogenic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 3 scenario 3. He wrote \"Neurogenic shock\" beside it."
+    "correctOptionId": "neurogenic-shock"
   },
   {
     "id": "l2shock-m04",
@@ -3490,8 +3488,7 @@ window.practiceQuestions = [
     "priority": "high",
     "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
-    "correctOptionId": "hypovolemic-shock-hemorrhagic",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 3 scenario 4. He wrote \"Hypovolemic shock - hemorrhagic\" beside it."
+    "correctOptionId": "hypovolemic-shock-hemorrhagic"
   },
   {
     "id": "l2shock-m05",
@@ -3535,8 +3532,7 @@ window.practiceQuestions = [
     "priority": "high",
     "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
-    "correctOptionId": "anaphylactic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 1. He wrote \"Anaphylactic shock\" beside it."
+    "correctOptionId": "anaphylactic-shock"
   },
   {
     "id": "l2shock-m06",
@@ -3580,8 +3576,7 @@ window.practiceQuestions = [
     "priority": "high",
     "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
-    "correctOptionId": "cardiogenic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 2. He wrote \"Cardiogenic shock\" beside it."
+    "correctOptionId": "cardiogenic-shock"
   },
   {
     "id": "l2shock-m08",
@@ -3625,8 +3620,7 @@ window.practiceQuestions = [
     "priority": "high",
     "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
-    "correctOptionId": "endocrinal-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 4. He wrote \"Endocrinal shock\" beside it."
+    "correctOptionId": "endocrinal-shock"
   },
   {
     "id": "l2shock-m09",
@@ -3670,8 +3664,7 @@ window.practiceQuestions = [
     "priority": "high",
     "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
-    "correctOptionId": "septic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 5. He wrote \"Septic shock\" beside it."
+    "correctOptionId": "septic-shock"
   },
   {
     "id": "l2shock-m10",
@@ -3715,8 +3708,7 @@ window.practiceQuestions = [
     "priority": "high",
     "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
-    "correctOptionId": "neurogenic-shock",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 6. He wrote \"Neurogenic shock\" beside it."
+    "correctOptionId": "neurogenic-shock"
   },
   {
     "id": "l2shock-m11",
@@ -3760,8 +3752,7 @@ window.practiceQuestions = [
     "priority": "high",
     "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
-    "correctOptionId": "hypovolaemic-shock-haemorrhagic",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 7. He wrote \"Hypovolaemic shock - haemorrhagic\" beside it."
+    "correctOptionId": "hypovolaemic-shock-haemorrhagic"
   },
   {
     "id": "l2shock-m12",
@@ -3797,7 +3788,6 @@ window.practiceQuestions = [
     "priority": "high",
     "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
-    "correctOptionId": "dobutamine",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 6 scenario 1. He wrote \"Dobutamine\" beside it."
+    "correctOptionId": "dobutamine"
   }
 ];
