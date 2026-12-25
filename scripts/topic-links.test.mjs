@@ -94,9 +94,29 @@ test("a YouTube address in an old column is a video, not a recording", () => {
     telegramUrl: "https://mustedueg.sharepoint.com/:v:/s/x/IQDH"
   }));
   assert.deepEqual(links[0], { kind: "youtube", url: "https://youtu.be/54Hs-pQ4peM?si=llMN2SdgWknTG8Jk" });
-  assert.deepEqual(links[1], { kind: "drive", url: "https://mustedueg.sharepoint.com/:v:/s/x/IQDH", label: "Audio" });
+  assert.deepEqual(links[1], { kind: "sharepoint", url: "https://mustedueg.sharepoint.com/:v:/s/x/IQDH", label: "Audio" });
   const sheet = plain(app.topicLinks({ sheetUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ", sheetLabel: "Slides" }));
   assert.deepEqual(sheet[0], { kind: "youtube", url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ", label: "Slides" });
+});
+
+test("a SharePoint recording is its own type, on any tenant", () => {
+  for (const raw of [
+    "https://mustedueg.sharepoint.com/:v:/s/fall2027-2039-cvs201/IQDH4u_aHi",
+    "https://1drv.ms/v/s!AbC123",
+    "mustedueg.sharepoint.com/:v:/s/x/IQAFXGQ",
+    "https://contoso.sharepoint.com/sites/x/Shared%20Documents/a.mp4?e=abc"
+  ]) {
+    const out = canon("sharepoint", raw);
+    assert.equal(out.error, undefined, raw);
+    assert.equal(out.kind, "sharepoint");
+    assert.ok(out.url.startsWith("https://"), raw);
+  }
+  assert.equal(canon("sharepoint", "https://mustedueg.sharepoint.com/:v:/g/personal/200057470_must_edu/IQ?e=AbC").url,
+    "https://mustedueg.sharepoint.com/:v:/g/personal/200057470_must_edu/IQ?e=AbC");
+  for (const raw of ["https://example.com/x", "https://sharepoint.com.evil.example/x", "https://notsharepoint.com/x"]) {
+    assert.ok(canon("sharepoint", raw).error, raw);
+  }
+  assert.ok(canon("drive", "https://mustedueg.sharepoint.com/x").error);
 });
 
 test("a stored list wins, and an older column it does not hold is still shown", () => {
