@@ -77,6 +77,73 @@ function sourceLink(url, label, className, resourceIcon) {
   return link;
 }
 
+// A topic can carry several videos. One video stays a plain chip; two or more
+// fold into one chip that opens the list, so a row never turns into a wall of
+// "Video" chips.
+function videoListLabel(entry, index) {
+  const label = String(entry.label ?? "").trim();
+  if (label) return label;
+  return /\/playlist\?/.test(entry.url) ? "Playlist" : `Video ${index + 1}`;
+}
+
+function closeVideoLists(keep) {
+  for (const list of document.querySelectorAll(".topic-video-list")) {
+    if (list === keep || list.hidden) continue;
+    list.hidden = true;
+    document.getElementById(list.dataset.chip ?? "")?.setAttribute("aria-expanded", "false");
+  }
+}
+
+document.addEventListener("click", (event) => {
+  if (!event.target.closest?.(".topic-link-videos")) closeVideoLists();
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape") return;
+  for (const list of document.querySelectorAll(".topic-video-list")) {
+    if (list.hidden) continue;
+    closeVideoLists();
+    document.getElementById(list.dataset.chip ?? "")?.focus();
+    return;
+  }
+});
+
+// The chip counts the videos and opens them: one line each, in the order the
+// row stores them, every line opening on YouTube.
+function buildVideoList(topic, videos) {
+  const stem = "topic-videos-" + String(topic.id ?? "topic").replace(/[^A-Za-z0-9_-]/g, "");
+  const chip = document.createElement("button");
+  chip.type = "button";
+  chip.id = stem + "-chip";
+  chip.className = "topic-link topic-link-videos";
+  chip.setAttribute("aria-expanded", "false");
+  chip.setAttribute("aria-controls", stem);
+  chip.setAttribute("aria-label", `${videos.length} videos for ${topic.title}`);
+  chip.append(topicIcon("youtube"), document.createTextNode(`${videos.length} videos`));
+
+  const list = document.createElement("ul");
+  list.className = "topic-video-list";
+  list.id = stem;
+  list.dataset.chip = chip.id;
+  list.hidden = true;
+  videos.forEach((entry, index) => {
+    const line = document.createElement("li");
+    const link = externalLink(entry.url, videoListLabel(entry, index), "topic-video");
+    if (!(link instanceof HTMLAnchorElement)) return;
+    link.prepend(topicIcon("youtube"));
+    link.setAttribute("aria-label", `${videoListLabel(entry, index)} for ${topic.title}`);
+    line.append(link);
+    list.append(line);
+  });
+
+  chip.addEventListener("click", () => {
+    const opening = list.hidden;
+    closeVideoLists(list);
+    list.hidden = !opening;
+    chip.setAttribute("aria-expanded", String(opening));
+  });
+  return { chip, list };
+}
+
 function topicExamLabel(scope) {
   return { midterm: "Midterm", final: "Final", both: "Midterm & final" }[scope];
 }
@@ -130,9 +197,21 @@ function renderBulletinTopic(topic, store, menu, sharedExam, sectionTitle) {
   }
 
   links.className = "topic-links";
+  const entries = topicLinks(topic);
+  const videos = entries.filter(entry => entry.kind === "youtube");
+  const grouped = videos.length > 1 ? buildVideoList(topic, videos) : null;
+  let videosPlaced = false;
   // One button per link the topic carries, in the order they were added. The
-  // kind decides the mark; the words stay what the file is.
-  for (const entry of topicLinks(topic)) {
+  // kind decides the mark; the words stay what the file is. Several videos fold
+  // into the one chip that opens their list.
+  for (const entry of entries) {
+    if (entry.kind === "youtube" && grouped) {
+      if (!videosPlaced) {
+        links.append(grouped.chip);
+        videosPlaced = true;
+      }
+      continue;
+    }
     const recording = entry.kind !== "youtube" && /^audio$/i.test(entry.label ?? "");
     const label = entry.label || (entry.kind === "youtube" ? "Video" : format || "Lecture");
     const link = sourceLink(entry.url, label, "topic-link" + (recording ? " topic-link-audio" : ""),
@@ -152,6 +231,7 @@ function renderBulletinTopic(topic, store, menu, sharedExam, sectionTitle) {
   if (links.childElementCount) row.append(links);
   if (menu) row.append(menu);
   item.append(row);
+  if (grouped) item.append(grouped.list);
   return item;
 }
 
