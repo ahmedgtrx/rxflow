@@ -4,6 +4,35 @@ function createTextElement(tag, text) {
   return element;
 }
 
+// The files that questions were converted from recorded where each answer came
+// from, in the explanation field: "L2 MCQ - SHOCK.pdf, Q10. The answer marked in
+// ink on the paper." or "Kasr Al Ainy question bank, Nutrition, Q12. Printed
+// model answer: D." That is a note for whoever did the conversion, not a reason
+// for the answer, and it tells a student nothing. Those notes are dropped here,
+// so no question can show one however it was imported. A real explanation, one
+// that says why the answer is right, is kept as it is.
+const EXTRACTION_NOTE = [
+  /\bmarked in ink\b/i,
+  /\bprinted model answer\b/i,
+  /\banswer key\b/i,
+  /^[^.]{0,80}\.pdf\b/i,
+  /\bquestion bank,\s*[^,]{1,40},\s*Q\d+\b/i,
+  /\bself-assessment,\s*matching set\b/i
+];
+
+function explanationText(question) {
+  const text = String(question?.explanation ?? "").trim();
+  if (!text) return "";
+  return EXTRACTION_NOTE.some(pattern => pattern.test(text)) ? "" : text;
+}
+
+// The paper's own question number. A set uploaded in parts used to renumber from
+// 1 in every part, so part two opened on "Q27" in its label and "1." in the
+// card. The number on the card is now the number on the paper and in the key.
+function questionNumber(question, index) {
+  return Number.isInteger(question?.paperNumber) ? question.paperNumber : index + 1;
+}
+
 function createQuestionBadge(question) {
   const importance = question.importance ?? 0;
   const { examBadge } = question;
@@ -131,7 +160,7 @@ let renderedQuestionCount = 0;
 
 function renderQuestion(question, index, session) {
   const card = document.createElement("section");
-  const prompt = createTextElement("h3", `${index + 1}. ${question.question}`);
+  const prompt = createTextElement("h3", `${questionNumber(question, index)}. ${question.question}`);
   const feedback = document.createElement("p");
   const citations = createCitations(question);
   const options = [];
@@ -145,18 +174,19 @@ function renderQuestion(question, index, session) {
   card.setAttribute("aria-labelledby", prompt.id);
   feedback.className = "mcq-feedback";
   feedback.setAttribute("role", "status");
-  card.append(prompt);
+  // The chip sits above the stem as a quiet label: after it, it read as part of
+  // the question and crowded the first line.
   const badge = createQuestionBadge(question);
   if (badge) card.append(badge);
+  card.append(prompt);
 
-  function revealAnswer(value) {
-    if (!question.correctOptionId) {
-      feedback.textContent = question.explanation;
-    } else {
-      const result = value === question.correctOptionId ? "Correct." : "Incorrect.";
-      feedback.textContent = `${result} ${question.explanation ?? ""}`;
-    }
+  function revealAnswer(value, { silent = false } = {}) {
+    const correct = Boolean(question.correctOptionId) && value === question.correctOptionId;
+    const explanation = explanationText(question);
+    const verdict = question.correctOptionId ? (correct ? "Correct." : "Incorrect.") : "";
+    feedback.textContent = [verdict, explanation].filter(Boolean).join(" ");
     if (citations) citations.hidden = false;
+    card.classList.add("answered");
     if (!session) return;
     for (const input of options) {
       input.disabled = true;
@@ -166,6 +196,8 @@ function renderQuestion(question, index, session) {
         Boolean(question.correctOptionId) && input.checked && input.value !== question.correctOptionId);
     }
     if (check) check.hidden = true;
+    // One short sound per answer. Restoring saved answers stays silent.
+    if (!silent && question.correctOptionId) window.rxflowAnswerSound?.(correct);
   }
 
   let check;
@@ -203,7 +235,8 @@ function renderQuestion(question, index, session) {
   }
   card.append(feedback);
   if (citations) card.append(citations);
-  if (session && session.answer !== undefined) revealAnswer(session.answer);
+  // A saved answer is put back as it was left, without replaying the sound.
+  if (session && session.answer !== undefined) revealAnswer(session.answer, { silent: true });
   return card;
 }
 
@@ -211,7 +244,7 @@ function renderWrittenQuestion(question, index) {
   const card = document.createElement("article");
   card.className = "mcq-question written-question";
   card.dataset.questionId = questionKey(question);
-  const prompt = createTextElement("p", `${index + 1}. ${question.question}`);
+  const prompt = createTextElement("p", `${questionNumber(question, index)}. ${question.question}`);
   prompt.className = "written-prompt";
   card.append(prompt);
   if (question.examBadge) card.append(createQuestionBadge(question));
