@@ -9765,5 +9765,2441 @@ window.practiceQuestions = [
       }
     ],
     "importance": 0
+  },
+  {
+    "id": "kasr01q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Normally, fertilization occurs in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The uterine cavity."
+      },
+      {
+        "id": "b",
+        "text": "In the peritoneal cavity."
+      },
+      {
+        "id": "c",
+        "text": "The fundus of the uterus."
+      },
+      {
+        "id": "d",
+        "text": "The proximal 1/3 of fallopian tube."
+      },
+      {
+        "id": "e",
+        "text": "The distal 1/3 of fallopian tube."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr01q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Regarding the decidua:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is the lining of the uterine cavity after menses."
+      },
+      {
+        "id": "b",
+        "text": "It is a developed stage of proliferative endometrium."
+      },
+      {
+        "id": "c",
+        "text": "Thickness is less than 10mm."
+      },
+      {
+        "id": "d",
+        "text": "It is a well-developed stage of secretory endometrium."
+      },
+      {
+        "id": "e",
+        "text": "It is present only at site of implantation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr01q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Which hormone maintains uterine quiescence during pregnancy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estrogen."
+      },
+      {
+        "id": "b",
+        "text": "Progesterone."
+      },
+      {
+        "id": "c",
+        "text": "Human chorionic gonadotropins."
+      },
+      {
+        "id": "d",
+        "text": "Human placental lactogen."
+      },
+      {
+        "id": "e",
+        "text": "Placental cortisol."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr01q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Functions of the placenta include all of the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Synthesis of nutrients."
+      },
+      {
+        "id": "b",
+        "text": "Protective barrier effect."
+      },
+      {
+        "id": "c",
+        "text": "Respiratory organ."
+      },
+      {
+        "id": "d",
+        "text": "Excretory organ."
+      },
+      {
+        "id": "e",
+        "text": "Endocrinal function."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr01q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Which of the following is transferred by active transport through the placenta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oxygen."
+      },
+      {
+        "id": "b",
+        "text": "Glucose."
+      },
+      {
+        "id": "c",
+        "text": "Amino acids."
+      },
+      {
+        "id": "d",
+        "text": "Waste products."
+      },
+      {
+        "id": "e",
+        "text": "Drugs."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr01q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The placenta is formed by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decidua basalis and chorion frondosum."
+      },
+      {
+        "id": "b",
+        "text": "Decidua basalis and chorion laeve."
+      },
+      {
+        "id": "c",
+        "text": "Decidua capsularis and chorion frondosum."
+      },
+      {
+        "id": "d",
+        "text": "Decidua capsularis and chorion leave."
+      },
+      {
+        "id": "e",
+        "text": "Decidua vera and chorion frondosum."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr01q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The following is true about hCG:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A glycoprotein hormone with 2 subunits (a and b)."
+      },
+      {
+        "id": "b",
+        "text": "It appears in urine 2 weeks after the date of missed period."
+      },
+      {
+        "id": "c",
+        "text": "Its level increases steadily to a maximum level in the 3rd trimester."
+      },
+      {
+        "id": "d",
+        "text": "It is secreted by cytotrophoblast."
+      },
+      {
+        "id": "e",
+        "text": "Quantitative measurement can accurately estimate the gestational age."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr01q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The main value of hCG hormone:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It induces endometrial decidual changes."
+      },
+      {
+        "id": "b",
+        "text": "It induces uterine smooth muscles relaxation."
+      },
+      {
+        "id": "c",
+        "text": "It regulates early organogenesis."
+      },
+      {
+        "id": "d",
+        "text": "It regulates transfer of various materials through the placental barrier."
+      },
+      {
+        "id": "e",
+        "text": "It maintains a functioning corpus luteum in 1st trimester."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr01q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Regarding hCG hormone, choose the CORRECT statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is produced by the ovaries."
+      },
+      {
+        "id": "b",
+        "text": "It is a polypeptide hormone."
+      },
+      {
+        "id": "c",
+        "text": "It increases progressively till full term pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Its function is to enhance placental growth."
+      },
+      {
+        "id": "e",
+        "text": "It is the gold standard to diagnose early pregnancy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr01q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Which symptom of pregnancy is related to rising hCG levels:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Headache."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic heaviness."
+      },
+      {
+        "id": "c",
+        "text": "Ptyalism."
+      },
+      {
+        "id": "d",
+        "text": "Craving."
+      },
+      {
+        "id": "e",
+        "text": "Nausea and vomiting."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr01q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Regarding the umbilical cord; choose the CORRECT statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It originates from fetal endoderm."
+      },
+      {
+        "id": "b",
+        "text": "Normal length is about 70 cm."
+      },
+      {
+        "id": "c",
+        "text": "It contains 1 umbilical vein carrying oxygenated blood."
+      },
+      {
+        "id": "d",
+        "text": "False knots are commonly associated with fetal asphyxia."
+      },
+      {
+        "id": "e",
+        "text": "Velamentous cord insertion refers to cord insertion at the placental edge."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr01q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Regarding lower uterine segment, choose the CORRECT statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It starts to be formed at 3rd month."
+      },
+      {
+        "id": "b",
+        "text": "It is covered by a loose visceral peritoneum."
+      },
+      {
+        "id": "c",
+        "text": "It is more active during labor."
+      },
+      {
+        "id": "d",
+        "text": "It becomes shorter and thicker during labor."
+      },
+      {
+        "id": "e",
+        "text": "It contains well-developed middle oblique muscle fibers."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr01q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The human placenta is a complex structure that serves as a barrier between the fetus and maternal circulation. The following statements is TRUE regarding this barrier:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Allow mainly small molecules and few blood cells to pass."
+      },
+      {
+        "id": "b",
+        "text": "IgM can cross this barrier easily."
+      },
+      {
+        "id": "c",
+        "text": "Exogenous drugs taken by the mother cannot cross this barrier."
+      },
+      {
+        "id": "d",
+        "text": "Allow total mixing of maternal and fetal blood."
+      },
+      {
+        "id": "e",
+        "text": "Maintain absolute separation between the maternal and fetal circulation."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr01q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Placenta membranacea is associated with higher incidence of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placenta previa."
+      },
+      {
+        "id": "b",
+        "text": "Pathologically adherent placenta."
+      },
+      {
+        "id": "c",
+        "text": "Vasa previa."
+      },
+      {
+        "id": "d",
+        "text": "Accessory placental lobe."
+      },
+      {
+        "id": "e",
+        "text": "Hydrops fetalis."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr01q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Succenturiate placenta is accompanied by;",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accidental haemorrhage."
+      },
+      {
+        "id": "b",
+        "text": "Retained placenta."
+      },
+      {
+        "id": "c",
+        "text": "Abnormally adherent placenta."
+      },
+      {
+        "id": "d",
+        "text": "Cord prolapse."
+      },
+      {
+        "id": "e",
+        "text": "True cord knot."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr01q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Red Infarcts in placenta reflect:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal variant at term pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Fibrin deposition on degenerated chorionic villi"
+      },
+      {
+        "id": "c",
+        "text": "Haemorrhage in decidual vessels in hypertensive cases."
+      },
+      {
+        "id": "d",
+        "text": "Concealed accidental haemorrhage."
+      },
+      {
+        "id": "e",
+        "text": "Abnormal placental invasion."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr01q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Regarding white infarcts of the placenta; all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal variant at term pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "It is due degenerated chorionic villi with fibrin deposition."
+      },
+      {
+        "id": "c",
+        "text": "It suggests foetal lung maturation."
+      },
+      {
+        "id": "d",
+        "text": "May be present in hypertensive cases."
+      },
+      {
+        "id": "e",
+        "text": "More common in placenta accreta."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr01q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Regarding umbilical cord; all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excess Wharton's jelly may cause false cord knots."
+      },
+      {
+        "id": "b",
+        "text": "It contains 2 umbilical veins and 1 umbilical artery."
+      },
+      {
+        "id": "c",
+        "text": "Normal length is about 50 cm."
+      },
+      {
+        "id": "d",
+        "text": "True knots of the cord can lead to unexplained foetal death."
+      },
+      {
+        "id": "e",
+        "text": "Velamentous insertion of the cord can cause vasa previa."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr01q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "During normal pregnancy, the major cause for lowered hemoglobin is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low iron stores."
+      },
+      {
+        "id": "b",
+        "text": "Blood shift to feto-placental unit."
+      },
+      {
+        "id": "c",
+        "text": "increased plasma volume."
+      },
+      {
+        "id": "d",
+        "text": "Hemolysis."
+      },
+      {
+        "id": "e",
+        "text": "Decreased erythropoiesis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr01q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The increase in blood volume during pregnancy is made up by which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Erythrocytes only."
+      },
+      {
+        "id": "b",
+        "text": "More erythrocytes than plasma."
+      },
+      {
+        "id": "c",
+        "text": "More plasma than erythrocytes."
+      },
+      {
+        "id": "d",
+        "text": "Plasma only."
+      },
+      {
+        "id": "e",
+        "text": "Fluid shift from tissues to intravascular compartment."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr01q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "You have been asked to review a full blood test result of a woman at 28 weeks of gestation. At what threshold level of hemoglobin concentration would you define anemia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "9 g%"
+      },
+      {
+        "id": "b",
+        "text": "9.5 g%"
+      },
+      {
+        "id": "c",
+        "text": "10 g%"
+      },
+      {
+        "id": "d",
+        "text": "11 g%"
+      },
+      {
+        "id": "e",
+        "text": "12 g%"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr01q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The following is responsible for physiologic hyperventilation during early pregnancy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increased estrogen."
+      },
+      {
+        "id": "b",
+        "text": "Increased progesterone."
+      },
+      {
+        "id": "c",
+        "text": "Fluctuations in plasma bicarbonates."
+      },
+      {
+        "id": "d",
+        "text": "Decreased functional residual volume."
+      },
+      {
+        "id": "e",
+        "text": "Decreased plasma oxygen saturation."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr01q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Regarding cardiovascular changes in pregnancy, choose the CORRECT answer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "No significant changes during pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Decrease in BP occurs normally up to mid-pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Blood volume increases maximally at about 20 weeks."
+      },
+      {
+        "id": "d",
+        "text": "Diastolic murmur with thrill on heart apex commonly occurs at full term."
+      },
+      {
+        "id": "e",
+        "text": "Blood pressure reading of 140/90 in late pregnancy is considered normal."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr01q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Physiologic Thyroid changes during pregnancy include which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Asymmetric nodular enlargement of thyroid gland."
+      },
+      {
+        "id": "b",
+        "text": "Increased plasma iodine."
+      },
+      {
+        "id": "c",
+        "text": "Decreased total T3 and T4."
+      },
+      {
+        "id": "d",
+        "text": "Unchanged free T3 and T4."
+      },
+      {
+        "id": "e",
+        "text": "Increased TSH."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr01q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "All of the following urinary tract changes occurs in pregnancy EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dilatation of the ureters above the pelvic brim mainly on Rt side."
+      },
+      {
+        "id": "b",
+        "text": "Stasis of urine."
+      },
+      {
+        "id": "c",
+        "text": "Increased glomerular filtration rate."
+      },
+      {
+        "id": "d",
+        "text": "Decreased bladder capacity after head engagement."
+      },
+      {
+        "id": "e",
+        "text": "Increased creatinine level."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr01q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Metabolic changes during normal pregnancy include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increased serum bicarbonate level."
+      },
+      {
+        "id": "b",
+        "text": "Increased ionized calcium level."
+      },
+      {
+        "id": "c",
+        "text": "Decreased renal threshold of glucose."
+      },
+      {
+        "id": "d",
+        "text": "Proteinuria."
+      },
+      {
+        "id": "e",
+        "text": "Ketonuria."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr01q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Maternal cardiovascular and hematological changes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The red cell mass decreases."
+      },
+      {
+        "id": "b",
+        "text": "The hemoglobin concentration and white cell count decreases."
+      },
+      {
+        "id": "c",
+        "text": "The erythrocyte sedimentation rate decreases."
+      },
+      {
+        "id": "d",
+        "text": "The stroke volume increases."
+      },
+      {
+        "id": "e",
+        "text": "The peripheral resistance and mean arterial pressure increase."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr01q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "All of the followings cardiovascular changes occur in normal pregnancy EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increased blood volume."
+      },
+      {
+        "id": "b",
+        "text": "Mid trimester drop of blood pressure."
+      },
+      {
+        "id": "c",
+        "text": "Some E.C.G changes."
+      },
+      {
+        "id": "d",
+        "text": "Apex shift up and laterally."
+      },
+      {
+        "id": "e",
+        "text": "Diastolic murmur over the apex."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr01q030",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Changes that occur in the cervix during pregnancy include which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tenderness on moving the cervix during P.V. due to hypertrophy."
+      },
+      {
+        "id": "b",
+        "text": "Thick cervical mucus plug is formed."
+      },
+      {
+        "id": "c",
+        "text": "Bloody discharge is frequent due to congestion."
+      },
+      {
+        "id": "d",
+        "text": "More liability to form polypi."
+      },
+      {
+        "id": "e",
+        "text": "Retraction of squamo-columnar junction into the cervical canal."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30
+  },
+  {
+    "id": "kasr01q031",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "All of the following differentiate the upper from the lower uterine segments EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lower uterine segment is passive during labor."
+      },
+      {
+        "id": "b",
+        "text": "Upper uterine segment has three muscle layers."
+      },
+      {
+        "id": "c",
+        "text": "Upper uterine segment is covered by loose peritoneum."
+      },
+      {
+        "id": "d",
+        "text": "Lower uterine segment has no oblique muscle layer."
+      },
+      {
+        "id": "e",
+        "text": "Membranes are firmly attached to the upper uterine segment."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31
+  },
+  {
+    "id": "kasr01q032",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Normal breast findings during pregnancy include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It becomes tense and tender."
+      },
+      {
+        "id": "b",
+        "text": "Montgomery's nodules appear."
+      },
+      {
+        "id": "c",
+        "text": "Appearance of secondary areola."
+      },
+      {
+        "id": "d",
+        "text": "Profuse milk expression."
+      },
+      {
+        "id": "e",
+        "text": "Increased pigmentation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32
+  },
+  {
+    "id": "kasr01q033",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "A 25-year-old primigravida at 10 weeks gestation presents with a lump in her breast. Examination reveals a unilateral well circumscribed left firm breast mass about 4 cm in diameter with free mobility. Overlying skin was normal and nipple expressed some serous discharge. How can you counsel this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance as it is mostly a hormonal effect."
+      },
+      {
+        "id": "b",
+        "text": "Malignant risk in this age is negligible."
+      },
+      {
+        "id": "c",
+        "text": "Biopsy is requested."
+      },
+      {
+        "id": "d",
+        "text": "Termination of pregnancy to allow mass regression."
+      },
+      {
+        "id": "e",
+        "text": "Mastectomy is considered."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 33
+  },
+  {
+    "id": "kasr01q034",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Routine laboratory investigations in antenatal care include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood group and complete blood picture."
+      },
+      {
+        "id": "b",
+        "text": "Urine analysis."
+      },
+      {
+        "id": "c",
+        "text": "Thyroid functions."
+      },
+      {
+        "id": "d",
+        "text": "Blood sugar."
+      },
+      {
+        "id": "e",
+        "text": "Pap smear."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34
+  },
+  {
+    "id": "kasr01q035",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Which statement is correct regarding calculating the expected date of delivery (EDD)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy is dated from day of +ve pregnancy test."
+      },
+      {
+        "id": "b",
+        "text": "The end of LMP is used to calculate EDD."
+      },
+      {
+        "id": "c",
+        "text": "If the cycles are irregular; date of quickening can be used to calculate the EDD."
+      },
+      {
+        "id": "d",
+        "text": "LMP defined dates are more accurate than those calculated from late US."
+      },
+      {
+        "id": "e",
+        "text": "Head circumference may be used to date a pregnancy until 20 weeks."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35
+  },
+  {
+    "id": "kasr01q036",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "If pregnancy occurred during a period of lactation amenorrhea, how can you determine accurately the expected date of delivery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assessing uterine size by physical examination."
+      },
+      {
+        "id": "b",
+        "text": "Counting 280 days from the 1st positive pregnancy test."
+      },
+      {
+        "id": "c",
+        "text": "Obtaining fetal biometry by ultrasound prior to 20 weeks gestation."
+      },
+      {
+        "id": "d",
+        "text": "Eliciting when breast tenderness or morning sickness began."
+      },
+      {
+        "id": "e",
+        "text": "Asking the patient about date of quickening."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36
+  },
+  {
+    "id": "kasr01q037",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "In a pregnant woman, if the LMP was at June 30. What is expected date of delivery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "March 23."
+      },
+      {
+        "id": "b",
+        "text": "March 30."
+      },
+      {
+        "id": "c",
+        "text": "March 7."
+      },
+      {
+        "id": "d",
+        "text": "April 7"
+      },
+      {
+        "id": "e",
+        "text": "May 7."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37
+  },
+  {
+    "id": "kasr01q038",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Symptoms suggesting pregnancy include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nausea."
+      },
+      {
+        "id": "b",
+        "text": "Amenorrhea."
+      },
+      {
+        "id": "c",
+        "text": "Breast heaviness."
+      },
+      {
+        "id": "d",
+        "text": "Anosmia."
+      },
+      {
+        "id": "e",
+        "text": "Frequency of micturition."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38
+  },
+  {
+    "id": "kasr01q039",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The most accurate diagnosis of a healthy pregnancy is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Positive hCG blood test."
+      },
+      {
+        "id": "b",
+        "text": "Detection of gestational sac by US."
+      },
+      {
+        "id": "c",
+        "text": "Detection of yolk sac by US."
+      },
+      {
+        "id": "d",
+        "text": "Pulsating fetal pole."
+      },
+      {
+        "id": "e",
+        "text": "Abdominal enlargement."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39
+  },
+  {
+    "id": "kasr01q040",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Regarding instructions about sexual intercourse during pregnancy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is preferably avoided during whole pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Routinely avoided in 1st trimester."
+      },
+      {
+        "id": "c",
+        "text": "Routinely avoided in 3rd trimester."
+      },
+      {
+        "id": "d",
+        "text": "Avoided only in presence of risk factors as threatened abortion, preterm pains of fluid leak from vagina."
+      },
+      {
+        "id": "e",
+        "text": "No specific instructions."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40
+  },
+  {
+    "id": "kasr01q041",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "At approximately 20 week's gestational age, the uterus in a normal pregnancy is felt at which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Not palpable abdominally."
+      },
+      {
+        "id": "b",
+        "text": "Palpable at the level of umbilicus."
+      },
+      {
+        "id": "c",
+        "text": "Palpable at the level of xiphoid."
+      },
+      {
+        "id": "d",
+        "text": "Palpable at lower end of umbilicus."
+      },
+      {
+        "id": "e",
+        "text": "Palpable midway between umbilicus and the sternum."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41
+  },
+  {
+    "id": "kasr01q042",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The following is a soft, blowing sound that is synchronous with the maternal pulse and heard over the uterus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal heart pulsations."
+      },
+      {
+        "id": "b",
+        "text": "Maternal intestinal sounds."
+      },
+      {
+        "id": "c",
+        "text": "Fetal movements."
+      },
+      {
+        "id": "d",
+        "text": "Umbilical pulsations."
+      },
+      {
+        "id": "e",
+        "text": "Uterine vessels pulsations."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42
+  },
+  {
+    "id": "kasr01q043",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The routine US scan in early pregnancy allows of all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accurate dating of pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Early detection of placenta previa."
+      },
+      {
+        "id": "c",
+        "text": "Early detection of twin pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Detection of unhealthy pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Detection of cervical incompetence."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43
+  },
+  {
+    "id": "kasr01q044",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "During an abdominal examination of a 30 weeks gestation primigravida, fundal level was found to be higher than the period of amenorrhea. The most possible cause is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Miscalculation."
+      },
+      {
+        "id": "b",
+        "text": "Malpresentations."
+      },
+      {
+        "id": "c",
+        "text": "Contracted pelvis."
+      },
+      {
+        "id": "d",
+        "text": "PROM."
+      },
+      {
+        "id": "e",
+        "text": "Placental insufficiency."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44
+  },
+  {
+    "id": "kasr01q045",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Warning symptoms in pregnancy include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gush of fluid escape per vagina."
+      },
+      {
+        "id": "b",
+        "text": "Decreased quickening."
+      },
+      {
+        "id": "c",
+        "text": "Vaginal bleeding."
+      },
+      {
+        "id": "d",
+        "text": "Abdominal pains."
+      },
+      {
+        "id": "e",
+        "text": "Tachypnea."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45
+  },
+  {
+    "id": "kasr01q046",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Warning symptoms in pregnancy include one of the followings:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Constipation."
+      },
+      {
+        "id": "b",
+        "text": "Increased quickening."
+      },
+      {
+        "id": "c",
+        "text": "Persistent headache."
+      },
+      {
+        "id": "d",
+        "text": "Heart burn especially after meals."
+      },
+      {
+        "id": "e",
+        "text": "Muscle cramps."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46
+  },
+  {
+    "id": "kasr01q047",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Regarding nutritional requirements during pregnancy, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "No need for extra iron supplements due to decreased losses with absent menstruation."
+      },
+      {
+        "id": "b",
+        "text": "Folic acid supplements should be prescribed in late pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Caloric requirements is about 2500 kcal/day."
+      },
+      {
+        "id": "d",
+        "text": "Protein requirements are about 500 gm/day."
+      },
+      {
+        "id": "e",
+        "text": "Excess salts are recommended to avoid hypotension with pregnancy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47
+  },
+  {
+    "id": "kasr01q048",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "If a patient gains weight rapidly during pregnancy, you should first:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the patient diuretics."
+      },
+      {
+        "id": "b",
+        "text": "Determine whether the weight gain is from edema or fat."
+      },
+      {
+        "id": "c",
+        "text": "Markedly restrict her diet."
+      },
+      {
+        "id": "d",
+        "text": "Encourage vigorous exercise."
+      },
+      {
+        "id": "e",
+        "text": "Place her on bed rest."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48
+  },
+  {
+    "id": "kasr01q049",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "A 40-year multipara attended the clinic for antenatal care as she had a delayed cycle for 1 week. She did serum hCG twice 2 days apart. 1st reading was 200mIU/ml and the 2nd was 350mIU/ml. How can you interpret these levels?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Not conclusive."
+      },
+      {
+        "id": "b",
+        "text": "Normal pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Blighted ovum."
+      },
+      {
+        "id": "d",
+        "text": "Ectopic pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Vesicular mole."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49
+  },
+  {
+    "id": "kasr01q050",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The aim of the early pregnancy scan is to",
+    "options": [
+      {
+        "id": "a",
+        "text": "Diagnose fetal anomalies."
+      },
+      {
+        "id": "b",
+        "text": "Determine site of placenta."
+      },
+      {
+        "id": "c",
+        "text": "Confirm fetal pulsation."
+      },
+      {
+        "id": "d",
+        "text": "Assess uterine artery Doppler"
+      },
+      {
+        "id": "e",
+        "text": "Assess umbilical artery Doppler."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50
+  },
+  {
+    "id": "kasr01q051",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "In the late first trimester you can screen the fetus for:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mental retardation."
+      },
+      {
+        "id": "b",
+        "text": "Chromosomal abnormalities."
+      },
+      {
+        "id": "c",
+        "text": "Diminished fetal movements."
+      },
+      {
+        "id": "d",
+        "text": "Growth disorders."
+      },
+      {
+        "id": "e",
+        "text": "Fetal biophysical profile."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51
+  },
+  {
+    "id": "kasr01q052",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Full fetal anomaly scan is best performed at:",
+    "options": [
+      {
+        "id": "a",
+        "text": "8-9 weeks."
+      },
+      {
+        "id": "b",
+        "text": "11-12 weeks."
+      },
+      {
+        "id": "c",
+        "text": "16-20 weeks."
+      },
+      {
+        "id": "d",
+        "text": "24- 28 weeks."
+      },
+      {
+        "id": "e",
+        "text": "36 weeks."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52
+  },
+  {
+    "id": "kasr01q053",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "During an antenatal checkup of a 12 weeks pregnant primigravida, a living fetus was found with a CRL corresponding to menstrual age and nuchal translucency thickness was 6 mm. How can you interpret these data?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal checkup for follow up."
+      },
+      {
+        "id": "b",
+        "text": "Nuchal translucency should be repeated after 4 weeks."
+      },
+      {
+        "id": "c",
+        "text": "Down syndrome is suspected."
+      },
+      {
+        "id": "d",
+        "text": "Check maternal viral antibodies."
+      },
+      {
+        "id": "e",
+        "text": "Rh antibody titre should be requested."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53
+  },
+  {
+    "id": "kasr01q054",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The following fetal conditions is commonly associated with low maternal serum a fetoprotein:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Microcephaly."
+      },
+      {
+        "id": "b",
+        "text": "Anencephaly."
+      },
+      {
+        "id": "c",
+        "text": "Major cardiac anomalies."
+      },
+      {
+        "id": "d",
+        "text": "Down syndrome."
+      },
+      {
+        "id": "e",
+        "text": "In born error of metabolism."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 54
+  },
+  {
+    "id": "kasr01q055",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "Amniocentesis could be used for all the following purposes EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Karyotyping."
+      },
+      {
+        "id": "b",
+        "text": "Detection of fetal lung maturation."
+      },
+      {
+        "id": "c",
+        "text": "Treatment of polyhydramnios."
+      },
+      {
+        "id": "d",
+        "text": "Detection of amniotic fluid bilirubin."
+      },
+      {
+        "id": "e",
+        "text": "Diagnosis of intrauterine fetal death."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 55
+  },
+  {
+    "id": "kasr01q056",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The following is NOT a screening test for prenatal diagnosis of congenital anomalies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Triple marker test for Down syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Nuchal translucency measurement."
+      },
+      {
+        "id": "c",
+        "text": "Fetal anomalies scan."
+      },
+      {
+        "id": "d",
+        "text": "Chorionic villous sampling."
+      },
+      {
+        "id": "e",
+        "text": "Serum a fetoprotein measurement."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 56
+  },
+  {
+    "id": "kasr01q057",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "The following drugs are contraindicated during pregnancy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Methyldopa."
+      },
+      {
+        "id": "b",
+        "text": "Heparin."
+      },
+      {
+        "id": "c",
+        "text": "Clindamycin vaginal cream."
+      },
+      {
+        "id": "d",
+        "text": "Tetracycline."
+      },
+      {
+        "id": "e",
+        "text": "Thyroxine."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 57
+  },
+  {
+    "id": "kasr01q058",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "All these vaccines are allowed in pregnancy when indicated EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hepatitis A vaccine"
+      },
+      {
+        "id": "b",
+        "text": "Hepatitis B vaccine"
+      },
+      {
+        "id": "c",
+        "text": "Meningococcal vaccine"
+      },
+      {
+        "id": "d",
+        "text": "Tetanus"
+      },
+      {
+        "id": "e",
+        "text": "MMR vaccine"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 58
+  },
+  {
+    "id": "kasr01q059",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Obstetrics",
+    "subtopic": "Basic Obstetrics",
+    "question": "All the following vaccines could be received during pregnancy EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tetanus toxoid vaccine."
+      },
+      {
+        "id": "b",
+        "text": "Hepatitis vaccine."
+      },
+      {
+        "id": "c",
+        "text": "Flu (influenza)vaccine."
+      },
+      {
+        "id": "d",
+        "text": "Varicella vaccine."
+      },
+      {
+        "id": "e",
+        "text": "Cholera vaccine."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 59
   }
 ];

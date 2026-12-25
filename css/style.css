@@ -502,6 +502,71 @@ a.segment-button {
     cursor: pointer;
 }
 .mcq-question label input { flex: none; margin: 0; }
+
+/* A picture that belongs to the question: an ECG, a slide, a photo. It sits
+   between the stem and the answer rows, and never wider than the card. */
+.mcq-figure {
+    margin: 0 0 14px;
+}
+.mcq-figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background-color: #ffffff;
+}
+.mcq-figure figcaption {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
+/* An EMQ block shares one option list between several stems. The list is drawn
+   once at the head of the block; the stems below answer with the letter only. */
+.mcq-shared-options {
+    margin: 0 0 14px;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background-color: var(--inset);
+}
+.mcq-shared-title {
+    margin: 0 0 8px;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 650;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+.mcq-shared-list {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    counter-reset: shared-option;
+}
+.mcq-shared-list li {
+    counter-increment: shared-option;
+    display: flex;
+    gap: 8px;
+    margin-top: 4px;
+    line-height: 1.4;
+}
+.mcq-shared-list li::before {
+    content: counter(shared-option, lower-alpha) ")";
+    flex: none;
+    min-width: 1.4em;
+    color: var(--muted);
+    font-weight: 650;
+}
+.mcq-question label.is-shared {
+    padding: 8px 12px;
+}
+.mcq-question label.is-shared span:not(.answer-tag) {
+    font-weight: 650;
+    letter-spacing: .02em;
+    text-transform: lowercase;
+}
 .mcq-question label:hover { border-color: var(--accent); }
 .mcq-question label:has(input:checked) { border-color: var(--accent); background-color: var(--soft); }
 /* Answer feedback. The verdict is carried three ways at once: the row is filled,
