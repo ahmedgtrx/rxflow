@@ -1,0 +1,24 @@
+Snapshot of the public schema in the rxflow Supabase project
+(sfqdacmxhaiokoberqoz), taken 2026-12-25 17:00 EET, before
+supabase/mcq-answers.sql was run. Query: supabase/snapshots/2026-12-25-before-mcq-answers.sql
+
+13 tables, every one with RLS enabled, no table named mcq_answers:
+
+assignment_progress | rls=true | policies=4 | delete own assignments[DELETE], read own assignments[SELECT], update own assignments[UPDATE], write own assignments[INSERT]
+assignments | rls=true | policies=2 | Admins manage assignments[ALL], Students read visible assignments[SELECT]
+exam_schedule | rls=true | policies=2 | Semester admins manage exam dates[ALL], Students read exam dates[SELECT]
+lecture_progress | rls=true | policies=4 | delete own lectures[DELETE], read own lectures[SELECT], update own lectures[UPDATE], write own lectures[INSERT]
+news_imports | rls=true | policies=2 | admins import[INSERT], read import state[SELECT]
+news_items | rls=true | policies=2 | admins write news items[ALL], read news items[SELECT]
+news_progress | rls=true | policies=3 | delete own news[DELETE], read own news[SELECT], write own news[INSERT]
+news_topics | rls=true | policies=2 | admins write news topics[ALL], read news topics[SELECT]
+news_topics_links_backup | rls=true | policies=0 | none
+news_topics_telegram_backup_20261220 | rls=true | policies=0 | none
+profiles | rls=true | policies=3 | insert own profile[INSERT], read own profile[SELECT], update own profile[UPDATE]
+site_admins | rls=true | policies=3 | admins read the admin list[SELECT], owner adds admins[INSERT], owner removes admins[DELETE]
+topic_progress | rls=true | policies=4 | check own topics[INSERT], no checks on upcoming topics[INSERT], read own topics[SELECT], uncheck own topics[DELETE]
+
+The change adds public.mcq_answers, its index and four policies. No existing
+table, column, function or policy is altered, so this list is the whole of what
+could move, and supabase/rollback/mcq-answers-rollback.sql returns the schema to
+exactly it.

@@ -1,0 +1,19 @@
+The same query as 2026-12-25-before-mcq-answers.txt, run 2026-12-25 17:05 EET
+after supabase/mcq-answers.sql. Fourteen tables now; mcq_answers is the only new
+one, RLS is on, and its four policies are the ones the file creates. Every other
+table reads exactly as it did before, policy for policy.
+
+assignment_progress | rls=true | policies=4 | delete own assignments[DELETE], read own assignments[SELECT], update own assignments[UPDATE], write own assignments[INSERT]
+assignments | rls=true | policies=2 | Admins manage assignments[ALL], Students read visible assignments[SELECT]
+exam_schedule | rls=true | policies=2 | Semester admins manage exam dates[ALL], Students read exam dates[SELECT]
+lecture_progress | rls=true | policies=4 | delete own lectures[DELETE], read own lectures[SELECT], update own lectures[UPDATE], write own lectures[INSERT]
+mcq_answers | rls=true | policies=4 | delete own answers[DELETE], read own answers[SELECT], save own answers[INSERT], update own answers[UPDATE]
+news_imports | rls=true | policies=2 | admins import[INSERT], read import state[SELECT]
+news_items | rls=true | policies=2 | admins write news items[ALL], read news items[SELECT]
+news_progress | rls=true | policies=3 | delete own news[DELETE], read own news[SELECT], write own news[INSERT]
+news_topics | rls=true | policies=2 | admins write news topics[ALL], read news topics[SELECT]
+news_topics_links_backup | rls=true | policies=0 | none
+news_topics_telegram_backup_20261220 | rls=true | policies=0 | none
+profiles | rls=true | policies=3 | insert own profile[INSERT], read own profile[SELECT], update own profile[UPDATE]
+site_admins | rls=true | policies=3 | admins read the admin list[SELECT], owner adds admins[INSERT], owner removes admins[DELETE]
+topic_progress | rls=true | policies=4 | check own topics[INSERT], no checks on upcoming topics[INSERT], read own topics[SELECT], uncheck own topics[DELETE]

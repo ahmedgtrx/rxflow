@@ -206,26 +206,7 @@ function createPartedCollectionRow(collection, moduleTitle, quiz, onExit, onStar
   if (chip) row.heading.append(" ", chip);
   const list = document.createElement("ul");
   list.className = "outline-lectures collection-list";
-  // A part opens the one after it from its own last screen, so the whole set can
-  // be worked straight through without going back to this list between parts.
-  function openPart(position) {
-    const part = collection.parts[position];
-    if (!part) return;
-    const next = collection.parts[position + 1];
-    onStart();
-    openModuleQuiz(quiz, `${moduleTitle} · ${collection.name} · ${part.label}`, scorable(part.questions), onExit, {
-      storeKey: `${moduleTitle}|${collection.key}|${part.key}`,
-      partLabel: part.label,
-      // Nothing on the last part: there is nothing to carry on into.
-      // The button names the part by its question range, the way the set list
-      // does: "Next part · Q26–Q51".
-      nextPart: next ? {
-        label: next.range,
-        open: () => openPart(position + 1),
-      } : null,
-    });
-  }
-  collection.parts.forEach((part, position) => {
+  for (const part of collection.parts) {
     const item = document.createElement("li");
     const button = document.createElement("button");
     button.type = "button";
@@ -239,10 +220,15 @@ function createPartedCollectionRow(collection, moduleTitle, quiz, onExit, onStar
     count.className = "collection-count";
     main.append(name);
     button.append(main, count);
-    button.addEventListener("click", () => openPart(position));
+    button.addEventListener("click", () => {
+      onStart();
+      openModuleQuiz(quiz, `${moduleTitle} · ${collection.name} · ${part.label}`, scorable(part.questions), onExit, {
+        storeKey: `${moduleTitle}|${collection.key}|${part.key}`,
+      });
+    });
     item.append(button);
     list.append(item);
-  });
+  }
   row.content.append(list);
   return row.details;
 }
@@ -254,6 +240,69 @@ function shuffleQuestions(questions) {
     [shuffled[index], shuffled[random]] = [shuffled[random], shuffled[index]];
   }
   return shuffled;
+}
+
+// The Wrong answers set: questions this module's sets asked that the student got
+// wrong and has not answered right since. It reads the bank the practice screen
+// writes (window.rxWrongAnswers), which keeps working with no network and is
+// merged into the account when they are signed in.
+function modulePracticeQuestions(groups) {
+  return uniqueQuestions(groups.flatMap(group => group.collections.flatMap(collection => collection.questions)))
+    .filter(question => question.correctOptionId);
+}
+
+function createWrongAnswersRow(groups, moduleTitle, quiz, { onExit, onStart }) {
+  const bank = window.rxWrongAnswers;
+  if (!bank) return null;
+  const byKey = new Map(modulePracticeQuestions(groups).map(question => [questionKey(question), question]));
+  const section = document.createElement("section");
+  const list = document.createElement("ul");
+  const item = document.createElement("li");
+  const button = document.createElement("button");
+  const main = document.createElement("span");
+  const name = createTextElement("span", "Wrong answers");
+  const count = createTextElement("span", "");
+  const hint = createTextElement("p", "Questions you have missed in this module. One leaves the list once you answer it right.");
+  section.className = "practice-wrong";
+  list.className = "outline-lectures collection-list";
+  item.className = "practice-wrong-item";
+  button.type = "button";
+  button.className = "collection-row";
+  main.className = "collection-main";
+  name.className = "collection-name";
+  count.className = "collection-count";
+  hint.className = "study-hint";
+  main.append(name);
+  button.append(main, count);
+  item.append(button);
+  list.append(item);
+  section.append(list, hint);
+
+  function wrongQuestions() {
+    return bank.rows()
+      .filter(row => row && row.correct === false && byKey.has(row.key))
+      .sort((left, right) => String(right.lastAnsweredAt ?? "").localeCompare(String(left.lastAnsweredAt ?? "")))
+      .map(row => byKey.get(row.key));
+  }
+
+  function paint() {
+    const questions = wrongQuestions();
+    section.hidden = questions.length === 0;
+    count.textContent = `${questions.length} ${questions.length === 1 ? "question" : "questions"}`;
+  }
+
+  button.addEventListener("click", () => {
+    const questions = wrongQuestions();
+    if (!questions.length) return;
+    onStart();
+    openModuleQuiz(quiz, `${moduleTitle} · Wrong answers`, questions, onExit, {
+      storeKey: `${moduleTitle}|wrong-answers`
+    });
+  });
+
+  bank.subscribe(paint);
+  paint();
+  return section;
 }
 
 function createMixedPractice(subjects, moduleTitle, quiz, onExit, onStart, makeDisclosure) {
@@ -334,6 +383,9 @@ function displayPracticeList(panel, groups, moduleTitle, quiz, { makeDisclosure,
     panel.textContent = "No MCQs have been posted for this module.";
     return;
   }
+  // First, because it is the shortest thing to act on: what they got wrong.
+  const wrong = createWrongAnswersRow(groups, moduleTitle, quiz, { onExit, onStart });
+  if (wrong) panel.append(wrong);
   panel.append(createMixedPractice(subjects, moduleTitle, quiz, onExit, onStart, makeDisclosure));
   subjects.forEach((group, position) => {
     const row = makeDisclosure(group.title, `${group.questions.length}`, `mcqs-${group.moduleId}`);
@@ -351,12 +403,6 @@ function displayPracticeList(panel, groups, moduleTitle, quiz, { makeDisclosure,
 function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
   let questions = selection;
   const storeKey = options.storeKey ?? "";
-  // The part this session is, and the one after it in the same set.
-  const partLabel = options.partLabel ?? "";
-  const nextPart = options.nextPart ?? null;
-  // Cleared for a retry drill: its score is over the missed questions, not the
-  // part, so there is nothing to carry on into until the part is started again.
-  let onward = nextPart;
   let retrying = false;
   // Coming back to a set picks up where it was left: the answers saved against
   // this row are put back before the first question renders.
@@ -404,27 +450,6 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     return Boolean(question.correctOptionId) && question.correctOptionId === answers.get(question);
   }
 
-  // The score carried to the next part: what this part came to before it ended.
-  let partEndScore = null;
-
-  function partScoreText() {
-    const total = questions.length;
-    const correct = questions.filter(isCorrect).length;
-    const answered = questions.filter(question => answers.has(question)).length;
-    const name = partLabel || "This part";
-    if (!total) return name;
-    if (answered >= total) return `${name} · ${correct} of ${total} correct`;
-    return `${name} · ${answered} of ${total} answered · ${correct} correct`;
-  }
-
-  function updatePartScore() {
-    if (partEndScore) partEndScore.textContent = partScoreText();
-  }
-
-  function nextPartButton(className = "primary-button") {
-    return button(`Next part · ${onward.label}`, onward.open, className);
-  }
-
   function showSummary() {
     disconnectFeed();
     const heading = openHeading("Practice complete");
@@ -457,12 +482,6 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
       results.append(result);
     }
     card.append(results);
-    if (onward) {
-      const nextBox = document.createElement("div");
-      nextBox.className = "mcq-next-part";
-      nextBox.append(createTextElement("p", partScoreText()), nextPartButton());
-      card.append(nextBox);
-    }
     const retry = questions.filter(question => question.correctOptionId && answers.has(question) && !isCorrect(question));
     if (retry.length) card.append(button("Retry missed questions", () => restart(retry, true), "primary-button"));
     card.append(button("Practice again", () => restart(selection)));
@@ -475,7 +494,6 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     answers = new Map();
     // Retries are a separate drill. Only an explicit full restart resets the saved set.
     retrying = isRetry;
-    onward = isRetry ? null : nextPart;
     remember();
     showFeed();
   }
@@ -514,8 +532,15 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
           answers.set(question, value);
           setProgressValue(progress, answers.size);
           count.textContent = `${answers.size} of ${questions.length} answered`;
-          updatePartScore();
           remember();
+          // The device keeps this at once; the account catches up behind it.
+          window.rxWrongAnswers?.record({
+            question,
+            correct: Boolean(question.correctOptionId) && value === question.correctOptionId,
+            semester: getSelectedSemester(),
+            setKey: storeKey,
+            setName: moduleTitle
+          });
         }
       });
 
@@ -545,17 +570,6 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
 
     bar.append(warning);
     quiz.append(top, bar, feed, sentinel);
-    if (onward) {
-      // The end of the part: where they ended, and the way on to the next one.
-      const end = document.createElement("section");
-      end.className = "mcq-part-end";
-      const score = createTextElement("p", partScoreText());
-      score.className = "mcq-part-end-score";
-      partEndScore = score;
-      end.append(score, nextPartButton());
-      quiz.append(end);
-      updatePartScore();
-    }
     renderChunk();
 
     if (rendered < questions.length && typeof IntersectionObserver === "function") {
