@@ -2,6 +2,14 @@ function isSessionQuestion(question) {
   return !question.showAsWritten && Array.isArray(question.options) && question.options.length > 1;
 }
 
+// A question with no correct answer cannot be scored: every choice would come back
+// wrong. It still counts on the row (the paper has 96 questions), but a session
+// only runs the ones that have a key, so a set with a few still unanswered works
+// for everything else.
+function scorable(questions) {
+  return questions.filter(question => question.correctOptionId);
+}
+
 const FEED_CHUNK = 20;
 
 function answersKey(key) {
@@ -108,7 +116,12 @@ function groupCollections(questions, subjectTitle, moduleTitle) {
     groups.get(set.key).questions.push(question);
   }
   return [...groups.values()]
-    .map(collection => ({ ...collection, name: setLabel(collection.subject, collection.topic) }))
+    .map(collection => ({
+      ...collection,
+      name: setLabel(collection.subject, collection.topic),
+      // One row per set; a set uploaded in parts opens into them.
+      parts: splitSetParts(collection.questions),
+    }))
     .sort(compareSets);
 }
 
@@ -155,7 +168,10 @@ function createCollectionChip(collection) {
   return chip;
 }
 
-function createCollectionRow(collection, moduleTitle, quiz, onExit, onStart) {
+function createCollectionRow(collection, moduleTitle, quiz, onExit, onStart, makeDisclosure) {
+  if (collection.parts && makeDisclosure) {
+    return createPartedCollectionRow(collection, moduleTitle, quiz, onExit, onStart, makeDisclosure);
+  }
   const item = document.createElement("li");
   const row = document.createElement("button");
   const main = document.createElement("span");
@@ -173,12 +189,48 @@ function createCollectionRow(collection, moduleTitle, quiz, onExit, onStart) {
   row.append(main, count);
   row.addEventListener("click", () => {
     onStart();
-    openModuleQuiz(quiz, `${moduleTitle} · ${collection.name}`, collection.questions, onExit, {
+    openModuleQuiz(quiz, `${moduleTitle} · ${collection.name}`, scorable(collection.questions), onExit, {
       storeKey: `${moduleTitle}|${collection.key}`,
     });
   });
   item.append(row);
   return item;
+}
+
+// A set with parts is one row that opens into them, the way the old site listed
+// them ("Part 1 · Q1–Q25"). Each part starts its own session and keeps its own
+// answers, so leaving part 2 halfway does not disturb part 1.
+function createPartedCollectionRow(collection, moduleTitle, quiz, onExit, onStart, makeDisclosure) {
+  const row = makeDisclosure(collection.name, `${collection.questions.length}`, "");
+  const chip = createCollectionChip(collection);
+  if (chip) row.heading.append(" ", chip);
+  const list = document.createElement("ul");
+  list.className = "outline-lectures collection-list";
+  for (const part of collection.parts) {
+    const item = document.createElement("li");
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "collection-row";
+    const main = document.createElement("span");
+    main.className = "collection-main";
+    const name = createTextElement("span", `${part.label} · ${part.range}`);
+    name.className = "collection-name";
+    const total = part.questions.length;
+    const count = createTextElement("span", `${total} ${total === 1 ? "question" : "questions"}`);
+    count.className = "collection-count";
+    main.append(name);
+    button.append(main, count);
+    button.addEventListener("click", () => {
+      onStart();
+      openModuleQuiz(quiz, `${moduleTitle} · ${collection.name} · ${part.label}`, scorable(part.questions), onExit, {
+        storeKey: `${moduleTitle}|${collection.key}|${part.key}`,
+      });
+    });
+    item.append(button);
+    list.append(item);
+  }
+  row.content.append(list);
+  return row.details;
 }
 
 function shuffleQuestions(questions) {
@@ -246,7 +298,7 @@ function createMixedPractice(subjects, moduleTitle, quiz, onExit, onStart, makeD
       return;
     }
     message.textContent = "";
-    const pickedQuestions = picked.flatMap(entry => entry.questions);
+    const pickedQuestions = scorable(picked.flatMap(entry => entry.questions));
     const questions = shuffleQuestions(uniqueQuestions(pickedQuestions));
     const storeKey = mixedStoreKey(moduleTitle, questions);
     migrateMixedAnswers(moduleTitle, pickedQuestions, storeKey);
@@ -275,7 +327,7 @@ function displayPracticeList(panel, groups, moduleTitle, quiz, { makeDisclosure,
     list.className = "outline-lectures collection-list";
     row.details.open = position === 0;
     for (const collection of group.collections) {
-      list.append(createCollectionRow(collection, moduleTitle, quiz, onExit, onStart));
+      list.append(createCollectionRow(collection, moduleTitle, quiz, onExit, onStart, makeDisclosure));
     }
     row.content.append(list);
     panel.append(row.details);
