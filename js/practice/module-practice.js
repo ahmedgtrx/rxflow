@@ -168,69 +168,86 @@ function createCollectionChip(collection) {
   return chip;
 }
 
-function createCollectionRow(collection, moduleTitle, quiz, onExit, onStart, makeDisclosure) {
-  if (collection.parts && makeDisclosure) {
-    return createPartedCollectionRow(collection, moduleTitle, quiz, onExit, onStart, makeDisclosure);
-  }
-  const item = document.createElement("li");
-  const row = document.createElement("button");
-  const main = document.createElement("span");
-  const name = createTextElement("span", collection.name);
-  const total = collection.questions.length;
-  const count = createTextElement("span", `${total} ${total === 1 ? "question" : "questions"}`);
-  row.type = "button";
-  row.className = "collection-row";
-  main.className = "collection-main";
-  name.className = "collection-name";
-  count.className = "collection-count";
-  main.append(name);
-  const chip = createCollectionChip(collection);
-  if (chip) main.append(" ", chip);
-  row.append(main, count);
-  row.addEventListener("click", () => {
-    onStart();
-    openModuleQuiz(quiz, `${moduleTitle} · ${collection.name}`, scorable(collection.questions), onExit, {
-      storeKey: `${moduleTitle}|${collection.key}`,
-    });
-  });
-  item.append(row);
-  return item;
+// How much of a set is already answered. A set is read through its parts, so
+// the set's own count is the sum of the parts; a set with no parts reads the
+// answers saved against the set itself.
+function answeredIn(storeKey, questions) {
+  const saved = readSavedAnswers(storeKey);
+  return questions.filter(question => saved[questionKey(question)] ?? saved[oldPromptKey(question)]).length;
 }
 
-// A set with parts is one row that opens into them, the way the old site listed
-// them ("Part 1 · Q1–Q25"). Each part starts its own session and keeps its own
-// answers, so leaving part 2 halfway does not disturb part 1.
-function createPartedCollectionRow(collection, moduleTitle, quiz, onExit, onStart, makeDisclosure) {
-  const row = makeDisclosure(collection.name, `${collection.questions.length}`, "");
+function collectionProgress(collection, moduleTitle) {
+  const total = collection.questions.length;
+  const parts = collection.parts ?? [];
+  const answered = parts.length
+    ? parts.reduce((sum, part) => sum + answeredIn(`${moduleTitle}|${collection.key}|${part.key}`, part.questions), 0)
+    : answeredIn(`${moduleTitle}|${collection.key}`, collection.questions);
+  return { total, answered, done: total > 0 && answered >= total };
+}
+
+// The module's practice tab is a grid of cards, one per set, plus the two that
+// cut across sets. Nothing is nested: a set long enough to be sat in parts opens
+// on its own screen with one box per part, so a student sees the parts and
+// nothing else, one tap from the set.
+function createSetCard(collection, moduleTitle, onOpen) {
+  const card = document.createElement("button");
+  const head = document.createElement("span");
+  const name = createTextElement("span", collection.name);
+  const meta = document.createElement("span");
+  const total = collection.questions.length;
+  const parts = collection.parts ?? [];
+  const { answered, done } = collectionProgress(collection, moduleTitle);
+  const count = createTextElement("span", `${total} ${total === 1 ? "question" : "questions"}${parts.length ? ` · ${parts.length} parts` : ""}`);
+  const progress = createTextElement("span", answered ? `${answered}/${total} answered` : "Not started");
+  card.type = "button";
+  card.className = "set-card";
+  head.className = "set-card-head";
+  name.className = "set-card-name";
+  meta.className = "set-card-meta";
+  progress.className = "set-card-progress";
+  head.append(name);
   const chip = createCollectionChip(collection);
-  if (chip) row.heading.append(" ", chip);
-  const list = document.createElement("ul");
-  list.className = "outline-lectures collection-list";
-  for (const part of collection.parts) {
-    const item = document.createElement("li");
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "collection-row";
-    const main = document.createElement("span");
-    main.className = "collection-main";
-    const name = createTextElement("span", `${part.label} · ${part.range}`);
-    name.className = "collection-name";
-    const total = part.questions.length;
-    const count = createTextElement("span", `${total} ${total === 1 ? "question" : "questions"}`);
-    count.className = "collection-count";
-    main.append(name);
-    button.append(main, count);
-    button.addEventListener("click", () => {
-      onStart();
-      openModuleQuiz(quiz, `${moduleTitle} · ${collection.name} · ${part.label}`, scorable(part.questions), onExit, {
-        storeKey: `${moduleTitle}|${collection.key}|${part.key}`,
-      });
-    });
-    item.append(button);
-    list.append(item);
+  if (chip) head.append(chip);
+  if (done) {
+    card.classList.add("is-done");
+    const check = createTextElement("span", "✓");
+    check.className = "set-card-check";
+    check.setAttribute("aria-label", "Finished");
+    head.append(check);
   }
-  row.content.append(list);
-  return row.details;
+  meta.append(count, progress);
+  card.append(head, meta);
+  if (answered) {
+    const bar = document.createElement("span");
+    const fill = document.createElement("span");
+    bar.className = "set-card-bar";
+    fill.style.width = `${Math.min(100, Math.round(answered / total * 100))}%`;
+    bar.append(fill);
+    card.append(bar);
+  }
+  card.addEventListener("click", onOpen);
+  return card;
+}
+
+function createMixedPracticeCard(total, onOpen) {
+  const card = document.createElement("button");
+  const head = document.createElement("span");
+  const name = createTextElement("span", "Mixed practice");
+  const meta = document.createElement("span");
+  const count = createTextElement("span", `${total} questions`);
+  const hint = createTextElement("span", "Pick the topics you want mixed into one session");
+  card.type = "button";
+  card.className = "set-card set-card-mixed";
+  head.className = "set-card-head";
+  name.className = "set-card-name";
+  meta.className = "set-card-meta";
+  count.className = "set-card-progress";
+  hint.className = "set-card-hint";
+  head.append(name);
+  meta.append(count);
+  card.append(head, meta, hint);
+  card.addEventListener("click", onOpen);
+  return card;
 }
 
 function shuffleQuestions(questions) {
@@ -251,32 +268,26 @@ function modulePracticeQuestions(groups) {
     .filter(question => question.correctOptionId);
 }
 
-function createWrongAnswersRow(groups, moduleTitle, quiz, { onExit, onStart }) {
+function createWrongAnswersCard(groups, moduleTitle, quiz, { onExit, onStart }) {
   const bank = window.rxWrongAnswers;
   if (!bank) return null;
   const byKey = new Map(modulePracticeQuestions(groups).map(question => [questionKey(question), question]));
-  const section = document.createElement("section");
-  const list = document.createElement("ul");
-  const item = document.createElement("li");
-  const button = document.createElement("button");
-  const main = document.createElement("span");
+  const card = document.createElement("button");
+  const head = document.createElement("span");
   const name = createTextElement("span", "Wrong answers");
+  const meta = document.createElement("span");
   const count = createTextElement("span", "");
-  const hint = createTextElement("p", "Questions you have missed in this module. One leaves the list once you answer it right.");
-  section.className = "practice-wrong";
-  list.className = "outline-lectures collection-list";
-  item.className = "practice-wrong-item";
-  button.type = "button";
-  button.className = "collection-row";
-  main.className = "collection-main";
-  name.className = "collection-name";
-  count.className = "collection-count";
-  hint.className = "study-hint";
-  main.append(name);
-  button.append(main, count);
-  item.append(button);
-  list.append(item);
-  section.append(list, hint);
+  const hint = createTextElement("span", "Questions you have missed in this module. One leaves the list once you answer it right.");
+  card.type = "button";
+  card.className = "set-card set-card-wrong";
+  head.className = "set-card-head";
+  name.className = "set-card-name";
+  meta.className = "set-card-meta";
+  count.className = "set-card-progress";
+  hint.className = "set-card-hint";
+  head.append(name);
+  meta.append(count);
+  card.append(head, meta, hint);
 
   function wrongQuestions() {
     return bank.rows()
@@ -287,11 +298,11 @@ function createWrongAnswersRow(groups, moduleTitle, quiz, { onExit, onStart }) {
 
   function paint() {
     const questions = wrongQuestions();
-    section.hidden = questions.length === 0;
+    card.hidden = questions.length === 0;
     count.textContent = `${questions.length} ${questions.length === 1 ? "question" : "questions"}`;
   }
 
-  button.addEventListener("click", () => {
+  card.addEventListener("click", () => {
     const questions = wrongQuestions();
     if (!questions.length) return;
     onStart();
@@ -302,18 +313,16 @@ function createWrongAnswersRow(groups, moduleTitle, quiz, { onExit, onStart }) {
 
   bank.subscribe(paint);
   paint();
-  return section;
+  return card;
 }
 
-function createMixedPractice(subjects, moduleTitle, quiz, onExit, onStart, makeDisclosure) {
+function createMixedPracticeForm(subjects, moduleTitle, quiz, onExit, onStart) {
   const topics = [];
   for (const subject of subjects) {
     for (const collection of subject.collections) {
       topics.push({ subject: subject.title, collection });
     }
   }
-  const total = uniqueQuestions(topics.flatMap(topic => topic.collection.questions)).length;
-  const row = makeDisclosure("Mixed practice", `${total}`, "", "Pick the topics you want mixed into one session");
   const form = document.createElement("form");
   const message = createTextElement("p", "");
   const start = createTextElement("button", "Start practice");
@@ -333,7 +342,7 @@ function createMixedPractice(subjects, moduleTitle, quiz, onExit, onStart, makeD
     }
     const label = document.createElement("label");
     const box = document.createElement("input");
-    const name = createTextElement("span", topic.collection.name);
+    const name = createTextElement("span", topic.collection.topic || topic.collection.name);
     const count = createTextElement("span", `${topic.collection.questions.length}`);
     label.className = "mixed-topic";
     name.className = "mixed-name";
@@ -372,37 +381,161 @@ function createMixedPractice(subjects, moduleTitle, quiz, onExit, onStart, makeD
     });
   });
 
-  row.content.append(form);
-  return row.details;
+  return form;
 }
 
-function displayPracticeList(panel, groups, moduleTitle, quiz, { makeDisclosure, onExit, onStart }) {
-  panel.replaceChildren();
+function displayPracticeList(panel, groups, moduleTitle, quiz, { onExit, onStart }) {
   const subjects = groups.filter(group => group.collections.length);
-  if (!subjects.length) {
-    panel.textContent = "No MCQs have been posted for this module.";
-    return;
+  const mixedTotal = uniqueQuestions(subjects.flatMap(group => group.collections.flatMap(collection => collection.questions))).length;
+
+  function launch(title, questions, options, push = true) {
+    if (push) onStart();
+    openModuleQuiz(quiz, title, questions, onExit, options);
   }
-  // First, because it is the shortest thing to act on: what they got wrong.
-  const wrong = createWrongAnswersRow(groups, moduleTitle, quiz, { onExit, onStart });
-  if (wrong) panel.append(wrong);
-  panel.append(createMixedPractice(subjects, moduleTitle, quiz, onExit, onStart, makeDisclosure));
-  subjects.forEach((group, position) => {
-    const row = makeDisclosure(group.title, `${group.questions.length}`, `mcqs-${group.moduleId}`);
-    const list = document.createElement("ul");
-    list.className = "outline-lectures collection-list";
-    row.details.open = position === 0;
-    for (const collection of group.collections) {
-      list.append(createCollectionRow(collection, moduleTitle, quiz, onExit, onStart, makeDisclosure));
+
+  // A part keeps the answers it already saved and the set it belongs to, so a
+  // finished part can hand straight on to the next one, and leaving it goes back
+  // to the parts rather than out to the module.
+  function partOptions(collection, index) {
+    const parts = collection.parts ?? [];
+    const part = parts[index];
+    const nextIndex = parts.findIndex((entry, position) => position > index && scorable(entry.questions).length);
+    const options = {
+      storeKey: `${moduleTitle}|${collection.key}|${part.key}`,
+      summaryTitle: `${part.label} complete`,
+      backLabel: "← Back to parts",
+      onBack: () => {
+        onExit();
+        showSet(collection);
+      }
+    };
+    if (nextIndex > -1) {
+      const next = parts[nextIndex];
+      options.nextPart = {
+        label: `Next part: ${next.label}`,
+        start: () => launch(
+          `${moduleTitle} · ${collection.name} · ${next.label}`,
+          scorable(next.questions),
+          partOptions(collection, nextIndex),
+          false
+        )
+      };
     }
-    row.content.append(list);
-    panel.append(row.details);
-  });
+    return options;
+  }
+
+  // The set alone: its parts as boxes, each one showing how far it is and a check
+  // when it is finished. Nothing else is on screen, and one tap starts a part.
+  function showSet(collection) {
+    panel.replaceChildren();
+    const parts = collection.parts ?? [];
+    const screen = document.createElement("div");
+    const back = createTextElement("button", "← All sets");
+    const heading = createTextElement("h1", collection.topic || collection.name);
+    const meta = createTextElement("p", `${collection.subject ? `${collection.subject} · ` : ""}${parts.length} parts · ${collection.questions.length} questions`);
+    const boxes = document.createElement("div");
+    screen.className = "set-screen";
+    back.type = "button";
+    back.className = "set-back";
+    heading.className = "set-screen-title";
+    meta.className = "set-screen-meta study-hint";
+    boxes.className = "part-boxes";
+    back.addEventListener("click", showModule);
+    parts.forEach((part, index) => {
+      const questions = scorable(part.questions);
+      const answered = answeredIn(`${moduleTitle}|${collection.key}|${part.key}`, part.questions);
+      const done = questions.length > 0 && answered >= questions.length;
+      const box = document.createElement("button");
+      const top = document.createElement("span");
+      const title = createTextElement("span", `${part.label} · ${part.range}`);
+      const count = createTextElement("span", `${answered}/${questions.length || part.questions.length}`);
+      const foot = document.createElement("span");
+      box.type = "button";
+      box.className = "part-box";
+      top.className = "part-box-top";
+      title.className = "part-box-title";
+      count.className = "part-box-count";
+      foot.className = "part-box-foot";
+      foot.append(createTextElement("span", `${questions.length || part.questions.length} questions`));
+      top.append(title, count);
+      if (done) {
+        box.classList.add("is-done");
+        const check = createTextElement("span", "✓ Done");
+        check.className = "part-box-check";
+        foot.append(check);
+      }
+      box.append(top, foot);
+      if (!questions.length) {
+        box.disabled = true;
+        count.textContent = "No keyed questions";
+      } else {
+        box.addEventListener("click", () => launch(
+          `${moduleTitle} · ${collection.name} · ${part.label}`,
+          questions,
+          partOptions(collection, index)
+        ));
+      }
+      boxes.append(box);
+    });
+    screen.append(back, heading, meta, boxes);
+    panel.append(screen);
+  }
+
+  function showMixed() {
+    panel.replaceChildren();
+    const screen = document.createElement("div");
+    const back = createTextElement("button", "← All sets");
+    const heading = createTextElement("h1", "Mixed practice");
+    const meta = createTextElement("p", "Pick the topics you want mixed into one session.");
+    screen.className = "set-screen";
+    back.type = "button";
+    back.className = "set-back";
+    heading.className = "set-screen-title";
+    meta.className = "set-screen-meta study-hint";
+    back.addEventListener("click", showModule);
+    screen.append(back, heading, meta, createMixedPracticeForm(subjects, moduleTitle, quiz, onExit, onStart));
+    panel.append(screen);
+  }
+
+  function showModule() {
+    panel.replaceChildren();
+    if (!subjects.length) {
+      panel.textContent = "No MCQs have been posted for this module.";
+      return;
+    }
+    const cards = document.createElement("div");
+    cards.className = "set-cards";
+    cards.append(createMixedPracticeCard(mixedTotal, showMixed));
+    const wrong = createWrongAnswersCard(groups, moduleTitle, quiz, { onExit, onStart });
+    if (wrong) cards.append(wrong);
+    const labelled = subjects.length > 1;
+    for (const group of subjects) {
+      if (labelled) {
+        const label = createTextElement("p", group.title);
+        label.className = "set-cards-label";
+        cards.append(label);
+      }
+      for (const collection of group.collections) {
+        cards.append(createSetCard(collection, moduleTitle, () => {
+          if (collection.parts) showSet(collection);
+          else launch(`${moduleTitle} · ${collection.name}`, scorable(collection.questions), {
+            storeKey: `${moduleTitle}|${collection.key}`
+          });
+        }));
+      }
+    }
+    panel.append(cards);
+  }
+
+  showModule();
 }
 
 function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
   let questions = selection;
   const storeKey = options.storeKey ?? "";
+  // Leaving a part goes back to the set's parts, not out to the module: the set
+  // screen is where the student was.
+  const leave = options.onBack ?? onExit;
   let retrying = false;
   // Coming back to a set picks up where it was left: the answers saved against
   // this row are put back before the first question renders.
@@ -432,11 +565,11 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     feedObserver = null;
   }
 
-  const back = button("← Back to module", () => {
+  const back = button(options.backLabel ?? "← Back to module", () => {
     disconnectFeed();
     quiz.hidden = true;
     quiz.replaceChildren();
-    onExit();
+    leave();
   });
 
   function openHeading(title) {
@@ -452,7 +585,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
 
   function showSummary() {
     disconnectFeed();
-    const heading = openHeading("Practice complete");
+    const heading = openHeading(options.summaryTitle ?? "Practice complete");
     const correct = questions.filter(isCorrect).length;
     const incorrect = questions.filter(question => question.correctOptionId && answers.has(question) && !isCorrect(question)).length;
     const answered = questions.filter(question => answers.has(question)).length;
@@ -484,7 +617,9 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     card.append(results);
     const retry = questions.filter(question => question.correctOptionId && answers.has(question) && !isCorrect(question));
     if (retry.length) card.append(button("Retry missed questions", () => restart(retry, true), "primary-button"));
+    if (options.nextPart) card.append(button(options.nextPart.label, () => options.nextPart.start(), "primary-button"));
     card.append(button("Practice again", () => restart(selection)));
+    if (options.onBack) card.append(button("Back to the parts", leave));
     quiz.append(card);
     heading.focus();
   }
@@ -586,4 +721,3 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
 
   showFeed();
 }
-
