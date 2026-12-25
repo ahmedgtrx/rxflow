@@ -429,3 +429,4 @@ function compareSets(first, second) {
   if (byTopic) return byTopic;
   return second.questions.length - first.questions.length;
 }
+
