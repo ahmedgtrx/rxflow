@@ -33,7 +33,7 @@ test("every YouTube shape becomes one watch address", () => {
 test("a YouTube address with no video is refused", () => {
   for (const raw of [
     "https://www.youtube.com/@rxflowlessons",
-    "https://www.youtube.com/playlist?list=PL123",
+    "https://www.youtube.com/playlist?list=",
     "https://www.youtube.com/watch?v=short",
     "https://vimeo.com/123456",
     "https://youtube.com.evil.example/watch?v=dQw4w9WgXcQ"
@@ -63,6 +63,38 @@ test("Drive and Telegram keep what identifies the file and drop the tracking", (
   assert.deepEqual(plain({ ...canon("telegram", "t.me/+AbCdEf123/") }),
     { kind: "telegram", url: "https://t.me/+AbCdEf123" });
   assert.ok(canon("telegram", "https://t.me/").error);
+});
+
+test("a playlist is a link this row can carry, with only its list id", () => {
+  const list = "PL9sl5svK5YJsKJn3GBSAwouOZWyDTSRMX";
+  for (const raw of [
+    `https://youtube.com/playlist?list=${list}&si=kW-SsUQ3FQOqCafT`,
+    `https://www.youtube.com/playlist?list=${list}`,
+    `https://m.youtube.com/playlist?list=${list}&pp=iAQB`
+  ]) {
+    assert.deepEqual(plain({ ...canon("youtube", raw) }),
+      { kind: "youtube", url: `https://www.youtube.com/playlist?list=${list}` }, raw);
+  }
+  assert.equal(canon("youtube", `https://www.youtube.com/playlist?list=${list}`, "Playlist").label, "Playlist");
+  assert.ok(canon("youtube", "https://www.youtube.com/playlist?list=short").error);
+});
+
+test("several videos keep their order through the form and back", () => {
+  const topic = {
+    links: [
+      { kind: "drive", url: "https://drive.google.com/file/d/1A/view", label: "Slides" },
+      { kind: "drive", url: "https://drive.google.com/file/d/1B/view", label: "Audio" },
+      { kind: "youtube", url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ", label: "Pulse" },
+      { kind: "youtube", url: "https://www.youtube.com/watch?v=aaaaaaaaaaa", label: "Peripheral pulsations" },
+      { kind: "youtube", url: "https://www.youtube.com/playlist?list=PL9sl5svK5YJsKJn3GBSAwouOZWyDTSRMX", label: "Playlist" }
+    ]
+  };
+  const { slots, extras } = app.topicLinkSlots(topic);
+  assert.deepEqual(plain(extras), []);
+  assert.deepEqual(plain(slots.youtube.map(link => link.label)), ["Pulse", "Peripheral pulsations", "Playlist"]);
+  const back = plain(app.topicLinksFromSlots(slots, extras));
+  assert.deepEqual(back.map(link => link.kind), ["drive", "drive", "youtube", "youtube", "youtube"]);
+  assert.deepEqual(back.slice(2).map(link => link.label), ["Pulse", "Peripheral pulsations", "Playlist"]);
 });
 
 test("a name is kept, trimmed, and capped", () => {
@@ -137,7 +169,8 @@ test("the form boxes take the four old columns and the two plain links", () => {
   assert.equal(slots.driveAudio.url, "https://drive.google.com/file/d/1B/view");
   assert.equal(slots.telegramLecture.url, "https://t.me/rxflowinfographics/266");
   assert.equal(slots.telegramAudio.url, "https://t.me/rxflowinfographics/267");
-  assert.equal(slots.youtube.url, "https://www.youtube.com/watch?v=dQw4w9WgXcQ");
+  assert.equal(slots.youtube.length, 1);
+  assert.equal(slots.youtube[0].url, "https://www.youtube.com/watch?v=dQw4w9WgXcQ");
   assert.equal(slots.sharepoint.url, "https://mustedueg.sharepoint.com/:v:/s/x/IQ");
   assert.deepEqual(plain(app.topicLinksFromSlots(slots, extras).map(link => link.kind)),
     ["drive", "telegram", "drive", "telegram", "youtube", "sharepoint"]);
