@@ -396,12 +396,23 @@ function splitSetParts(questions) {
         key: `part-${index}`,
         index,
         label: `Part ${index}`,
-        range: `Q${questionStart}–Q${questionEnd}`,
+        // The range is the paper's own numbering, so a part reads the same here
+        // as it does on the card: questions dropped from a set leave a gap in
+        // the paper and the range follows it.
+        range: partRange(partQuestions, questionStart, questionEnd),
         questionStart,
         questionEnd,
         questions: partQuestions,
       };
     });
+}
+
+function partRange(partQuestions, fallbackStart, fallbackEnd) {
+  const numbers = partQuestions.map(question => (Number.isInteger(question?.paperNumber) ? question.paperNumber : null));
+  if (numbers.every(number => number !== null)) {
+    return `Q${Math.min(...numbers)}–Q${Math.max(...numbers)}`;
+  }
+  return `Q${fallbackStart}–Q${fallbackEnd}`;
 }
 
 function setChipLabel(kind, year) {
