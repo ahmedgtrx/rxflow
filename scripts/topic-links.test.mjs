@@ -156,3 +156,11 @@ test("removing every link clears the older columns instead of restoring them", (
   assert.equal(row.telegram_url, null);
   assert.deepEqual(plain(row.links), []);
 });
+
+test("a new topic asks for its link rows before the topic exists", () => {
+  // The Add topic control opens the form with no topic at all. Reading its
+  // links must give an empty list, not throw, or the form never opens.
+  assert.deepEqual(plain(app.topicLinks(null)), []);
+  assert.deepEqual(plain(app.topicLinks(undefined)), []);
+  assert.deepEqual(plain(app.topicLinks({})), []);
+});
