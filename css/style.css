@@ -674,6 +674,15 @@ a.segment-button {
 .mcq-feedback.is-incorrect .mcq-verdict { color: var(--error); }
 .mcq-feedback.is-incorrect .mcq-verdict-icon { background-color: var(--answer-bad-fill); }
 .mcq-explanation { flex: 1 1 100%; color: var(--text); font-size: .98rem; }
+/* With no explanation there is nothing to draw: the verdict above is for screen
+   readers only and the answer rows already say which answer was which. */
+.mcq-feedback:not(:has(.mcq-explanation)) {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+}
 
 /* The end of a part: where they ended, and the way on to the next part of the
    same set. The panel only shows when there is a next part, so the last part

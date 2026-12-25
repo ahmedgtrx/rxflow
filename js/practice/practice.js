@@ -230,14 +230,14 @@ function renderQuestion(question, index, session) {
     const hasKey = Boolean(question.correctOptionId);
     const correct = hasKey && value === question.correctOptionId;
     const explanation = explanationText(question);
-    // The verdict is its own line now: a round icon, the word at heading weight,
-    // and the reason under it. It used to be the card's smallest grey type, which
-    // is why a student could answer and still not see which answer was which.
+    // The rows carry the verdict, so the line itself is announced to screen
+    // readers and not drawn. Only an explanation, when the question has one,
+    // takes visible space under the options.
     feedback.replaceChildren();
     feedback.className = "mcq-feedback";
     if (hasKey) {
       const verdict = document.createElement("span");
-      verdict.className = "mcq-verdict";
+      verdict.className = "mcq-verdict sr-only";
       const icon = createTextElement("span", correct ? "✓" : "✗");
       icon.className = "mcq-verdict-icon";
       icon.setAttribute("aria-hidden", "true");
