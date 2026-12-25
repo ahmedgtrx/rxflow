@@ -24801,5 +24801,2315 @@ window.practiceQuestions = [
       "size": 25
     },
     "paperNumber": 53
+  },
+  {
+    "id": "kasr08q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Components of biophysical profile include all of the following, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal movement."
+      },
+      {
+        "id": "b",
+        "text": "Placental grading."
+      },
+      {
+        "id": "c",
+        "text": "Fetal tone."
+      },
+      {
+        "id": "d",
+        "text": "Fetal breathing movement."
+      },
+      {
+        "id": "e",
+        "text": "Amniotic fluid volume assessment."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr08q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "The most important parameter studied in biophysical profile (BPP) to assess fetal wellbeing:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal tone."
+      },
+      {
+        "id": "b",
+        "text": "Non stress test."
+      },
+      {
+        "id": "c",
+        "text": "Placental grading."
+      },
+      {
+        "id": "d",
+        "text": "Fetal umbilical artery blood flow."
+      },
+      {
+        "id": "e",
+        "text": "Amniotic fluid index."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr08q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Functions of amniotic fluid include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Protection from trauma."
+      },
+      {
+        "id": "b",
+        "text": "Thermal regulation."
+      },
+      {
+        "id": "c",
+        "text": "Excretory medium."
+      },
+      {
+        "id": "d",
+        "text": "Fetal lung distension."
+      },
+      {
+        "id": "e",
+        "text": "Fetal electrolyte balance."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr08q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Commonest cause of polyhydramnios is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anencephaly."
+      },
+      {
+        "id": "b",
+        "text": "Duodenal atresia."
+      },
+      {
+        "id": "c",
+        "text": "Idiopathic."
+      },
+      {
+        "id": "d",
+        "text": "Maternal diabetes."
+      },
+      {
+        "id": "e",
+        "text": "Twins."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr08q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Which of the following fetal anomalies is associated with polyhydramnios?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hydrocephalus."
+      },
+      {
+        "id": "b",
+        "text": "Anencephaly."
+      },
+      {
+        "id": "c",
+        "text": "Renal agenesis."
+      },
+      {
+        "id": "d",
+        "text": "Down syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Phocomelia."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr08q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "What is the commonest cause of oligohydramnios?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rupture of membranes."
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine placental insufficiency."
+      },
+      {
+        "id": "c",
+        "text": "Congenital renal diseases."
+      },
+      {
+        "id": "d",
+        "text": "Urethral valve in male fetus."
+      },
+      {
+        "id": "e",
+        "text": "Past date pregnancy."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr08q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Which of the following fetal anomalies is associated with oligohydramnios?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Esophageal atresia."
+      },
+      {
+        "id": "b",
+        "text": "Spina bifida."
+      },
+      {
+        "id": "c",
+        "text": "Congenital polycystic kidneys."
+      },
+      {
+        "id": "d",
+        "text": "Down syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Meningo-encephalocele."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr08q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Fetal caput succedaneum is characterized by which of the followings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It develops after labor."
+      },
+      {
+        "id": "b",
+        "text": "Well defined edges."
+      },
+      {
+        "id": "c",
+        "text": "Overlying more than one cranial bone."
+      },
+      {
+        "id": "d",
+        "text": "Overlying skin is always normal."
+      },
+      {
+        "id": "e",
+        "text": "Must be evacuated surgically within the first week."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr08q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Regarding caput succedaneum:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical caput occurs in dystocia due to cephalo-pelvic disproportion."
+      },
+      {
+        "id": "b",
+        "text": "Artificial caput develops after forceps delivery."
+      },
+      {
+        "id": "c",
+        "text": "It is localized to one cranial bone."
+      },
+      {
+        "id": "d",
+        "text": "Large caput may need surgical evacuation."
+      },
+      {
+        "id": "e",
+        "text": "It might give a false impression that head is descending."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr08q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Regarding cephalhematoma, all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is restricted to one cranial bone."
+      },
+      {
+        "id": "b",
+        "text": "Associated intracranial hemorrhage commonly occurs."
+      },
+      {
+        "id": "c",
+        "text": "Neonatal hyper-bilirubinemia with jaundice may occur."
+      },
+      {
+        "id": "d",
+        "text": "It presents at time of labor."
+      },
+      {
+        "id": "e",
+        "text": "It commonly resolves spontaneously after few weeks."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr08q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "The following fetal condition is commonly associated with low maternal serum alpha-fetoprotein:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hydrocephaly."
+      },
+      {
+        "id": "b",
+        "text": "Anencephaly."
+      },
+      {
+        "id": "c",
+        "text": "Major cardiac anomalies."
+      },
+      {
+        "id": "d",
+        "text": "Down's syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Inborn errors of metabolism."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr08q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "The following fetal congenital anomaly is associated with polyhydramnios:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Renal agenesis."
+      },
+      {
+        "id": "b",
+        "text": "Hydrocephaly."
+      },
+      {
+        "id": "c",
+        "text": "Anencephaly."
+      },
+      {
+        "id": "d",
+        "text": "Down's syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Diaphragmatic hernia."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr08q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "The following is commonly associated with symmetric intrauterine growth restriction:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A mother with untreated gestational diabetes."
+      },
+      {
+        "id": "b",
+        "text": "Grand multiparity."
+      },
+      {
+        "id": "c",
+        "text": "Preterm delivery."
+      },
+      {
+        "id": "d",
+        "text": "Rh incompatibility."
+      },
+      {
+        "id": "e",
+        "text": "Fetal anomalies."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr08q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Regarding intrauterine fetal restriction:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Symmetric type has better prognosis than asymmetric type."
+      },
+      {
+        "id": "b",
+        "text": "Fetal anomalies are more common in asymmetric type."
+      },
+      {
+        "id": "c",
+        "text": "In asymmetric type; brain growth is spared."
+      },
+      {
+        "id": "d",
+        "text": "In asymmetric type, the baby remains short statured later on."
+      },
+      {
+        "id": "e",
+        "text": "In symmetric type; oligohydramnios is the rule."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr08q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Reactive non stress test means:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal bradycardia in response to fetal movements."
+      },
+      {
+        "id": "b",
+        "text": "Fetal tachycardia in response to fetal movements."
+      },
+      {
+        "id": "c",
+        "text": "Fetal tachycardia in response to uterine contractions."
+      },
+      {
+        "id": "d",
+        "text": "Fetal bradycardia in response to uterine contractions."
+      },
+      {
+        "id": "e",
+        "text": "Fetal distress."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr08q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Reviewing a cardiotocograph (CTG) prior to induction of labor in a 39 weeks multipara; which of the following features is reassuring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The baseline heart rate is 100 beats per minute."
+      },
+      {
+        "id": "b",
+        "text": "The baseline variability is less than 5 beats per minute."
+      },
+      {
+        "id": "c",
+        "text": "An acceleration of 15 beats per minute for 15 seconds is present on the trace."
+      },
+      {
+        "id": "d",
+        "text": "There are no significant accelerations of the fetal heart on the 30-minute recording."
+      },
+      {
+        "id": "e",
+        "text": "The tocograph is picking up infrequent contractions of low intensity."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr08q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "During continuous monitoring of 1st stage of labor in a primipara with PROM, fetus had repeated attacks of deceleration that coincide with peak of uterine contractions and returns to normal with its end. How can you explain this pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "b",
+        "text": "Fetal congenital anomalies."
+      },
+      {
+        "id": "c",
+        "text": "Head compression during labor."
+      },
+      {
+        "id": "d",
+        "text": "Insignificant, as tracing should not be evaluated during contractions."
+      },
+      {
+        "id": "e",
+        "text": "Cord compression."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr08q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "A 21 years old primigravida, pregnant 39 weeks, presents with painful contractions every 3 minutes. PV: cervix is 5 cm dilated, 60% effaced, FHS: 130/minutes. Two hours later, PV: cervix is 6 cm dilated; 60% effaced with intact membranes and fetal head at 0 station. FHS shows deceleration with onset of uterine contractions and returns to normal at their end. Most appropriate next step in management:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe for another 2 hours."
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "c",
+        "text": "Cesarean delivery."
+      },
+      {
+        "id": "d",
+        "text": "Intravenous atropine."
+      },
+      {
+        "id": "e",
+        "text": "Artificial rupture of membranes."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr08q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "During continuous monitoring of early 1st stage of labor in a multipara; FHR dropped repeatedly to 80/minute with onset of uterine contractions and returns slowly to normal about 1 minute after end of contractions. How can you explain this pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Congenital heart block."
+      },
+      {
+        "id": "b",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "c",
+        "text": "Head compression during labor."
+      },
+      {
+        "id": "d",
+        "text": "Normal in late 1st stage."
+      },
+      {
+        "id": "e",
+        "text": "Cord compression."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr08q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "In the previous case: proper management should be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O2 mask and observe labor."
+      },
+      {
+        "id": "b",
+        "text": "Left lateral position of the mother and urgent CS."
+      },
+      {
+        "id": "c",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "d",
+        "text": "Epidural anesthesia."
+      },
+      {
+        "id": "e",
+        "text": "Tocolytics."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr08q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "During continuous monitoring of 1st stage of labor in a multipara; when the cervix is 8 cm dilated with intact membranes; the fetus in cephalic presentation; developed once deceleration with onset of uterine contractions that returned to normal 1 minute after its end. What is your suggested management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urgent CS."
+      },
+      {
+        "id": "b",
+        "text": "O2 mask and Trendlenberg position."
+      },
+      {
+        "id": "c",
+        "text": "Oxytocin."
+      },
+      {
+        "id": "d",
+        "text": "Rupture of membranes, continue monitoring and observe labor."
+      },
+      {
+        "id": "e",
+        "text": "Forceps application."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr08q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Repeated fetal decelerations unrelated to uterine contractions are due to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal head compression during labor."
+      },
+      {
+        "id": "b",
+        "text": "Acute fetal distress."
+      },
+      {
+        "id": "c",
+        "text": "Cord compression."
+      },
+      {
+        "id": "d",
+        "text": "Cord prolapse."
+      },
+      {
+        "id": "e",
+        "text": "Epidural anesthesia."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr08q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Immediate therapy for infants with suspected meconium aspiration should be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Surfactant."
+      },
+      {
+        "id": "b",
+        "text": "Corticosteroids."
+      },
+      {
+        "id": "c",
+        "text": "Antibiotics."
+      },
+      {
+        "id": "d",
+        "text": "Clearing of the airway."
+      },
+      {
+        "id": "e",
+        "text": "Oxygen mask."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr08q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "A 25 years old, 3rdG P2 with previous vaginal deliveries, presents at 36 weeks gestation with diminished fetal movements. PV examination reveals closed, formed and posterior cervix. Fetus is cephalic -1 station. How can you manage this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance as subjective perception of fetal movement is insignificant."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal misoprostol."
+      },
+      {
+        "id": "c",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "d",
+        "text": "Fetal scalp PH."
+      },
+      {
+        "id": "e",
+        "text": "Fetal biophysical profile."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr08q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Regarding the previous case: After 10 days, she returns with fluid leak from the vagina and vague abdominal discomfort. Examination is the same. How would you proceed with her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cesarean section."
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "c",
+        "text": "Vaginal prostaglandins."
+      },
+      {
+        "id": "d",
+        "text": "Artificial rupture of membranes."
+      },
+      {
+        "id": "e",
+        "text": "Check fetal lung maturation before making an action."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr09q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "The commonly used type of cesarean section incision is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lower segment transverse incision."
+      },
+      {
+        "id": "b",
+        "text": "Lower segment vertical incision."
+      },
+      {
+        "id": "c",
+        "text": "Upper segment transverse incision."
+      },
+      {
+        "id": "d",
+        "text": "Upper segment vertical incision."
+      },
+      {
+        "id": "e",
+        "text": "T-shaped incision."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr09q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Vacuum assisted delivery is used in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preterm fetus."
+      },
+      {
+        "id": "b",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "c",
+        "text": "Fetal death."
+      },
+      {
+        "id": "d",
+        "text": "Occipito-posterior malposition."
+      },
+      {
+        "id": "e",
+        "text": "Aftercoming head of breech presentation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr09q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Vaginal birth after cesarean section (VBAC) is indicated in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Previous upper segment C.S."
+      },
+      {
+        "id": "b",
+        "text": "Previous repeated lower segment C.S."
+      },
+      {
+        "id": "c",
+        "text": "Previous CS due to malpresentation."
+      },
+      {
+        "id": "d",
+        "text": "Non vertex presentation in current pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Current twin pregnancy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr09q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "The commonest indication for cesarean section is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repeat cesarean section."
+      },
+      {
+        "id": "b",
+        "text": "Contracted pelvis."
+      },
+      {
+        "id": "c",
+        "text": "Oversized fetus."
+      },
+      {
+        "id": "d",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "e",
+        "text": "Malpresentations."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr09q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Advantages of lower segment CS over upper segment ones include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Easier fetal extraction."
+      },
+      {
+        "id": "b",
+        "text": "Less risk of bladder injury."
+      },
+      {
+        "id": "c",
+        "text": "Less risk of uterine atony."
+      },
+      {
+        "id": "d",
+        "text": "Less risk of rupture in subsequent pregnancies."
+      },
+      {
+        "id": "e",
+        "text": "Easier to deal with placenta percreta."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr09q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Indications of upper segment CS include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placenta previa reaching the cervix."
+      },
+      {
+        "id": "b",
+        "text": "Suspect of pathologically adherent placenta."
+      },
+      {
+        "id": "c",
+        "text": "Transverse lie."
+      },
+      {
+        "id": "d",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "e",
+        "text": "Fundal uterine myoma to allow concomitant myomectomy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr09q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Indications of cesarean hysterectomy include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "As a method of contraception in elderly multiparous woman."
+      },
+      {
+        "id": "b",
+        "text": "Cases with atypical cells on cervical Pap smear done during pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Cases with dehiscent previous CS scar."
+      },
+      {
+        "id": "d",
+        "text": "Pathological retraction ring."
+      },
+      {
+        "id": "e",
+        "text": "Uncontrolled post-partum hemorrhage."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr09q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "In a trial for VBAC, the most important warning sign of impending scar dehiscence:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early rupture of membranes."
+      },
+      {
+        "id": "b",
+        "text": "Increased fetal movements."
+      },
+      {
+        "id": "c",
+        "text": "Increased frequency of uterine contractions."
+      },
+      {
+        "id": "d",
+        "text": "Vaginal bleeding."
+      },
+      {
+        "id": "e",
+        "text": "Rapid progress of labor."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr09q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Therapeutic abortion in early pregnancy is indicated in all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uncontrolled cardiac cases with heart failure before pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Maternal estrogen dependant malignancy."
+      },
+      {
+        "id": "c",
+        "text": "Molar pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Blighted ovum."
+      },
+      {
+        "id": "e",
+        "text": "Unplanned pregnancy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr09q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Complications of surgical evacuation include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine perforation."
+      },
+      {
+        "id": "b",
+        "text": "Retained products."
+      },
+      {
+        "id": "c",
+        "text": "Intrauterine infection."
+      },
+      {
+        "id": "d",
+        "text": "Intrauterine synechia (Asherman syndrome)."
+      },
+      {
+        "id": "e",
+        "text": "Amniotic fluid embolism."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr09q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "A Surgical evacuation was done for a primigravida with a missed abortion of 10 weeks. One day later, she presents with lower abdominal discomfort. Patient is vitally stable with mild tenderness and rebound tenderness on suprapubic area. TVS shows an empty uterus, free adnexae and mild fluid collection in Douglas pouch. Most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bowel perforation."
+      },
+      {
+        "id": "b",
+        "text": "Endometritis."
+      },
+      {
+        "id": "c",
+        "text": "Endometrial cancer."
+      },
+      {
+        "id": "d",
+        "text": "Acute PID."
+      },
+      {
+        "id": "e",
+        "text": "Uterine perforation."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr09q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Regarding the previous case; what is the most suitable management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate laparotomy."
+      },
+      {
+        "id": "b",
+        "text": "Antibiotics and observation."
+      },
+      {
+        "id": "c",
+        "text": "Diagnostic laparoscopy."
+      },
+      {
+        "id": "d",
+        "text": "Exploratory laparotomy."
+      },
+      {
+        "id": "e",
+        "text": "Culdocenteses."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr09q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Regarding episiotomy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prevents irregular perineal tears."
+      },
+      {
+        "id": "b",
+        "text": "Prevents subsequent genital prolapse."
+      },
+      {
+        "id": "c",
+        "text": "Facilitates delivery in obstructed labor."
+      },
+      {
+        "id": "d",
+        "text": "Overcomes contracted pelvic outlet."
+      },
+      {
+        "id": "e",
+        "text": "Routinely done in primipara."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr09q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Timing of episiotomy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "When the presenting part reaches the ischial spines."
+      },
+      {
+        "id": "b",
+        "text": "With full flexion of the fetal head."
+      },
+      {
+        "id": "c",
+        "text": "With maximum stretch of the perineum."
+      },
+      {
+        "id": "d",
+        "text": "After head crowning and before external rotation."
+      },
+      {
+        "id": "e",
+        "text": "Should be done in between uterine contractions."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr09q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Advantages of medio-lateral episiotomy over median ones include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Less extension to anal sphincter."
+      },
+      {
+        "id": "b",
+        "text": "Less blood loss."
+      },
+      {
+        "id": "c",
+        "text": "Easier repair."
+      },
+      {
+        "id": "d",
+        "text": "Less wound contamination."
+      },
+      {
+        "id": "e",
+        "text": "More cosmetic."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr10q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "PROM",
+    "subtopic": "PROM",
+    "question": "A 32 weeks primigravida presents with some fluid escape from the vagina with vulval wetness. All the following may be a cause EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urine."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal infection."
+      },
+      {
+        "id": "c",
+        "text": "Hind water rupture of membranes."
+      },
+      {
+        "id": "d",
+        "text": "Excess normal cervical secretions (true leucorrhea)."
+      },
+      {
+        "id": "e",
+        "text": "Placenta previa covering the cervix."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "PROM",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr10q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "PROM",
+    "subtopic": "PROM",
+    "question": "In a conservative management of cases with premature rupture of membranes (PROM):",
+    "options": [
+      {
+        "id": "a",
+        "text": "It should continue so long no offensive vaginal discharge."
+      },
+      {
+        "id": "b",
+        "text": "Spontaneous labor pains are unlikely to occur in near term pregnancies."
+      },
+      {
+        "id": "c",
+        "text": "Tocolytics should be initiated."
+      },
+      {
+        "id": "d",
+        "text": "Antibiotics and corticosteroids should be given."
+      },
+      {
+        "id": "e",
+        "text": "Pregnancy is preferably terminated by cesarean section."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "PROM",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr10q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "PROM",
+    "subtopic": "PROM",
+    "question": "All the following are possible complications of prolonged rupture of membranes during pregnancy EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preterm delivery."
+      },
+      {
+        "id": "b",
+        "text": "Chorioamnionitis."
+      },
+      {
+        "id": "c",
+        "text": "Fetal lung hypoplasia."
+      },
+      {
+        "id": "d",
+        "text": "Amniotic band syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Hypertensive disorders with pregnancy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "PROM",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr10q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "PROM",
+    "subtopic": "PROM",
+    "question": "A 30 years old G3P2 with previous myomectomy, at 20 weeks gestation, presents with gush of fluid 1 week ago with no pains. Ultrasound revealed AFI of 1 cm. Temperature is 37.5 C, TLC is 18000. The fetus is living by ultrasound. How would you manage this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vaginal misoprostol."
+      },
+      {
+        "id": "b",
+        "text": "Hysterotomy."
+      },
+      {
+        "id": "c",
+        "text": "Emergency cerclage."
+      },
+      {
+        "id": "d",
+        "text": "Antibiotics and follow up."
+      },
+      {
+        "id": "e",
+        "text": "Non stress test (NST)."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "PROM",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr10q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "PROM",
+    "subtopic": "PROM",
+    "question": "Regarding the previous case: Expected complications for this fluid leak include?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Septic shock."
+      },
+      {
+        "id": "b",
+        "text": "Hypovolemic shock."
+      },
+      {
+        "id": "c",
+        "text": "Spontaneous scar dehiscence."
+      },
+      {
+        "id": "d",
+        "text": "Amniotic fluid embolism."
+      },
+      {
+        "id": "e",
+        "text": "Accidental hemorrhage."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "PROM",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr11q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "One week after delivery; the uterus should be felt at:",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 2 fingers above the umbilicus."
+      },
+      {
+        "id": "b",
+        "text": "At lower border of the umbilicus."
+      },
+      {
+        "id": "c",
+        "text": "Midway between the umbilicus and symphysis pubis."
+      },
+      {
+        "id": "d",
+        "text": "Just above the symphysis pubis."
+      },
+      {
+        "id": "e",
+        "text": "Just below the symphysis pubis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr11q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "Regarding post-natal instructions; all the followings are correct EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early ambulation is encouraged."
+      },
+      {
+        "id": "b",
+        "text": "Kegel's exercise can be started soon after vaginal delivery."
+      },
+      {
+        "id": "c",
+        "text": "Stop heparin if was used during pregnancy for prevention of DVT."
+      },
+      {
+        "id": "d",
+        "text": "Encourage repeated prone position."
+      },
+      {
+        "id": "e",
+        "text": "Abdominal binder is not mandatory."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr11q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "The most common cause of puerperal pyrexia is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Puerperal sepsis."
+      },
+      {
+        "id": "b",
+        "text": "Breast engorgement."
+      },
+      {
+        "id": "c",
+        "text": "Respiratory tract infection."
+      },
+      {
+        "id": "d",
+        "text": "Urinary tract infection."
+      },
+      {
+        "id": "e",
+        "text": "Deep vein thrombosis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr11q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "A primipara presented 1 week after delivery with a temperature of 39c, marked breast engorgement and pain during lactation. What do you suggest for her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Suppression of lactation."
+      },
+      {
+        "id": "b",
+        "text": "Wait for spontaneous resolution with proper breast support."
+      },
+      {
+        "id": "c",
+        "text": "Investigate other causes for puerperal pyrexia."
+      },
+      {
+        "id": "d",
+        "text": "Antibiotics, cold foment and encourage breast evacuation."
+      },
+      {
+        "id": "e",
+        "text": "Breast ultrasound should be performed 1st to evaluate."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr11q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "Investigations for a case of puerperal pyrexia may include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Swabs from vagina and cervix for culture and antibiotic sensitivity."
+      },
+      {
+        "id": "b",
+        "text": "Urine analysis."
+      },
+      {
+        "id": "c",
+        "text": "Pelvic ultrasound."
+      },
+      {
+        "id": "d",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "e",
+        "text": "CT chest."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr11q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "Causes of puerperal sepsis include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chest infection during puerperium."
+      },
+      {
+        "id": "b",
+        "text": "Endometritis."
+      },
+      {
+        "id": "c",
+        "text": "Mastitis."
+      },
+      {
+        "id": "d",
+        "text": "Severe diarrhea."
+      },
+      {
+        "id": "e",
+        "text": "Meningitis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr11q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "Predisposing factors for puerperal sepsis include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal diabetes."
+      },
+      {
+        "id": "b",
+        "text": "Premature rupture of membranes."
+      },
+      {
+        "id": "c",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "d",
+        "text": "Prolonged labor."
+      },
+      {
+        "id": "e",
+        "text": "Retained parts of placenta or membranes."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr11q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "A bloody lochia persisting for 2 weeks after delivery denotes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterus subinvolution."
+      },
+      {
+        "id": "b",
+        "text": "Puerperal infection."
+      },
+      {
+        "id": "c",
+        "text": "Hidden genital tract laceration."
+      },
+      {
+        "id": "d",
+        "text": "Choriocarcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Cervical erosion."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr11q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "In which of the following conditions lactation may be suppressed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mastitis."
+      },
+      {
+        "id": "b",
+        "text": "Uncontrolled diabetes."
+      },
+      {
+        "id": "c",
+        "text": "Mother's abdominal colics associating lactation."
+      },
+      {
+        "id": "d",
+        "text": "Preterm baby."
+      },
+      {
+        "id": "e",
+        "text": "Baby with cleft palate."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr11q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "Post-partum baby blues are characterized by all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dramatic drop of hormonal level after labor may be an etiological factor."
+      },
+      {
+        "id": "b",
+        "text": "Mood swings, anxiety and insomnia that develop after labor."
+      },
+      {
+        "id": "c",
+        "text": "Usually self-limited during 1st 2 weeks postpartum."
+      },
+      {
+        "id": "d",
+        "text": "The mother usually can take care of her baby."
+      },
+      {
+        "id": "e",
+        "text": "Panic attacks, hallucinations usually develop."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
   }
 ];
