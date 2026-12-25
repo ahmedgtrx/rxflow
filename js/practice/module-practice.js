@@ -512,3 +512,4 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
 
   showFeed();
 }
+
