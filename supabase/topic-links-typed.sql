@@ -22,6 +22,9 @@ create table if not exists public.news_topics_links_backup as
 select id, semester, sheet_url, sheet_label, audio_url, telegram_sheet_url, telegram_url, now() as snapshot_at
   from public.news_topics;
 
+-- The snapshot is for the database, not for the site: no policy, no API read.
+alter table public.news_topics_links_backup enable row level security;
+
 -- 2. The list.
 alter table public.news_topics add column if not exists links jsonb not null default '[]'::jsonb;
 
