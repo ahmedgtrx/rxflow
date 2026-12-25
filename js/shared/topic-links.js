@@ -113,6 +113,24 @@ function canonicalTopicLink(kind, raw, label = "") {
   };
 }
 
+// The kind a pasted address belongs to, decided by its host alone. The admin
+// form uses it to put a link in the box that owns it, whatever box it was
+// pasted into. Empty when no link type owns that host.
+function topicLinkKindOfUrl(raw) {
+  const text = String(raw ?? "").trim();
+  if (!text || /\s/.test(text)) return "";
+  const withScheme = /^[a-z][a-z0-9+.-]*:/i.test(text) ? text : "https://" + text;
+  let url;
+  try {
+    url = new URL(withScheme);
+  } catch {
+    return "";
+  }
+  if (url.protocol !== "http:" && url.protocol !== "https:") return "";
+  const host = url.hostname.toLowerCase().replace(/^www\./, "");
+  return TOPIC_LINK_KINDS.find(kind => topicLinkHostAllowed(kind, host)) ?? "";
+}
+
 // Stored entries, cleaned without being judged: a link that was saved before
 // the allowlist existed still has to render for the student who has it.
 function topicLinksNormalise(list) {
