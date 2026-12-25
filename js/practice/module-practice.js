@@ -204,10 +204,9 @@ function createSetCard(collection, moduleTitle, onOpen) {
   head.className = "set-card-head";
   name.className = "set-card-name";
   meta.className = "set-card-meta";
+  count.className = "set-card-count";
   progress.className = "set-card-progress";
   head.append(name);
-  const chip = createCollectionChip(collection);
-  if (chip) head.append(chip);
   if (done) {
     card.classList.add("is-done");
     const check = createTextElement("span", "✓");
@@ -215,8 +214,12 @@ function createSetCard(collection, moduleTitle, onOpen) {
     check.setAttribute("aria-label", "Finished");
     head.append(check);
   }
-  meta.append(count, progress);
-  card.append(head, meta);
+  // The chip sits with the count, not beside the name: real set names are long,
+  // and a chip on the first line broke them into short ragged rows.
+  const chip = createCollectionChip(collection);
+  if (chip) meta.append(chip);
+  meta.append(count);
+  card.append(head, meta, progress);
   if (answered) {
     const bar = document.createElement("span");
     const fill = document.createElement("span");
