@@ -228,81 +228,96 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
   }
 
   // ---- Topic links ----------------------------------------------------------
-  // One control: pick the type, paste the address, add. Each added link stays
-  // an editable row so a typo is fixed before saving, and the address is
-  // canonicalised on the way in so the page only ever sees one shape of it.
-  function linkKindSelect(value) {
-    const select = document.createElement("select");
-    select.name = "linkKind";
-    select.setAttribute("aria-label", "Link type");
-    for (const kind of TOPIC_LINK_KINDS) {
-      const option = document.createElement("option");
-      option.value = kind;
-      option.textContent = TOPIC_LINK_NAMES[kind];
-      select.append(option);
+  // YouTube and SharePoint are single optional boxes. Drive and Telegram are a
+  // switch: whichever is lit shows that source's lecture link and audio link,
+  // which is the shape the form had before links had a type.
+  function selectSource(form, source) {
+    for (const button of form.querySelectorAll("button[data-source]")) {
+      button.setAttribute("aria-pressed", String(button.dataset.source === source));
     }
-    select.value = topicLinkKind(value) || "drive";
-    return select;
+    for (const panel of form.querySelectorAll(".admin-source-panel")) {
+      panel.hidden = panel.dataset.source !== source;
+    }
   }
 
-  function linkRow(entry = {}) {
-    const row = adminEl("div", "admin-link-row");
-    const kind = linkKindSelect(entry.kind);
-    const url = adminInput("linkUrl", "text", "https://...");
-    url.inputMode = "url";
-    url.setAttribute("aria-label", "Link address");
-    url.value = entry.url ?? "";
-    const label = adminInput("linkLabel", "text", "Name");
-    label.setAttribute("aria-label", "Link name (optional)");
-    label.value = entry.label ?? "";
-    const remove = adminButton("Remove", "admin-button admin-button-danger", () => row.remove());
-    row.append(kind, url, label, remove);
-    return row;
+  function linkField(name, label, placeholder) {
+    const input = adminInput(name, "text", placeholder);
+    input.inputMode = "url";
+    return adminField(label, input);
   }
 
-  function linkEditor(form) {
+  function linkFields() {
     const box = adminEl("div", "admin-links");
-    const list = adminEl("div", "admin-link-list");
-    const adder = adminEl("div", "admin-link-add");
-    const kind = linkKindSelect("drive");
-    kind.name = "newLinkKind";
-    const url = adminInput("newLinkUrl", "text", "https://drive.google.com/... or a YouTube video");
-    url.inputMode = "url";
-    url.setAttribute("aria-label", "New link address");
-    const add = adminButton("Add link", "admin-button", () => {
-      const result = canonicalTopicLink(kind.value, url.value);
-      if (result.error) {
-        formSay(form, result.error, true);
-        url.focus();
-        return;
-      }
-      formSay(form, "");
-      list.append(linkRow(result));
-      url.value = "";
-      url.focus();
-    });
-    add.type = "button";
-    adder.append(kind, url, add);
-    box.append(list, adder);
+    const sources = adminEl("div", "admin-sources");
+    sources.setAttribute("role", "group");
+    sources.setAttribute("aria-label", "Link source");
+    for (const [source, label] of [["drive", "Google Drive"], ["telegram", "Telegram"]]) {
+      const button = adminButton(label, "admin-button", () => selectSource(box.closest("form"), source));
+      button.dataset.source = source;
+      button.prepend(topicIcon(source));
+      sources.append(button);
+    }
+    const panel = (source, prefix) => {
+      const node = adminEl("div", "admin-source-panel");
+      node.dataset.source = source;
+      node.append(
+        linkField(source + "LectureUrl", prefix + " lecture link", "https://..."),
+        linkField(source + "AudioUrl", prefix + " audio link", "https://...")
+      );
+      return node;
+    };
+    box.append(
+      linkField("youtubeUrl", "YouTube link (optional)", "https://www.youtube.com/watch?v=..."),
+      linkField("sharepointUrl", "SharePoint link (optional)", "https://...sharepoint.com/..."),
+      sources,
+      panel("drive", "Google Drive"),
+      panel("telegram", "Telegram")
+    );
     return box;
   }
 
-  // Reads the rows back as stored links. A row left empty is a row not used.
-  function readLinkRows(form) {
-    const links = [];
-    const seen = new Set();
-    for (const row of form.querySelectorAll(".admin-link-row")) {
-      const raw = row.querySelector("[name=linkUrl]").value.trim();
-      if (!raw) continue;
-      const kind = row.querySelector("[name=linkKind]").value;
-      const label = row.querySelector("[name=linkLabel]").value.trim();
-      const result = canonicalTopicLink(kind, raw, label);
-      if (result.error) return { error: result.error, row };
-      if (seen.has(result.url)) continue;
-      seen.add(result.url);
-      links.push(result);
+  // The boxes are the slots. A link that fits none of them is held here and
+  // written back untouched.
+  let editingSlots = {};
+  let editingExtras = [];
+
+  function fillLinkFields(form, topic) {
+    const { slots, extras } = topicLinkSlots(topic);
+    editingSlots = slots;
+    editingExtras = extras;
+    for (const [name, key] of [["youtubeUrl", "youtube"], ["sharepointUrl", "sharepoint"],
+      ["driveLectureUrl", "driveLecture"], ["driveAudioUrl", "driveAudio"],
+      ["telegramLectureUrl", "telegramLecture"], ["telegramAudioUrl", "telegramAudio"]]) {
+      form.elements[name].value = slots[key]?.url ?? "";
     }
-    return { links };
+    selectSource(form, slots.driveLecture || slots.driveAudio ? "drive" : "telegram");
+  }
+
+  // Reads the boxes back. An empty box is a box not used. The word a link had
+  // is kept when its address did not change, so "Slides" stays "Slides".
+  function readLinkFields(form) {
+    const slots = {};
+    let failure = null;
+    const read = (key, kind, field, audio) => {
+      const raw = form.elements[field].value.trim();
+      if (!raw) return;
+      const previous = editingSlots[key];
+      const label = audio ? "Audio" : previous?.url === raw ? previous.label ?? "" : "";
+      const result = canonicalTopicLink(kind, raw, label);
+      if (result.error) {
+        failure ??= { error: result.error, field };
+        return;
+      }
+      slots[key] = result;
+    };
+    read("youtube", "youtube", "youtubeUrl", false);
+    read("sharepoint", "sharepoint", "sharepointUrl", false);
+    read("driveLecture", "drive", "driveLectureUrl", false);
+    read("driveAudio", "drive", "driveAudioUrl", true);
+    read("telegramLecture", "telegram", "telegramLectureUrl", false);
+    read("telegramAudio", "telegram", "telegramAudioUrl", true);
+    if (failure) return failure;
+    return { links: topicLinksFromSlots(slots, editingExtras) };
   }
 
   function buildTopicForm() {
@@ -322,7 +337,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     form.append(
       adminField("Note (optional)", note),
       adminEl("span", "admin-field-label", "Links"),
-      linkEditor(form)
+      linkFields()
     );
     appendActions(form, "Save topic", closeTopicForm);
     // Reveal the first invalid field before the browser tries to focus it.
@@ -338,7 +353,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       ? { subjectId: topic.subjectId, branch: topic.branch ?? null, kind: topic.kind }
       : target ?? topicTarget;
     populateForm(topicForm, topic, ["lectureDate", "note"]);
-    topicForm.querySelector(".admin-link-list").replaceChildren(...topicLinks(topic).map(entry => linkRow(entry)));
+    fillLinkFields(topicForm, topic);
     selectStatus(topicForm, topic?.status ?? "covered");
     (before ?? topicFormHome).before(topicForm);
     showForm(topicForm, "topic", topic);
@@ -366,10 +381,10 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       formSay(form, "This section has no subject to file the topic under.", true);
       return;
     }
-    const links = readLinkRows(form);
+    const links = readLinkFields(form);
     if (links.error) {
       formSay(form, links.error, true);
-      links.row.querySelector("[name=linkUrl]").focus();
+      form.elements[links.field].focus();
       return;
     }
     // Everything the simple form does not ask about is kept from the topic
