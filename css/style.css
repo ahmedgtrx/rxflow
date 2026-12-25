@@ -477,14 +477,17 @@ a.segment-button {
 }
 
 .mcq-badge {
-    display: block;
-    width: fit-content;
-    margin-inline-start: auto;
-    padding: 3px 8px;
+    display: inline-block;
+    width: auto;
+    margin: 0 0 8px;
+    padding: 2px 8px;
     border: 1px solid var(--line);
-    border-radius: 12px;
-    color: var(--highlight);
-    font-size: 0.8rem;
+    border-radius: 999px;
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    line-height: 1.5;
 }
 
 .mcq-question label {
@@ -511,6 +514,33 @@ a.segment-button {
     color: var(--error);
     background-color: color-mix(in srgb, var(--error) 7%, var(--surface));
 }
+/* Once the answer is out, the pick's own tint stops competing with the verdict:
+   only the right answer keeps a green outline, and a wrong pick is outlined red
+   and marked with a cross. When the pick was right, one box is outlined. */
+.mcq-question.answered label:has(input:checked) {
+    border-color: var(--line);
+    background-color: var(--inset);
+}
+.mcq-question.answered label.answer-correct,
+.mcq-question.answered label.answer-correct:has(input:checked) {
+    border-color: var(--success);
+    color: var(--success);
+    background-color: color-mix(in srgb, var(--success) 9%, var(--surface));
+}
+.mcq-question.answered label.answer-incorrect,
+.mcq-question.answered label.answer-incorrect:has(input:checked) {
+    border-color: var(--error);
+    color: var(--error);
+    background-color: color-mix(in srgb, var(--error) 9%, var(--surface));
+}
+.mcq-question.answered label.answer-correct::after,
+.mcq-question.answered label.answer-incorrect::after {
+    margin-inline-start: auto;
+    padding-inline-start: 8px;
+    font-weight: 700;
+}
+.mcq-question.answered label.answer-correct::after { content: "✓"; }
+.mcq-question.answered label.answer-incorrect::after { content: "✗"; }
 .mcq-question .primary-button { margin-top: 14px; }
 .mcq-feedback { margin: 0; }
 .mcq-feedback:not(:empty) {
