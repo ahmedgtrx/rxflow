@@ -23,11 +23,19 @@ function topicFromRow(row) {
     audioUrl: telegramAudio ? "" : row.audio_url ?? "",
     telegramSheetUrl: telegramSheet ? row.sheet_url : row.telegram_sheet_url ?? "",
     telegramUrl: telegramAudio ? row.audio_url : row.telegram_url ?? "",
+    links: topicLinksNormalise(row.links),
     position: row.position ?? 0
   };
 }
 
 function topicToRow(topic, semester) {
+  // The typed list wins when it has anything in it. The older columns are then
+  // written from it, so one save keeps both shapes saying the same thing.
+  const typed = topicLinksNormalise(topic.links);
+  const links = typed.length ? typed : topicLinksFromLegacy(topic);
+  const ofKind = kind => links.filter(link => link.kind === kind);
+  const drive = ofKind("drive");
+  const telegram = ofKind("telegram");
   return {
     id: topic.id,
     ...(topicStatusAvailable && {
@@ -42,11 +50,12 @@ function topicToRow(topic, semester) {
     lecture_id: topic.lectureId === topic.id ? null : topic.lectureId || null,
     title: String(topic.title ?? "").trim(),
     note: topic.note || null,
-    sheet_url: topic.sheetUrl || (!telegramSheetsAvailable && topic.telegramSheetUrl) || null,
-    sheet_label: topic.sheetLabel || null,
-    audio_url: topic.audioUrl || null,
-    ...(telegramSheetsAvailable && { telegram_sheet_url: topic.telegramSheetUrl || null }),
-    telegram_url: topic.telegramUrl || null,
+    sheet_url: drive[0]?.url ?? null,
+    sheet_label: drive[0]?.label || null,
+    audio_url: drive[1]?.url ?? null,
+    ...(telegramSheetsAvailable && { telegram_sheet_url: telegram[0]?.url ?? null }),
+    telegram_url: telegram[1]?.url ?? null,
+    ...(typedLinksAvailable && { links }),
     position: Number.isFinite(topic.position) ? topic.position : 0,
     hidden: false,
     updated_at: new Date().toISOString()
@@ -88,10 +97,12 @@ function newsItemToRow(item, semester) {
 let topicStatusAvailable = true;
 let newsTagsAvailable = true;
 let telegramSheetsAvailable = true;
+let typedLinksAvailable = true;
 async function loadNewsFromStore(semester) {
   const [topics, items, imports] = await Promise.all([
     supabaseClient.from("news_topics")
       .select("id, kind, subject_id, lecture_id, title, note, sheet_url, sheet_label, audio_url, telegram_url, position"
+        + (typedLinksAvailable ? ", links" : "")
         + (topicStatusAvailable ? ", status, lecture_date" : "")
         + (telegramSheetsAvailable ? ", telegram_sheet_url" : "")
         + (newsTagsAvailable ? ", exam_scope, branch" : ""))
@@ -104,6 +115,10 @@ async function loadNewsFromStore(semester) {
   // Keep older installations readable until the bulletin schema is updated.
   if (topicStatusAvailable && topics.error?.code === "42703" && /status|lecture_date/.test(topics.error.message)) {
     topicStatusAvailable = false;
+    return loadNewsFromStore(semester);
+  }
+  if (typedLinksAvailable && topics.error?.code === "42703" && /\blinks\b/.test(topics.error.message)) {
+    typedLinksAvailable = false;
     return loadNewsFromStore(semester);
   }
   if (telegramSheetsAvailable && topics.error?.code === "42703" && topics.error.message.includes("telegram_sheet_url")) {
@@ -224,6 +239,9 @@ async function reorderTopics(semester, originalIds, orderedIds) {
 async function saveNewsTopic(topic, semester) {
   if (!topicStatusAvailable && topic.status === "upcoming") {
     throw new Error("Apply the Next Lecture database update and reload before announcing lectures.");
+  }
+  if (!typedLinksAvailable && topicLinks(topic).some(link => link.kind === "youtube")) {
+    throw new Error("Saving a YouTube link needs the topic links database update. Your changes are still here.");
   }
   if (!telegramSheetsAvailable && topic.telegramSheetUrl && topic.sheetUrl) {
     throw new Error("Saving both lecture links requires the topic links database update. Your changes are still here.");
