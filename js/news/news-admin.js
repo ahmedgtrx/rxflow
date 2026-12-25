@@ -175,16 +175,6 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
   }
 
   // ---- The topic form -------------------------------------------------------
-  // Keep both sets of inputs mounted so switching sources preserves drafts.
-  function selectSource(form, source) {
-    for (const button of form.querySelectorAll("button[data-source]")) {
-      button.setAttribute("aria-pressed", String(button.dataset.source === source));
-    }
-    for (const panel of form.querySelectorAll(".admin-source-panel")) {
-      panel.hidden = panel.dataset.source !== source;
-    }
-  }
-
   let topicTarget = { subjectId: "", branch: null, kind: "lecture" };
   let editingTopic = null;
 
@@ -237,6 +227,84 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     form.elements.lectureDate.disabled = status !== "upcoming";
   }
 
+  // ---- Topic links ----------------------------------------------------------
+  // One control: pick the type, paste the address, add. Each added link stays
+  // an editable row so a typo is fixed before saving, and the address is
+  // canonicalised on the way in so the page only ever sees one shape of it.
+  function linkKindSelect(value) {
+    const select = document.createElement("select");
+    select.name = "linkKind";
+    select.setAttribute("aria-label", "Link type");
+    for (const kind of TOPIC_LINK_KINDS) {
+      const option = document.createElement("option");
+      option.value = kind;
+      option.textContent = TOPIC_LINK_NAMES[kind];
+      select.append(option);
+    }
+    select.value = topicLinkKind(value) || "drive";
+    return select;
+  }
+
+  function linkRow(entry = {}) {
+    const row = adminEl("div", "admin-link-row");
+    const kind = linkKindSelect(entry.kind);
+    const url = adminInput("linkUrl", "text", "https://...");
+    url.inputMode = "url";
+    url.setAttribute("aria-label", "Link address");
+    url.value = entry.url ?? "";
+    const label = adminInput("linkLabel", "text", "Name");
+    label.setAttribute("aria-label", "Link name (optional)");
+    label.value = entry.label ?? "";
+    const remove = adminButton("Remove", "admin-button admin-button-danger", () => row.remove());
+    row.append(kind, url, label, remove);
+    return row;
+  }
+
+  function linkEditor(form) {
+    const box = adminEl("div", "admin-links");
+    const list = adminEl("div", "admin-link-list");
+    const adder = adminEl("div", "admin-link-add");
+    const kind = linkKindSelect("drive");
+    kind.name = "newLinkKind";
+    const url = adminInput("newLinkUrl", "text", "https://drive.google.com/... or a YouTube video");
+    url.inputMode = "url";
+    url.setAttribute("aria-label", "New link address");
+    const add = adminButton("Add link", "admin-button", () => {
+      const result = canonicalTopicLink(kind.value, url.value);
+      if (result.error) {
+        formSay(form, result.error, true);
+        url.focus();
+        return;
+      }
+      formSay(form, "");
+      list.append(linkRow(result));
+      url.value = "";
+      url.focus();
+    });
+    add.type = "button";
+    adder.append(kind, url, add);
+    box.append(list, adder);
+    return box;
+  }
+
+  // Reads the rows back as stored links. A row left empty is a row not used.
+  function readLinkRows(form) {
+    const links = [];
+    const seen = new Set();
+    for (const row of form.querySelectorAll(".admin-link-row")) {
+      const raw = row.querySelector("[name=linkUrl]").value.trim();
+      if (!raw) continue;
+      const kind = row.querySelector("[name=linkKind]").value;
+      const label = row.querySelector("[name=linkLabel]").value.trim();
+      const result = canonicalTopicLink(kind, raw, label);
+      if (result.error) return { error: result.error, row };
+      if (seen.has(result.url)) continue;
+      seen.add(result.url);
+      links.push(result);
+    }
+    return { links };
+  }
+
   function buildTopicForm() {
     const form = createForm("topic", "Thyroid, part 1", submitTopicForm);
     const choices = adminEl("div", "admin-sources");
@@ -251,27 +319,10 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     form.querySelector("h3").after(adminInput("status", "hidden"), choices,
       adminField("Lecture date (optional)", adminInput("lectureDate", "date")));
     const note = adminInput("note", "text", "Surgery · lecture 1 · lecture slides");
-    const sources = adminEl("div", "admin-sources");
-    sources.setAttribute("role", "group");
-    sources.setAttribute("aria-label", "Resource source");
-    function sourcePanel(source, label, placeholder, lectureName, audioName) {
-      const button = adminButton(label, "admin-button", () => selectSource(form, source));
-      button.dataset.source = source;
-      button.prepend(topicIcon(source));
-      sources.append(button);
-      const panel = adminEl("div", "admin-source-panel");
-      panel.dataset.source = source;
-      panel.append(
-        adminField(label + " lecture link", adminInput(lectureName, "url", placeholder)),
-        adminField(label + " audio link", adminInput(audioName, "url", placeholder))
-      );
-      return panel;
-    }
     form.append(
       adminField("Note (optional)", note),
-      sources,
-      sourcePanel("telegram", "Telegram", "https://t.me/...", "telegramSheetUrl", "telegramUrl"),
-      sourcePanel("drive", "Google Drive", "https://drive.google.com/...", "sheetUrl", "audioUrl")
+      adminEl("span", "admin-field-label", "Links"),
+      linkEditor(form)
     );
     appendActions(form, "Save topic", closeTopicForm);
     // Reveal the first invalid field before the browser tries to focus it.
@@ -286,10 +337,9 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     topicTarget = topic
       ? { subjectId: topic.subjectId, branch: topic.branch ?? null, kind: topic.kind }
       : target ?? topicTarget;
-    populateForm(topicForm, topic, ["lectureDate", "note", "sheetUrl", "audioUrl", "telegramSheetUrl", "telegramUrl"]);
+    populateForm(topicForm, topic, ["lectureDate", "note"]);
+    topicForm.querySelector(".admin-link-list").replaceChildren(...topicLinks(topic).map(entry => linkRow(entry)));
     selectStatus(topicForm, topic?.status ?? "covered");
-    const driveOnly = (topic?.sheetUrl || topic?.audioUrl) && !topic.telegramSheetUrl && !topic.telegramUrl;
-    selectSource(topicForm, driveOnly ? "drive" : "telegram");
     (before ?? topicFormHome).before(topicForm);
     showForm(topicForm, "topic", topic);
   }
@@ -304,8 +354,6 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     const form = event.currentTarget;
     const invalid = form.querySelector("input:invalid");
     if (invalid) {
-      const panel = invalid.closest(".admin-source-panel");
-      if (panel) selectSource(form, panel.dataset.source);
       invalid.reportValidity();
       return;
     }
@@ -318,8 +366,14 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       formSay(form, "This section has no subject to file the topic under.", true);
       return;
     }
+    const links = readLinkRows(form);
+    if (links.error) {
+      formSay(form, links.error, true);
+      links.row.querySelector("[name=linkUrl]").focus();
+      return;
+    }
     // Everything the simple form does not ask about is kept from the topic
-    // being edited, so an edit never drops its exam scope or extra links.
+    // being edited, so an edit never drops its exam scope.
     const topic = {
       ...editingTopic,
       id: editingTopic?.id ?? newId(semester, "admin"),
@@ -330,10 +384,14 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       branch: topicTarget.branch ?? "",
       title,
       note: form.elements.note.value.trim(),
-      sheetUrl: form.elements.sheetUrl.value.trim(),
-      audioUrl: form.elements.audioUrl.value.trim(),
-      telegramSheetUrl: form.elements.telegramSheetUrl.value.trim(),
-      telegramUrl: form.elements.telegramUrl.value.trim(),
+      // The typed list is the source now. The four older columns are written
+      // from it on save, so a removed link is not put back by them.
+      links: links.links,
+      sheetUrl: "",
+      sheetLabel: "",
+      audioUrl: "",
+      telegramSheetUrl: "",
+      telegramUrl: "",
       position: editingTopic?.position ?? nextPosition(getData().topics)
     };
 

@@ -19,6 +19,10 @@ const TOPIC_ICONS = {
     <path fill="#a9c6d8" d="M100.106 138.878l-2.733 29.046s-1.144 8.9 7.754 0 17.415-15.763 17.415-15.763"/>
     <path fill="#fff" d="M81.486 130.178 52.2 120.636s-3.5-1.42-2.373-4.64c.232-.664.7-1.229 2.1-2.2 6.489-4.523 120.106-45.36 120.106-45.36s3.208-1.081 5.1-.362a2.766 2.766 0 0 1 1.885 2.055 9.357 9.357 0 0 1 .254 2.585c-.009.752-.1 1.449-.169 2.542-.692 11.165-21.4 94.493-21.4 94.493s-1.239 4.876-5.678 5.043a8.13 8.13 0 0 1-4.025-.349c-8.711-7.493-38.819-27.727-45.472-32.177a1.27 1.27 0 0 1-.546-.9c-.093-.469.417-1.05.417-1.05s52.426-46.6 53.821-51.492c.108-.379-.3-.566-.848-.4-3.482 1.281-63.844 39.4-70.506 43.607a3.21 3.21 0 0 1-1.647.36z"/>
   </svg>`,
+  youtube: `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <rect x="1" y="4.5" width="22" height="15" rx="4.5" fill="#ff0033"/>
+    <path fill="#fff" d="M9.6 15.6V8.4l6.6 3.6z"/>
+  </svg>`,
   link: `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M10 13a5 5 0 0 0 7 .5l3.5-3.5a5 5 0 0 0-7-7L11.5 5m1 6a5 5 0 0 0-7-.5L2 14a5 5 0 0 0 7 7l2-2"/>
   </svg>`
@@ -55,7 +59,8 @@ function sourceLink(url, label, className, resourceIcon) {
   const host = link.hostname;
   const icon = ["drive.google.com", "docs.google.com"].includes(host) ? "drive"
     : ["t.me", "telegram.me", "telegram.org"].includes(host) ? "telegram"
-      : resourceIcon || "link";
+      : ["youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"].includes(host) ? "youtube"
+        : resourceIcon || "link";
   link.prepend(topicIcon(icon));
   if (resourceIcon) link.title = label + " · " + link.hostname;
   if (!driveFileId(link.href)) return link;
@@ -120,22 +125,22 @@ function renderBulletinTopic(topic, store, menu, sharedExam, sectionTitle) {
   }
 
   links.className = "topic-links";
-  const sheet = topic.sheetUrl && sourceLink(topic.sheetUrl, topic.sheetLabel || format || "Lecture", "topic-link", "lecture");
-  if (sheet) links.append(sheet);
-  const audio = topic.audioUrl && sourceLink(topic.audioUrl, "Audio", "topic-link topic-link-audio", "audio");
-  if (audio) {
-    audio.setAttribute("aria-label", `${driveFileId(audio.href) ? "Play" : "Open"} the ${topic.title} recording`);
-    links.append(audio);
-  }
-  const telegramSheet = topic.telegramSheetUrl && topic.telegramSheetUrl !== topic.sheetUrl
-    && sourceLink(topic.telegramSheetUrl, format || "Lecture", "topic-link");
-  if (telegramSheet) links.insertBefore(telegramSheet, audio || null);
-  const telegramAudio = topic.telegramUrl
-    && ![topic.sheetUrl, topic.audioUrl, topic.telegramSheetUrl].includes(topic.telegramUrl)
-    && sourceLink(topic.telegramUrl, "Audio", "topic-link topic-link-audio");
-  if (telegramAudio) links.append(telegramAudio);
-  for (const link of [telegramSheet, telegramAudio]) {
-    if (link) link.setAttribute("aria-label", link.textContent.trim() + " on Telegram for " + topic.title);
+  // One button per link the topic carries, in the order they were added. The
+  // kind decides the mark; the words stay what the file is.
+  for (const entry of topicLinks(topic)) {
+    const recording = entry.kind !== "youtube" && /^audio$/i.test(entry.label ?? "");
+    const label = entry.label || (entry.kind === "youtube" ? "Video" : format || "Lecture");
+    const link = sourceLink(entry.url, label, "topic-link" + (recording ? " topic-link-audio" : ""),
+      entry.kind === "drive" ? (recording ? "audio" : "lecture") : entry.kind);
+    if (!link) continue;
+    if (recording) {
+      link.setAttribute("aria-label", `${driveFileId(link.href) ? "Play" : "Open"} the ${topic.title} recording`);
+    } else if (entry.kind === "telegram") {
+      link.setAttribute("aria-label", link.textContent.trim() + " on Telegram for " + topic.title);
+    } else if (entry.kind === "youtube") {
+      link.setAttribute("aria-label", "Watch " + topic.title + " on YouTube");
+    }
+    links.append(link);
   }
 
   row.append(text);
