@@ -1,10 +1,9 @@
-// 401 MCQs: the L2 shock past-exam paper, 96 single-best-answer questions, plus the 12
+// 401 MCQs: the L2 shock past-exam paper, 85 single-best-answer questions, plus the 10
 // matching scenarios that carry an answer, converted to single-best-answer form over
 // their own option lists. Every answer is the one marked in ink on the paper
-// (L2 MCQ - SHOCK.pdf); nothing was answered from outside it. Questions he left as a bare
-// question mark, and two matching answers that say only "hypovolemic", carry no key
-// and are marked needsAnswer, so they never enter a practice session until he fills
-// them in.
+// (L2 MCQ - SHOCK.pdf); nothing was answered from outside it. Thirteen questions the paper
+// leaves without a usable answer (a bare question mark, one letter with no matching
+// option, two "hypovolemic" answers that fit two options) are not in this bank.
 window.practiceQuestions = [
   {
     "id": "l2shock-q001",
@@ -38,7 +37,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -79,7 +78,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -120,7 +119,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -161,7 +160,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -202,7 +201,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -243,7 +242,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -284,7 +283,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -325,7 +324,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -366,7 +365,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -407,7 +406,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -448,7 +447,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -489,7 +488,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -530,7 +529,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -571,7 +570,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -612,7 +611,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -653,7 +652,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -694,7 +693,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -735,7 +734,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -776,7 +775,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -817,7 +816,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -854,7 +853,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -891,7 +890,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -928,7 +927,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -969,7 +968,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -1010,7 +1009,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 1,
@@ -1051,7 +1050,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1092,7 +1091,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1100,43 +1099,6 @@ window.practiceQuestions = [
     },
     "correctOptionId": "osmolarity-tonicity",
     "explanation": "L2 MCQ - SHOCK.pdf, Q27. The answer marked in ink on the paper."
-  },
-  {
-    "id": "l2shock-q028",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "A 30-year-old man is brought to the emergency room following a high-speed car accident. He was the driver, and the windshield of the car was broken. On examination, he is alert, awake, oriented and in no respiratory distress. He is unable to move any of his four extremities; however, his extremities are warm and pink. His vital signs on admission are HR 54 bpm and BP 70/40 mmHg. What is the diagnosis?",
-    "options": [
-      {
-        "id": "hemorrhagic-shock",
-        "text": "Hemorrhagic shock"
-      },
-      {
-        "id": "cardiogenic-shock",
-        "text": "Cardiogenic shock"
-      },
-      {
-        "id": "neurogenic-shock",
-        "text": "Neurogenic shock"
-      },
-      {
-        "id": "septic-shock",
-        "text": "Septic shock"
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 2,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q28. He marked E, but the paper lists only options A-D for this question, so the letter has no option to land on."
   },
   {
     "id": "l2shock-q029",
@@ -1170,7 +1132,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1211,7 +1173,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1252,7 +1214,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1293,7 +1255,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1334,7 +1296,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1375,7 +1337,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1416,7 +1378,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1457,7 +1419,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1498,7 +1460,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1535,7 +1497,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1572,7 +1534,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1609,7 +1571,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1646,7 +1608,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1683,7 +1645,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1720,7 +1682,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1757,7 +1719,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1794,7 +1756,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1831,7 +1793,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1868,7 +1830,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1905,7 +1867,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1946,7 +1908,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -1987,7 +1949,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 2,
@@ -2028,10 +1990,10 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
-      "index": 3,
+      "index": 2,
       "size": 25
     },
     "correctOptionId": "cardiogenic-shock",
@@ -2069,7 +2031,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2110,7 +2072,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2151,7 +2113,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2192,7 +2154,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2233,7 +2195,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2270,7 +2232,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2307,7 +2269,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2348,7 +2310,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2385,7 +2347,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2422,7 +2384,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2459,7 +2421,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2496,7 +2458,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2533,7 +2495,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2570,7 +2532,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2611,7 +2573,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2648,7 +2610,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2685,7 +2647,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2726,7 +2688,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2767,7 +2729,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2808,7 +2770,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2849,7 +2811,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2890,7 +2852,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2931,7 +2893,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2972,7 +2934,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 3,
@@ -2980,211 +2942,6 @@ window.practiceQuestions = [
     },
     "correctOptionId": "cells-change-from-aerobic-to-anaerobic-m",
     "explanation": "L2 MCQ - SHOCK.pdf, Q75. The answer marked in ink on the paper."
-  },
-  {
-    "id": "l2shock-q076",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "Which of the following statements regarding hypovolaemic shock are true?",
-    "options": [
-      {
-        "id": "it-is-associated-with-high-cardiac-outpu",
-        "text": "It is associated with high cardiac output."
-      },
-      {
-        "id": "the-vascular-resistance-is-high",
-        "text": "The vascular resistance is high."
-      },
-      {
-        "id": "the-venous-pressure-is-low",
-        "text": "The venous pressure is low."
-      },
-      {
-        "id": "the-mixed-venous-saturation-is-high",
-        "text": "The mixed venous saturation is high."
-      },
-      {
-        "id": "the-base-deficit-is-low",
-        "text": "The base deficit is low."
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 4,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q76. No answer marked on the paper (a question mark is drawn against it)."
-  },
-  {
-    "id": "l2shock-q077",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "Which of the following statements about ischaemia-reperfusion syndrome is correct?",
-    "options": [
-      {
-        "id": "this-refers-to-the-cellular-injury-becau",
-        "text": "This refers to the cellular injury because of the direct effects of tissue hypoxia."
-      },
-      {
-        "id": "it-is-seen-after-the-normal-circulation-",
-        "text": "It is seen after the normal circulation is restored to the tissues following an episode of hypoperfusion."
-      },
-      {
-        "id": "the-increased-sodium-load-can-lead-to-my",
-        "text": "The increased sodium load can lead to myocardial depression."
-      },
-      {
-        "id": "this-is-influenced-by-the-duration-and-e",
-        "text": "This is influenced by the duration and extent of tissue hypoperfusion."
-      },
-      {
-        "id": "it-usually-does-not-cause-death",
-        "text": "It usually does not cause death."
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 4,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q77. No answer marked on the paper (a question mark is drawn against it)."
-  },
-  {
-    "id": "l2shock-q078",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "In which of the following cases might tachycardia accompany shock?",
-    "options": [
-      {
-        "id": "hypovolaemia-due-to-gastrointestinal-gi-",
-        "text": "Hypovolaemia due to gastrointestinal (GI) bleeds"
-      },
-      {
-        "id": "patients-on-alpha-blockers",
-        "text": "Patients on alpha-blockers"
-      },
-      {
-        "id": "patients-with-implanted-pacemakers",
-        "text": "Patients with implanted pacemakers"
-      },
-      {
-        "id": "fit-young-adults-with-normal-pulse-rate-",
-        "text": "Fit young adults with normal pulse rate of 50/min"
-      },
-      {
-        "id": "cardiogenic-shock",
-        "text": "Cardiogenic shock."
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 4,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q78. No answer marked on the paper (a question mark is drawn against it)."
-  },
-  {
-    "id": "l2shock-q079",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "Which of the following regarding blood pressure in shock are false?",
-    "options": [
-      {
-        "id": "elderly-patients-who-are-normally-hypert",
-        "text": "Elderly patients who are normally hypertensive may present with a 'normal' blood pressure."
-      },
-      {
-        "id": "children-and-fit-young-adults-are-able-t",
-        "text": "Children and fit young adults are able to maintain blood pressure until the final stages of shock."
-      },
-      {
-        "id": "hypotension-is-one-of-the-first-signs-of",
-        "text": "Hypotension is one of the first signs of shock."
-      },
-      {
-        "id": "beta-blockers-may-prevent-a-tachycardic-",
-        "text": "Beta-blockers may prevent a tachycardic response."
-      },
-      {
-        "id": "blood-pressure-is-increased-by-reduction",
-        "text": "Blood pressure is increased by reduction in stroke volume and peripheral vasoconstriction."
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 4,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q79. No answer marked on the paper (a question mark is drawn against it)."
-  },
-  {
-    "id": "l2shock-q080",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "Which of the following statements about compensated shock are false?",
-    "options": [
-      {
-        "id": "the-preload-is-preserved-by-the-cardiova",
-        "text": "The preload is preserved by the cardiovascular and endocrinal compensatory responses."
-      },
-      {
-        "id": "tachycardia-and-cool-peripheries-may-be-",
-        "text": "Tachycardia and cool peripheries may be the only clinical signs."
-      },
-      {
-        "id": "the-perfusion-to-the-skin-muscle-and-gi-",
-        "text": "The perfusion to the skin, muscle and GI tract is increased."
-      },
-      {
-        "id": "systemic-respiratory-acidosis-is-seen",
-        "text": "Systemic respiratory acidosis is seen."
-      },
-      {
-        "id": "patients-with-occult-hypoperfusion-for-m",
-        "text": "Patients with occult hypoperfusion for more than 12 hours have a significantly higher mortality rate."
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 4,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q80. No answer marked on the paper (a question mark is drawn against it)."
   },
   {
     "id": "l2shock-q081",
@@ -3218,178 +2975,14 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
-      "index": 4,
+      "index": 3,
       "size": 25
     },
     "correctOptionId": "it-is-associated-with-infection",
     "explanation": "L2 MCQ - SHOCK.pdf, Q81. The answer marked in ink on the paper."
-  },
-  {
-    "id": "l2shock-q082",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "Which of the following statements are false?",
-    "options": [
-      {
-        "id": "administration-of-inotropic-agents-to-an",
-        "text": "Administration of inotropic agents to an empty heart will help to increase diastolic filling and coronary perfusion."
-      },
-      {
-        "id": "in-all-cases-regardless-of-classificatio",
-        "text": "In all cases, regardless of classification, hypovolaemia and preload must be addressed first."
-      },
-      {
-        "id": "long-wide-bore-catheters-allow-rapid-inf",
-        "text": "Long, wide-bore catheters allow rapid infusion of fluids."
-      },
-      {
-        "id": "the-oxygen-carrying-capacity-of-both-col",
-        "text": "The oxygen-carrying capacity of both colloids and crystalloids is zero."
-      },
-      {
-        "id": "hypotonic-solutions-are-poor-volume-expa",
-        "text": "Hypotonic solutions are poor volume expanders and should not be used in shock except in conditions of free water loss or sodium overload."
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 4,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q82. No answer marked on the paper (a question mark is drawn against it)."
-  },
-  {
-    "id": "l2shock-q083",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "A 70-year-old woman has low cardiac output with increased PCWP and increased systemic vascular resistance. What should be the drug of choice?",
-    "options": [
-      {
-        "id": "dopamine",
-        "text": "Dopamine"
-      },
-      {
-        "id": "norepinephrine",
-        "text": "Norepinephrine"
-      },
-      {
-        "id": "dobutamine",
-        "text": "Dobutamine"
-      },
-      {
-        "id": "epinephrine",
-        "text": "Epinephrine"
-      },
-      {
-        "id": "phenylephrine",
-        "text": "Phenylephrine"
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 4,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q83. No answer marked on the paper (a question mark is drawn against it)."
-  },
-  {
-    "id": "l2shock-q084",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "A 70-year-old man, who weighs 70 kg, is admitted with acute cholecystitis. His calculated daily fluid requirement for maintenance is approximately which of the following?",
-    "options": [
-      {
-        "id": "1-l",
-        "text": "1 L"
-      },
-      {
-        "id": "2-l",
-        "text": "2 L"
-      },
-      {
-        "id": "2-5-l",
-        "text": "2.5 L"
-      },
-      {
-        "id": "3-l",
-        "text": "3 L"
-      },
-      {
-        "id": "4-l-questions-85-87-refer-to-the-followi",
-        "text": "4 L Questions 85–87 refer to the following case: A 27-year-old man is involved in a car crash while traveling in excess of 70 mi/h. He sustains an intra-abdominal injury and a fracture of the femur. The BP is 60/40 mm Hg, and the hematocrit is 16%."
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 4,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q84. No answer marked on the paper (a question mark is drawn against it)."
-  },
-  {
-    "id": "l2shock-q085",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "Which physiologic changes will ensue?",
-    "options": [
-      {
-        "id": "peripheral-vasodilation",
-        "text": "Peripheral vasodilation"
-      },
-      {
-        "id": "inhibition-of-sympathetic-tone",
-        "text": "Inhibition of sympathetic tone"
-      },
-      {
-        "id": "temperature-rise-to-103-8-f",
-        "text": "Temperature rise to 103.8°F"
-      },
-      {
-        "id": "eosinophilia",
-        "text": "Eosinophilia"
-      },
-      {
-        "id": "lactic-acidosis",
-        "text": "Lactic acidosis"
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 4,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q85. No answer marked on the paper (a question mark is drawn against it)."
   },
   {
     "id": "l2shock-q086",
@@ -3423,7 +3016,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 4,
@@ -3464,7 +3057,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 4,
@@ -3505,7 +3098,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 4,
@@ -3546,7 +3139,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 4,
@@ -3587,7 +3180,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 4,
@@ -3624,7 +3217,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 4,
@@ -3665,7 +3258,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 4,
@@ -3673,47 +3266,6 @@ window.practiceQuestions = [
     },
     "correctOptionId": "all-of-the-above",
     "explanation": "L2 MCQ - SHOCK.pdf, Q92. The answer marked in ink on the paper."
-  },
-  {
-    "id": "l2shock-q093",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "A 64-year-old man afflicted with severe emphysema, who receives oxygen therapy at home, is admitted to the hospital because of upper gastrointestinal bleeding. The bleeding ceases soon after admission, and the patient becomes agitated and then disoriented; he is given intramuscular diazepam (Valium), 5 mg. Twenty minutes later he is unresponsive. Arterial blood gases are pH 7.17, PO2: 42 mmHg, PCO2: 95 mmHg. The best immediate therapy would be to:",
-    "options": [
-      {
-        "id": "correct-hypoxemia-with-high-flow-nasal-o",
-        "text": "Correct hypoxemia with high-flow nasal oxygen."
-      },
-      {
-        "id": "correct-acidosis-with-sodium-bicarbonate",
-        "text": "Correct acidosis with sodium bicarbonate."
-      },
-      {
-        "id": "administer-intravenous-dexamethasone-10-",
-        "text": "Administer intravenous dexamethasone, 10 mg."
-      },
-      {
-        "id": "intubate-the-patient-with-mechanical-ven",
-        "text": "Intubate the patient with mechanical ventilation."
-      },
-      {
-        "id": "call-for-neurosurgical-consultation",
-        "text": "Call for neurosurgical consultation."
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams (96)",
-    "setKind": "high-yield",
-    "setPart": {
-      "index": 4,
-      "size": 25
-    },
-    "needsAnswer": true,
-    "explanation": "L2 MCQ - SHOCK.pdf, Q93. No answer marked on the paper (a question mark is drawn against it)."
   },
   {
     "id": "l2shock-q094",
@@ -3747,7 +3299,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 4,
@@ -3784,7 +3336,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 4,
@@ -3821,7 +3373,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams (96)",
+    "setName": "L2 shock set past exams (85)",
     "setKind": "high-yield",
     "setPart": {
       "index": 4,
@@ -3829,44 +3381,6 @@ window.practiceQuestions = [
     },
     "correctOptionId": "potassium-other-types-of-questions-1-sho",
     "explanation": "L2 MCQ - SHOCK.pdf, Q96. The answer marked in ink on the paper."
-  },
-  {
-    "id": "l2shock-m01",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "A 76-year-old male is brought to the hospital with persistent diarrhea and vomiting for the past 4 days. He has been unable to keep his food down and feels very tired. On examination he is very dehydrated. His pulse is 130/min and his Bp is 90/50 mmHg.",
-    "options": [
-      {
-        "id": "septic-shock",
-        "text": "Septic shock"
-      },
-      {
-        "id": "cardiogenic-shock",
-        "text": "Cardiogenic shock"
-      },
-      {
-        "id": "hypovolemic-shock-hemorrhagic",
-        "text": "Hypovolemic shock-hemorrhagic"
-      },
-      {
-        "id": "hypovolemic-shock-non-hemorrhagic",
-        "text": "Hypovolemic shock-non-hemorrhagic"
-      },
-      {
-        "id": "neurogenic-shock",
-        "text": "Neurogenic shock"
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
-    "setKind": "high-yield",
-    "correctOptionId": "hypovolemic-shock-non-hemorrhagic",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 3 scenario 1. He wrote \"Hypovolemic shock - hemorrhagic\" beside it; the option list has both Hypovolemic shock - hemorrhagic and non-hemorrhagic, so this one is marked ambiguous in the report.",
-    "needsAnswer": true
   },
   {
     "id": "l2shock-m02",
@@ -3900,7 +3414,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
+    "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
     "correctOptionId": "septic-shock",
     "explanation": "L2 MCQ - SHOCK.pdf, matching item 3 scenario 2. He wrote \"Septic shock\" beside it."
@@ -3937,7 +3451,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
+    "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
     "correctOptionId": "neurogenic-shock",
     "explanation": "L2 MCQ - SHOCK.pdf, matching item 3 scenario 3. He wrote \"Neurogenic shock\" beside it."
@@ -3974,7 +3488,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
+    "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
     "correctOptionId": "hypovolemic-shock-hemorrhagic",
     "explanation": "L2 MCQ - SHOCK.pdf, matching item 3 scenario 4. He wrote \"Hypovolemic shock - hemorrhagic\" beside it."
@@ -4019,7 +3533,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
+    "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
     "correctOptionId": "anaphylactic-shock",
     "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 1. He wrote \"Anaphylactic shock\" beside it."
@@ -4064,56 +3578,10 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
+    "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
     "correctOptionId": "cardiogenic-shock",
     "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 2. He wrote \"Cardiogenic shock\" beside it."
-  },
-  {
-    "id": "l2shock-m07",
-    "moduleId": "sur401-1",
-    "lectureIds": [],
-    "topic": "Shock",
-    "subtopic": "Shock",
-    "question": "A 76-year-old male is brought to the hospital with persistent diarrhoea and vomiting for the past 4 days. He has been unable to keep his food down and feels very tired. On examination he is very dehydrated. His pulse is 128/min and his BP is 88/52 mmHg.",
-    "options": [
-      {
-        "id": "septic-shock",
-        "text": "Septic shock"
-      },
-      {
-        "id": "cardiogenic-shock",
-        "text": "Cardiogenic shock"
-      },
-      {
-        "id": "hypovolaemic-shock-haemorrhagic",
-        "text": "Hypovolaemic shock - haemorrhagic"
-      },
-      {
-        "id": "neurogenic-shock",
-        "text": "Neurogenic shock"
-      },
-      {
-        "id": "anaphylactic-shock",
-        "text": "Anaphylactic shock"
-      },
-      {
-        "id": "endocrinal-shock",
-        "text": "Endocrinal shock"
-      },
-      {
-        "id": "hypovolaemic-shock-non-haemorrhagic",
-        "text": "Hypovolaemic shock - non-haemorrhagic"
-      }
-    ],
-    "showInExamPractice": true,
-    "importance": 3,
-    "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
-    "setKind": "high-yield",
-    "correctOptionId": "hypovolaemic-shock-non-haemorrhagic",
-    "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 3. He wrote \"Hypovolaemic shock - non-haemorrhagic\" beside it; the option list has both Hypovolaemic shock - non-haemorrhagic and haemorrhagic, so this one is marked ambiguous in the report.",
-    "needsAnswer": true
   },
   {
     "id": "l2shock-m08",
@@ -4155,7 +3623,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
+    "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
     "correctOptionId": "endocrinal-shock",
     "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 4. He wrote \"Endocrinal shock\" beside it."
@@ -4200,7 +3668,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
+    "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
     "correctOptionId": "septic-shock",
     "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 5. He wrote \"Septic shock\" beside it."
@@ -4245,7 +3713,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
+    "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
     "correctOptionId": "neurogenic-shock",
     "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 6. He wrote \"Neurogenic shock\" beside it."
@@ -4290,7 +3758,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
+    "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
     "correctOptionId": "hypovolaemic-shock-haemorrhagic",
     "explanation": "L2 MCQ - SHOCK.pdf, matching item 5 scenario 7. He wrote \"Hypovolaemic shock - haemorrhagic\" beside it."
@@ -4327,7 +3795,7 @@ window.practiceQuestions = [
     "showInExamPractice": true,
     "importance": 3,
     "priority": "high",
-    "setName": "L2 shock set past exams - matching (12)",
+    "setName": "L2 shock set past exams - matching (10)",
     "setKind": "high-yield",
     "correctOptionId": "dobutamine",
     "explanation": "L2 MCQ - SHOCK.pdf, matching item 6 scenario 1. He wrote \"Dobutamine\" beside it."
