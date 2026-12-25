@@ -268,6 +268,37 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     return adminField(label, input);
   }
 
+  // A topic can carry several videos, so the YouTube box is a list: one row
+  // per video, added and removed by hand, in the order the row will show them.
+  function videoRow(url = "") {
+    const row = adminEl("div", "admin-video-row");
+    const input = adminInput("youtubeUrl", "text", "https://www.youtube.com/watch?v=...");
+    input.inputMode = "url";
+    input.value = url;
+    const remove = adminButton("Remove", "admin-button admin-video-remove", () => {
+      const rows = row.parentElement;
+      row.remove();
+      if (rows && !rows.querySelector(".admin-video-row")) rows.append(videoRow(""));
+    });
+    remove.setAttribute("aria-label", "Remove this video");
+    row.append(input, remove);
+    return row;
+  }
+
+  function videoFields() {
+    const box = adminEl("div", "admin-video-fields");
+    const rows = adminEl("div", "admin-video-rows");
+    rows.append(videoRow(""));
+    const add = adminButton("Add another video", "admin-button admin-video-add", () => {
+      const row = videoRow("");
+      rows.append(row);
+      row.querySelector("input")?.focus();
+    });
+    box.append(adminEl("span", "admin-field-label", "YouTube links (optional)"), rows, add);
+    videoRows = rows;
+    return box;
+  }
+
   function linkFields() {
     const box = adminEl("div", "admin-links");
     const sources = adminEl("div", "admin-sources");
@@ -289,7 +320,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       return node;
     };
     box.append(
-      linkField("youtubeUrl", "YouTube link (optional)", "https://www.youtube.com/watch?v=..."),
+      videoFields(),
       linkField("sharepointUrl", "SharePoint link (optional)", "https://...sharepoint.com/..."),
       sources,
       panel("drive", "Google Drive"),
@@ -302,15 +333,20 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
   // written back untouched.
   let editingSlots = {};
   let editingExtras = [];
+  let videoRows = null;
 
   function fillLinkFields(form, topic) {
     const { slots, extras } = topicLinkSlots(topic);
     editingSlots = slots;
     editingExtras = extras;
-    for (const [name, key] of [["youtubeUrl", "youtube"], ["sharepointUrl", "sharepoint"],
+    for (const [name, key] of [["sharepointUrl", "sharepoint"],
       ["driveLectureUrl", "driveLecture"], ["driveAudioUrl", "driveAudio"],
       ["telegramLectureUrl", "telegramLecture"], ["telegramAudioUrl", "telegramAudio"]]) {
       form.elements[name].value = slots[key]?.url ?? "";
+    }
+    const videos = slots.youtube ?? [];
+    if (videoRows) {
+      videoRows.replaceChildren(...(videos.length ? videos.map(link => videoRow(link.url)) : [videoRow("")]));
     }
     selectSource(form, slots.driveLecture || slots.driveAudio ? "drive" : "telegram");
   }
@@ -332,7 +368,23 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
       }
       slots[key] = result;
     };
-    read("youtube", "youtube", "youtubeUrl", false);
+    // Every video row is read in order. An empty row is a row not used, and the
+    // word a video had is kept while its address stays the same.
+    const videos = [];
+    for (const row of videoRows?.querySelectorAll(".admin-video-row") ?? []) {
+      const input = row.querySelector("input");
+      const raw = input.value.trim();
+      if (!raw) continue;
+      const result = canonicalTopicLink("youtube", raw, "");
+      if (result.error) {
+        failure ??= { error: result.error, field: "youtubeUrl", element: input };
+        continue;
+      }
+      const kept = (editingSlots.youtube ?? []).find(link => link.url === result.url);
+      const link = kept?.label ? { ...result, label: kept.label } : result;
+      if (!videos.some(entry => entry.url === link.url)) videos.push(link);
+    }
+    slots.youtube = videos;
     read("sharepoint", "sharepoint", "sharepointUrl", false);
     read("driveLecture", "drive", "driveLectureUrl", false);
     read("driveAudio", "drive", "driveAudioUrl", true);
@@ -406,7 +458,7 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     const links = readLinkFields(form);
     if (links.error) {
       formSay(form, links.error, true);
-      form.elements[links.field].focus();
+      (links.element ?? form.elements[links.field])?.focus();
       return;
     }
     // Everything the simple form does not ask about is kept from the topic
