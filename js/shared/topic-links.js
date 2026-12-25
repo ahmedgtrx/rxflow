@@ -153,7 +153,10 @@ function topicLinksFromLegacy(topic) {
 // What the page renders: the typed list, plus anything the older columns hold
 // that the typed list does not, so no link that worked before disappears.
 function topicLinks(topic) {
-  const links = topicLinksNormalise(topic?.links);
+  // A new topic has nothing stored yet, and the form asks for its rows before
+  // the topic exists. No topic means no links, not a crash.
+  if (!topic) return [];
+  const links = topicLinksNormalise(topic.links);
   const seen = new Set(links.map(link => link.url));
   for (const link of topicLinksFromLegacy(topic)) {
     if (seen.has(link.url)) continue;
