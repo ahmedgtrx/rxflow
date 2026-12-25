@@ -262,18 +262,46 @@ function withUniqueOptionLists(questions) {
   return questions.map(withUniqueOptions);
 }
 
+// Subjects 401 and 402 share a list, so a subject's bank lives once in
+// content/shared/mcq-sets.js and each semester stamps its own module id on it.
+let sharedMcqSetsPromise = null;
+
+function loadSharedMcqSets() {
+  if (!sharedMcqSetsPromise) {
+    sharedMcqSetsPromise = loadScript("content/shared/mcq-sets.js")
+      .then(() => window.sharedMcqSets ?? null)
+      .catch(() => null);
+  }
+  return sharedMcqSetsPromise;
+}
+
+function sharedSetsFor(semester, bank) {
+  const registry = window.sharedMcqSets;
+  if (!registry) return bank;
+  const extra = [];
+  for (const entry of Object.values(registry)) {
+    const moduleId = entry?.moduleIds?.[semester];
+    if (!moduleId || !Array.isArray(entry.questions)) continue;
+    for (const question of entry.questions) extra.push({ ...question, moduleId });
+  }
+  return extra.length ? [...bank, ...extra] : bank;
+}
+
 // Resolve references before filtering since the original may belong to another lecture.
 async function loadPracticeBank(semester) {
   await loadScript(`content/${semester}/mcqs.js`);
-  if (Array.isArray(window.practiceQuestions)) return resolvePlacements(window.practiceQuestions);
+  await loadSharedMcqSets();
+  if (Array.isArray(window.practiceQuestions)) {
+    return sharedSetsFor(semester, resolvePlacements(window.practiceQuestions));
+  }
 
   const legacyBank = window.lectureMcqs;
   if (!legacyBank || typeof legacyBank !== "object" || Array.isArray(legacyBank)) {
     throw new Error("Invalid MCQ bank.");
   }
-  return Object.entries(legacyBank).flatMap(([lectureId, questions]) =>
+  return sharedSetsFor(semester, Object.entries(legacyBank).flatMap(([lectureId, questions]) =>
     questions.map(question => ({ ...question, lectureIds: [lectureId] }))
-  );
+  ));
 }
 
 async function loadPracticeQuestions(semester) {
