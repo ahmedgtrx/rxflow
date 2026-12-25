@@ -324,9 +324,32 @@ function setSubjectOf(text) {
   return "";
 }
 
+// A set that carries its own name is taken as written. The rules below guess a
+// kind and a topic out of a file name, and they drop digits and letters glued to
+// one ("L2", "(96)") on the way; a set that already knows what it is called must
+// not go through them.
+function describeExplicitSet(question, fallbackSubject) {
+  const name = typeof question?.setName === "string" ? question.setName.trim() : "";
+  if (!name) return null;
+  const declared = typeof question?.setKind === "string" ? question.setKind.trim() : "";
+  const kind = Object.prototype.hasOwnProperty.call(SET_KIND_LABEL, declared) ? declared : setKindOf(name);
+  const year = Number.isInteger(question?.setYear) ? question.setYear : setYearOf(name);
+  const subject = fallbackSubject || (typeof question?.setSubject === "string" ? question.setSubject.trim() : "");
+  return {
+    kind,
+    topic: name,
+    year,
+    subject,
+    // Only a past exam is told apart by its year; other kinds merge by name.
+    key: `${subject}|${kind}|${kind === "past" ? year ?? "" : ""}|${name.toLowerCase()}`,
+  };
+}
+
 // One question's set: its subtopic when that already names the collection, and
 // the source file name otherwise. Both are cleaned by the same rules.
 function describeQuestionSet(question, fallbackSubject = "") {
+  const explicit = describeExplicitSet(question, fallbackSubject);
+  if (explicit) return explicit;
   const subtopic = typeof question?.subtopic === "string" ? question.subtopic.trim() : "";
   const source = (question?.sources ?? []).find(src => typeof src?.file === "string" && src.file.trim())?.file ?? "";
   const fromSubtopic = subtopic ? describeSetName(subtopic) : null;
@@ -347,6 +370,38 @@ function describeQuestionSet(question, fallbackSubject = "") {
     // Only a past exam is told apart by its year; other kinds merge by name.
     key: `${subject}|${set.kind}|${set.kind === "past" ? set.year ?? "" : ""}|${topic.toLowerCase()}`,
   };
+}
+
+// A set long enough to need sittings is split into parts. Each question carries
+// its part ({index, size}); the ranges are counted from the questions actually
+// present, so a part that loses a duplicate question still ends where it ends.
+function splitSetParts(questions) {
+  if (!questions.length) return null;
+  if (!questions.every(question => Number.isInteger(question?.setPart?.index))) return null;
+  const byIndex = new Map();
+  for (const question of questions) {
+    const index = question.setPart.index;
+    if (!byIndex.has(index)) byIndex.set(index, []);
+    byIndex.get(index).push(question);
+  }
+  if (byIndex.size < 2) return null;
+  let offset = 0;
+  return [...byIndex.entries()]
+    .sort((first, second) => first[0] - second[0])
+    .map(([index, partQuestions]) => {
+      const questionStart = offset + 1;
+      const questionEnd = offset + partQuestions.length;
+      offset = questionEnd;
+      return {
+        key: `part-${index}`,
+        index,
+        label: `Part ${index}`,
+        range: `Q${questionStart}–Q${questionEnd}`,
+        questionStart,
+        questionEnd,
+        questions: partQuestions,
+      };
+    });
 }
 
 function setChipLabel(kind, year) {
