@@ -1537,3 +1537,6 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .part-box-check { color: var(--accent); font-weight: 650; }
 /* The end-of-part buttons sit in a row; two of them are primary and used to touch. */
 .quiz-summary > button { margin: 4px 3px 0; }
+/* The session heading is focused so a screen reader announces the new screen.
+   It is not a control, so it must not wear the focus ring. */
+#module-quiz h1:focus, #module-quiz h1:focus-visible { outline: none; }
