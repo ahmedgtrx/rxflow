@@ -88,6 +88,17 @@ test("201-era rows that put Telegram posts in the Drive columns are read by host
   assert.deepEqual(plain(links.map(link => link.kind)), ["telegram", "telegram"]);
 });
 
+test("a YouTube address in an old column is a video, not a recording", () => {
+  const links = plain(app.topicLinks({
+    audioUrl: "https://youtu.be/54Hs-pQ4peM?si=llMN2SdgWknTG8Jk",
+    telegramUrl: "https://mustedueg.sharepoint.com/:v:/s/x/IQDH"
+  }));
+  assert.deepEqual(links[0], { kind: "youtube", url: "https://youtu.be/54Hs-pQ4peM?si=llMN2SdgWknTG8Jk" });
+  assert.deepEqual(links[1], { kind: "drive", url: "https://mustedueg.sharepoint.com/:v:/s/x/IQDH", label: "Audio" });
+  const sheet = plain(app.topicLinks({ sheetUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ", sheetLabel: "Slides" }));
+  assert.deepEqual(sheet[0], { kind: "youtube", url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ", label: "Slides" });
+});
+
 test("a stored list wins, and an older column it does not hold is still shown", () => {
   const links = app.topicLinks({
     links: [{ kind: "youtube", url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ" }],

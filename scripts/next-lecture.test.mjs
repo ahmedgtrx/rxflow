@@ -10,7 +10,7 @@ const app = vm.createContext({
   } },
   document: { addEventListener() {} }
 });
-for (const file of ["progress/progress", "progress/coverage", "news/news-store"]) {
+for (const file of ["progress/progress", "progress/coverage", "shared/topic-links", "news/news-store"]) {
   vm.runInContext(readFileSync(new URL("../js/" + file + ".js", import.meta.url), "utf8"), app);
 }
 
