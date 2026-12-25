@@ -20601,5 +20601,4205 @@ window.practiceQuestions = [
       "size": 25
     },
     "paperNumber": 129
+  },
+  {
+    "id": "kasr04q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "An anemic 39 years old, G5 P5, presented with rupture uterus and intraperitoneal hemorrhage during spontaneous vaginal delivery at home. Risk factors of rupture uterus in this case include all of the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal anemia."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic osteomalacia."
+      },
+      {
+        "id": "c",
+        "text": "False sense of security."
+      },
+      {
+        "id": "d",
+        "text": "Weak uterine muscles with excess fibrous tissues."
+      },
+      {
+        "id": "e",
+        "text": "Pendulous abdomen."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr04q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Regarding the previous case: Best management includes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cesarean section."
+      },
+      {
+        "id": "b",
+        "text": "Hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "B-Lynch sutures."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopy."
+      },
+      {
+        "id": "e",
+        "text": "Selective embolization of the uterine arteries."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr04q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "An 8th gravida para 7 during the 2nd stage of labor had cessation of uterine contractions and slight vaginal bleeding. Fetal head receded up. Her blood pressure became 100/60 and pulse rate became 120/minute with disturbed conscious level. What is your 1st differential diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accidental hemorrhage."
+      },
+      {
+        "id": "b",
+        "text": "Obstructed labor."
+      },
+      {
+        "id": "c",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "d",
+        "text": "Uterine inertia."
+      },
+      {
+        "id": "e",
+        "text": "Constriction ring opposite fetal neck."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr04q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "What will be your next step in management in this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the patient to bear down maximally aided by fundal pressure to enhance labor."
+      },
+      {
+        "id": "b",
+        "text": "Trial of vacuum fetal head extraction."
+      },
+      {
+        "id": "c",
+        "text": "Fluid replacement and oxytocin drip to regain uterine contractions."
+      },
+      {
+        "id": "d",
+        "text": "Urgent Blood transfusion and immediate laparotomy."
+      },
+      {
+        "id": "e",
+        "text": "General anesthesia to relax the constriction ring."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr04q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "A 2nd G, P 1, previous CS had a trial for vaginal delivery. When cervix became fully dilated, uterine contractions ceased off, slight vaginal bleeding occurred and fetal head receded up. What is your 1st differential diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine inertia."
+      },
+      {
+        "id": "b",
+        "text": "Accidental hemorrhage."
+      },
+      {
+        "id": "c",
+        "text": "Obstructed labor"
+      },
+      {
+        "id": "d",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "e",
+        "text": "Constriction ring opposite fetal neck."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr04q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "In a trial for vaginal delivery after cesarean section, choose the most warning sign of impending scar dehiscence:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early rupture of membranes."
+      },
+      {
+        "id": "b",
+        "text": "Tender scar."
+      },
+      {
+        "id": "c",
+        "text": "Continuous vaginal blood trickling."
+      },
+      {
+        "id": "d",
+        "text": "Fetal heart rate variability."
+      },
+      {
+        "id": "e",
+        "text": "Failed progress of labor."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr04q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Warning signs of impending rupture cesarean section scar include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Infrequent uterine contractions."
+      },
+      {
+        "id": "b",
+        "text": "Tender scar."
+      },
+      {
+        "id": "c",
+        "text": "Increased fetal movements."
+      },
+      {
+        "id": "d",
+        "text": "Severe vaginal bleeding."
+      },
+      {
+        "id": "e",
+        "text": "Meconium stained liquor."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr04q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "After difficult forceps application under anesthesia, the baby is delivered dead; the patient rapidly deteriorated with shock and collapse. There is mild vaginal bleeding and failed placental delivery. What is your provisional diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "b",
+        "text": "Perineal tear."
+      },
+      {
+        "id": "c",
+        "text": "Neurogenic shock."
+      },
+      {
+        "id": "d",
+        "text": "Amniotic fluid embolism."
+      },
+      {
+        "id": "e",
+        "text": "Heart failure."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr04q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Rupture uterus due to difficult obstetric forceps is characterized by all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It extends from the cervix up to lateral uterine walls."
+      },
+      {
+        "id": "b",
+        "text": "Broad ligament hematoma commonly occurs."
+      },
+      {
+        "id": "c",
+        "text": "It is usually complete type."
+      },
+      {
+        "id": "d",
+        "text": "Combined abdominal-vaginal repair is mostly done."
+      },
+      {
+        "id": "e",
+        "text": "Severe vaginal bleeding is usually present due to associated lower genital tract lacerations."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr04q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Regarding silent uterine rupture; all of the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is an incomplete rupture."
+      },
+      {
+        "id": "b",
+        "text": "It occurs only in lower segment CS scar"
+      },
+      {
+        "id": "c",
+        "text": "May be detected accidently during performing CS."
+      },
+      {
+        "id": "d",
+        "text": "Vaginal bleeding may be marked."
+      },
+      {
+        "id": "e",
+        "text": "Baby is usually not affected."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr04q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Predisposing factors for cervical tears include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Precipitate labor."
+      },
+      {
+        "id": "b",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "c",
+        "text": "Fibrosis due to previous cerclage."
+      },
+      {
+        "id": "d",
+        "text": "Vigorous PV examinations."
+      },
+      {
+        "id": "e",
+        "text": "Instrumental delivery."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr04q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Predisposing factors for perineal tears include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Grand multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Previous episiotomy."
+      },
+      {
+        "id": "c",
+        "text": "Augmentation of labor by oxytocin."
+      },
+      {
+        "id": "d",
+        "text": "Coexisting rectocele."
+      },
+      {
+        "id": "e",
+        "text": "Omitting an indicated episiotomy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr04q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "A perineal tear involving: vaginal mucosa, perineal skin, transverse perineal muscles and external anal sphincter, is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "First degree perineal tear."
+      },
+      {
+        "id": "b",
+        "text": "Second degree perineal tear."
+      },
+      {
+        "id": "c",
+        "text": "Third degree perineal tear."
+      },
+      {
+        "id": "d",
+        "text": "Forth degree perineal tear."
+      },
+      {
+        "id": "e",
+        "text": "Hidden perineal tear."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr05q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Antepartum hemorrhage is defined as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Genital bleeding at any time during pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Genital bleeding in 3rd trimester."
+      },
+      {
+        "id": "c",
+        "text": "Genital bleeding during all stages of labor."
+      },
+      {
+        "id": "d",
+        "text": "Genital bleeding after fetal viability and before maturity."
+      },
+      {
+        "id": "e",
+        "text": "Genital bleeding after fetal viability till fetal delivery."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr05q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "The most common cause of antepartum hemorrhage is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertensive disorders with pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Placenta previa."
+      },
+      {
+        "id": "c",
+        "text": "Accidental hemorrhage."
+      },
+      {
+        "id": "d",
+        "text": "Rupture vasa previa."
+      },
+      {
+        "id": "e",
+        "text": "Associated gynecologic lesion."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr05q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Indications of cesarean section with placenta previa include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Any degree with severe bleeding."
+      },
+      {
+        "id": "b",
+        "text": "Continuous bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Complete previa."
+      },
+      {
+        "id": "d",
+        "text": "Other associated obstetric indication as previous CS."
+      },
+      {
+        "id": "e",
+        "text": "Early rupture of membranes during labor."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr05q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Regarding bleeding in placenta previa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is unavoidable bleeding."
+      },
+      {
+        "id": "b",
+        "text": "Commonly it follows external trauma."
+      },
+      {
+        "id": "c",
+        "text": "1st attack is usually mild."
+      },
+      {
+        "id": "d",
+        "text": "Rupture of membranes exaggerates bleeding attacks."
+      },
+      {
+        "id": "e",
+        "text": "Early onset of fetal distress commonly occurs."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr05q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Bleeding due to placenta previa is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Commonly associated with abdominal pain."
+      },
+      {
+        "id": "b",
+        "text": "Commonly in the form of repeated attacks."
+      },
+      {
+        "id": "c",
+        "text": "Commonly associated with rupture of membranes."
+      },
+      {
+        "id": "d",
+        "text": "Usually mild bleeding."
+      },
+      {
+        "id": "e",
+        "text": "Rapid fetal distress is characteristic."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr05q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "The following may suggest placenta praevia EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abdominal pain and tenderness."
+      },
+      {
+        "id": "b",
+        "text": "Multipara."
+      },
+      {
+        "id": "c",
+        "text": "Recurrent bleeding."
+      },
+      {
+        "id": "d",
+        "text": "Fetal malpresentations."
+      },
+      {
+        "id": "e",
+        "text": "Twin pregnancy."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr05q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Regarding placenta accreta:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More common in past date pregnancies."
+      },
+      {
+        "id": "b",
+        "text": "The incidence rises with increasing number of previous cesarean sections."
+      },
+      {
+        "id": "c",
+        "text": "Malpresentations increase the risk of placenta accreta."
+      },
+      {
+        "id": "d",
+        "text": "The risk of growth restricted fetus is increased."
+      },
+      {
+        "id": "e",
+        "text": "Fetal anomalies are common association."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr05q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A primigravida at 30 weeks gestation presents with heavy vaginal bleeding. Ultrasound reveals a living fetus and total placenta previa covering the cervix. The best management option is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Corticosteroids and expectant management."
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "c",
+        "text": "Tocolytics."
+      },
+      {
+        "id": "d",
+        "text": "Cesarean section."
+      },
+      {
+        "id": "e",
+        "text": "Hysterectomy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr05q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A 22 years old primigravida, pregnant 34 weeks, presents with painless continuous vaginal bleeding. Her BP is 90/60 and pulse: 105 b/min. Ultrasound reveals placenta previa covering the cervix. The most appropriate next step:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Digital examination to detect cervical dilatation."
+      },
+      {
+        "id": "b",
+        "text": "Speculum examination to detect source of blood."
+      },
+      {
+        "id": "c",
+        "text": "IV fluids and blood transfusion."
+      },
+      {
+        "id": "d",
+        "text": "Vaginal pack."
+      },
+      {
+        "id": "e",
+        "text": "Tight abdominal binder."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr05q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "In the previous case: On doing CS for this case, placental site bleeds heavily though the uterus was contracting.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterectomy."
+      },
+      {
+        "id": "b",
+        "text": "Vigorous uterine massage and ecbolics."
+      },
+      {
+        "id": "c",
+        "text": "Bilateral internal iliac ligation."
+      },
+      {
+        "id": "d",
+        "text": "Uterine pack."
+      },
+      {
+        "id": "e",
+        "text": "Concomitant vaginal exploration for possible cervical tear."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr05q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "The following most likely predisposes to pathologically adherent placenta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Young primipara."
+      },
+      {
+        "id": "b",
+        "text": "Placenta previa with scarred uterus."
+      },
+      {
+        "id": "c",
+        "text": "Twin gestation."
+      },
+      {
+        "id": "d",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "e",
+        "text": "Placental anomalies."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr05q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A 35 years old multipara with previous 3 caesarian sections, 34 weeks pregnant, presents for routine antenatal care. Ultrasound revealed low lying anterior wall placenta. How can you counsel this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "This is insignificant as she will deliver by caesarian section."
+      },
+      {
+        "id": "b",
+        "text": "Placenta accreta should be considered."
+      },
+      {
+        "id": "c",
+        "text": "Placental insufficiency is highly expected."
+      },
+      {
+        "id": "d",
+        "text": "Immediate termination should be considered."
+      },
+      {
+        "id": "e",
+        "text": "Placenta usually migrates up."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr05q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "What further investigations could be requested to the previous case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "More professional ultrasound."
+      },
+      {
+        "id": "b",
+        "text": "MRI."
+      },
+      {
+        "id": "c",
+        "text": "C.T."
+      },
+      {
+        "id": "d",
+        "text": "Cystoscopy."
+      },
+      {
+        "id": "e",
+        "text": "(a) and (b)."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr05q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A 30 years old multipara, 32 weeks gestation presents with sudden onset of mild painless vaginal bleeding. Patient is vitally stable. Hb level is 10.5 g/dl and ultrasound reveals a living fetus in breech presentation with anterior wall placenta, 2 cm away from the cervix. Appropriate management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate CS."
+      },
+      {
+        "id": "b",
+        "text": "Induction of labor."
+      },
+      {
+        "id": "c",
+        "text": "Conservative management."
+      },
+      {
+        "id": "d",
+        "text": "Urgent blood transfusion."
+      },
+      {
+        "id": "e",
+        "text": "External cephalic version."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr05q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A full term primigravida presents with infrequent labor pains and mild vaginal bleeding. Ultrasound reveals a cephalic, average sized fetus with posterior low-lying placenta covering the cervix. What will be your management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe till her contractions become regular and frequent."
+      },
+      {
+        "id": "b",
+        "text": "Artificial rupture of membranes to control bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Oxytocin may be tried for few hours."
+      },
+      {
+        "id": "d",
+        "text": "Urgent cesarean section."
+      },
+      {
+        "id": "e",
+        "text": "Analgesics and recheck within few days."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr05q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "An unbooked 34 weeks pregnant woman, G3P3; previous 3CS attended a nearby \"one day surgery\" medical center with strong uterine contractions. Ultrasound revealed low anterior wall placenta. What you recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urgent CS should be done to prevent rupture uterus."
+      },
+      {
+        "id": "b",
+        "text": "Insist to refer the case to a 3ry care hospital."
+      },
+      {
+        "id": "c",
+        "text": "Sedatives and CTG monitoring for 1 hour."
+      },
+      {
+        "id": "d",
+        "text": "IV tocolytics."
+      },
+      {
+        "id": "e",
+        "text": "Check cervical dilatation for possible vaginal delivery."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr05q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A 39weeks primigravida develops sudden sharp continuous abdominal pain, shock, and tender uterus without bleeding. She is not in labor. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amniotic fluid embolism."
+      },
+      {
+        "id": "b",
+        "text": "Chorioamnionitis."
+      },
+      {
+        "id": "c",
+        "text": "Placental abruption."
+      },
+      {
+        "id": "d",
+        "text": "Red degeneration of fibroid."
+      },
+      {
+        "id": "e",
+        "text": "Rupture of the uterus."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr05q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "What is the commonest cause of concealed accidental haemorrhage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cigarette smoking."
+      },
+      {
+        "id": "b",
+        "text": "Preeclampsia."
+      },
+      {
+        "id": "c",
+        "text": "Diabetes."
+      },
+      {
+        "id": "d",
+        "text": "Polyhydramnios."
+      },
+      {
+        "id": "e",
+        "text": "Placental abnormalities."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr05q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Maternal complications in cases with severe concealed accidental haemorrhage are due all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disseminated intravascular coagulopathy."
+      },
+      {
+        "id": "b",
+        "text": "Hypertensive crisis."
+      },
+      {
+        "id": "c",
+        "text": "Sheehan syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Renal failure."
+      },
+      {
+        "id": "e",
+        "text": "Post-partum haemorrhage."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr05q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Complications in cases with severe concealed accidental hemorrhage include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coagulopathy."
+      },
+      {
+        "id": "b",
+        "text": "Renal failure."
+      },
+      {
+        "id": "c",
+        "text": "Couvelaire uterus."
+      },
+      {
+        "id": "d",
+        "text": "Intrauterine fetal death."
+      },
+      {
+        "id": "e",
+        "text": "Premature rupture of membranes."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr05q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Regarding concealed accidental hemorrhage:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Malpresentations are commonly present."
+      },
+      {
+        "id": "b",
+        "text": "Marked lower limbs edema is usually present due to venous compressions by the retro placental hematoma."
+      },
+      {
+        "id": "c",
+        "text": "The fetal heart sounds are faint due to interference by the retro placental hematoma."
+      },
+      {
+        "id": "d",
+        "text": "Urine analysis shows heavy ketonuria."
+      },
+      {
+        "id": "e",
+        "text": "Hypofibrinogenemia is detected in many cases."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr05q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Etiology of revealed accidental hemorrhage includes all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anti-phospholipid syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Malpresentations."
+      },
+      {
+        "id": "c",
+        "text": "Smoking."
+      },
+      {
+        "id": "d",
+        "text": "Sudden rupture of membranes."
+      },
+      {
+        "id": "e",
+        "text": "External cephalic version."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr05q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Risk factors for accidental hemorrhage include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prior cesarean delivery."
+      },
+      {
+        "id": "b",
+        "text": "Antiphospholipid syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Multiple pregnancies."
+      },
+      {
+        "id": "d",
+        "text": "Diabetes mellitus."
+      },
+      {
+        "id": "e",
+        "text": "Pathologically adherent placenta."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr05q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Regarding Couvelaire uterus in cases with severe concealed accidental hemorrhage:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is commonly encountered in grand multipara."
+      },
+      {
+        "id": "b",
+        "text": "It may be diagnosed by ultrasound."
+      },
+      {
+        "id": "c",
+        "text": "It is an absolute indication for hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "It constitutes a major risk for atonic post-partum hemorrhage."
+      },
+      {
+        "id": "e",
+        "text": "It is commonly associated with fetal growth restriction."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr05q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Which of the following predisposes to vasa previa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Too long umbilical cord."
+      },
+      {
+        "id": "b",
+        "text": "True knot of the cord."
+      },
+      {
+        "id": "c",
+        "text": "Velamentous cord insertion."
+      },
+      {
+        "id": "d",
+        "text": "Sudden rupture of membranes."
+      },
+      {
+        "id": "e",
+        "text": "Malpositions and malpresentations."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr06q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "The most important hemostatic mechanism in preventing post-partum hemorrhage is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contraction of interlacing uterine muscle bundles."
+      },
+      {
+        "id": "b",
+        "text": "Fibrinolysin inhibition."
+      },
+      {
+        "id": "c",
+        "text": "Increased blood clotting factors in pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Vasoconstriction of intra-myometrial vessels."
+      },
+      {
+        "id": "e",
+        "text": "Markedly decreased blood pressure in uterine venules."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr06q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "Predisposing factors for atonic postpartum hemorrhage include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Primipara."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal birth after CS (VBAC)."
+      },
+      {
+        "id": "c",
+        "text": "Broad ligament fibroid."
+      },
+      {
+        "id": "d",
+        "text": "Malpresentations."
+      },
+      {
+        "id": "e",
+        "text": "Antepartum hemorrhage."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr06q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "Predisposing factors for traumatic postpartum hemorrhage include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Malpositions and malpresentations."
+      },
+      {
+        "id": "b",
+        "text": "Dehydrated mother with friable tissues."
+      },
+      {
+        "id": "c",
+        "text": "Unremoved cervical cerclage."
+      },
+      {
+        "id": "d",
+        "text": "Instrumental delivery."
+      },
+      {
+        "id": "e",
+        "text": "Polyhydramnios."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr06q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "Initial management of retained placenta include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subtotal hysterectomy."
+      },
+      {
+        "id": "b",
+        "text": "Bilateral internal iliac artery ligation."
+      },
+      {
+        "id": "c",
+        "text": "Wait for spontaneous autolysis."
+      },
+      {
+        "id": "d",
+        "text": "Brandt-Andrews maneuver followed by manual separation of placenta."
+      },
+      {
+        "id": "e",
+        "text": "Curettage of placenta under anesthesia."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr06q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "The following is a cause of secondary postpartum hemorrhage:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Marked uterine atony."
+      },
+      {
+        "id": "b",
+        "text": "Retained placental fragments."
+      },
+      {
+        "id": "c",
+        "text": "Acute uterine inversion."
+      },
+      {
+        "id": "d",
+        "text": "Hypo-fibrinogenemia."
+      },
+      {
+        "id": "e",
+        "text": "Rupture uterus."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr06q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "A 35 years old P1+1 had a forceps assisted vaginal delivery. After complete delivery of the placenta, she continues to bleed heavily, while the uterus is contracted. The most likely cause of this bleeding is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical and perineal lacerations."
+      },
+      {
+        "id": "b",
+        "text": "Placental abruption (accidental hemorrhage)."
+      },
+      {
+        "id": "c",
+        "text": "Uterine atony."
+      },
+      {
+        "id": "d",
+        "text": "Cervical fibroid polyp."
+      },
+      {
+        "id": "e",
+        "text": "Rupture uterus."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr06q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "In the previous case; what is the most suitable line of treatment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine massage."
+      },
+      {
+        "id": "b",
+        "text": "Uterine artery embolization."
+      },
+      {
+        "id": "c",
+        "text": "Exploration of the genital tract under anesthesia."
+      },
+      {
+        "id": "d",
+        "text": "Abdominal hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Misoprostol rectal suppository."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr06q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "A 20 years old primigravida with eclamptic fit delivered a FT stillbirth fetus vaginally. Placental delivery was associated with a large retroplacental hematoma followed by severe postpartum hemorrhage. Uterus is felt flabby on abdominal palpation. What is the most likely cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Couvelaire uterus."
+      },
+      {
+        "id": "b",
+        "text": "Uterine anomaly."
+      },
+      {
+        "id": "c",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "d",
+        "text": "Placenta previa."
+      },
+      {
+        "id": "e",
+        "text": "Cervical lacerations."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr06q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "In the previous case, while doing resuscitation, all the followings are considered EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine massage and repeated ecbolics."
+      },
+      {
+        "id": "b",
+        "text": "Uterine artery embolization or internal iliac arteries ligation."
+      },
+      {
+        "id": "c",
+        "text": "Consent for possible life saving hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "Intrauterine balloon (Bakry balloon)."
+      },
+      {
+        "id": "e",
+        "text": "Intrauterine pack."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr06q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "A 35 years old multipara with a very rapid course of labor, suddenly developed dyspnea and collapsed with imperceptible peripheral pulse immediately after fetal delivery. A possible diagnosis for this case includes all of the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "b",
+        "text": "Amniotic fluid embolism."
+      },
+      {
+        "id": "c",
+        "text": "Anesthesia complications."
+      },
+      {
+        "id": "d",
+        "text": "Retained placenta."
+      },
+      {
+        "id": "e",
+        "text": "Heart failure."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr07q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Hypertension in pregnancy is defined as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood pressure of 160/100 or greater."
+      },
+      {
+        "id": "b",
+        "text": "Blood pressure of 140/90 or greater."
+      },
+      {
+        "id": "c",
+        "text": "Increased systolic pressure by 30 mm Hg."
+      },
+      {
+        "id": "d",
+        "text": "Increased diastolic pressure by 15 mm Hg."
+      },
+      {
+        "id": "e",
+        "text": "Loss of mid-trimester drop of blood pressure."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr07q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Predisposing factors for preeclampsia include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Multiple pregnancies."
+      },
+      {
+        "id": "c",
+        "text": "Polyhydramnios."
+      },
+      {
+        "id": "d",
+        "text": "Antiphospholipid syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Previous development of preeclampsia."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr07q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "In absence of molar pregnancy, a BP of 140/90 before 20 weeks is considered:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy induced hypertension."
+      },
+      {
+        "id": "b",
+        "text": "Chronic hypertension."
+      },
+      {
+        "id": "c",
+        "text": "Superimposed pre-eclampsia."
+      },
+      {
+        "id": "d",
+        "text": "Physiological change in pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Toxins of pregnancy (toxemia)."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr07q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Pre-eclampsia is \"cured\" by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Antihypertensives."
+      },
+      {
+        "id": "b",
+        "text": "Salt free diet."
+      },
+      {
+        "id": "c",
+        "text": "Diuretics."
+      },
+      {
+        "id": "d",
+        "text": "Termination of the pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Magnesium sulphate."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr07q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Which of the followings alert you for a higher risk of later development of preeclampsia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lower limb ankle edema."
+      },
+      {
+        "id": "b",
+        "text": "Loss of early drop of blood pressure."
+      },
+      {
+        "id": "c",
+        "text": "Persistent headache or blurred vision."
+      },
+      {
+        "id": "d",
+        "text": "Decreased platelets count."
+      },
+      {
+        "id": "e",
+        "text": "Concentrated urine with strong odor."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr07q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Early laboratory change in preeclampsia is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elevated serum liver enzymes."
+      },
+      {
+        "id": "b",
+        "text": "Elevated hematocrit value."
+      },
+      {
+        "id": "c",
+        "text": "Elevated serum uric acid."
+      },
+      {
+        "id": "d",
+        "text": "Low platelets count."
+      },
+      {
+        "id": "e",
+        "text": "Low creatinine clearance."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr07q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Proteinuria in pregnancy may be due to all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urine sample is not midstream and contaminated by secretions."
+      },
+      {
+        "id": "b",
+        "text": "Urinary tract infection."
+      },
+      {
+        "id": "c",
+        "text": "Preeclampsia."
+      },
+      {
+        "id": "d",
+        "text": "Renal impairment."
+      },
+      {
+        "id": "e",
+        "text": "Excess protein dietary intake."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr07q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 28 years old primigravida, 36 weeks pregnant with uneventful antenatal care; presents with persistent headache and nausea for 2 days. BP is 120/80; urine albumin: trace. How will you proceed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mostly the cause is non-obstetric."
+      },
+      {
+        "id": "b",
+        "text": "Repeat urine albumin after 24 hours."
+      },
+      {
+        "id": "c",
+        "text": "Exclude HELLP syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Start Mgso4 therapy."
+      },
+      {
+        "id": "e",
+        "text": "Pregnancy termination."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr07q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A healthy, previously normotensive, 26-year-old G1P0 presents at 34 weeks' gestation with a BP of 142/94 mmHg. What test should you 1st check?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complete blood count."
+      },
+      {
+        "id": "b",
+        "text": "Uric acid level."
+      },
+      {
+        "id": "c",
+        "text": "Liver function tests."
+      },
+      {
+        "id": "d",
+        "text": "Creatinine level."
+      },
+      {
+        "id": "e",
+        "text": "Urine test for albumin."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr07q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 23 years primigravida presented for antenatal care at 32 weeks gestation. Her BP was 140/90, urine test for albumin was negative. Most appropriate management for this case:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rest, salt restriction and follow up."
+      },
+      {
+        "id": "b",
+        "text": "Urgent cesarean section."
+      },
+      {
+        "id": "c",
+        "text": "Induction of labor."
+      },
+      {
+        "id": "d",
+        "text": "Oral diuretics."
+      },
+      {
+        "id": "e",
+        "text": "Oral MgSo4."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr07q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Diagnostic features of severe preeclampsia include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood pressure equals or more than 160/100."
+      },
+      {
+        "id": "b",
+        "text": "Marked lower limb edema."
+      },
+      {
+        "id": "c",
+        "text": "Presence of proteinuria 100 mg/24 hours urine."
+      },
+      {
+        "id": "d",
+        "text": "Increased RBCs count."
+      },
+      {
+        "id": "e",
+        "text": "Sudden severe lower abdominal pain."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr07q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Severe preeclampsia is characterized by which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood pressure equals or more than 140/90."
+      },
+      {
+        "id": "b",
+        "text": "Proteinuria more than 5 g on a 24-h urine collection."
+      },
+      {
+        "id": "c",
+        "text": "Urine output less than 1500 ml/day."
+      },
+      {
+        "id": "d",
+        "text": "Platelets less than 250000/ml."
+      },
+      {
+        "id": "e",
+        "text": "Severe lower limb edema."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr07q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 25 years old primigravida at 32 weeks gestation was admitted to ER in eclamptic fits. Most appropriate initial management:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heavy sedation."
+      },
+      {
+        "id": "b",
+        "text": "Mouth gag and clear air way."
+      },
+      {
+        "id": "c",
+        "text": "Immediate CPR."
+      },
+      {
+        "id": "d",
+        "text": "General anesthesia."
+      },
+      {
+        "id": "e",
+        "text": "Endotracheal intubation and cesarean section."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr07q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Complications of preeclampsia include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Residual hypertension."
+      },
+      {
+        "id": "b",
+        "text": "Recurrence in subsequent pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "d",
+        "text": "Symmetrical intrauterine growth restriction."
+      },
+      {
+        "id": "e",
+        "text": "Renal failure."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr07q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 25 years old primigravida at 32 weeks gestation was admitted to ER due to eclamptic fits. Management should include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Diuretics should be given to prevent pulmonary edema."
+      },
+      {
+        "id": "b",
+        "text": "Oral antihypertensive agents should be given until the blood pressure is 110/70."
+      },
+      {
+        "id": "c",
+        "text": "After fit control, pregnancy could be continued to reach fetal maturity."
+      },
+      {
+        "id": "d",
+        "text": "Intravenous magnesium sulphate."
+      },
+      {
+        "id": "e",
+        "text": "Delivery by cesarean section is mandatory."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr07q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Preeclampsia is associated with all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood pressure equals or more than 140/90."
+      },
+      {
+        "id": "b",
+        "text": "Lower limb edema."
+      },
+      {
+        "id": "c",
+        "text": "Proteinuria."
+      },
+      {
+        "id": "d",
+        "text": "Polyuria with low urine specific gravity."
+      },
+      {
+        "id": "e",
+        "text": "Hemoconcentration."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr07q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "HELLP syndrome include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decreased platelets count."
+      },
+      {
+        "id": "b",
+        "text": "Increased liver enzymes."
+      },
+      {
+        "id": "c",
+        "text": "Increased hematocrit value."
+      },
+      {
+        "id": "d",
+        "text": "Decreased red cell count."
+      },
+      {
+        "id": "e",
+        "text": "Decreased uric acid level."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr07q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Which of the followings causes increased hematocrit value during pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excess folic acid intake during pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "B12 deficiency."
+      },
+      {
+        "id": "c",
+        "text": "Physiological blood changes."
+      },
+      {
+        "id": "d",
+        "text": "Hemolysis."
+      },
+      {
+        "id": "e",
+        "text": "Preeclampsia."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr07q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "What is the most common cause of decreased hematocrit during pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Iron deficiency."
+      },
+      {
+        "id": "b",
+        "text": "Folic acid deficiency."
+      },
+      {
+        "id": "c",
+        "text": "B12 deficiency."
+      },
+      {
+        "id": "d",
+        "text": "Physiological hemodilution."
+      },
+      {
+        "id": "e",
+        "text": "Hemolysis."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr07q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 23 years primigravida, 32 weeks gestation came to the ER with severe headache, irritability and blurring of vision. Her B.P was 180/110, urine test for albumin was +++. Choose the most appropriate management for this case:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance, mild analgesics and recheck after few days."
+      },
+      {
+        "id": "b",
+        "text": "Control hypertension and wait till fetal maturation."
+      },
+      {
+        "id": "c",
+        "text": "Fetal biophysical profile and Doppler indices will determine time of termination."
+      },
+      {
+        "id": "d",
+        "text": "Diuretics and antihypertensive till spontaneous onset of labor."
+      },
+      {
+        "id": "e",
+        "text": "Admission, I.V. Mgso4 infusion, antihypertensive and urgent termination."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr07q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A primigravida 36 weeks gestation presents with acute abdominal pain. B.P: 110/70; pulse rate: 120/minute. Abdominal examination reveals hard tender uterus and absent fetal heart. Ultrasound shows a large retro placental hematoma. Most probable etiology?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "b",
+        "text": "Associated surgical condition."
+      },
+      {
+        "id": "c",
+        "text": "Pathologically adherent placenta."
+      },
+      {
+        "id": "d",
+        "text": "Preeclampsia."
+      },
+      {
+        "id": "e",
+        "text": "Hypertonic uterine action."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr07q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 23 years primigravida, 32 weeks gestation came to the E.R with irritability and blurring of vision. Her B.P was 180/110, urine test for albumin was +++. Choose the most appropriate statement for this case:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sometimes, it is a temporary condition and resolves spontaneously."
+      },
+      {
+        "id": "b",
+        "text": "Fetal Doppler should be assessed before making an obstetric decision."
+      },
+      {
+        "id": "c",
+        "text": "Magnesium sulphate therapy till fetal maturity."
+      },
+      {
+        "id": "d",
+        "text": "Diuretics could be used for initial control."
+      },
+      {
+        "id": "e",
+        "text": "Urgent termination is recommended."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr07q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "What is the 1st evidence of magnesium sulphate toxicity when used in eclampsia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disturbed conscious level."
+      },
+      {
+        "id": "b",
+        "text": "Absent knee jerk."
+      },
+      {
+        "id": "c",
+        "text": "Oliguria."
+      },
+      {
+        "id": "d",
+        "text": "Respiratory embarrassment."
+      },
+      {
+        "id": "e",
+        "text": "Absent fetal beat to beat variability on continuous fetal monitoring."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr07q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "After control of an eclamptic fit in 22 years old; primigravida; 30 weeks gestation; the patient becomes fully conscious, well oriented with BP:140/90 and ++ urine albumin. What will be your recommended management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe in the hospital till no albuminuria."
+      },
+      {
+        "id": "b",
+        "text": "Continue Mgso4 till fetal maturation."
+      },
+      {
+        "id": "c",
+        "text": "Discharge on antihypertensive drugs and recheck after 1-2 weeks."
+      },
+      {
+        "id": "d",
+        "text": "Urgent termination of pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Assess placental functions before making a decision."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr07q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Differential diagnosis of convulsions in the 2nd half of pregnancy includes all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eclampsia."
+      },
+      {
+        "id": "b",
+        "text": "Thyrotoxic storm."
+      },
+      {
+        "id": "c",
+        "text": "Epilepsy."
+      },
+      {
+        "id": "d",
+        "text": "Hysterical."
+      },
+      {
+        "id": "e",
+        "text": "Cerebrovascular accident."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr07q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding seizure disorders during pregnancy, which of the following statements is true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Most cases worsen during pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Cases with partial seizures commonly change to generalized colonic type even with treatment."
+      },
+      {
+        "id": "c",
+        "text": "Combined drugs are preferable for better control."
+      },
+      {
+        "id": "d",
+        "text": "Incidence of fetal anomalies is increased in treated cases."
+      },
+      {
+        "id": "e",
+        "text": "Avoid calcium supplements during pregnancy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr07q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding diabetes mellitus with pregnancy, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Insulin requirements increase mainly in first trimester of pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Oral hypoglycemic drugs are always effective for control."
+      },
+      {
+        "id": "c",
+        "text": "Oligohydramnios commonly develops with poor diabetes control."
+      },
+      {
+        "id": "d",
+        "text": "Fetal macrosomia is common."
+      },
+      {
+        "id": "e",
+        "text": "Placenta previa is a common association."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr07q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding diabetes mellitus with pregnancy, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maximum increase in insulin requirements occurs in 3rd trimester."
+      },
+      {
+        "id": "b",
+        "text": "Metformin is contraindicated."
+      },
+      {
+        "id": "c",
+        "text": "Postdate commonly develops with poor diabetes control."
+      },
+      {
+        "id": "d",
+        "text": "Increased risk of shoulder dystocia."
+      },
+      {
+        "id": "e",
+        "text": "Maternal fasting glucose level of 120 mg/dl is considered normal."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr07q029",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "The recommended time to screen asymptomatic pregnant women for gestational diabetes by 50 gm OGTT (oral glucose tolerance test) is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the first trimester."
+      },
+      {
+        "id": "b",
+        "text": "At 16-20 weeks gestation."
+      },
+      {
+        "id": "c",
+        "text": "At 24-28 weeks gestation."
+      },
+      {
+        "id": "d",
+        "text": "At 35-37 weeks gestation."
+      },
+      {
+        "id": "e",
+        "text": "At 38-40 weeks gestation."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29
+  },
+  {
+    "id": "kasr07q030",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Obstetric complications that alert you for possibility of diabetes mellitus include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repeated abortions."
+      },
+      {
+        "id": "b",
+        "text": "Previous unexplained intrauterine fetal death."
+      },
+      {
+        "id": "c",
+        "text": "Previous thromboembolization."
+      },
+      {
+        "id": "d",
+        "text": "Polyhydramnios."
+      },
+      {
+        "id": "e",
+        "text": "Oversized fetus."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30
+  },
+  {
+    "id": "kasr07q031",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding diabetes mellitus with pregnancy; all the following are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Diabetes becomes more difficult in control due to effect of placental hormones."
+      },
+      {
+        "id": "b",
+        "text": "Decreased renal threshold of glucose renders urine test unreliable."
+      },
+      {
+        "id": "c",
+        "text": "Fetal hyperinsulinemia leads to fetal macrosomia and polyhydramnios."
+      },
+      {
+        "id": "d",
+        "text": "Metformin and insulin are safe during pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Glycosylated Hb is normalized soon after initiation of proper treatment."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31
+  },
+  {
+    "id": "kasr07q032",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "The most common fetal anomaly due to uncontrolled diabetes is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ventricular septal defect."
+      },
+      {
+        "id": "b",
+        "text": "Down syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Open neural tube defects."
+      },
+      {
+        "id": "d",
+        "text": "Renal agenesis."
+      },
+      {
+        "id": "e",
+        "text": "Sacral agenesis (caudal regression)."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32
+  },
+  {
+    "id": "kasr07q034",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Physiologic symptoms in normal pregnancy that mimic cardiac diseases include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lower limbs edema."
+      },
+      {
+        "id": "b",
+        "text": "Dyspnea on exertion."
+      },
+      {
+        "id": "c",
+        "text": "Orthopnea."
+      },
+      {
+        "id": "d",
+        "text": "Palpitations."
+      },
+      {
+        "id": "e",
+        "text": "Hemoptysis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34
+  },
+  {
+    "id": "kasr07q035",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Which of the following signs is specific to heart disease with pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Congested neck veins."
+      },
+      {
+        "id": "b",
+        "text": "Increased basal pulse rate."
+      },
+      {
+        "id": "c",
+        "text": "Soft systolic apex murmur."
+      },
+      {
+        "id": "d",
+        "text": "Some ECG changes."
+      },
+      {
+        "id": "e",
+        "text": "Diastolic murmur."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35
+  },
+  {
+    "id": "kasr07q036",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A full term 30 years old primigravida, known to have rheumatic mitral stenosis, came to ER in first stage of labor. Most appropriate statement regarding management:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetus is usually macrosomic."
+      },
+      {
+        "id": "b",
+        "text": "Cesarean delivery is contraindicated."
+      },
+      {
+        "id": "c",
+        "text": "Antibiotics should be avoided."
+      },
+      {
+        "id": "d",
+        "text": "Corticosteroids should be administered."
+      },
+      {
+        "id": "e",
+        "text": "Ergotermine should be avoided during the third stage."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36
+  },
+  {
+    "id": "kasr07q037",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding management of a case with rheumatic heart during labor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excess IV fluids should be given for hydration and nutrition."
+      },
+      {
+        "id": "b",
+        "text": "Antibiotics are preferably avoided."
+      },
+      {
+        "id": "c",
+        "text": "Bearing down should be minimized."
+      },
+      {
+        "id": "d",
+        "text": "Diuretics are contraindicated."
+      },
+      {
+        "id": "e",
+        "text": "Oxytocin is given as IV shot."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37
+  },
+  {
+    "id": "kasr07q038",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Which of the following drugs is associated with high fetal risk when used in pregnant cases with prosthetic valve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Warfarin."
+      },
+      {
+        "id": "b",
+        "text": "Low molecular weight heparin."
+      },
+      {
+        "id": "c",
+        "text": "Digitalis."
+      },
+      {
+        "id": "d",
+        "text": "Beta blockers."
+      },
+      {
+        "id": "e",
+        "text": "Diuretics."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38
+  },
+  {
+    "id": "kasr07q039",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Complications of heart diseases with pregnancy include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heart failure."
+      },
+      {
+        "id": "b",
+        "text": "Pulmonary edema."
+      },
+      {
+        "id": "c",
+        "text": "Atrial fibrillation."
+      },
+      {
+        "id": "d",
+        "text": "Pregnancy induced hypertension."
+      },
+      {
+        "id": "e",
+        "text": "Low birth weight."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39
+  },
+  {
+    "id": "kasr07q040",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Most common cause of vomiting in 1st trimester is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Emesis gravidarum."
+      },
+      {
+        "id": "b",
+        "text": "Pyelonephritis."
+      },
+      {
+        "id": "c",
+        "text": "Food poisoning."
+      },
+      {
+        "id": "d",
+        "text": "Molar pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Peptic ulcer."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40
+  },
+  {
+    "id": "kasr07q041",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Vomiting in 3rd trimester could be due to any of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Severe preeclampsia."
+      },
+      {
+        "id": "b",
+        "text": "Pyelonephritis."
+      },
+      {
+        "id": "c",
+        "text": "Food poisoning."
+      },
+      {
+        "id": "d",
+        "text": "Hyperemesis gravidarum."
+      },
+      {
+        "id": "e",
+        "text": "Peptic ulcer."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41
+  },
+  {
+    "id": "kasr07q042",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "An 8 weeks primigravida, 23 years old, presented with intractable vomiting for 3 days and marked sense of fatigue. Her tongue was dry, and urine analysis showed ketonuria and depleted urinary chloride. Best management will be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance as it is a self-limited condition."
+      },
+      {
+        "id": "b",
+        "text": "Oral antiemetics."
+      },
+      {
+        "id": "c",
+        "text": "Advise termination of pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Prevent oral feeding and give IV fluids in a hospital."
+      },
+      {
+        "id": "e",
+        "text": "Upper endoscopy is required."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42
+  },
+  {
+    "id": "kasr07q043",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "An 8 weeks primigravida, 23 years old, presented with nausea and morning vomiting for 3 days. Hb level: 12gm%, hematocrit value: 35% urine analysis shows pus cells: 1-3/HPF. What do you suggest for this condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance and advise frequent small snacks."
+      },
+      {
+        "id": "b",
+        "text": "I.V fluids and avoid oral feeding for 2 days."
+      },
+      {
+        "id": "c",
+        "text": "Urine culture and sensitivity is requested."
+      },
+      {
+        "id": "d",
+        "text": "Upper endoscopy is required."
+      },
+      {
+        "id": "e",
+        "text": "Molar pregnancy is highly suspected."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43
+  },
+  {
+    "id": "kasr07q044",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A patient is having high fever, nausea and loin pain in the third trimester. Her urine analysis reveals bacteria and increased WBCs. It is most likely:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute appendicitis."
+      },
+      {
+        "id": "b",
+        "text": "Asymptomatic bacteriuria."
+      },
+      {
+        "id": "c",
+        "text": "Acute pyelonephritis."
+      },
+      {
+        "id": "d",
+        "text": "Abruptio placentae."
+      },
+      {
+        "id": "e",
+        "text": "Acute PID."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44
+  },
+  {
+    "id": "kasr07q045",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "The following is considered a risk factor to develop DVT during pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anti-phospholipid syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Body mass index equal or more than 20."
+      },
+      {
+        "id": "c",
+        "text": "Hypervitaminosis."
+      },
+      {
+        "id": "d",
+        "text": "Cases with bronchial asthma."
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45
+  },
+  {
+    "id": "kasr07q046",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 33 years old woman with previous 3 intrauterine fetal deaths at 20 to 30 weeks gestation. Investigations revealed +ve lupus anticoagulant and anticardiolipin antibodies. What is the best management for this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anticoagulant therapy after 1st trimester."
+      },
+      {
+        "id": "b",
+        "text": "Oral corticosteroids after 1st trimester."
+      },
+      {
+        "id": "c",
+        "text": "Low dose aspirin from early beginning of pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Combined low dose aspirin and heparin from early beginning of pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Cerclage operation should be considered at 12 weeks as an additional treatment."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46
+  },
+  {
+    "id": "kasr07q047",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "The following is considered a risk factor to develop DVT during pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obesity."
+      },
+      {
+        "id": "b",
+        "text": "Decreased maternal age."
+      },
+      {
+        "id": "c",
+        "text": "Severe anemia."
+      },
+      {
+        "id": "d",
+        "text": "Rapid vaginal delivery."
+      },
+      {
+        "id": "e",
+        "text": "Lower limb edema."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47
+  },
+  {
+    "id": "kasr07q048",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "All the followings could be caused by antiphospholipid syndrome EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy induced hypertension."
+      },
+      {
+        "id": "b",
+        "text": "Accidental hemorrhage."
+      },
+      {
+        "id": "c",
+        "text": "Deep venous thrombosis."
+      },
+      {
+        "id": "d",
+        "text": "Blighted ovum."
+      },
+      {
+        "id": "e",
+        "text": "Intrauterine growth restriction."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48
+  },
+  {
+    "id": "kasr07q049",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Fetal complications due to materno-fetal RH incompatibility include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intrauterine jaundice."
+      },
+      {
+        "id": "b",
+        "text": "Hydrocephalus."
+      },
+      {
+        "id": "c",
+        "text": "Intrauterine hemolysis."
+      },
+      {
+        "id": "d",
+        "text": "Delayed lung maturity."
+      },
+      {
+        "id": "e",
+        "text": "Polyhydramnios."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49
+  },
+  {
+    "id": "kasr07q050",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "An Rh-ve primipara delivered an Rh +ve baby. Maternal indirect Coomb's test is -ve. How will you proceed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Check father Rh."
+      },
+      {
+        "id": "b",
+        "text": "Anti D is given to the mother."
+      },
+      {
+        "id": "c",
+        "text": "No action."
+      },
+      {
+        "id": "d",
+        "text": "Neonatal exchange transfusion is considered."
+      },
+      {
+        "id": "e",
+        "text": "Maternal plasmapheresis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50
+  },
+  {
+    "id": "kasr07q051",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 2nd G P1, pregnant 32 weeks, Rh-ve with indirect Coomb's test: 1/16. U.S confirmed gestational age with no abnormal findings. What you recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Detect whether the father is homogenous or heterogenous for Rh genes."
+      },
+      {
+        "id": "b",
+        "text": "Terminate pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Anti D is given to the mother."
+      },
+      {
+        "id": "d",
+        "text": "Cordocentesis."
+      },
+      {
+        "id": "e",
+        "text": "Follow up."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51
+  },
+  {
+    "id": "kasr07q052",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding management of Rh incompatibility, all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Manual separation of placenta is preferably avoided during labor as it increases feto-maternal transfusion."
+      },
+      {
+        "id": "b",
+        "text": "Anti D may be given to sensitized Rh -ve mothers."
+      },
+      {
+        "id": "c",
+        "text": "Anti D should be given any time during pregnancy if bleeding occurs."
+      },
+      {
+        "id": "d",
+        "text": "In molar pregnancy, no sensitization occurs due to avascularity of the villi."
+      },
+      {
+        "id": "e",
+        "text": "In utero-transfusion may be done by Rh +ve blood in cases with hydrops fetalis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52
+  },
+  {
+    "id": "kasr07q053",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "ABO incompatibility is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "ABO antibodies are IgG with maximum placental transfer."
+      },
+      {
+        "id": "b",
+        "text": "1st baby is not affected."
+      },
+      {
+        "id": "c",
+        "text": "Severity increases with subsequent pregnancies."
+      },
+      {
+        "id": "d",
+        "text": "Occurs when the mother is O blood group and the fetus is A or B blood group."
+      },
+      {
+        "id": "e",
+        "text": "Fetal hydrops usually develops in early pregnancy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53
   }
 ];
