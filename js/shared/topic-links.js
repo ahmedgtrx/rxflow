@@ -37,6 +37,18 @@ function youtubeVideoId(url) {
   return match ? match[1] : "";
 }
 
+// A playlist is a link this row can carry too: the class files whole
+// explanation sets (Dr. Wahdan's surgery playlist, the shock playlist) beside
+// the single videos. Only the list id is kept, so a shared "&si=" or "&pp="
+// tail cannot follow the link into the page.
+function youtubePlaylistId(url) {
+  const host = url.hostname.toLowerCase().replace(/^www\./, "");
+  if (!["youtube.com", "m.youtube.com", "music.youtube.com"].includes(host)) return "";
+  if (url.pathname !== "/playlist") return "";
+  const id = url.searchParams.get("list") ?? "";
+  return /^[A-Za-z0-9_-]{12,}$/.test(id) ? id : "";
+}
+
 // Returns {kind, url, label} or {error}. Never returns a URL it has not built
 // itself, so a pasted link cannot carry a scheme, a port or a host the kind
 // does not own.
@@ -68,10 +80,12 @@ function canonicalTopicLink(kind, raw, label = "") {
   const clean = String(label ?? "").trim().slice(0, 40);
   if (kind === "youtube") {
     const id = youtubeVideoId(url);
-    if (!/^[A-Za-z0-9_-]{11}$/.test(id)) {
-      return { error: "That YouTube link has no video in it. Open the video and copy its address." };
+    if (/^[A-Za-z0-9_-]{11}$/.test(id)) {
+      return { kind, url: `https://www.youtube.com/watch?v=${id}`, ...(clean && { label: clean }) };
     }
-    return { kind, url: `https://www.youtube.com/watch?v=${id}`, ...(clean && { label: clean }) };
+    const list = youtubePlaylistId(url);
+    if (list) return { kind, url: `https://www.youtube.com/playlist?list=${list}`, ...(clean && { label: clean }) };
+    return { error: "That YouTube link has no video or playlist in it. Open the video and copy its address." };
   }
   if (kind === "telegram") {
     const path = url.pathname.replace(/\/+$/, "");
@@ -179,12 +193,19 @@ function topicLinkSlots(topic) {
     const index = rest.findIndex(link => link.kind === kind && /^audio$/i.test(link.label ?? "") === audio);
     return index === -1 ? null : rest.splice(index, 1)[0];
   };
+  // A topic can carry several videos, so that slot is a list in the order the
+  // row holds them, not a single link.
+  const takeAll = kind => {
+    const taken = rest.filter(link => link.kind === kind);
+    for (const link of taken) rest.splice(rest.indexOf(link), 1);
+    return taken;
+  };
   const slots = {
     driveLecture: take("drive", false),
     driveAudio: take("drive", true),
     telegramLecture: take("telegram", false),
     telegramAudio: take("telegram", true),
-    youtube: take("youtube", false) || take("youtube", true),
+    youtube: takeAll("youtube"),
     sharepoint: take("sharepoint", false) || take("sharepoint", true)
   };
   return { slots, extras: rest };
@@ -193,8 +214,12 @@ function topicLinkSlots(topic) {
 function topicLinksFromSlots(slots, extras = []) {
   const links = [];
   for (const key of TOPIC_LINK_SLOTS) {
-    const link = slots[key];
-    if (link) links.push(link);
+    const slot = slots[key];
+    if (Array.isArray(slot)) {
+      for (const link of slot) if (link) links.push(link);
+      continue;
+    }
+    if (slot) links.push(slot);
   }
   for (const link of extras) {
     if (!links.some(kept => kept.url === link.url)) links.push(link);
