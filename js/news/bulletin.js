@@ -27,6 +27,9 @@ const TOPIC_ICONS = {
     <rect x="2" y="3" width="20" height="18" rx="3" fill="#036c70"/>
     <path fill="#fff" d="M14.8 9.1c-.5-.5-1.3-.8-2.3-.8-1.9 0-3.2 1.1-3.2 2.7 0 1.5 1 2.2 2.7 2.7 1.3.4 1.7.7 1.7 1.2 0 .5-.5.8-1.2.8-.8 0-1.6-.3-2.2-.8l-.9 1.4c.8.6 1.9 1 3.1 1 1.9 0 3.3-1 3.3-2.6 0-1.5-.9-2.2-2.8-2.8-1.2-.4-1.6-.6-1.6-1.1 0-.4.4-.7 1.1-.7.7 0 1.4.2 1.9.6z"/>
   </svg>`,
+  note: `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 3.5h14v11.5l-5 5H5z"/><path d="M19 15h-5v5"/><path d="M8.5 8.5h7M8.5 12h4.5"/>
+  </svg>`,
   link: `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M10 13a5 5 0 0 0 7 .5l3.5-3.5a5 5 0 0 0-7-7L11.5 5m1 6a5 5 0 0 0-7-.5L2 14a5 5 0 0 0 7 7l2-2"/>
   </svg>`
