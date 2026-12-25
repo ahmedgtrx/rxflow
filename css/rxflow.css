@@ -426,6 +426,10 @@ html[data-semester-owner] .header-semester { display: flex; }
 /* Give longer tab labels room before distributing the remaining width. */
 .module-switch > button { flex: 1 1 auto; padding-inline: 5px; white-space: nowrap; }
 .practice-setup { padding: 13px 0; }
+.practice-wrong { padding: 0 0 2px; }
+.practice-wrong[hidden] { display: none; }
+.practice-wrong .collection-name { font-weight: 620; }
+.practice-wrong .study-hint { margin: 2px 0 12px; }
 .practice-setup h3, .practice-setup p { margin: 0 0 8px; }
 .quiz-fields { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 12px; margin: 15px 0; }
 .quiz-fields label { display: grid; gap: 5px; min-width: 0; font-size: 14px; font-weight: 600; }
@@ -981,8 +985,27 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
   color: var(--accent);
 }
 .news-app .admin-source-panel:not([hidden]) { display: grid; gap: 10px; min-width: 0; }
-/* The two plain boxes, then the Drive/Telegram switch and its two fields. */
-.news-app .admin-links { display: grid; gap: 10px; min-width: 0; }
+/* One row per link: the type, the address, an optional name, and Remove. */
+.news-app .admin-links { display: grid; gap: 8px; min-width: 0; }
+.news-app .admin-link-list { display: grid; gap: 6px; min-width: 0; }
+.news-app .admin-link-list:empty { display: none; }
+.news-app .admin-link-row,
+.news-app .admin-link-add {
+  display: grid;
+  grid-template-columns: minmax(96px, 112px) minmax(0, 1fr) minmax(0, 92px) auto;
+  gap: 6px;
+  align-items: center;
+  min-width: 0;
+}
+.news-app .admin-link-row .admin-button,
+.news-app .admin-link-add .admin-button { min-height: 38px; padding: 0 10px; white-space: nowrap; }
+@media (max-width: 700px) {
+  .news-app .admin-link-row,
+  .news-app .admin-link-add { grid-template-columns: 104px minmax(0, 1fr); }
+  .news-app .admin-link-row [name=linkLabel] { grid-column: 1 / -1; }
+  .news-app .admin-link-row .admin-button,
+  .news-app .admin-link-add .admin-button { grid-column: 1 / -1; justify-content: center; }
+}
 .news-app .admin-field-label { color: var(--muted); font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
 .news-app .admin-form input,
 .news-app .admin-form select,
