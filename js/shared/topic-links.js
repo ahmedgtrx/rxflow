@@ -103,10 +103,12 @@ function topicLinksNormalise(list) {
 }
 
 // The four columns a topic carried before links had a kind. 201-era rows put
-// Telegram posts in the Drive fields, so the host decides, not the column.
+// Telegram posts in the Drive fields and a YouTube video in the audio field,
+// so the host decides the kind, not the column.
 function topicLinksFromLegacy(topic) {
   const telegramHost = /^https?:\/\/(?:www\.)?(?:t\.me|telegram\.me|telegram\.org)\//i;
-  const kindOf = url => (telegramHost.test(url) ? "telegram" : "drive");
+  const youtubeHost = /^https?:\/\/(?:www\.|m\.|music\.)?(?:youtube\.com|youtu\.be)\//i;
+  const kindOf = url => (telegramHost.test(url) ? "telegram" : youtubeHost.test(url) ? "youtube" : "drive");
   // The order the row has always shown them in: slides, the Telegram post,
   // then the recordings.
   const source = [
@@ -121,7 +123,11 @@ function topicLinksFromLegacy(topic) {
     const text = String(url ?? "").trim();
     if (!text || seen.has(text)) continue;
     seen.add(text);
-    links.push({ kind: kindOf(text), url: text, ...(label && { label }) });
+    const kind = kindOf(text);
+    // "Audio" is the only word the old columns could give a recording, and it
+    // is the wrong word for a video.
+    const name = kind === "youtube" && label === "Audio" ? "" : label;
+    links.push({ kind, url: text, ...(name && { label: name }) });
   }
   return links;
 }
