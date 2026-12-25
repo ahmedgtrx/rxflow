@@ -12201,5 +12201,3029 @@ window.practiceQuestions = [
       "size": 25
     },
     "paperNumber": 59
+  },
+  {
+    "id": "kasr02q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Fetal viability denotes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Full organogenesis."
+      },
+      {
+        "id": "b",
+        "text": "Lung maturation."
+      },
+      {
+        "id": "c",
+        "text": "CNS development."
+      },
+      {
+        "id": "d",
+        "text": "Chance of survival with maximum pediatric support."
+      },
+      {
+        "id": "e",
+        "text": "28 weeks gestation regardless interfering factors."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr02q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "What is the most common cause of first trimester abortion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chromosomal abnormalities."
+      },
+      {
+        "id": "b",
+        "text": "Rhesus iso-immunization."
+      },
+      {
+        "id": "c",
+        "text": "Cervical incompetence."
+      },
+      {
+        "id": "d",
+        "text": "Bicornuate uterus."
+      },
+      {
+        "id": "e",
+        "text": "Intra-uterine viral infections."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr02q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "First-trimester abortion may be due to all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal viral infection."
+      },
+      {
+        "id": "b",
+        "text": "Chromosomal abnormality of the fetus."
+      },
+      {
+        "id": "c",
+        "text": "Incompetence of the internal cervical os."
+      },
+      {
+        "id": "d",
+        "text": "Maternal diabetes."
+      },
+      {
+        "id": "e",
+        "text": "Cytotoxic drugs."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr02q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Pregnancy loss in first trimester is more common in which of the followings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Submucus fibroid."
+      },
+      {
+        "id": "b",
+        "text": "Bicornuate uterus."
+      },
+      {
+        "id": "c",
+        "text": "Tubo-ovarian abscess."
+      },
+      {
+        "id": "d",
+        "text": "Cervical incompetence."
+      },
+      {
+        "id": "e",
+        "text": "Genital herpes."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr02q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Concerning early pregnancy failure, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recurrent miscarriage is the loss of 4 consecutive pregnancies."
+      },
+      {
+        "id": "b",
+        "text": "Recurrent miscarriage affects 5% of women."
+      },
+      {
+        "id": "c",
+        "text": "Chromosomal abnormalities exist in 20% of 1st trimester miscarriage"
+      },
+      {
+        "id": "d",
+        "text": "Uterine anomalies increase the risk factor for miscarriage."
+      },
+      {
+        "id": "e",
+        "text": "Incidence is not affected by age or body mass index."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr02q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Mechanism of abortion at 12 weeks gestation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Separation of decidua basalis."
+      },
+      {
+        "id": "b",
+        "text": "Separation of decidua capsularis."
+      },
+      {
+        "id": "c",
+        "text": "Separation of decidua lateralis."
+      },
+      {
+        "id": "d",
+        "text": "Miniature labor."
+      },
+      {
+        "id": "e",
+        "text": "Loss of spiral vessels elasticity."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr02q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Ultrasound criteria suggestive of cervical incompetence includes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shortened cervical canal < 2.5 cm in length."
+      },
+      {
+        "id": "b",
+        "text": "Dilated internal os (>5mm)."
+      },
+      {
+        "id": "c",
+        "text": "Funneling at the region of the isthmus (y shaped isthmus)."
+      },
+      {
+        "id": "d",
+        "text": "All of the above."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr02q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 20 years old, newly married woman presents with a vaginal spotting and cramping abdominal pain after 7 weeks of amenorrhea and +ve pregnancy test. P.V reveals closed cervix and vaginal ultrasound scan shows an intrauterine gestational sac with fetal pole and +ve cardiac activity. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal symptom of pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Threatened abortion."
+      },
+      {
+        "id": "c",
+        "text": "Inevitable abortion."
+      },
+      {
+        "id": "d",
+        "text": "Incomplete abortion."
+      },
+      {
+        "id": "e",
+        "text": "Complete abortion."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr02q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "In the previous case, what would you prescribe:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rest and progesterone."
+      },
+      {
+        "id": "b",
+        "text": "Curettage."
+      },
+      {
+        "id": "c",
+        "text": "Cerclage."
+      },
+      {
+        "id": "d",
+        "text": "Misoprostol."
+      },
+      {
+        "id": "e",
+        "text": "Methergine."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr02q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 22 years old woman has had a surgical evacuation for 10 weeks missed abortion 2 days ago, presents with severe pelvic cramps and heavy vaginal bleeding. What is the most probable diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retained parts of conception."
+      },
+      {
+        "id": "b",
+        "text": "Uterine perforation."
+      },
+      {
+        "id": "c",
+        "text": "Heterotopic pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Twisted ovarian cyst."
+      },
+      {
+        "id": "e",
+        "text": "Uterine choriocarcinoma."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr02q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The following are all causes of recurrent miscarriage, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parental chromosomal abnormality."
+      },
+      {
+        "id": "b",
+        "text": "Protein C- deficiency."
+      },
+      {
+        "id": "c",
+        "text": "Uncontrolled hypothyroidism."
+      },
+      {
+        "id": "d",
+        "text": "Chlamydial infection."
+      },
+      {
+        "id": "e",
+        "text": "Submucosal fibroids."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr02q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Cervical incompetence is characterized by one of the following clinical features:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abortions usually occur in 1st trimester."
+      },
+      {
+        "id": "b",
+        "text": "Commonly is associated with blighted ovum."
+      },
+      {
+        "id": "c",
+        "text": "Abortions are associated with minimal pain and early ROM."
+      },
+      {
+        "id": "d",
+        "text": "Intrauterine fetal death occurs before abortion."
+      },
+      {
+        "id": "e",
+        "text": "Cut off value to diagnose cervical incompetence is 1.5 cm."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr02q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Cervical incompetence is characterized by one of the following clinical features:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abortions usually occur in 1st trimester."
+      },
+      {
+        "id": "b",
+        "text": "Commonly is associated with blighted ovum."
+      },
+      {
+        "id": "c",
+        "text": "Abortions are commonly associated with excess bleeding."
+      },
+      {
+        "id": "d",
+        "text": "Intrauterine fetal death occurs before abortion."
+      },
+      {
+        "id": "e",
+        "text": "Cervix is less than 2.5 cm in length."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr02q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 10 weeks primigravida, suddenly expressed lower abdominal colic followed by excess vaginal bleeding with clots. P.V revealed opened cervix and ultrasound confirmed the gestational age. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate hysterotomy."
+      },
+      {
+        "id": "b",
+        "text": "Medical abortion."
+      },
+      {
+        "id": "c",
+        "text": "Surgical evacuation."
+      },
+      {
+        "id": "d",
+        "text": "Expectant treatment after patient stabilization."
+      },
+      {
+        "id": "e",
+        "text": "Urgent cervical cerclage."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr02q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "An 18 weeks pregnant primigravida presents with severe vaginal bleeding with blood clots and abdominal colicky pain. Ultrasound reveals living fetus corresponding to gestational age and low placenta covering the cervix. PV in the operation room reveals a slightly dilated cervix admitting tip of finger. What is the most suitable management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expectant treatment after patient stabilization."
+      },
+      {
+        "id": "b",
+        "text": "Medical abortion."
+      },
+      {
+        "id": "c",
+        "text": "Surgical evacuation."
+      },
+      {
+        "id": "d",
+        "text": "Hysterotomy."
+      },
+      {
+        "id": "e",
+        "text": "Hysterectomy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr02q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 10 weeks primigravida, suddenly expressed lower abdominal colic followed by mild vaginal bleeding. PV revealed a closed cervix and ultrasound confirmed the gestational age with positive pulsation. How can you counsel this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The chance for pregnancy to continue is about 10%."
+      },
+      {
+        "id": "b",
+        "text": "She will have a trial for medical evacuation."
+      },
+      {
+        "id": "c",
+        "text": "Surgical evacuation should be done."
+      },
+      {
+        "id": "d",
+        "text": "Rest and progesterone supplementation will be beneficial."
+      },
+      {
+        "id": "e",
+        "text": "Urgent cervical cerclage will help."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr02q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 26 years old woman with her LMP was 2 1/2 months ago, developed bleeding, uterine cramps and passed tissue per vagina. 2 hours later, she was still bleeding heavily. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Threatened abortion."
+      },
+      {
+        "id": "b",
+        "text": "Inevitable abortion."
+      },
+      {
+        "id": "c",
+        "text": "Incomplete abortion."
+      },
+      {
+        "id": "d",
+        "text": "Completer abortion."
+      },
+      {
+        "id": "e",
+        "text": "Missed abortion."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr02q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 26-year-old pregnant woman had been diagnosed to have a fetal death at 16weeks gestation and was given a chance for spontaneous contractions. She returned back after 5 weeks, no contractions occurred; only brownish vaginal discharge. Which of the following is the best management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wait for another 4 to 5 weeks."
+      },
+      {
+        "id": "b",
+        "text": "Abdominal hysterotomy."
+      },
+      {
+        "id": "c",
+        "text": "Dilatation and curettage."
+      },
+      {
+        "id": "d",
+        "text": "Repeated oxytocin infusion over few days."
+      },
+      {
+        "id": "e",
+        "text": "Oral or vaginal prostaglandins."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr02q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 26 years old hypertensive primigravida, is pregnant 20 weeks with a missed abortion for 1 month. What is the most relevant specific investigation to be requested?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complete blood picture."
+      },
+      {
+        "id": "b",
+        "text": "Liver enzymes"
+      },
+      {
+        "id": "c",
+        "text": "Kidney functions."
+      },
+      {
+        "id": "d",
+        "text": "Fibrinogen and fibrin degradation products."
+      },
+      {
+        "id": "e",
+        "text": "Blood sugar."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr02q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Regarding the previous case, what is the suitable management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wait for spontaneous expulsion."
+      },
+      {
+        "id": "b",
+        "text": "Surgical evacuation."
+      },
+      {
+        "id": "c",
+        "text": "Hysterotomy."
+      },
+      {
+        "id": "d",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "e",
+        "text": "Vaginal misoprostol."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr02q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "What is the commonest cause of post abortive bleeding?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine atony."
+      },
+      {
+        "id": "b",
+        "text": "Retained products of conception."
+      },
+      {
+        "id": "c",
+        "text": "Associated pathology as uterine fibroid or cancer cervix."
+      },
+      {
+        "id": "d",
+        "text": "Uterine perforation."
+      },
+      {
+        "id": "e",
+        "text": "Choriocarcinoma."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr02q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The following is a cause of persistent post abortive bleeding:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repeated attacks of uterine atony."
+      },
+      {
+        "id": "b",
+        "text": "Choriocarcinoma."
+      },
+      {
+        "id": "c",
+        "text": "Acute uterine inversion."
+      },
+      {
+        "id": "d",
+        "text": "Hypo-fibrinogenemia."
+      },
+      {
+        "id": "e",
+        "text": "Rupture uterus."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr02q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Toxoplasma infection is transmitted to the fetus by which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ascending passage of the virus."
+      },
+      {
+        "id": "b",
+        "text": "Delivery through the infected tissues."
+      },
+      {
+        "id": "c",
+        "text": "Trans-placental passage of protozoa."
+      },
+      {
+        "id": "d",
+        "text": "Hematogenesis spread of bacteria."
+      },
+      {
+        "id": "e",
+        "text": "Direct contact between an infected mother and the newly born."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr02q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A pregnant patient presents in mid pregnancy with a laboratory result of toxoplasma antibody titre. Ig M is -ve and Ig G is elevated. How you precede?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance as this denotes immunity not active infection."
+      },
+      {
+        "id": "b",
+        "text": "Start oral spiramycin antibiotic immediately for 3 weeks."
+      },
+      {
+        "id": "c",
+        "text": "Reassurance as it denotes old infection except if the level is doubled after 2 weeks."
+      },
+      {
+        "id": "d",
+        "text": "Termination of pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Amniocentesis."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr02q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Regarding toxoplasma infection during pregnancy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is a definite cause of habitual abortion."
+      },
+      {
+        "id": "b",
+        "text": "Dormant infection can flare up during pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "It is a cause of fetal trisomy in early pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Feta eye or neurologic affection rarely occurs in late pregnancy infection."
+      },
+      {
+        "id": "e",
+        "text": "Handling dogs or cats can cause infection."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr02q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 26 years old woman, pregnant in 8 weeks, developed bleeding, uterine cramps and passed tissues per vagina. 2 hours later, bleeding and pain stopped. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Threatened abortion."
+      },
+      {
+        "id": "b",
+        "text": "Inevitable abortion."
+      },
+      {
+        "id": "c",
+        "text": "Incomplete abortion."
+      },
+      {
+        "id": "d",
+        "text": "Complete abortion."
+      },
+      {
+        "id": "e",
+        "text": "Missed abortion."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr02q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 40-year multipara attended the clinic for antenatal care as she had a delayed cycle for 1 week. She did serum hCG twice, 1st reading was 200mIU/ml and the 2nd, 2 days later, was 100mIU/ml. How can you interpret these levels?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Non pregnant levels."
+      },
+      {
+        "id": "b",
+        "text": "Not conclusive."
+      },
+      {
+        "id": "c",
+        "text": "Normal pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Blighted ovum."
+      },
+      {
+        "id": "e",
+        "text": "Vesicular mole."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr02q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Which of the followings carries a higher risk of first trimester abortion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal trauma."
+      },
+      {
+        "id": "b",
+        "text": "Chromosomal anomalies."
+      },
+      {
+        "id": "c",
+        "text": "Maternal infection by toxoplasmosis."
+      },
+      {
+        "id": "d",
+        "text": "Exposure to teratogens."
+      },
+      {
+        "id": "e",
+        "text": "Uterine anomalies."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr02q029",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Recurrent pregnancy loss due to anti-phospholipid syndrome is best treated by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immuno-suppressants."
+      },
+      {
+        "id": "b",
+        "text": "Corticosteroids."
+      },
+      {
+        "id": "c",
+        "text": "Oral anticoagulants."
+      },
+      {
+        "id": "d",
+        "text": "Plasmapharesis."
+      },
+      {
+        "id": "e",
+        "text": "Heparin and low dose aspirin."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29
+  },
+  {
+    "id": "kasr02q030",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Inevitable abortion is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The cervix must be dilated."
+      },
+      {
+        "id": "b",
+        "text": "Bleeding should be severe."
+      },
+      {
+        "id": "c",
+        "text": "Fetal pulse should be absent."
+      },
+      {
+        "id": "d",
+        "text": "Cervical pregnancy is considered as a variety of inevitable abortion"
+      },
+      {
+        "id": "e",
+        "text": "Surgical evacuation is contraindicated at 16 to 20 weeks."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30
+  },
+  {
+    "id": "kasr02q031",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Regarding missed abortion, which of the following is true:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal heart pulsations may be present in some cases."
+      },
+      {
+        "id": "b",
+        "text": "Brownish vaginal discharge should be present."
+      },
+      {
+        "id": "c",
+        "text": "The cervix is open."
+      },
+      {
+        "id": "d",
+        "text": "Hypofibrinogenemia may occur in cases with prolonged blighted ovum."
+      },
+      {
+        "id": "e",
+        "text": "Surgical evacuation is expected to be difficult due to adherent contents"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31
+  },
+  {
+    "id": "kasr02q032",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Regarding recurrent abortion, all of the following is true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A fundal subserous fibroid commonly causes recurrent abortion."
+      },
+      {
+        "id": "b",
+        "text": "Uterine anomalies may cause late recurrent abortions."
+      },
+      {
+        "id": "c",
+        "text": "Fetal chromosomal anomalies may cause early recurrent abortions."
+      },
+      {
+        "id": "d",
+        "text": "Anti-phospholipid syndrome is diagnosed by testing lupus anticoagulant and anti-cardiolipin and anti b2 glycoprotein antibodies."
+      },
+      {
+        "id": "e",
+        "text": "Toxoplasmosis may cause accidental but not habitual abortion."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32
+  },
+  {
+    "id": "kasr02q033",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A P1+0 with IUCD in situ presented by pelvic heaviness, frequency of micturition and a delayed period for 10 days. Serum hCG level was 100 mIU/ml. After 2 days, HCG was 130 mIU/ml. What is your provisional diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Inevitable abortion."
+      },
+      {
+        "id": "c",
+        "text": "Data are not conclusive."
+      },
+      {
+        "id": "d",
+        "text": "Ectopic pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Molar pregnancy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 33
+  },
+  {
+    "id": "kasr02q034",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A P1+0 presented by pelvic heaviness, frequency of micturition and delayed period for 10 days. Serum hCG level was 2000 mIU/ml. After 2 days, HCG was 1500mIU/ ml. she has no vaginal bleeding. Ultrasound revealed some fluid in Douglas pouch. What would be your diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal early pregnancy findings for follow up."
+      },
+      {
+        "id": "b",
+        "text": "Tubal abortion."
+      },
+      {
+        "id": "c",
+        "text": "Data are not conclusive."
+      },
+      {
+        "id": "d",
+        "text": "Incomplete abortion."
+      },
+      {
+        "id": "e",
+        "text": "Molar pregnancy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34
+  },
+  {
+    "id": "kasr02q035",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The following ectopic pregnancies is associated with severe vaginal bleeding:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tubal ectopic pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Ovarian ectopic pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Pregnancy in a rudimentary horn."
+      },
+      {
+        "id": "d",
+        "text": "Cervical ectopic pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Advanced extra-uterine pregnancy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35
+  },
+  {
+    "id": "kasr02q036",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Tubal ectopic pregnancy is characterized by all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Short period of amenorrhea for 6-8 weeks."
+      },
+      {
+        "id": "b",
+        "text": "Pain precedes vaginal bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Vaginal bleeding is usually mild and dark."
+      },
+      {
+        "id": "d",
+        "text": "Shoulder pain occurs with marked intra-peritoneal hemorrhage."
+      },
+      {
+        "id": "e",
+        "text": "Culdocentesis is the backbone for diagnosis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36
+  },
+  {
+    "id": "kasr02q037",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Predisposing factors for ectopic pregnancy including all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "IUCD."
+      },
+      {
+        "id": "b",
+        "text": "Injectable contraception (Depo-Provera)."
+      },
+      {
+        "id": "c",
+        "text": "Previous laparoscopic sterilization."
+      },
+      {
+        "id": "d",
+        "text": "Previous cesarean section."
+      },
+      {
+        "id": "e",
+        "text": "In vitro fertilization."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37
+  },
+  {
+    "id": "kasr02q038",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 24-years old G3 P2 presents at the office at 6 weeks gestation with BhCG 6000 mIU/ml and mild left lower quadrant pain. TVS confirms an empty uterus and a 3cm Lt adnexal mass with positive pulsations. No fluid collection in Douglas pouch. Which of the following is the best management option?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Methotrexate."
+      },
+      {
+        "id": "b",
+        "text": "Exploratory laparotomy."
+      },
+      {
+        "id": "c",
+        "text": "Ultrasound guided aspiration."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopic salpingectomy."
+      },
+      {
+        "id": "e",
+        "text": "Follow up by U.S and BhCG."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38
+  },
+  {
+    "id": "kasr02q039",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "In ectopic pregnancy, one of the following is correct:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is situated in the ovary in about 20% of all cases."
+      },
+      {
+        "id": "b",
+        "text": "Early disturbance occurs when it is situated in the isthmus of the Fallopian tube."
+      },
+      {
+        "id": "c",
+        "text": "It is a complication of combined OCP."
+      },
+      {
+        "id": "d",
+        "text": "It is not associated with uterine enlargement."
+      },
+      {
+        "id": "e",
+        "text": "It is diagnosed only when disturbed."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39
+  },
+  {
+    "id": "kasr02q040",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "In cesarean scar ectopic pregnancy, all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More incidence of pathologically adherent placenta."
+      },
+      {
+        "id": "b",
+        "text": "High risk of uterine scar perforation with internal hemorrhage."
+      },
+      {
+        "id": "c",
+        "text": "May be excised laparoscopic or hysteroscopic according to residual myometrial thickness."
+      },
+      {
+        "id": "d",
+        "text": "Currettage is a good treatment option."
+      },
+      {
+        "id": "e",
+        "text": "Ultrasonographic guided methotrexate injection in the ectopic sac is usually effective in early cases."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40
+  },
+  {
+    "id": "kasr02q041",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "In ectopic pregnancy, choose the correct answer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tender adnexal mass suggests the diagnosis."
+      },
+      {
+        "id": "b",
+        "text": "Diagnostic laparoscopy has no place in diagnosis of disturbed cases."
+      },
+      {
+        "id": "c",
+        "text": "Culdocentesis shows blood in undisturbed cases."
+      },
+      {
+        "id": "d",
+        "text": "The affected tube must be removed."
+      },
+      {
+        "id": "e",
+        "text": "The ipsi-lateral ovary must be removed."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41
+  },
+  {
+    "id": "kasr02q042",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Ectopic pregnancy can be excluded if:",
+    "options": [
+      {
+        "id": "a",
+        "text": "No missed period."
+      },
+      {
+        "id": "b",
+        "text": "No adnexal mass."
+      },
+      {
+        "id": "c",
+        "text": "Intrauterine sac is seen by ultrasound."
+      },
+      {
+        "id": "d",
+        "text": "Serum BhCG is negative."
+      },
+      {
+        "id": "e",
+        "text": "Transvaginal ultrasound showed no pelvic fluid."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42
+  },
+  {
+    "id": "kasr02q043",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Regarding the diagnosis of ectopic pregnancy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clinical examination is diagnostic."
+      },
+      {
+        "id": "b",
+        "text": "Serum BhCG is doubled every 48 hours."
+      },
+      {
+        "id": "c",
+        "text": "Transvaginal ultrasound and serum BhCG levels are main diagnostic tools."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopy is contraindicated in cases with free pelvic fluid."
+      },
+      {
+        "id": "e",
+        "text": "Culdocentesis is diagnostic."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43
+  },
+  {
+    "id": "kasr02q044",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The discriminatory threshold of BhCG above which a gestational sac should be seen by transvaginal sonography is :",
+    "options": [
+      {
+        "id": "a",
+        "text": "500 mIU/ml."
+      },
+      {
+        "id": "b",
+        "text": "1500 mIU/ml."
+      },
+      {
+        "id": "c",
+        "text": "3000 mIU/ml."
+      },
+      {
+        "id": "d",
+        "text": "4500 mIU/ml."
+      },
+      {
+        "id": "e",
+        "text": "6500 mIU/ml."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44
+  },
+  {
+    "id": "kasr02q045",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "To differentiate ectopic pregnancy from acute pelvic inflammatory disease, the following investigations may be recommended EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "White cell count."
+      },
+      {
+        "id": "b",
+        "text": "Transvaginal ultrasound."
+      },
+      {
+        "id": "c",
+        "text": "Serum BhCG."
+      },
+      {
+        "id": "d",
+        "text": "Diagnostic laparoscopy."
+      },
+      {
+        "id": "e",
+        "text": "Culdocentesis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45
+  },
+  {
+    "id": "kasr02q046",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Contraindications of medical treatment (Methotrexate) in tubal pregnancy include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A sonographic non living pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Absence of active bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Desire for future fertility."
+      },
+      {
+        "id": "d",
+        "text": "Ectopic size 3 cm or less."
+      },
+      {
+        "id": "e",
+        "text": "History of active hepatic or renal disease."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46
+  },
+  {
+    "id": "kasr02q047",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The following would make methotrexate therapy of ectopic pregnancy less likely to succeed:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum BhCG of 1500 mIU/ml."
+      },
+      {
+        "id": "b",
+        "text": "Tubal mass size of 3cm."
+      },
+      {
+        "id": "c",
+        "text": "Positive fetal heart motion."
+      },
+      {
+        "id": "d",
+        "text": "Caesarean scar ectopic pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Cervical ectopic pregnancy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47
+  },
+  {
+    "id": "kasr02q048",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The minimal level of serum hCG to allow detection of an intrauterine gestational sac by transvaginal ultrasonography is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "100 to 200 mIU/mL."
+      },
+      {
+        "id": "b",
+        "text": "400 to 500 mIU/mL."
+      },
+      {
+        "id": "c",
+        "text": "1000 to 2000 mIU/mL."
+      },
+      {
+        "id": "d",
+        "text": "3000 to 4000 mIU/mL."
+      },
+      {
+        "id": "e",
+        "text": "5000 to 6000 mIU/mL."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48
+  },
+  {
+    "id": "kasr02q049",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A patient presented to the emergency with lower abdominal pain and vaginal spotting. B-HCG was 700 mIU/ml & US revealed a misplaced IUCD at the cervical canal. The best management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Laparoscopy."
+      },
+      {
+        "id": "b",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "c",
+        "text": "Follow up serum BhCG after 48 hrs."
+      },
+      {
+        "id": "d",
+        "text": "Analgesic,antibiotics and recheck after 1 week."
+      },
+      {
+        "id": "e",
+        "text": "Methotrexate injection."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49
+  },
+  {
+    "id": "kasr02q050",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Which of the followings increase the risk of ectopic pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prolonged use of combined OCP more than 2 years."
+      },
+      {
+        "id": "b",
+        "text": "Previous ectopic pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Submucus uterine fibroid."
+      },
+      {
+        "id": "d",
+        "text": "Women with PCO."
+      },
+      {
+        "id": "e",
+        "text": "Past history of repeated vaginitis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50
+  },
+  {
+    "id": "kasr02q052",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 25 years old G1 +0, with a past history of salpingostomy for treatment of ectopic pregnancy presents with a delayed cycle for 5 days and an hCG level of 500 mIU/ml. No pelvic pain or vaginal bleeding and TVS reveals an empty uterus. How can you proceed in this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance and follow up after 1 month."
+      },
+      {
+        "id": "b",
+        "text": "Ectopic pregnancy is diagnosed."
+      },
+      {
+        "id": "c",
+        "text": "Repeat hCG after 48 hours."
+      },
+      {
+        "id": "d",
+        "text": "laparoscopy."
+      },
+      {
+        "id": "e",
+        "text": "Hysteroscopy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52
+  },
+  {
+    "id": "kasr02q053",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "In the previous case,repeat hCG level after 48 hours was 850mIU/ml.How can you interpret this ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal doubling for follow up till intrauterine sac is visualized by US."
+      },
+      {
+        "id": "b",
+        "text": "Not conclusive."
+      },
+      {
+        "id": "c",
+        "text": "Highly suggestive of ectopic pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Blighted ovum is suspected."
+      },
+      {
+        "id": "e",
+        "text": "Higher risk of chromosomal anomalies."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53
+  },
+  {
+    "id": "kasr02q054",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 39 years old primigravida, 6weeks gestation with a diagnosis of Rt sided ectopic pregnancy with fetal pole but no pulsations on TVS. She is vitally stable, her B-hCG: 300mIU/ml. What is the recommended plan of management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Laparotomy and salpingectomy."
+      },
+      {
+        "id": "b",
+        "text": "Wait for spontaneous tubal abortion."
+      },
+      {
+        "id": "c",
+        "text": "Ultrasound guided aspiration of the sac."
+      },
+      {
+        "id": "d",
+        "text": "Systemic methotrexate."
+      },
+      {
+        "id": "e",
+        "text": "Laparoscopy when disturbance of ectopic occurs."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 54
+  },
+  {
+    "id": "kasr02q055",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "How can you counsel a case after successful methotrexate treatment of ectopic pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No hazards of tubal block on the affected side."
+      },
+      {
+        "id": "b",
+        "text": "Next pregnancy should be delayed for 3-6 months after treatment."
+      },
+      {
+        "id": "c",
+        "text": "Assisted reproductive techniques should be done later to ensure intrauterine pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Recurrence of ectopic is extremely rare."
+      },
+      {
+        "id": "e",
+        "text": "IUCD is the preferred method for future contraception."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 55
+  },
+  {
+    "id": "kasr02q056",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Regarding disturbed ectopic tubal pregnancy, which of the following is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Commonly disturbs during 1st trimester."
+      },
+      {
+        "id": "b",
+        "text": "Usually associated with severe vaginal bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Absent pelvic pain is characteristic."
+      },
+      {
+        "id": "d",
+        "text": "Snow storm appearance on ultrasound is a diagnostic feature."
+      },
+      {
+        "id": "e",
+        "text": "Serum hCG is usually -ve."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 56
+  },
+  {
+    "id": "kasr02q057",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The following sites of ectopic pregnancy is associated with late clinical presentation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ampullary part of fallopian tube."
+      },
+      {
+        "id": "b",
+        "text": "Interstitial part of fallopian tube."
+      },
+      {
+        "id": "c",
+        "text": "Ovary"
+      },
+      {
+        "id": "d",
+        "text": "Cervix."
+      },
+      {
+        "id": "e",
+        "text": "Uterine rudimentary horn."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 57
+  },
+  {
+    "id": "kasr02q058",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "An increased risk of ectopic pregnancy is met with failure of the following method of contraception:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copper intrauterine device."
+      },
+      {
+        "id": "b",
+        "text": "Progestin only pills."
+      },
+      {
+        "id": "c",
+        "text": "Tubal sterilization."
+      },
+      {
+        "id": "d",
+        "text": "All of the above."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 58
+  },
+  {
+    "id": "kasr02q059",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The following woman has a higher risk for ectopic pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy achieved by intrauterine insemination."
+      },
+      {
+        "id": "b",
+        "text": "Pregnancy during irregular use of combined oral contraceptive pills."
+      },
+      {
+        "id": "c",
+        "text": "Pregnancy on top of intrauterine contraceptive device."
+      },
+      {
+        "id": "d",
+        "text": "Pregnancy while using chemical contraceptive spermicidal."
+      },
+      {
+        "id": "e",
+        "text": "Previous history of polycystic ovarian disease."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 59
+  },
+  {
+    "id": "kasr02q060",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The most consistent symptom of ectopic pregnancy is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amenorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Severe vaginal bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Pain."
+      },
+      {
+        "id": "d",
+        "text": "Fainting."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 60
+  },
+  {
+    "id": "kasr02q061",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Regarding management of ectopic pregnancy, all of the following are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Laparoscopic management is allowed only to vitally stable cases."
+      },
+      {
+        "id": "b",
+        "text": "Salpingectomy may be performed through either laparotomy or laparoscopy."
+      },
+      {
+        "id": "c",
+        "text": "Methotrexate can be used only for some cases of undisturbed ectopic pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Preservation of the affected tube does not affect incidence of recurrence."
+      },
+      {
+        "id": "e",
+        "text": "Anti D is required for Rh negative cases."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 61
+  },
+  {
+    "id": "kasr02q062",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Ultrasound done for a healthy 32-year-old multipara at 10 weeks gestation, revealed a pulsating intrauterine embryo and a 3 cm clear right adnexal cyst. This cyst is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mostly functional cyst for follow up."
+      },
+      {
+        "id": "b",
+        "text": "Combined intrauterine and extra uterine pregnancy is highly suspected."
+      },
+      {
+        "id": "c",
+        "text": "Immediate laparoscopic evaluation is mandatory."
+      },
+      {
+        "id": "d",
+        "text": "Serum CA125 and CA19/9 should be evaluated."
+      },
+      {
+        "id": "e",
+        "text": "Further evaluation by C.T or M.R.I should be requested."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 62
+  },
+  {
+    "id": "kasr02q063",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A P4+1 with 8 weeks amenorrhea and ultrasound showing a snow storm appearance and bilateral ovarian cysts, is mostly diagnosed as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blighted ovum."
+      },
+      {
+        "id": "b",
+        "text": "Ectopic tubal pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Molar pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Primary uterine malignancy with ovarian metastases."
+      },
+      {
+        "id": "e",
+        "text": "Primary ovarian malignancy with uterine involvement."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 63
+  },
+  {
+    "id": "kasr02q064",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Regarding complete hydatiform mole:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Triploid karyotyping."
+      },
+      {
+        "id": "b",
+        "text": "Associated neoplastic ovarian enlargement is common."
+      },
+      {
+        "id": "c",
+        "text": "a feto-protein is a good marker for follow after evacuation."
+      },
+      {
+        "id": "d",
+        "text": "Uterine size is usually less than the expected for gestation."
+      },
+      {
+        "id": "e",
+        "text": "Subsequent choriocarcinoma develops in 5-10% of cases."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 64
+  },
+  {
+    "id": "kasr02q065",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 19 years old female with a proved diagnosis of complete vesicular mole was found to have bilateral moderate sized ovarian cysts on ultrasound. Regarding these cysts:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Surgical removal is mandatory."
+      },
+      {
+        "id": "b",
+        "text": "Chemotherapy is needed after evacuation of the mole to treat these cysts."
+      },
+      {
+        "id": "c",
+        "text": "Hormone dependent and will regress spontaneously after evacuation."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopic biopsy is needed to confirm benign nature."
+      },
+      {
+        "id": "e",
+        "text": "Mostly is a coincidentally discovered unrelated ovarian pathology."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 65
+  },
+  {
+    "id": "kasr02q066",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 19 years old female with a proved diagnosis of complete vesicular mole of 18 weeks size and was found to have bilateral moderate sized ovarian cysts on ultrasound. Best line of treatment is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dilatation and curettage."
+      },
+      {
+        "id": "b",
+        "text": "Suction evacuation."
+      },
+      {
+        "id": "c",
+        "text": "Abdominal hysterotomy and ovarian cystectomy."
+      },
+      {
+        "id": "d",
+        "text": "Vaginal evacuation combined with laparoscopic removal of cysts."
+      },
+      {
+        "id": "e",
+        "text": "A course of chemotherapy is needed before surgical intervention."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 66
+  },
+  {
+    "id": "kasr02q067",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Signs and symptoms that should alert you to the possibility of gestational trophoblastic disease include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Persistent titre of hCG after pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Hematuria."
+      },
+      {
+        "id": "c",
+        "text": "Weight loss."
+      },
+      {
+        "id": "d",
+        "text": "Persistent postpartum anovulation."
+      },
+      {
+        "id": "e",
+        "text": "Persistent unexplained fever."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 67
+  },
+  {
+    "id": "kasr02q068",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "A 43 years old female with a proved diagnosis of complete vesicular mole of 18 weeks size and was found to have bilateral moderate sized ovarian cysts on ultrasound. The best line of treatment is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dilatation and curettage."
+      },
+      {
+        "id": "b",
+        "text": "Suction evacuation."
+      },
+      {
+        "id": "c",
+        "text": "Abdominal hysterotomy and ovarian cystectomy."
+      },
+      {
+        "id": "d",
+        "text": "Abdominal hysterectomy with ovarian preservation."
+      },
+      {
+        "id": "e",
+        "text": "A course of chemotherapy is needed before surgical intervention."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 68
+  },
+  {
+    "id": "kasr02q069",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "All the followings are complications of molar pregnancy EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hyperemesis gravidarum."
+      },
+      {
+        "id": "b",
+        "text": "Thyrotoxic manifestations."
+      },
+      {
+        "id": "c",
+        "text": "Early onset pregnancy induced hypertension."
+      },
+      {
+        "id": "d",
+        "text": "Infection."
+      },
+      {
+        "id": "e",
+        "text": "Subsequent uterine adenocarcinoma."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 69
+  },
+  {
+    "id": "kasr02q070",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Regarding partial vesicular mole:",
+    "options": [
+      {
+        "id": "a",
+        "text": "There is duplication of the paternal chromosomes."
+      },
+      {
+        "id": "b",
+        "text": "Trophoblastic proliferation is minimal."
+      },
+      {
+        "id": "c",
+        "text": "Pregnancy is allowed to proceed to near term."
+      },
+      {
+        "id": "d",
+        "text": "Karyotyping is usually 46XX."
+      },
+      {
+        "id": "e",
+        "text": "Low potential for malignant transformation."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 70
+  },
+  {
+    "id": "kasr02q071",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The diagnosis of vesicular mole, all of the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The condition is more common in extremes of reproductive age."
+      },
+      {
+        "id": "b",
+        "text": "Hyperemesis may occur."
+      },
+      {
+        "id": "c",
+        "text": "Uterus is doughy and commonly larger than expected."
+      },
+      {
+        "id": "d",
+        "text": "Passage of vesicles during examination is diagnostic."
+      },
+      {
+        "id": "e",
+        "text": "Ultrasonography shows theca lutein cysts in 20% of cases."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 71
+  },
+  {
+    "id": "kasr02q072",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "Regarding management of vesicular mole all of the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Suction evacuation is done in the majority of cases."
+      },
+      {
+        "id": "b",
+        "text": "Blood transfusion should be available."
+      },
+      {
+        "id": "c",
+        "text": "Hysterectomy is indicated in elderly to minimize risk of subsequent malignancy."
+      },
+      {
+        "id": "d",
+        "text": "Hysterotomy is indicated in large uterus with severe bleeding."
+      },
+      {
+        "id": "e",
+        "text": "Follow up by B-HCG is indicated in some cases"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 72
+  },
+  {
+    "id": "kasr02q073",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Early Obstetric Complications",
+    "subtopic": "Early Obstetric Complications",
+    "question": "The genetic composition of a complete molar pregnancy is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "45XO"
+      },
+      {
+        "id": "b",
+        "text": "46YY"
+      },
+      {
+        "id": "c",
+        "text": "47XXY"
+      },
+      {
+        "id": "d",
+        "text": "47XYY"
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Early Obstetric Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 73
   }
 ];
