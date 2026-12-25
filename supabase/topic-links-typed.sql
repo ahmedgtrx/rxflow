@@ -1,8 +1,8 @@
 -- Typed topic links: one list per topic instead of four fixed columns.
 --
 -- news_topics.links holds an array of {kind, url, label}. kind is one of
--- drive, telegram, youtube; url is the canonical https address the page
--- stores; label is the optional words on the button.
+-- drive, telegram, youtube, sharepoint; url is the canonical https address the
+-- page stores; label is the optional words on the button.
 --
 -- The older columns (sheet_url, sheet_label, audio_url, telegram_sheet_url,
 -- telegram_url) are NOT dropped. The page keeps them in step with the list, so
@@ -41,10 +41,11 @@ as $$
        select 1
          from jsonb_array_elements(p_links) as entry
         where jsonb_typeof(entry) <> 'object'
-           or coalesce(entry->>'kind', '') not in ('drive', 'telegram', 'youtube')
+           or coalesce(entry->>'kind', '') not in ('drive', 'telegram', 'youtube', 'sharepoint')
            or case entry->>'kind'
                 when 'drive' then coalesce(entry->>'url', '') !~* '^https://(drive|docs)\.google\.com/'
                 when 'telegram' then coalesce(entry->>'url', '') !~* '^https://(www\.)?(t\.me|telegram\.me|telegram\.org)/'
+                when 'sharepoint' then coalesce(entry->>'url', '') !~* '^(https://([a-z0-9-]+\.)?sharepoint\.com/|https://1drv\.ms/)'
                 else coalesce(entry->>'url', '') !~* '^https://((www|m|music)\.)?(youtube\.com/(watch\?v=|shorts/|embed/|live/)|youtu\.be/)'
               end
      );
@@ -55,8 +56,9 @@ alter table public.news_topics add constraint news_topics_links_valid check (pub
 
 -- 4. The list every existing row should hold, in the order the row shows its
 --    buttons: slides, the Telegram post, then the recordings. 201-era rows put
---    Telegram posts in the Drive columns and a YouTube video in the audio
---    column, so the host decides the kind, not the column, and a YouTube
+--    Telegram posts in the Drive columns, a YouTube video in the audio column
+--    and the university's SharePoint recordings in the Telegram column, so the
+--    host decides the kind, not the column, and a YouTube
 --    address is stored as the one watch address the page writes. An http
 --    address is stored as https. An address on any other host is left out of
 --    the list and still renders from its own column.
@@ -69,6 +71,7 @@ with source as (
          case
            when v.url ~* '^https?://(www\.)?(t\.me|telegram\.me|telegram\.org)/' then 'telegram'
            when v.url ~* '^https?://(www\.|m\.|music\.)?(youtube\.com|youtu\.be)/' then 'youtube'
+           when v.url ~* '^https?://([a-z0-9-]+\.)?sharepoint\.com/|^https?://1drv\.ms/' then 'sharepoint'
            else 'drive'
          end as kind
     from public.news_topics as t
@@ -96,6 +99,7 @@ with source as (
    where (s.kind = 'drive' and s.url ~* '^https://(drive|docs)\.google\.com/')
       or (s.kind = 'telegram' and s.url ~* '^https://(www\.)?(t\.me|telegram\.me|telegram\.org)/')
       or (s.kind = 'youtube' and s.url ~* '^https://((www|m|music)\.)?(youtube\.com/(watch\?v=|shorts/|embed/|live/)|youtu\.be/)')
+      or (s.kind = 'sharepoint' and s.url ~* '^(https://([a-z0-9-]+\.)?sharepoint\.com/|https://1drv\.ms/)')
 )
 select t.id,
        coalesce((select jsonb_agg(jsonb_strip_nulls(jsonb_build_object(
