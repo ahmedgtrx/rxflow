@@ -74,7 +74,7 @@ function groupCoveredTopics(subjects, topics, lecturesById, aliases, canEdit) {
     (section ?? clinical.get(id)).topics.push(topic);
   }
   for (const [id, group] of clinical) {
-    if (!group.topics.length && !(canEdit && subjects.length === 1)) continue;
+    if (!group.topics.length) continue;
     sections.push({
       key: `${id}:clinical`,
       title: clinical.size > 1 ? `Clinical · ${group.title ?? id}` : "Clinical",
