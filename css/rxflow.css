@@ -1044,10 +1044,28 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .news-app .admin-video-fields { display: grid; gap: 6px; min-width: 0; }
 .news-app .admin-video-rows { display: grid; gap: 6px; min-width: 0; }
 .news-app .admin-video-row { display: flex; gap: 6px; align-items: center; min-width: 0; }
+/* The row's box takes the width the Remove button leaves, so three videos read
+   as three addresses rather than three identical beginnings. */
+.news-app .admin-video-row .admin-link-box { flex: 1 1 auto; min-width: 0; }
 .news-app .admin-video-row input { flex: 1 1 auto; min-width: 0; }
 .news-app .admin-video-row .admin-button,
 .news-app .admin-video-add { min-height: 38px; padding: 0 10px; white-space: nowrap; }
+/* One row has nothing to remove: it is the row the next video goes in. */
+.news-app .admin-video-row:only-child .admin-video-remove { display: none; }
 .news-app .admin-video-add { justify-self: start; }
+/* On a phone the address needs the whole width: three YouTube links open with
+   the same nineteen characters, so the Remove button drops under its box and
+   the address runs the length of the row. */
+@media (max-width: 560px) {
+  .news-app .admin-video-row { flex-wrap: wrap; }
+  .news-app .admin-video-row .admin-link-box { flex: 1 1 100%; }
+  .news-app .admin-video-row .admin-video-remove {
+    margin-left: auto;
+    min-height: 32px;
+    padding: 0 8px;
+    font-size: .8125rem;
+  }
+}
 .news-app .admin-form input,
 .news-app .admin-form select,
 .news-app .admin-form textarea,
@@ -1067,6 +1085,53 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .news-app .admin-form-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
 .news-app .admin-form-status { margin: 0; color: var(--muted); font-size: .8125rem; min-height: 1em; }
 .news-app .admin-form-status.is-error { color: var(--error); }
+
+/* An icon-led link box: the platform's mark sits in the field and the address
+   goes beside it, with no label word above. The mark is grey until the address
+   is one its type accepts, then it takes its colour. */
+.news-app .admin-link-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 4px 6px 4px 4px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface);
+}
+.news-app .admin-link-box:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 16%, transparent);
+}
+.news-app .admin-link-box .topic-link-icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin: 0;
+  border-radius: 8px;
+  filter: grayscale(1);
+  opacity: .38;
+  transition: filter .15s ease, opacity .15s ease, color .15s ease;
+}
+.news-app .admin-link-box .topic-link-icon svg { width: 30px; height: 30px; }
+.news-app .admin-link-box[data-valid=true] .topic-link-icon { filter: none; opacity: 1; }
+.news-app .admin-link-box[data-kind=note] .topic-link-icon { color: var(--muted); }
+.news-app .admin-link-box[data-kind=note][data-valid=true] .topic-link-icon { color: var(--accent); }
+.news-app .admin-link-box input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 34px;
+  padding: 6px 4px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+}
+.news-app .admin-link-box input:focus-visible { outline: none; }
+.news-app .admin-link-box input::placeholder { color: var(--muted); opacity: .75; }
 
 .news-app .admin-panel .admin-hint { margin: 0 19px 10px; color: var(--muted); font-size: .875rem; }
 .news-app .admin-list { list-style: none; margin: 0 19px; padding: 0; display: grid; gap: 8px; }

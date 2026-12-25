@@ -274,33 +274,114 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     return adminField(label, input);
   }
 
+  // Where a pasted address belongs. A link dropped into the wrong box moves to
+  // the box that owns its host instead of sitting there and failing on save.
+  const LINK_PASTE_TARGETS = {
+    sharepoint: { field: "sharepointUrl", source: "" },
+    drive: { field: "driveLectureUrl", source: "drive" },
+    telegram: { field: "telegramLectureUrl", source: "telegram" }
+  };
+
+  // An icon-led box: the platform's mark sits in the field and the address goes
+  // beside it, with no label word above. The mark is grey until the address in
+  // the box is one its type accepts, then it takes its colour, so a filled box
+  // reads at a glance.
+  function linkBox({ name, icon, kind, placeholder, label }) {
+    const box = adminEl("div", "admin-link-box");
+    const input = adminInput(name, "text", placeholder);
+    input.inputMode = "url";
+    // The label word is gone from the form, so the box keeps it for a reader.
+    input.setAttribute("aria-label", label);
+    box.dataset.kind = kind;
+    box.dataset.valid = "false";
+    input.addEventListener("input", () => {
+      const raw = input.value.trim();
+      const valid = kind === "note" ? Boolean(raw) : Boolean(raw) && !canonicalTopicLink(kind, raw).error;
+      box.dataset.valid = String(valid);
+    });
+    input.addEventListener("paste", event => movePastedLink(event, box, input));
+    box.append(topicIcon(icon), input);
+    return box;
+  }
+
+  // A pasted address lands in the box that owns it. Nothing already typed is
+  // lost: an address the paste displaces comes back to the box it was pasted
+  // into, and when both boxes are busy the paste is left where it fell.
+  function movePastedLink(event, box, input) {
+    const text = event.clipboardData?.getData("text") ?? "";
+    const kind = topicLinkKindOfUrl(text);
+    const form = box.closest("form");
+    if (!kind || !form) return;
+    // A video joins the list rather than replacing one: the first free row, or
+    // a new row under the last.
+    if (kind === "youtube") {
+      if (input.name === "youtubeUrl") return;
+      event.preventDefault();
+      const row = fillVideoRow(text.trim());
+      row?.querySelector("input")?.dispatchEvent(new Event("input"));
+      return;
+    }
+    const target = LINK_PASTE_TARGETS[kind];
+    const field = target && form.elements[target.field];
+    if (!field || field === input) return;
+    const here = input.value.trim();
+    const there = field.value.trim();
+    if (here && there) return;
+    event.preventDefault();
+    field.value = text.trim();
+    input.value = there || here;
+    if (target.source) selectSource(form, target.source);
+    field.dispatchEvent(new Event("input"));
+    input.dispatchEvent(new Event("input"));
+  }
+
   // A topic can carry several videos, so the YouTube box is a list: one row
   // per video, added and removed by hand, in the order the row will show them.
   function videoRow(url = "") {
     const row = adminEl("div", "admin-video-row");
-    const input = adminInput("youtubeUrl", "text", "https://www.youtube.com/watch?v=...");
-    input.inputMode = "url";
-    input.value = url;
+    const box = linkBox({
+      name: "youtubeUrl", icon: "youtube", kind: "youtube", label: "YouTube link",
+      placeholder: "youtube.com/watch?v=..."
+    });
+    box.querySelector("input").value = url;
     const remove = adminButton("Remove", "admin-button admin-video-remove", () => {
       const rows = row.parentElement;
       row.remove();
       if (rows && !rows.querySelector(".admin-video-row")) rows.append(videoRow(""));
     });
     remove.setAttribute("aria-label", "Remove this video");
-    row.append(input, remove);
+    row.append(box, remove);
+    return row;
+  }
+
+  // Puts an address in the first row that is empty, or in a new row when they
+  // are all taken, which is what a pasted video link should do.
+  function fillVideoRow(url) {
+    if (!videoRows) return null;
+    let row = Array.from(videoRows.querySelectorAll(".admin-video-row"))
+      .find(candidate => !candidate.querySelector("input").value.trim());
+    if (!row) {
+      row = videoRow("");
+      videoRows.append(row);
+    }
+    const input = row.querySelector("input");
+    input.value = url;
     return row;
   }
 
   function videoFields() {
     const box = adminEl("div", "admin-video-fields");
     const rows = adminEl("div", "admin-video-rows");
+    // The label word is gone from the form; the list keeps a name for a reader.
+    rows.setAttribute("role", "group");
+    rows.setAttribute("aria-label", "YouTube links");
     rows.append(videoRow(""));
     const add = adminButton("Add another video", "admin-button admin-video-add", () => {
       const row = videoRow("");
       rows.append(row);
       row.querySelector("input")?.focus();
     });
-    box.append(adminEl("span", "admin-field-label", "YouTube links (optional)"), rows, add);
+    box.append(rows, add);
     videoRows = rows;
     return box;
   }
@@ -327,7 +408,10 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     };
     box.append(
       videoFields(),
-      linkField("sharepointUrl", "SharePoint link (optional)", "https://...sharepoint.com/..."),
+      linkBox({
+        name: "sharepointUrl", icon: "sharepoint", kind: "sharepoint", label: "SharePoint link",
+        placeholder: "youruniversity.sharepoint.com/..."
+      }),
       sources,
       panel("drive", "Google Drive"),
       panel("telegram", "Telegram")
@@ -348,6 +432,9 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     if (videoRows) {
       videoRows.replaceChildren(...(videos.length ? videos.map(link => videoRow(link.url)) : [videoRow("")]));
     }
+    // The marks are set from an input event, which filling a value by hand does
+    // not raise, so a stored link colours its box the moment the form opens.
+    for (const input of form.querySelectorAll(".admin-link-box input")) input.dispatchEvent(new Event("input"));
     selectSource(form, slots.driveLecture || slots.driveAudio ? "drive" : "telegram");
   }
 
@@ -407,9 +494,11 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     }
     form.querySelector("h3").after(adminInput("status", "hidden"), choices,
       adminField("Lecture date (optional)", adminInput("lectureDate", "date")));
-    const note = adminInput("note", "text", "Surgery · lecture 1 · lecture slides");
     form.append(
-      adminField("Note (optional)", note),
+      linkBox({
+        name: "note", icon: "note", kind: "note", label: "Note",
+        placeholder: "Surgery · lecture 1 · lecture slides"
+      }),
       adminEl("span", "admin-field-label", "Links"),
       linkFields()
     );
