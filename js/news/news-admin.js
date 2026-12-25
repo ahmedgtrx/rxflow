@@ -157,6 +157,12 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
   statusHost.prepend(adminStatus);
   let otherSubjects = [];
   let topicFormHome = null;
+  // The boxes are the slots. A link that fits none of them is held here and
+  // written back untouched. These live above the form build: buildTopicForm()
+  // runs on the next line and videoFields() fills videoRows while it runs.
+  let editingSlots = {};
+  let editingExtras = [];
+  let videoRows = null;
   const topicForm = module ? buildTopicForm() : null;
   const itemForm = buildItemForm();
 
@@ -328,12 +334,6 @@ function createBulletinEditor({ semester, module, getData, reload, statusHost })
     );
     return box;
   }
-
-  // The boxes are the slots. A link that fits none of them is held here and
-  // written back untouched.
-  let editingSlots = {};
-  let editingExtras = [];
-  let videoRows = null;
 
   function fillLinkFields(form, topic) {
     const { slots, extras } = topicLinkSlots(topic);

@@ -45,13 +45,20 @@ async function openNews() {
   try {
     newsData = await loadBulletin(newsSemester);
     newsStatus.textContent = newsData.useOriginal ? "Showing the original semester bulletin." : "";
+    // An admin-only control that fails to build must not take the news feed
+    // with it: the announcements are still readable without the editing tools.
     if (newsData.writable && !editor && await adminReady) {
-      editor = createBulletinEditor({
-        semester: newsSemester, getData: () => newsData, reload: openNews,
-        statusHost: document.getElementById("news-feed")
-      });
-      editor.attachItems(document.querySelector("#news-feed .update-heading"), itemsList);
-      if (await rxOwnerReady) buildAdminsPanel(editor.say);
+      try {
+        editor = createBulletinEditor({
+          semester: newsSemester, getData: () => newsData, reload: openNews,
+          statusHost: document.getElementById("news-feed")
+        });
+        editor.attachItems(document.querySelector("#news-feed .update-heading"), itemsList);
+        if (await rxOwnerReady) buildAdminsPanel(editor.say);
+      } catch (error) {
+        console.error("Admin controls could not be built", error);
+        editor = null;
+      }
     }
     if (editor && newsData.canImport) {
       const button = adminButton("Import missing bulletin entries", "admin-button", async () => {

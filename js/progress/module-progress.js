@@ -179,14 +179,21 @@ export function createModuleProgress(semester, lectures, aliases = {}) {
       let topics, items;
       let editor;
       let reorder;
+      // An admin-only control that fails to build must not take the whole panel
+      // with it: the topics are still readable without the editing tools.
       if (canEdit) {
-        reorder = createTopicReorder(panel, async (original, ordered) => {
-          await data.ensureStored();
-          await reorderTopics(semester, original, ordered);
-        }, reload);
-        editor = createBulletinEditor({ semester, module, getData: () => data, reload, statusHost: panel });
-        editor.attachTopics(list);
-        editor.attachItems(subjectNews.querySelector(".news-actions"), feed);
+        try {
+          reorder = createTopicReorder(panel, async (original, ordered) => {
+            await data.ensureStored();
+            await reorderTopics(semester, original, ordered);
+          }, reload);
+          editor = createBulletinEditor({ semester, module, getData: () => data, reload, statusHost: panel });
+          editor.attachTopics(list);
+          editor.attachItems(subjectNews.querySelector(".news-actions"), feed);
+        } catch (error) {
+          console.error("Admin controls could not be built", error);
+          editor = reorder = null;
+        }
       }
 
       function setOrdering(enabled) {
