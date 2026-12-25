@@ -7,7 +7,7 @@
 window.practiceQuestions = [
   {
     "id": "l2shock-q001",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -48,7 +48,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q002",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -89,7 +89,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q003",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -130,7 +130,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q004",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -171,7 +171,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q005",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -212,7 +212,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q006",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -253,7 +253,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q007",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -294,7 +294,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q008",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -335,7 +335,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q009",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -376,7 +376,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q010",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -417,7 +417,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q011",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -458,7 +458,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q012",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -499,7 +499,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q013",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -540,7 +540,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q014",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -581,7 +581,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q015",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -622,7 +622,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q016",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -663,7 +663,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q017",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -704,7 +704,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q018",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -745,7 +745,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q019",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -786,7 +786,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q020",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -827,7 +827,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q021",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -864,7 +864,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q022",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -901,7 +901,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q023",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -938,7 +938,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q024",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -979,7 +979,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q025",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1020,7 +1020,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q026",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1061,7 +1061,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q027",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1102,7 +1102,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q029",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1143,7 +1143,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q030",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1184,7 +1184,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q031",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1225,7 +1225,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q032",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1266,7 +1266,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q033",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1307,7 +1307,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q034",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1348,7 +1348,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q035",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1389,7 +1389,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q036",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1430,7 +1430,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q037",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1471,7 +1471,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q038",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1508,7 +1508,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q039",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1545,7 +1545,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q040",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1582,7 +1582,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q041",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1619,7 +1619,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q042",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1656,7 +1656,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q043",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1693,7 +1693,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q044",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1730,7 +1730,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q045",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1767,7 +1767,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q046",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1804,7 +1804,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q047",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1841,7 +1841,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q048",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1878,7 +1878,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q049",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1919,7 +1919,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q050",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -1960,7 +1960,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q051",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2001,7 +2001,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q052",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2042,7 +2042,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q053",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2083,7 +2083,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q054",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2124,7 +2124,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q055",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2165,7 +2165,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q056",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2206,7 +2206,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q057",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2243,7 +2243,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q058",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2280,7 +2280,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q059",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2321,7 +2321,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q060",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2358,7 +2358,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q061",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2395,7 +2395,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q062",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2432,7 +2432,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q063",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2469,7 +2469,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q064",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2506,7 +2506,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q065",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2543,7 +2543,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q066",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2584,7 +2584,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q067",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2621,7 +2621,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q068",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2658,7 +2658,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q069",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2699,7 +2699,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q070",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2740,7 +2740,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q071",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2781,7 +2781,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q072",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2822,7 +2822,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q073",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2863,7 +2863,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q074",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2904,7 +2904,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q075",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2945,7 +2945,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q081",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -2986,7 +2986,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q086",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3027,7 +3027,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q087",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3068,7 +3068,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q088",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3109,7 +3109,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q089",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3150,7 +3150,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q090",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3191,7 +3191,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q091",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3228,7 +3228,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q092",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3269,7 +3269,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q094",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3310,7 +3310,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q095",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3347,7 +3347,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-q096",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3384,7 +3384,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-m02",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3421,7 +3421,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-m03",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3458,7 +3458,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-m04",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3495,7 +3495,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-m05",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3540,7 +3540,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-m06",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3585,7 +3585,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-m08",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3630,7 +3630,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-m09",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3675,7 +3675,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-m10",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3720,7 +3720,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-m11",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
@@ -3765,7 +3765,7 @@ window.practiceQuestions = [
   },
   {
     "id": "l2shock-m12",
-    "moduleId": "sur401-1",
+    "moduleId": "sur401",
     "lectureIds": [],
     "topic": "Shock",
     "subtopic": "Shock",
