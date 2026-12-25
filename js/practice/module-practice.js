@@ -354,6 +354,9 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
   // The part this session is, and the one after it in the same set.
   const partLabel = options.partLabel ?? "";
   const nextPart = options.nextPart ?? null;
+  // Cleared for a retry drill: its score is over the missed questions, not the
+  // part, so there is nothing to carry on into until the part is started again.
+  let onward = nextPart;
   let retrying = false;
   // Coming back to a set picks up where it was left: the answers saved against
   // this row are put back before the first question renders.
@@ -419,7 +422,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
   }
 
   function nextPartButton(className = "primary-button") {
-    return button(`Next part · ${nextPart.label}`, nextPart.open, className);
+    return button(`Next part · ${onward.label}`, onward.open, className);
   }
 
   function showSummary() {
@@ -454,11 +457,11 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
       results.append(result);
     }
     card.append(results);
-    if (nextPart) {
-      const onward = document.createElement("div");
-      onward.className = "mcq-next-part";
-      onward.append(createTextElement("p", partScoreText()), nextPartButton());
-      card.append(onward);
+    if (onward) {
+      const nextBox = document.createElement("div");
+      nextBox.className = "mcq-next-part";
+      nextBox.append(createTextElement("p", partScoreText()), nextPartButton());
+      card.append(nextBox);
     }
     const retry = questions.filter(question => question.correctOptionId && answers.has(question) && !isCorrect(question));
     if (retry.length) card.append(button("Retry missed questions", () => restart(retry, true), "primary-button"));
@@ -472,6 +475,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
     answers = new Map();
     // Retries are a separate drill. Only an explicit full restart resets the saved set.
     retrying = isRetry;
+    onward = isRetry ? null : nextPart;
     remember();
     showFeed();
   }
@@ -541,7 +545,7 @@ function openModuleQuiz(quiz, moduleTitle, selection, onExit, options = {}) {
 
     bar.append(warning);
     quiz.append(top, bar, feed, sentinel);
-    if (nextPart) {
+    if (onward) {
       // The end of the part: where they ended, and the way on to the next one.
       const end = document.createElement("section");
       end.className = "mcq-part-end";
