@@ -262,20 +262,24 @@ function renderQuestion(question, index, session) {
       const isWrongPick = hasKey && input.checked && input.value !== question.correctOptionId;
       row.classList.toggle("answer-correct", isAnswer);
       row.classList.toggle("answer-incorrect", isWrongPick);
-      // The chip says which row is which in words, so the fill is a second cue
-      // rather than the only one.
+      // The rows carry the verdict themselves now: the picked row is filled red
+      // and the right row green, so the "Your answer" and "Correct answer" pills
+      // only repeated what the colour already said. The word is still spoken to
+      // a screen reader through the row's own label.
       const tag = row.querySelector(".answer-tag");
       if (tag) {
-        const text = isAnswer ? "Correct answer" : isWrongPick ? "Your answer" : "";
         tag.replaceChildren();
-        if (text) {
-          const mark = createTextElement("span", isAnswer ? "✓" : "✗");
-          mark.className = "answer-tag-icon";
-          mark.setAttribute("aria-hidden", "true");
-          tag.append(mark, createTextElement("span", text));
-        }
-        tag.hidden = !text;
+        tag.hidden = true;
       }
+      // Colour alone must not carry the verdict, so the words stay for a screen
+      // reader even though they are no longer drawn on the card.
+      let spoken = row.querySelector(".answer-spoken");
+      if (!spoken) {
+        spoken = createTextElement("span", "");
+        spoken.className = "sr-only answer-spoken";
+        row.append(spoken);
+      }
+      spoken.textContent = isAnswer ? "Correct answer" : isWrongPick ? "Your answer" : "";
     }
     if (check) check.hidden = true;
     // One short sound per answer. Restoring saved answers stays silent.
