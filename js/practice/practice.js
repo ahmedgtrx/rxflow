@@ -181,19 +181,55 @@ function renderQuestion(question, index, session) {
   card.append(prompt);
 
   function revealAnswer(value, { silent = false } = {}) {
-    const correct = Boolean(question.correctOptionId) && value === question.correctOptionId;
+    const hasKey = Boolean(question.correctOptionId);
+    const correct = hasKey && value === question.correctOptionId;
     const explanation = explanationText(question);
-    const verdict = question.correctOptionId ? (correct ? "Correct." : "Incorrect.") : "";
-    feedback.textContent = [verdict, explanation].filter(Boolean).join(" ");
+    // The verdict is its own line now: a round icon, the word at heading weight,
+    // and the reason under it. It used to be the card's smallest grey type, which
+    // is why a student could answer and still not see which answer was which.
+    feedback.replaceChildren();
+    feedback.className = "mcq-feedback";
+    if (hasKey) {
+      const verdict = document.createElement("span");
+      verdict.className = "mcq-verdict";
+      const icon = createTextElement("span", correct ? "✓" : "✗");
+      icon.className = "mcq-verdict-icon";
+      icon.setAttribute("aria-hidden", "true");
+      verdict.append(icon, createTextElement("span", correct ? "Correct" : "Incorrect"));
+      feedback.append(verdict);
+      feedback.classList.add(correct ? "is-correct" : "is-incorrect");
+      card.dataset.verdict = correct ? "correct" : "incorrect";
+    }
+    if (explanation) {
+      const reason = createTextElement("span", explanation);
+      reason.className = "mcq-explanation";
+      feedback.append(reason);
+    }
     if (citations) citations.hidden = false;
     card.classList.add("answered");
     if (!session) return;
     for (const input of options) {
       input.disabled = true;
       input.checked = input.value === value;
-      input.parentElement.classList.toggle("answer-correct", input.value === question.correctOptionId);
-      input.parentElement.classList.toggle("answer-incorrect",
-        Boolean(question.correctOptionId) && input.checked && input.value !== question.correctOptionId);
+      const row = input.parentElement;
+      const isAnswer = hasKey && input.value === question.correctOptionId;
+      const isWrongPick = hasKey && input.checked && input.value !== question.correctOptionId;
+      row.classList.toggle("answer-correct", isAnswer);
+      row.classList.toggle("answer-incorrect", isWrongPick);
+      // The chip says which row is which in words, so the fill is a second cue
+      // rather than the only one.
+      const tag = row.querySelector(".answer-tag");
+      if (tag) {
+        const text = isAnswer ? "Correct answer" : isWrongPick ? "Your answer" : "";
+        tag.replaceChildren();
+        if (text) {
+          const mark = createTextElement("span", isAnswer ? "✓" : "✗");
+          mark.className = "answer-tag-icon";
+          mark.setAttribute("aria-hidden", "true");
+          tag.append(mark, createTextElement("span", text));
+        }
+        tag.hidden = !text;
+      }
     }
     if (check) check.hidden = true;
     // One short sound per answer. Restoring saved answers stays silent.
@@ -215,7 +251,10 @@ function renderQuestion(question, index, session) {
       revealAnswer(input.value);
       if (session) session.onAnswer(input.value);
     });
-    label.append(input, createTextElement("span", option.text));
+    const tag = document.createElement("span");
+    tag.className = "answer-tag";
+    tag.hidden = true;
+    label.append(input, createTextElement("span", option.text), tag);
     options.push(input);
     card.append(label);
   }
