@@ -23,6 +23,10 @@ const TOPIC_ICONS = {
     <rect x="1" y="4.5" width="22" height="15" rx="4.5" fill="#ff0033"/>
     <path fill="#fff" d="M9.6 15.6V8.4l6.6 3.6z"/>
   </svg>`,
+  sharepoint: `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <rect x="2" y="3" width="20" height="18" rx="3" fill="#036c70"/>
+    <path fill="#fff" d="M14.8 9.1c-.5-.5-1.3-.8-2.3-.8-1.9 0-3.2 1.1-3.2 2.7 0 1.5 1 2.2 2.7 2.7 1.3.4 1.7.7 1.7 1.2 0 .5-.5.8-1.2.8-.8 0-1.6-.3-2.2-.8l-.9 1.4c.8.6 1.9 1 3.1 1 1.9 0 3.3-1 3.3-2.6 0-1.5-.9-2.2-2.8-2.8-1.2-.4-1.6-.6-1.6-1.1 0-.4.4-.7 1.1-.7.7 0 1.4.2 1.9.6z"/>
+  </svg>`,
   link: `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M10 13a5 5 0 0 0 7 .5l3.5-3.5a5 5 0 0 0-7-7L11.5 5m1 6a5 5 0 0 0-7-.5L2 14a5 5 0 0 0 7 7l2-2"/>
   </svg>`
@@ -60,7 +64,8 @@ function sourceLink(url, label, className, resourceIcon) {
   const icon = ["drive.google.com", "docs.google.com"].includes(host) ? "drive"
     : ["t.me", "telegram.me", "telegram.org"].includes(host) ? "telegram"
       : ["youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"].includes(host) ? "youtube"
-        : resourceIcon || "link";
+        : (host === "sharepoint.com" || host.endsWith(".sharepoint.com") || host === "1drv.ms") ? "sharepoint"
+          : resourceIcon || "link";
   link.prepend(topicIcon(icon));
   if (resourceIcon) link.title = label + " · " + link.hostname;
   if (!driveFileId(link.href)) return link;
