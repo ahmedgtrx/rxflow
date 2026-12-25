@@ -20601,5 +20601,26213 @@ window.practiceQuestions = [
       "size": 25
     },
     "paperNumber": 129
+  },
+  {
+    "id": "kasr04q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "An anemic 39 years old, G5 P5, presented with rupture uterus and intraperitoneal hemorrhage during spontaneous vaginal delivery at home. Risk factors of rupture uterus in this case include all of the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal anemia."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic osteomalacia."
+      },
+      {
+        "id": "c",
+        "text": "False sense of security."
+      },
+      {
+        "id": "d",
+        "text": "Weak uterine muscles with excess fibrous tissues."
+      },
+      {
+        "id": "e",
+        "text": "Pendulous abdomen."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr04q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Regarding the previous case: Best management includes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cesarean section."
+      },
+      {
+        "id": "b",
+        "text": "Hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "B-Lynch sutures."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopy."
+      },
+      {
+        "id": "e",
+        "text": "Selective embolization of the uterine arteries."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr04q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "An 8th gravida para 7 during the 2nd stage of labor had cessation of uterine contractions and slight vaginal bleeding. Fetal head receded up. Her blood pressure became 100/60 and pulse rate became 120/minute with disturbed conscious level. What is your 1st differential diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accidental hemorrhage."
+      },
+      {
+        "id": "b",
+        "text": "Obstructed labor."
+      },
+      {
+        "id": "c",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "d",
+        "text": "Uterine inertia."
+      },
+      {
+        "id": "e",
+        "text": "Constriction ring opposite fetal neck."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr04q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "What will be your next step in management in this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the patient to bear down maximally aided by fundal pressure to enhance labor."
+      },
+      {
+        "id": "b",
+        "text": "Trial of vacuum fetal head extraction."
+      },
+      {
+        "id": "c",
+        "text": "Fluid replacement and oxytocin drip to regain uterine contractions."
+      },
+      {
+        "id": "d",
+        "text": "Urgent Blood transfusion and immediate laparotomy."
+      },
+      {
+        "id": "e",
+        "text": "General anesthesia to relax the constriction ring."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr04q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "A 2nd G, P 1, previous CS had a trial for vaginal delivery. When cervix became fully dilated, uterine contractions ceased off, slight vaginal bleeding occurred and fetal head receded up. What is your 1st differential diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine inertia."
+      },
+      {
+        "id": "b",
+        "text": "Accidental hemorrhage."
+      },
+      {
+        "id": "c",
+        "text": "Obstructed labor"
+      },
+      {
+        "id": "d",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "e",
+        "text": "Constriction ring opposite fetal neck."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr04q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "In a trial for vaginal delivery after cesarean section, choose the most warning sign of impending scar dehiscence:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early rupture of membranes."
+      },
+      {
+        "id": "b",
+        "text": "Tender scar."
+      },
+      {
+        "id": "c",
+        "text": "Continuous vaginal blood trickling."
+      },
+      {
+        "id": "d",
+        "text": "Fetal heart rate variability."
+      },
+      {
+        "id": "e",
+        "text": "Failed progress of labor."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr04q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Warning signs of impending rupture cesarean section scar include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Infrequent uterine contractions."
+      },
+      {
+        "id": "b",
+        "text": "Tender scar."
+      },
+      {
+        "id": "c",
+        "text": "Increased fetal movements."
+      },
+      {
+        "id": "d",
+        "text": "Severe vaginal bleeding."
+      },
+      {
+        "id": "e",
+        "text": "Meconium stained liquor."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr04q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "After difficult forceps application under anesthesia, the baby is delivered dead; the patient rapidly deteriorated with shock and collapse. There is mild vaginal bleeding and failed placental delivery. What is your provisional diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "b",
+        "text": "Perineal tear."
+      },
+      {
+        "id": "c",
+        "text": "Neurogenic shock."
+      },
+      {
+        "id": "d",
+        "text": "Amniotic fluid embolism."
+      },
+      {
+        "id": "e",
+        "text": "Heart failure."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr04q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Rupture uterus due to difficult obstetric forceps is characterized by all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It extends from the cervix up to lateral uterine walls."
+      },
+      {
+        "id": "b",
+        "text": "Broad ligament hematoma commonly occurs."
+      },
+      {
+        "id": "c",
+        "text": "It is usually complete type."
+      },
+      {
+        "id": "d",
+        "text": "Combined abdominal-vaginal repair is mostly done."
+      },
+      {
+        "id": "e",
+        "text": "Severe vaginal bleeding is usually present due to associated lower genital tract lacerations."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr04q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Regarding silent uterine rupture; all of the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is an incomplete rupture."
+      },
+      {
+        "id": "b",
+        "text": "It occurs only in lower segment CS scar"
+      },
+      {
+        "id": "c",
+        "text": "May be detected accidently during performing CS."
+      },
+      {
+        "id": "d",
+        "text": "Vaginal bleeding may be marked."
+      },
+      {
+        "id": "e",
+        "text": "Baby is usually not affected."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr04q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Predisposing factors for cervical tears include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Precipitate labor."
+      },
+      {
+        "id": "b",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "c",
+        "text": "Fibrosis due to previous cerclage."
+      },
+      {
+        "id": "d",
+        "text": "Vigorous PV examinations."
+      },
+      {
+        "id": "e",
+        "text": "Instrumental delivery."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr04q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "Predisposing factors for perineal tears include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Grand multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Previous episiotomy."
+      },
+      {
+        "id": "c",
+        "text": "Augmentation of labor by oxytocin."
+      },
+      {
+        "id": "d",
+        "text": "Coexisting rectocele."
+      },
+      {
+        "id": "e",
+        "text": "Omitting an indicated episiotomy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr04q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Obstetric Injuries",
+    "subtopic": "Obstetric Injuries",
+    "question": "A perineal tear involving: vaginal mucosa, perineal skin, transverse perineal muscles and external anal sphincter, is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "First degree perineal tear."
+      },
+      {
+        "id": "b",
+        "text": "Second degree perineal tear."
+      },
+      {
+        "id": "c",
+        "text": "Third degree perineal tear."
+      },
+      {
+        "id": "d",
+        "text": "Forth degree perineal tear."
+      },
+      {
+        "id": "e",
+        "text": "Hidden perineal tear."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetric Injuries",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr05q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Antepartum hemorrhage is defined as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Genital bleeding at any time during pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Genital bleeding in 3rd trimester."
+      },
+      {
+        "id": "c",
+        "text": "Genital bleeding during all stages of labor."
+      },
+      {
+        "id": "d",
+        "text": "Genital bleeding after fetal viability and before maturity."
+      },
+      {
+        "id": "e",
+        "text": "Genital bleeding after fetal viability till fetal delivery."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr05q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "The most common cause of antepartum hemorrhage is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertensive disorders with pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Placenta previa."
+      },
+      {
+        "id": "c",
+        "text": "Accidental hemorrhage."
+      },
+      {
+        "id": "d",
+        "text": "Rupture vasa previa."
+      },
+      {
+        "id": "e",
+        "text": "Associated gynecologic lesion."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr05q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Indications of cesarean section with placenta previa include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Any degree with severe bleeding."
+      },
+      {
+        "id": "b",
+        "text": "Continuous bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Complete previa."
+      },
+      {
+        "id": "d",
+        "text": "Other associated obstetric indication as previous CS."
+      },
+      {
+        "id": "e",
+        "text": "Early rupture of membranes during labor."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr05q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Regarding bleeding in placenta previa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is unavoidable bleeding."
+      },
+      {
+        "id": "b",
+        "text": "Commonly it follows external trauma."
+      },
+      {
+        "id": "c",
+        "text": "1st attack is usually mild."
+      },
+      {
+        "id": "d",
+        "text": "Rupture of membranes exaggerates bleeding attacks."
+      },
+      {
+        "id": "e",
+        "text": "Early onset of fetal distress commonly occurs."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr05q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Bleeding due to placenta previa is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Commonly associated with abdominal pain."
+      },
+      {
+        "id": "b",
+        "text": "Commonly in the form of repeated attacks."
+      },
+      {
+        "id": "c",
+        "text": "Commonly associated with rupture of membranes."
+      },
+      {
+        "id": "d",
+        "text": "Usually mild bleeding."
+      },
+      {
+        "id": "e",
+        "text": "Rapid fetal distress is characteristic."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr05q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "The following may suggest placenta praevia EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abdominal pain and tenderness."
+      },
+      {
+        "id": "b",
+        "text": "Multipara."
+      },
+      {
+        "id": "c",
+        "text": "Recurrent bleeding."
+      },
+      {
+        "id": "d",
+        "text": "Fetal malpresentations."
+      },
+      {
+        "id": "e",
+        "text": "Twin pregnancy."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr05q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Regarding placenta accreta:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More common in past date pregnancies."
+      },
+      {
+        "id": "b",
+        "text": "The incidence rises with increasing number of previous cesarean sections."
+      },
+      {
+        "id": "c",
+        "text": "Malpresentations increase the risk of placenta accreta."
+      },
+      {
+        "id": "d",
+        "text": "The risk of growth restricted fetus is increased."
+      },
+      {
+        "id": "e",
+        "text": "Fetal anomalies are common association."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr05q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A primigravida at 30 weeks gestation presents with heavy vaginal bleeding. Ultrasound reveals a living fetus and total placenta previa covering the cervix. The best management option is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Corticosteroids and expectant management."
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "c",
+        "text": "Tocolytics."
+      },
+      {
+        "id": "d",
+        "text": "Cesarean section."
+      },
+      {
+        "id": "e",
+        "text": "Hysterectomy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr05q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A 22 years old primigravida, pregnant 34 weeks, presents with painless continuous vaginal bleeding. Her BP is 90/60 and pulse: 105 b/min. Ultrasound reveals placenta previa covering the cervix. The most appropriate next step:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Digital examination to detect cervical dilatation."
+      },
+      {
+        "id": "b",
+        "text": "Speculum examination to detect source of blood."
+      },
+      {
+        "id": "c",
+        "text": "IV fluids and blood transfusion."
+      },
+      {
+        "id": "d",
+        "text": "Vaginal pack."
+      },
+      {
+        "id": "e",
+        "text": "Tight abdominal binder."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr05q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "In the previous case: On doing CS for this case, placental site bleeds heavily though the uterus was contracting.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterectomy."
+      },
+      {
+        "id": "b",
+        "text": "Vigorous uterine massage and ecbolics."
+      },
+      {
+        "id": "c",
+        "text": "Bilateral internal iliac ligation."
+      },
+      {
+        "id": "d",
+        "text": "Uterine pack."
+      },
+      {
+        "id": "e",
+        "text": "Concomitant vaginal exploration for possible cervical tear."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr05q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "The following most likely predisposes to pathologically adherent placenta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Young primipara."
+      },
+      {
+        "id": "b",
+        "text": "Placenta previa with scarred uterus."
+      },
+      {
+        "id": "c",
+        "text": "Twin gestation."
+      },
+      {
+        "id": "d",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "e",
+        "text": "Placental anomalies."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr05q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A 35 years old multipara with previous 3 caesarian sections, 34 weeks pregnant, presents for routine antenatal care. Ultrasound revealed low lying anterior wall placenta. How can you counsel this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "This is insignificant as she will deliver by caesarian section."
+      },
+      {
+        "id": "b",
+        "text": "Placenta accreta should be considered."
+      },
+      {
+        "id": "c",
+        "text": "Placental insufficiency is highly expected."
+      },
+      {
+        "id": "d",
+        "text": "Immediate termination should be considered."
+      },
+      {
+        "id": "e",
+        "text": "Placenta usually migrates up."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr05q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "What further investigations could be requested to the previous case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "More professional ultrasound."
+      },
+      {
+        "id": "b",
+        "text": "MRI."
+      },
+      {
+        "id": "c",
+        "text": "C.T."
+      },
+      {
+        "id": "d",
+        "text": "Cystoscopy."
+      },
+      {
+        "id": "e",
+        "text": "(a) and (b)."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr05q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A 30 years old multipara, 32 weeks gestation presents with sudden onset of mild painless vaginal bleeding. Patient is vitally stable. Hb level is 10.5 g/dl and ultrasound reveals a living fetus in breech presentation with anterior wall placenta, 2 cm away from the cervix. Appropriate management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate CS."
+      },
+      {
+        "id": "b",
+        "text": "Induction of labor."
+      },
+      {
+        "id": "c",
+        "text": "Conservative management."
+      },
+      {
+        "id": "d",
+        "text": "Urgent blood transfusion."
+      },
+      {
+        "id": "e",
+        "text": "External cephalic version."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr05q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A full term primigravida presents with infrequent labor pains and mild vaginal bleeding. Ultrasound reveals a cephalic, average sized fetus with posterior low-lying placenta covering the cervix. What will be your management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe till her contractions become regular and frequent."
+      },
+      {
+        "id": "b",
+        "text": "Artificial rupture of membranes to control bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Oxytocin may be tried for few hours."
+      },
+      {
+        "id": "d",
+        "text": "Urgent cesarean section."
+      },
+      {
+        "id": "e",
+        "text": "Analgesics and recheck within few days."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr05q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "An unbooked 34 weeks pregnant woman, G3P3; previous 3CS attended a nearby \"one day surgery\" medical center with strong uterine contractions. Ultrasound revealed low anterior wall placenta. What you recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urgent CS should be done to prevent rupture uterus."
+      },
+      {
+        "id": "b",
+        "text": "Insist to refer the case to a 3ry care hospital."
+      },
+      {
+        "id": "c",
+        "text": "Sedatives and CTG monitoring for 1 hour."
+      },
+      {
+        "id": "d",
+        "text": "IV tocolytics."
+      },
+      {
+        "id": "e",
+        "text": "Check cervical dilatation for possible vaginal delivery."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr05q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "A 39weeks primigravida develops sudden sharp continuous abdominal pain, shock, and tender uterus without bleeding. She is not in labor. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amniotic fluid embolism."
+      },
+      {
+        "id": "b",
+        "text": "Chorioamnionitis."
+      },
+      {
+        "id": "c",
+        "text": "Placental abruption."
+      },
+      {
+        "id": "d",
+        "text": "Red degeneration of fibroid."
+      },
+      {
+        "id": "e",
+        "text": "Rupture of the uterus."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr05q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "What is the commonest cause of concealed accidental haemorrhage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cigarette smoking."
+      },
+      {
+        "id": "b",
+        "text": "Preeclampsia."
+      },
+      {
+        "id": "c",
+        "text": "Diabetes."
+      },
+      {
+        "id": "d",
+        "text": "Polyhydramnios."
+      },
+      {
+        "id": "e",
+        "text": "Placental abnormalities."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr05q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Maternal complications in cases with severe concealed accidental haemorrhage are due all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disseminated intravascular coagulopathy."
+      },
+      {
+        "id": "b",
+        "text": "Hypertensive crisis."
+      },
+      {
+        "id": "c",
+        "text": "Sheehan syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Renal failure."
+      },
+      {
+        "id": "e",
+        "text": "Post-partum haemorrhage."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr05q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Complications in cases with severe concealed accidental hemorrhage include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coagulopathy."
+      },
+      {
+        "id": "b",
+        "text": "Renal failure."
+      },
+      {
+        "id": "c",
+        "text": "Couvelaire uterus."
+      },
+      {
+        "id": "d",
+        "text": "Intrauterine fetal death."
+      },
+      {
+        "id": "e",
+        "text": "Premature rupture of membranes."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr05q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Regarding concealed accidental hemorrhage:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Malpresentations are commonly present."
+      },
+      {
+        "id": "b",
+        "text": "Marked lower limbs edema is usually present due to venous compressions by the retro placental hematoma."
+      },
+      {
+        "id": "c",
+        "text": "The fetal heart sounds are faint due to interference by the retro placental hematoma."
+      },
+      {
+        "id": "d",
+        "text": "Urine analysis shows heavy ketonuria."
+      },
+      {
+        "id": "e",
+        "text": "Hypofibrinogenemia is detected in many cases."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr05q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Etiology of revealed accidental hemorrhage includes all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anti-phospholipid syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Malpresentations."
+      },
+      {
+        "id": "c",
+        "text": "Smoking."
+      },
+      {
+        "id": "d",
+        "text": "Sudden rupture of membranes."
+      },
+      {
+        "id": "e",
+        "text": "External cephalic version."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr05q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Risk factors for accidental hemorrhage include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prior cesarean delivery."
+      },
+      {
+        "id": "b",
+        "text": "Antiphospholipid syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Multiple pregnancies."
+      },
+      {
+        "id": "d",
+        "text": "Diabetes mellitus."
+      },
+      {
+        "id": "e",
+        "text": "Pathologically adherent placenta."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr05q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Regarding Couvelaire uterus in cases with severe concealed accidental hemorrhage:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is commonly encountered in grand multipara."
+      },
+      {
+        "id": "b",
+        "text": "It may be diagnosed by ultrasound."
+      },
+      {
+        "id": "c",
+        "text": "It is an absolute indication for hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "It constitutes a major risk for atonic post-partum hemorrhage."
+      },
+      {
+        "id": "e",
+        "text": "It is commonly associated with fetal growth restriction."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr05q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Bleeding in Late Pregnancy",
+    "subtopic": "Bleeding in Late Pregnancy",
+    "question": "Which of the following predisposes to vasa previa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Too long umbilical cord."
+      },
+      {
+        "id": "b",
+        "text": "True knot of the cord."
+      },
+      {
+        "id": "c",
+        "text": "Velamentous cord insertion."
+      },
+      {
+        "id": "d",
+        "text": "Sudden rupture of membranes."
+      },
+      {
+        "id": "e",
+        "text": "Malpositions and malpresentations."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Bleeding in Late Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr06q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "The most important hemostatic mechanism in preventing post-partum hemorrhage is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contraction of interlacing uterine muscle bundles."
+      },
+      {
+        "id": "b",
+        "text": "Fibrinolysin inhibition."
+      },
+      {
+        "id": "c",
+        "text": "Increased blood clotting factors in pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Vasoconstriction of intra-myometrial vessels."
+      },
+      {
+        "id": "e",
+        "text": "Markedly decreased blood pressure in uterine venules."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr06q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "Predisposing factors for atonic postpartum hemorrhage include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Primipara."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal birth after CS (VBAC)."
+      },
+      {
+        "id": "c",
+        "text": "Broad ligament fibroid."
+      },
+      {
+        "id": "d",
+        "text": "Malpresentations."
+      },
+      {
+        "id": "e",
+        "text": "Antepartum hemorrhage."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr06q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "Predisposing factors for traumatic postpartum hemorrhage include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Malpositions and malpresentations."
+      },
+      {
+        "id": "b",
+        "text": "Dehydrated mother with friable tissues."
+      },
+      {
+        "id": "c",
+        "text": "Unremoved cervical cerclage."
+      },
+      {
+        "id": "d",
+        "text": "Instrumental delivery."
+      },
+      {
+        "id": "e",
+        "text": "Polyhydramnios."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr06q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "Initial management of retained placenta include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subtotal hysterectomy."
+      },
+      {
+        "id": "b",
+        "text": "Bilateral internal iliac artery ligation."
+      },
+      {
+        "id": "c",
+        "text": "Wait for spontaneous autolysis."
+      },
+      {
+        "id": "d",
+        "text": "Brandt-Andrews maneuver followed by manual separation of placenta."
+      },
+      {
+        "id": "e",
+        "text": "Curettage of placenta under anesthesia."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr06q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "The following is a cause of secondary postpartum hemorrhage:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Marked uterine atony."
+      },
+      {
+        "id": "b",
+        "text": "Retained placental fragments."
+      },
+      {
+        "id": "c",
+        "text": "Acute uterine inversion."
+      },
+      {
+        "id": "d",
+        "text": "Hypo-fibrinogenemia."
+      },
+      {
+        "id": "e",
+        "text": "Rupture uterus."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr06q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "A 35 years old P1+1 had a forceps assisted vaginal delivery. After complete delivery of the placenta, she continues to bleed heavily, while the uterus is contracted. The most likely cause of this bleeding is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical and perineal lacerations."
+      },
+      {
+        "id": "b",
+        "text": "Placental abruption (accidental hemorrhage)."
+      },
+      {
+        "id": "c",
+        "text": "Uterine atony."
+      },
+      {
+        "id": "d",
+        "text": "Cervical fibroid polyp."
+      },
+      {
+        "id": "e",
+        "text": "Rupture uterus."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr06q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "In the previous case; what is the most suitable line of treatment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine massage."
+      },
+      {
+        "id": "b",
+        "text": "Uterine artery embolization."
+      },
+      {
+        "id": "c",
+        "text": "Exploration of the genital tract under anesthesia."
+      },
+      {
+        "id": "d",
+        "text": "Abdominal hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Misoprostol rectal suppository."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr06q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "A 20 years old primigravida with eclamptic fit delivered a FT stillbirth fetus vaginally. Placental delivery was associated with a large retroplacental hematoma followed by severe postpartum hemorrhage. Uterus is felt flabby on abdominal palpation. What is the most likely cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Couvelaire uterus."
+      },
+      {
+        "id": "b",
+        "text": "Uterine anomaly."
+      },
+      {
+        "id": "c",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "d",
+        "text": "Placenta previa."
+      },
+      {
+        "id": "e",
+        "text": "Cervical lacerations."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr06q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "In the previous case, while doing resuscitation, all the followings are considered EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine massage and repeated ecbolics."
+      },
+      {
+        "id": "b",
+        "text": "Uterine artery embolization or internal iliac arteries ligation."
+      },
+      {
+        "id": "c",
+        "text": "Consent for possible life saving hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "Intrauterine balloon (Bakry balloon)."
+      },
+      {
+        "id": "e",
+        "text": "Intrauterine pack."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr06q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Third Stage Complications",
+    "subtopic": "Third Stage Complications",
+    "question": "A 35 years old multipara with a very rapid course of labor, suddenly developed dyspnea and collapsed with imperceptible peripheral pulse immediately after fetal delivery. A possible diagnosis for this case includes all of the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "b",
+        "text": "Amniotic fluid embolism."
+      },
+      {
+        "id": "c",
+        "text": "Anesthesia complications."
+      },
+      {
+        "id": "d",
+        "text": "Retained placenta."
+      },
+      {
+        "id": "e",
+        "text": "Heart failure."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Third Stage Complications",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr07q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Hypertension in pregnancy is defined as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood pressure of 160/100 or greater."
+      },
+      {
+        "id": "b",
+        "text": "Blood pressure of 140/90 or greater."
+      },
+      {
+        "id": "c",
+        "text": "Increased systolic pressure by 30 mm Hg."
+      },
+      {
+        "id": "d",
+        "text": "Increased diastolic pressure by 15 mm Hg."
+      },
+      {
+        "id": "e",
+        "text": "Loss of mid-trimester drop of blood pressure."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr07q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Predisposing factors for preeclampsia include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Multiple pregnancies."
+      },
+      {
+        "id": "c",
+        "text": "Polyhydramnios."
+      },
+      {
+        "id": "d",
+        "text": "Antiphospholipid syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Previous development of preeclampsia."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr07q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "In absence of molar pregnancy, a BP of 140/90 before 20 weeks is considered:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy induced hypertension."
+      },
+      {
+        "id": "b",
+        "text": "Chronic hypertension."
+      },
+      {
+        "id": "c",
+        "text": "Superimposed pre-eclampsia."
+      },
+      {
+        "id": "d",
+        "text": "Physiological change in pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Toxins of pregnancy (toxemia)."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr07q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Pre-eclampsia is \"cured\" by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Antihypertensives."
+      },
+      {
+        "id": "b",
+        "text": "Salt free diet."
+      },
+      {
+        "id": "c",
+        "text": "Diuretics."
+      },
+      {
+        "id": "d",
+        "text": "Termination of the pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Magnesium sulphate."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr07q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Which of the followings alert you for a higher risk of later development of preeclampsia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lower limb ankle edema."
+      },
+      {
+        "id": "b",
+        "text": "Loss of early drop of blood pressure."
+      },
+      {
+        "id": "c",
+        "text": "Persistent headache or blurred vision."
+      },
+      {
+        "id": "d",
+        "text": "Decreased platelets count."
+      },
+      {
+        "id": "e",
+        "text": "Concentrated urine with strong odor."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr07q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Early laboratory change in preeclampsia is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elevated serum liver enzymes."
+      },
+      {
+        "id": "b",
+        "text": "Elevated hematocrit value."
+      },
+      {
+        "id": "c",
+        "text": "Elevated serum uric acid."
+      },
+      {
+        "id": "d",
+        "text": "Low platelets count."
+      },
+      {
+        "id": "e",
+        "text": "Low creatinine clearance."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr07q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Proteinuria in pregnancy may be due to all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urine sample is not midstream and contaminated by secretions."
+      },
+      {
+        "id": "b",
+        "text": "Urinary tract infection."
+      },
+      {
+        "id": "c",
+        "text": "Preeclampsia."
+      },
+      {
+        "id": "d",
+        "text": "Renal impairment."
+      },
+      {
+        "id": "e",
+        "text": "Excess protein dietary intake."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr07q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 28 years old primigravida, 36 weeks pregnant with uneventful antenatal care; presents with persistent headache and nausea for 2 days. BP is 120/80; urine albumin: trace. How will you proceed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mostly the cause is non-obstetric."
+      },
+      {
+        "id": "b",
+        "text": "Repeat urine albumin after 24 hours."
+      },
+      {
+        "id": "c",
+        "text": "Exclude HELLP syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Start Mgso4 therapy."
+      },
+      {
+        "id": "e",
+        "text": "Pregnancy termination."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr07q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A healthy, previously normotensive, 26-year-old G1P0 presents at 34 weeks' gestation with a BP of 142/94 mmHg. What test should you 1st check?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complete blood count."
+      },
+      {
+        "id": "b",
+        "text": "Uric acid level."
+      },
+      {
+        "id": "c",
+        "text": "Liver function tests."
+      },
+      {
+        "id": "d",
+        "text": "Creatinine level."
+      },
+      {
+        "id": "e",
+        "text": "Urine test for albumin."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr07q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 23 years primigravida presented for antenatal care at 32 weeks gestation. Her BP was 140/90, urine test for albumin was negative. Most appropriate management for this case:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rest, salt restriction and follow up."
+      },
+      {
+        "id": "b",
+        "text": "Urgent cesarean section."
+      },
+      {
+        "id": "c",
+        "text": "Induction of labor."
+      },
+      {
+        "id": "d",
+        "text": "Oral diuretics."
+      },
+      {
+        "id": "e",
+        "text": "Oral MgSo4."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr07q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Diagnostic features of severe preeclampsia include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood pressure equals or more than 160/100."
+      },
+      {
+        "id": "b",
+        "text": "Marked lower limb edema."
+      },
+      {
+        "id": "c",
+        "text": "Presence of proteinuria 100 mg/24 hours urine."
+      },
+      {
+        "id": "d",
+        "text": "Increased RBCs count."
+      },
+      {
+        "id": "e",
+        "text": "Sudden severe lower abdominal pain."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr07q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Severe preeclampsia is characterized by which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood pressure equals or more than 140/90."
+      },
+      {
+        "id": "b",
+        "text": "Proteinuria more than 5 g on a 24-h urine collection."
+      },
+      {
+        "id": "c",
+        "text": "Urine output less than 1500 ml/day."
+      },
+      {
+        "id": "d",
+        "text": "Platelets less than 250000/ml."
+      },
+      {
+        "id": "e",
+        "text": "Severe lower limb edema."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr07q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 25 years old primigravida at 32 weeks gestation was admitted to ER in eclamptic fits. Most appropriate initial management:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heavy sedation."
+      },
+      {
+        "id": "b",
+        "text": "Mouth gag and clear air way."
+      },
+      {
+        "id": "c",
+        "text": "Immediate CPR."
+      },
+      {
+        "id": "d",
+        "text": "General anesthesia."
+      },
+      {
+        "id": "e",
+        "text": "Endotracheal intubation and cesarean section."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr07q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Complications of preeclampsia include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Residual hypertension."
+      },
+      {
+        "id": "b",
+        "text": "Recurrence in subsequent pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "d",
+        "text": "Symmetrical intrauterine growth restriction."
+      },
+      {
+        "id": "e",
+        "text": "Renal failure."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr07q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 25 years old primigravida at 32 weeks gestation was admitted to ER due to eclamptic fits. Management should include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Diuretics should be given to prevent pulmonary edema."
+      },
+      {
+        "id": "b",
+        "text": "Oral antihypertensive agents should be given until the blood pressure is 110/70."
+      },
+      {
+        "id": "c",
+        "text": "After fit control, pregnancy could be continued to reach fetal maturity."
+      },
+      {
+        "id": "d",
+        "text": "Intravenous magnesium sulphate."
+      },
+      {
+        "id": "e",
+        "text": "Delivery by cesarean section is mandatory."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr07q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Preeclampsia is associated with all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood pressure equals or more than 140/90."
+      },
+      {
+        "id": "b",
+        "text": "Lower limb edema."
+      },
+      {
+        "id": "c",
+        "text": "Proteinuria."
+      },
+      {
+        "id": "d",
+        "text": "Polyuria with low urine specific gravity."
+      },
+      {
+        "id": "e",
+        "text": "Hemoconcentration."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr07q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "HELLP syndrome include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decreased platelets count."
+      },
+      {
+        "id": "b",
+        "text": "Increased liver enzymes."
+      },
+      {
+        "id": "c",
+        "text": "Increased hematocrit value."
+      },
+      {
+        "id": "d",
+        "text": "Decreased red cell count."
+      },
+      {
+        "id": "e",
+        "text": "Decreased uric acid level."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr07q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Which of the followings causes increased hematocrit value during pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excess folic acid intake during pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "B12 deficiency."
+      },
+      {
+        "id": "c",
+        "text": "Physiological blood changes."
+      },
+      {
+        "id": "d",
+        "text": "Hemolysis."
+      },
+      {
+        "id": "e",
+        "text": "Preeclampsia."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr07q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "What is the most common cause of decreased hematocrit during pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Iron deficiency."
+      },
+      {
+        "id": "b",
+        "text": "Folic acid deficiency."
+      },
+      {
+        "id": "c",
+        "text": "B12 deficiency."
+      },
+      {
+        "id": "d",
+        "text": "Physiological hemodilution."
+      },
+      {
+        "id": "e",
+        "text": "Hemolysis."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr07q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 23 years primigravida, 32 weeks gestation came to the ER with severe headache, irritability and blurring of vision. Her B.P was 180/110, urine test for albumin was +++. Choose the most appropriate management for this case:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance, mild analgesics and recheck after few days."
+      },
+      {
+        "id": "b",
+        "text": "Control hypertension and wait till fetal maturation."
+      },
+      {
+        "id": "c",
+        "text": "Fetal biophysical profile and Doppler indices will determine time of termination."
+      },
+      {
+        "id": "d",
+        "text": "Diuretics and antihypertensive till spontaneous onset of labor."
+      },
+      {
+        "id": "e",
+        "text": "Admission, I.V. Mgso4 infusion, antihypertensive and urgent termination."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr07q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A primigravida 36 weeks gestation presents with acute abdominal pain. B.P: 110/70; pulse rate: 120/minute. Abdominal examination reveals hard tender uterus and absent fetal heart. Ultrasound shows a large retro placental hematoma. Most probable etiology?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rupture uterus."
+      },
+      {
+        "id": "b",
+        "text": "Associated surgical condition."
+      },
+      {
+        "id": "c",
+        "text": "Pathologically adherent placenta."
+      },
+      {
+        "id": "d",
+        "text": "Preeclampsia."
+      },
+      {
+        "id": "e",
+        "text": "Hypertonic uterine action."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr07q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 23 years primigravida, 32 weeks gestation came to the E.R with irritability and blurring of vision. Her B.P was 180/110, urine test for albumin was +++. Choose the most appropriate statement for this case:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sometimes, it is a temporary condition and resolves spontaneously."
+      },
+      {
+        "id": "b",
+        "text": "Fetal Doppler should be assessed before making an obstetric decision."
+      },
+      {
+        "id": "c",
+        "text": "Magnesium sulphate therapy till fetal maturity."
+      },
+      {
+        "id": "d",
+        "text": "Diuretics could be used for initial control."
+      },
+      {
+        "id": "e",
+        "text": "Urgent termination is recommended."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr07q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "What is the 1st evidence of magnesium sulphate toxicity when used in eclampsia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disturbed conscious level."
+      },
+      {
+        "id": "b",
+        "text": "Absent knee jerk."
+      },
+      {
+        "id": "c",
+        "text": "Oliguria."
+      },
+      {
+        "id": "d",
+        "text": "Respiratory embarrassment."
+      },
+      {
+        "id": "e",
+        "text": "Absent fetal beat to beat variability on continuous fetal monitoring."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr07q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "After control of an eclamptic fit in 22 years old; primigravida; 30 weeks gestation; the patient becomes fully conscious, well oriented with BP:140/90 and ++ urine albumin. What will be your recommended management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe in the hospital till no albuminuria."
+      },
+      {
+        "id": "b",
+        "text": "Continue Mgso4 till fetal maturation."
+      },
+      {
+        "id": "c",
+        "text": "Discharge on antihypertensive drugs and recheck after 1-2 weeks."
+      },
+      {
+        "id": "d",
+        "text": "Urgent termination of pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Assess placental functions before making a decision."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr07q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Differential diagnosis of convulsions in the 2nd half of pregnancy includes all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eclampsia."
+      },
+      {
+        "id": "b",
+        "text": "Thyrotoxic storm."
+      },
+      {
+        "id": "c",
+        "text": "Epilepsy."
+      },
+      {
+        "id": "d",
+        "text": "Hysterical."
+      },
+      {
+        "id": "e",
+        "text": "Cerebrovascular accident."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr07q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding seizure disorders during pregnancy, which of the following statements is true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Most cases worsen during pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Cases with partial seizures commonly change to generalized colonic type even with treatment."
+      },
+      {
+        "id": "c",
+        "text": "Combined drugs are preferable for better control."
+      },
+      {
+        "id": "d",
+        "text": "Incidence of fetal anomalies is increased in treated cases."
+      },
+      {
+        "id": "e",
+        "text": "Avoid calcium supplements during pregnancy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr07q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding diabetes mellitus with pregnancy, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Insulin requirements increase mainly in first trimester of pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Oral hypoglycemic drugs are always effective for control."
+      },
+      {
+        "id": "c",
+        "text": "Oligohydramnios commonly develops with poor diabetes control."
+      },
+      {
+        "id": "d",
+        "text": "Fetal macrosomia is common."
+      },
+      {
+        "id": "e",
+        "text": "Placenta previa is a common association."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr07q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding diabetes mellitus with pregnancy, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maximum increase in insulin requirements occurs in 3rd trimester."
+      },
+      {
+        "id": "b",
+        "text": "Metformin is contraindicated."
+      },
+      {
+        "id": "c",
+        "text": "Postdate commonly develops with poor diabetes control."
+      },
+      {
+        "id": "d",
+        "text": "Increased risk of shoulder dystocia."
+      },
+      {
+        "id": "e",
+        "text": "Maternal fasting glucose level of 120 mg/dl is considered normal."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr07q029",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "The recommended time to screen asymptomatic pregnant women for gestational diabetes by 50 gm OGTT (oral glucose tolerance test) is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the first trimester."
+      },
+      {
+        "id": "b",
+        "text": "At 16-20 weeks gestation."
+      },
+      {
+        "id": "c",
+        "text": "At 24-28 weeks gestation."
+      },
+      {
+        "id": "d",
+        "text": "At 35-37 weeks gestation."
+      },
+      {
+        "id": "e",
+        "text": "At 38-40 weeks gestation."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29
+  },
+  {
+    "id": "kasr07q030",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Obstetric complications that alert you for possibility of diabetes mellitus include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repeated abortions."
+      },
+      {
+        "id": "b",
+        "text": "Previous unexplained intrauterine fetal death."
+      },
+      {
+        "id": "c",
+        "text": "Previous thromboembolization."
+      },
+      {
+        "id": "d",
+        "text": "Polyhydramnios."
+      },
+      {
+        "id": "e",
+        "text": "Oversized fetus."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30
+  },
+  {
+    "id": "kasr07q031",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding diabetes mellitus with pregnancy; all the following are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Diabetes becomes more difficult in control due to effect of placental hormones."
+      },
+      {
+        "id": "b",
+        "text": "Decreased renal threshold of glucose renders urine test unreliable."
+      },
+      {
+        "id": "c",
+        "text": "Fetal hyperinsulinemia leads to fetal macrosomia and polyhydramnios."
+      },
+      {
+        "id": "d",
+        "text": "Metformin and insulin are safe during pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Glycosylated Hb is normalized soon after initiation of proper treatment."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31
+  },
+  {
+    "id": "kasr07q032",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "The most common fetal anomaly due to uncontrolled diabetes is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ventricular septal defect."
+      },
+      {
+        "id": "b",
+        "text": "Down syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Open neural tube defects."
+      },
+      {
+        "id": "d",
+        "text": "Renal agenesis."
+      },
+      {
+        "id": "e",
+        "text": "Sacral agenesis (caudal regression)."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32
+  },
+  {
+    "id": "kasr07q034",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Physiologic symptoms in normal pregnancy that mimic cardiac diseases include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lower limbs edema."
+      },
+      {
+        "id": "b",
+        "text": "Dyspnea on exertion."
+      },
+      {
+        "id": "c",
+        "text": "Orthopnea."
+      },
+      {
+        "id": "d",
+        "text": "Palpitations."
+      },
+      {
+        "id": "e",
+        "text": "Hemoptysis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34
+  },
+  {
+    "id": "kasr07q035",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Which of the following signs is specific to heart disease with pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Congested neck veins."
+      },
+      {
+        "id": "b",
+        "text": "Increased basal pulse rate."
+      },
+      {
+        "id": "c",
+        "text": "Soft systolic apex murmur."
+      },
+      {
+        "id": "d",
+        "text": "Some ECG changes."
+      },
+      {
+        "id": "e",
+        "text": "Diastolic murmur."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35
+  },
+  {
+    "id": "kasr07q036",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A full term 30 years old primigravida, known to have rheumatic mitral stenosis, came to ER in first stage of labor. Most appropriate statement regarding management:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetus is usually macrosomic."
+      },
+      {
+        "id": "b",
+        "text": "Cesarean delivery is contraindicated."
+      },
+      {
+        "id": "c",
+        "text": "Antibiotics should be avoided."
+      },
+      {
+        "id": "d",
+        "text": "Corticosteroids should be administered."
+      },
+      {
+        "id": "e",
+        "text": "Ergotermine should be avoided during the third stage."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36
+  },
+  {
+    "id": "kasr07q037",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding management of a case with rheumatic heart during labor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excess IV fluids should be given for hydration and nutrition."
+      },
+      {
+        "id": "b",
+        "text": "Antibiotics are preferably avoided."
+      },
+      {
+        "id": "c",
+        "text": "Bearing down should be minimized."
+      },
+      {
+        "id": "d",
+        "text": "Diuretics are contraindicated."
+      },
+      {
+        "id": "e",
+        "text": "Oxytocin is given as IV shot."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37
+  },
+  {
+    "id": "kasr07q038",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Which of the following drugs is associated with high fetal risk when used in pregnant cases with prosthetic valve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Warfarin."
+      },
+      {
+        "id": "b",
+        "text": "Low molecular weight heparin."
+      },
+      {
+        "id": "c",
+        "text": "Digitalis."
+      },
+      {
+        "id": "d",
+        "text": "Beta blockers."
+      },
+      {
+        "id": "e",
+        "text": "Diuretics."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38
+  },
+  {
+    "id": "kasr07q039",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Complications of heart diseases with pregnancy include all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heart failure."
+      },
+      {
+        "id": "b",
+        "text": "Pulmonary edema."
+      },
+      {
+        "id": "c",
+        "text": "Atrial fibrillation."
+      },
+      {
+        "id": "d",
+        "text": "Pregnancy induced hypertension."
+      },
+      {
+        "id": "e",
+        "text": "Low birth weight."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39
+  },
+  {
+    "id": "kasr07q040",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Most common cause of vomiting in 1st trimester is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Emesis gravidarum."
+      },
+      {
+        "id": "b",
+        "text": "Pyelonephritis."
+      },
+      {
+        "id": "c",
+        "text": "Food poisoning."
+      },
+      {
+        "id": "d",
+        "text": "Molar pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Peptic ulcer."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40
+  },
+  {
+    "id": "kasr07q041",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Vomiting in 3rd trimester could be due to any of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Severe preeclampsia."
+      },
+      {
+        "id": "b",
+        "text": "Pyelonephritis."
+      },
+      {
+        "id": "c",
+        "text": "Food poisoning."
+      },
+      {
+        "id": "d",
+        "text": "Hyperemesis gravidarum."
+      },
+      {
+        "id": "e",
+        "text": "Peptic ulcer."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41
+  },
+  {
+    "id": "kasr07q042",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "An 8 weeks primigravida, 23 years old, presented with intractable vomiting for 3 days and marked sense of fatigue. Her tongue was dry, and urine analysis showed ketonuria and depleted urinary chloride. Best management will be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance as it is a self-limited condition."
+      },
+      {
+        "id": "b",
+        "text": "Oral antiemetics."
+      },
+      {
+        "id": "c",
+        "text": "Advise termination of pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Prevent oral feeding and give IV fluids in a hospital."
+      },
+      {
+        "id": "e",
+        "text": "Upper endoscopy is required."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42
+  },
+  {
+    "id": "kasr07q043",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "An 8 weeks primigravida, 23 years old, presented with nausea and morning vomiting for 3 days. Hb level: 12gm%, hematocrit value: 35% urine analysis shows pus cells: 1-3/HPF. What do you suggest for this condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance and advise frequent small snacks."
+      },
+      {
+        "id": "b",
+        "text": "I.V fluids and avoid oral feeding for 2 days."
+      },
+      {
+        "id": "c",
+        "text": "Urine culture and sensitivity is requested."
+      },
+      {
+        "id": "d",
+        "text": "Upper endoscopy is required."
+      },
+      {
+        "id": "e",
+        "text": "Molar pregnancy is highly suspected."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43
+  },
+  {
+    "id": "kasr07q044",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A patient is having high fever, nausea and loin pain in the third trimester. Her urine analysis reveals bacteria and increased WBCs. It is most likely:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute appendicitis."
+      },
+      {
+        "id": "b",
+        "text": "Asymptomatic bacteriuria."
+      },
+      {
+        "id": "c",
+        "text": "Acute pyelonephritis."
+      },
+      {
+        "id": "d",
+        "text": "Abruptio placentae."
+      },
+      {
+        "id": "e",
+        "text": "Acute PID."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44
+  },
+  {
+    "id": "kasr07q045",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "The following is considered a risk factor to develop DVT during pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anti-phospholipid syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Body mass index equal or more than 20."
+      },
+      {
+        "id": "c",
+        "text": "Hypervitaminosis."
+      },
+      {
+        "id": "d",
+        "text": "Cases with bronchial asthma."
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45
+  },
+  {
+    "id": "kasr07q046",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 33 years old woman with previous 3 intrauterine fetal deaths at 20 to 30 weeks gestation. Investigations revealed +ve lupus anticoagulant and anticardiolipin antibodies. What is the best management for this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anticoagulant therapy after 1st trimester."
+      },
+      {
+        "id": "b",
+        "text": "Oral corticosteroids after 1st trimester."
+      },
+      {
+        "id": "c",
+        "text": "Low dose aspirin from early beginning of pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Combined low dose aspirin and heparin from early beginning of pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Cerclage operation should be considered at 12 weeks as an additional treatment."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46
+  },
+  {
+    "id": "kasr07q047",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "The following is considered a risk factor to develop DVT during pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obesity."
+      },
+      {
+        "id": "b",
+        "text": "Decreased maternal age."
+      },
+      {
+        "id": "c",
+        "text": "Severe anemia."
+      },
+      {
+        "id": "d",
+        "text": "Rapid vaginal delivery."
+      },
+      {
+        "id": "e",
+        "text": "Lower limb edema."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47
+  },
+  {
+    "id": "kasr07q048",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "All the followings could be caused by antiphospholipid syndrome EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy induced hypertension."
+      },
+      {
+        "id": "b",
+        "text": "Accidental hemorrhage."
+      },
+      {
+        "id": "c",
+        "text": "Deep venous thrombosis."
+      },
+      {
+        "id": "d",
+        "text": "Blighted ovum."
+      },
+      {
+        "id": "e",
+        "text": "Intrauterine growth restriction."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48
+  },
+  {
+    "id": "kasr07q049",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Fetal complications due to materno-fetal RH incompatibility include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intrauterine jaundice."
+      },
+      {
+        "id": "b",
+        "text": "Hydrocephalus."
+      },
+      {
+        "id": "c",
+        "text": "Intrauterine hemolysis."
+      },
+      {
+        "id": "d",
+        "text": "Delayed lung maturity."
+      },
+      {
+        "id": "e",
+        "text": "Polyhydramnios."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49
+  },
+  {
+    "id": "kasr07q050",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "An Rh-ve primipara delivered an Rh +ve baby. Maternal indirect Coomb's test is -ve. How will you proceed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Check father Rh."
+      },
+      {
+        "id": "b",
+        "text": "Anti D is given to the mother."
+      },
+      {
+        "id": "c",
+        "text": "No action."
+      },
+      {
+        "id": "d",
+        "text": "Neonatal exchange transfusion is considered."
+      },
+      {
+        "id": "e",
+        "text": "Maternal plasmapheresis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50
+  },
+  {
+    "id": "kasr07q051",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "A 2nd G P1, pregnant 32 weeks, Rh-ve with indirect Coomb's test: 1/16. U.S confirmed gestational age with no abnormal findings. What you recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Detect whether the father is homogenous or heterogenous for Rh genes."
+      },
+      {
+        "id": "b",
+        "text": "Terminate pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Anti D is given to the mother."
+      },
+      {
+        "id": "d",
+        "text": "Cordocentesis."
+      },
+      {
+        "id": "e",
+        "text": "Follow up."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51
+  },
+  {
+    "id": "kasr07q052",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "Regarding management of Rh incompatibility, all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Manual separation of placenta is preferably avoided during labor as it increases feto-maternal transfusion."
+      },
+      {
+        "id": "b",
+        "text": "Anti D may be given to sensitized Rh -ve mothers."
+      },
+      {
+        "id": "c",
+        "text": "Anti D should be given any time during pregnancy if bleeding occurs."
+      },
+      {
+        "id": "d",
+        "text": "In molar pregnancy, no sensitization occurs due to avascularity of the villi."
+      },
+      {
+        "id": "e",
+        "text": "In utero-transfusion may be done by Rh +ve blood in cases with hydrops fetalis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52
+  },
+  {
+    "id": "kasr07q053",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Medical Disorders with Pregnancy",
+    "subtopic": "Medical Disorders with Pregnancy",
+    "question": "ABO incompatibility is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "ABO antibodies are IgG with maximum placental transfer."
+      },
+      {
+        "id": "b",
+        "text": "1st baby is not affected."
+      },
+      {
+        "id": "c",
+        "text": "Severity increases with subsequent pregnancies."
+      },
+      {
+        "id": "d",
+        "text": "Occurs when the mother is O blood group and the fetus is A or B blood group."
+      },
+      {
+        "id": "e",
+        "text": "Fetal hydrops usually develops in early pregnancy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Medical Disorders with Pregnancy",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53
+  },
+  {
+    "id": "kasr08q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Components of biophysical profile include all of the following, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal movement."
+      },
+      {
+        "id": "b",
+        "text": "Placental grading."
+      },
+      {
+        "id": "c",
+        "text": "Fetal tone."
+      },
+      {
+        "id": "d",
+        "text": "Fetal breathing movement."
+      },
+      {
+        "id": "e",
+        "text": "Amniotic fluid volume assessment."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr08q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "The most important parameter studied in biophysical profile (BPP) to assess fetal wellbeing:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal tone."
+      },
+      {
+        "id": "b",
+        "text": "Non stress test."
+      },
+      {
+        "id": "c",
+        "text": "Placental grading."
+      },
+      {
+        "id": "d",
+        "text": "Fetal umbilical artery blood flow."
+      },
+      {
+        "id": "e",
+        "text": "Amniotic fluid index."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr08q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Functions of amniotic fluid include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Protection from trauma."
+      },
+      {
+        "id": "b",
+        "text": "Thermal regulation."
+      },
+      {
+        "id": "c",
+        "text": "Excretory medium."
+      },
+      {
+        "id": "d",
+        "text": "Fetal lung distension."
+      },
+      {
+        "id": "e",
+        "text": "Fetal electrolyte balance."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr08q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Commonest cause of polyhydramnios is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anencephaly."
+      },
+      {
+        "id": "b",
+        "text": "Duodenal atresia."
+      },
+      {
+        "id": "c",
+        "text": "Idiopathic."
+      },
+      {
+        "id": "d",
+        "text": "Maternal diabetes."
+      },
+      {
+        "id": "e",
+        "text": "Twins."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr08q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Which of the following fetal anomalies is associated with polyhydramnios?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hydrocephalus."
+      },
+      {
+        "id": "b",
+        "text": "Anencephaly."
+      },
+      {
+        "id": "c",
+        "text": "Renal agenesis."
+      },
+      {
+        "id": "d",
+        "text": "Down syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Phocomelia."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr08q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "What is the commonest cause of oligohydramnios?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rupture of membranes."
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine placental insufficiency."
+      },
+      {
+        "id": "c",
+        "text": "Congenital renal diseases."
+      },
+      {
+        "id": "d",
+        "text": "Urethral valve in male fetus."
+      },
+      {
+        "id": "e",
+        "text": "Past date pregnancy."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr08q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Which of the following fetal anomalies is associated with oligohydramnios?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Esophageal atresia."
+      },
+      {
+        "id": "b",
+        "text": "Spina bifida."
+      },
+      {
+        "id": "c",
+        "text": "Congenital polycystic kidneys."
+      },
+      {
+        "id": "d",
+        "text": "Down syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Meningo-encephalocele."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr08q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Fetal caput succedaneum is characterized by which of the followings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It develops after labor."
+      },
+      {
+        "id": "b",
+        "text": "Well defined edges."
+      },
+      {
+        "id": "c",
+        "text": "Overlying more than one cranial bone."
+      },
+      {
+        "id": "d",
+        "text": "Overlying skin is always normal."
+      },
+      {
+        "id": "e",
+        "text": "Must be evacuated surgically within the first week."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr08q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Regarding caput succedaneum:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical caput occurs in dystocia due to cephalo-pelvic disproportion."
+      },
+      {
+        "id": "b",
+        "text": "Artificial caput develops after forceps delivery."
+      },
+      {
+        "id": "c",
+        "text": "It is localized to one cranial bone."
+      },
+      {
+        "id": "d",
+        "text": "Large caput may need surgical evacuation."
+      },
+      {
+        "id": "e",
+        "text": "It might give a false impression that head is descending."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr08q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Regarding cephalhematoma, all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is restricted to one cranial bone."
+      },
+      {
+        "id": "b",
+        "text": "Associated intracranial hemorrhage commonly occurs."
+      },
+      {
+        "id": "c",
+        "text": "Neonatal hyper-bilirubinemia with jaundice may occur."
+      },
+      {
+        "id": "d",
+        "text": "It presents at time of labor."
+      },
+      {
+        "id": "e",
+        "text": "It commonly resolves spontaneously after few weeks."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr08q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "The following fetal condition is commonly associated with low maternal serum alpha-fetoprotein:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hydrocephaly."
+      },
+      {
+        "id": "b",
+        "text": "Anencephaly."
+      },
+      {
+        "id": "c",
+        "text": "Major cardiac anomalies."
+      },
+      {
+        "id": "d",
+        "text": "Down's syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Inborn errors of metabolism."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr08q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "The following fetal congenital anomaly is associated with polyhydramnios:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Renal agenesis."
+      },
+      {
+        "id": "b",
+        "text": "Hydrocephaly."
+      },
+      {
+        "id": "c",
+        "text": "Anencephaly."
+      },
+      {
+        "id": "d",
+        "text": "Down's syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Diaphragmatic hernia."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr08q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "The following is commonly associated with symmetric intrauterine growth restriction:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A mother with untreated gestational diabetes."
+      },
+      {
+        "id": "b",
+        "text": "Grand multiparity."
+      },
+      {
+        "id": "c",
+        "text": "Preterm delivery."
+      },
+      {
+        "id": "d",
+        "text": "Rh incompatibility."
+      },
+      {
+        "id": "e",
+        "text": "Fetal anomalies."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr08q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Regarding intrauterine fetal restriction:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Symmetric type has better prognosis than asymmetric type."
+      },
+      {
+        "id": "b",
+        "text": "Fetal anomalies are more common in asymmetric type."
+      },
+      {
+        "id": "c",
+        "text": "In asymmetric type; brain growth is spared."
+      },
+      {
+        "id": "d",
+        "text": "In asymmetric type, the baby remains short statured later on."
+      },
+      {
+        "id": "e",
+        "text": "In symmetric type; oligohydramnios is the rule."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr08q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Reactive non stress test means:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal bradycardia in response to fetal movements."
+      },
+      {
+        "id": "b",
+        "text": "Fetal tachycardia in response to fetal movements."
+      },
+      {
+        "id": "c",
+        "text": "Fetal tachycardia in response to uterine contractions."
+      },
+      {
+        "id": "d",
+        "text": "Fetal bradycardia in response to uterine contractions."
+      },
+      {
+        "id": "e",
+        "text": "Fetal distress."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr08q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Reviewing a cardiotocograph (CTG) prior to induction of labor in a 39 weeks multipara; which of the following features is reassuring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The baseline heart rate is 100 beats per minute."
+      },
+      {
+        "id": "b",
+        "text": "The baseline variability is less than 5 beats per minute."
+      },
+      {
+        "id": "c",
+        "text": "An acceleration of 15 beats per minute for 15 seconds is present on the trace."
+      },
+      {
+        "id": "d",
+        "text": "There are no significant accelerations of the fetal heart on the 30-minute recording."
+      },
+      {
+        "id": "e",
+        "text": "The tocograph is picking up infrequent contractions of low intensity."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr08q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "During continuous monitoring of 1st stage of labor in a primipara with PROM, fetus had repeated attacks of deceleration that coincide with peak of uterine contractions and returns to normal with its end. How can you explain this pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "b",
+        "text": "Fetal congenital anomalies."
+      },
+      {
+        "id": "c",
+        "text": "Head compression during labor."
+      },
+      {
+        "id": "d",
+        "text": "Insignificant, as tracing should not be evaluated during contractions."
+      },
+      {
+        "id": "e",
+        "text": "Cord compression."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr08q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "A 21 years old primigravida, pregnant 39 weeks, presents with painful contractions every 3 minutes. PV: cervix is 5 cm dilated, 60% effaced, FHS: 130/minutes. Two hours later, PV: cervix is 6 cm dilated; 60% effaced with intact membranes and fetal head at 0 station. FHS shows deceleration with onset of uterine contractions and returns to normal at their end. Most appropriate next step in management:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe for another 2 hours."
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "c",
+        "text": "Cesarean delivery."
+      },
+      {
+        "id": "d",
+        "text": "Intravenous atropine."
+      },
+      {
+        "id": "e",
+        "text": "Artificial rupture of membranes."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr08q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "During continuous monitoring of early 1st stage of labor in a multipara; FHR dropped repeatedly to 80/minute with onset of uterine contractions and returns slowly to normal about 1 minute after end of contractions. How can you explain this pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Congenital heart block."
+      },
+      {
+        "id": "b",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "c",
+        "text": "Head compression during labor."
+      },
+      {
+        "id": "d",
+        "text": "Normal in late 1st stage."
+      },
+      {
+        "id": "e",
+        "text": "Cord compression."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr08q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "In the previous case: proper management should be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "O2 mask and observe labor."
+      },
+      {
+        "id": "b",
+        "text": "Left lateral position of the mother and urgent CS."
+      },
+      {
+        "id": "c",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "d",
+        "text": "Epidural anesthesia."
+      },
+      {
+        "id": "e",
+        "text": "Tocolytics."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr08q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "During continuous monitoring of 1st stage of labor in a multipara; when the cervix is 8 cm dilated with intact membranes; the fetus in cephalic presentation; developed once deceleration with onset of uterine contractions that returned to normal 1 minute after its end. What is your suggested management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urgent CS."
+      },
+      {
+        "id": "b",
+        "text": "O2 mask and Trendlenberg position."
+      },
+      {
+        "id": "c",
+        "text": "Oxytocin."
+      },
+      {
+        "id": "d",
+        "text": "Rupture of membranes, continue monitoring and observe labor."
+      },
+      {
+        "id": "e",
+        "text": "Forceps application."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr08q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Repeated fetal decelerations unrelated to uterine contractions are due to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fetal head compression during labor."
+      },
+      {
+        "id": "b",
+        "text": "Acute fetal distress."
+      },
+      {
+        "id": "c",
+        "text": "Cord compression."
+      },
+      {
+        "id": "d",
+        "text": "Cord prolapse."
+      },
+      {
+        "id": "e",
+        "text": "Epidural anesthesia."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr08q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Immediate therapy for infants with suspected meconium aspiration should be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Surfactant."
+      },
+      {
+        "id": "b",
+        "text": "Corticosteroids."
+      },
+      {
+        "id": "c",
+        "text": "Antibiotics."
+      },
+      {
+        "id": "d",
+        "text": "Clearing of the airway."
+      },
+      {
+        "id": "e",
+        "text": "Oxygen mask."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr08q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "A 25 years old, 3rdG P2 with previous vaginal deliveries, presents at 36 weeks gestation with diminished fetal movements. PV examination reveals closed, formed and posterior cervix. Fetus is cephalic -1 station. How can you manage this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance as subjective perception of fetal movement is insignificant."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal misoprostol."
+      },
+      {
+        "id": "c",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "d",
+        "text": "Fetal scalp PH."
+      },
+      {
+        "id": "e",
+        "text": "Fetal biophysical profile."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr08q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Fetus and Neonate",
+    "subtopic": "Fetus and Neonate",
+    "question": "Regarding the previous case: After 10 days, she returns with fluid leak from the vagina and vague abdominal discomfort. Examination is the same. How would you proceed with her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cesarean section."
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion."
+      },
+      {
+        "id": "c",
+        "text": "Vaginal prostaglandins."
+      },
+      {
+        "id": "d",
+        "text": "Artificial rupture of membranes."
+      },
+      {
+        "id": "e",
+        "text": "Check fetal lung maturation before making an action."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Fetus and Neonate",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr09q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "The commonly used type of cesarean section incision is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lower segment transverse incision."
+      },
+      {
+        "id": "b",
+        "text": "Lower segment vertical incision."
+      },
+      {
+        "id": "c",
+        "text": "Upper segment transverse incision."
+      },
+      {
+        "id": "d",
+        "text": "Upper segment vertical incision."
+      },
+      {
+        "id": "e",
+        "text": "T-shaped incision."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr09q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Vacuum assisted delivery is used in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preterm fetus."
+      },
+      {
+        "id": "b",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "c",
+        "text": "Fetal death."
+      },
+      {
+        "id": "d",
+        "text": "Occipito-posterior malposition."
+      },
+      {
+        "id": "e",
+        "text": "Aftercoming head of breech presentation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr09q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Vaginal birth after cesarean section (VBAC) is indicated in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Previous upper segment C.S."
+      },
+      {
+        "id": "b",
+        "text": "Previous repeated lower segment C.S."
+      },
+      {
+        "id": "c",
+        "text": "Previous CS due to malpresentation."
+      },
+      {
+        "id": "d",
+        "text": "Non vertex presentation in current pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Current twin pregnancy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr09q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "The commonest indication for cesarean section is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repeat cesarean section."
+      },
+      {
+        "id": "b",
+        "text": "Contracted pelvis."
+      },
+      {
+        "id": "c",
+        "text": "Oversized fetus."
+      },
+      {
+        "id": "d",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "e",
+        "text": "Malpresentations."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr09q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Advantages of lower segment CS over upper segment ones include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Easier fetal extraction."
+      },
+      {
+        "id": "b",
+        "text": "Less risk of bladder injury."
+      },
+      {
+        "id": "c",
+        "text": "Less risk of uterine atony."
+      },
+      {
+        "id": "d",
+        "text": "Less risk of rupture in subsequent pregnancies."
+      },
+      {
+        "id": "e",
+        "text": "Easier to deal with placenta percreta."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr09q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Indications of upper segment CS include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placenta previa reaching the cervix."
+      },
+      {
+        "id": "b",
+        "text": "Suspect of pathologically adherent placenta."
+      },
+      {
+        "id": "c",
+        "text": "Transverse lie."
+      },
+      {
+        "id": "d",
+        "text": "Fetal distress."
+      },
+      {
+        "id": "e",
+        "text": "Fundal uterine myoma to allow concomitant myomectomy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr09q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Indications of cesarean hysterectomy include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "As a method of contraception in elderly multiparous woman."
+      },
+      {
+        "id": "b",
+        "text": "Cases with atypical cells on cervical Pap smear done during pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Cases with dehiscent previous CS scar."
+      },
+      {
+        "id": "d",
+        "text": "Pathological retraction ring."
+      },
+      {
+        "id": "e",
+        "text": "Uncontrolled post-partum hemorrhage."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr09q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "In a trial for VBAC, the most important warning sign of impending scar dehiscence:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early rupture of membranes."
+      },
+      {
+        "id": "b",
+        "text": "Increased fetal movements."
+      },
+      {
+        "id": "c",
+        "text": "Increased frequency of uterine contractions."
+      },
+      {
+        "id": "d",
+        "text": "Vaginal bleeding."
+      },
+      {
+        "id": "e",
+        "text": "Rapid progress of labor."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr09q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Therapeutic abortion in early pregnancy is indicated in all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uncontrolled cardiac cases with heart failure before pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Maternal estrogen dependant malignancy."
+      },
+      {
+        "id": "c",
+        "text": "Molar pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Blighted ovum."
+      },
+      {
+        "id": "e",
+        "text": "Unplanned pregnancy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr09q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Complications of surgical evacuation include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine perforation."
+      },
+      {
+        "id": "b",
+        "text": "Retained products."
+      },
+      {
+        "id": "c",
+        "text": "Intrauterine infection."
+      },
+      {
+        "id": "d",
+        "text": "Intrauterine synechia (Asherman syndrome)."
+      },
+      {
+        "id": "e",
+        "text": "Amniotic fluid embolism."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr09q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "A Surgical evacuation was done for a primigravida with a missed abortion of 10 weeks. One day later, she presents with lower abdominal discomfort. Patient is vitally stable with mild tenderness and rebound tenderness on suprapubic area. TVS shows an empty uterus, free adnexae and mild fluid collection in Douglas pouch. Most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bowel perforation."
+      },
+      {
+        "id": "b",
+        "text": "Endometritis."
+      },
+      {
+        "id": "c",
+        "text": "Endometrial cancer."
+      },
+      {
+        "id": "d",
+        "text": "Acute PID."
+      },
+      {
+        "id": "e",
+        "text": "Uterine perforation."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr09q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Regarding the previous case; what is the most suitable management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate laparotomy."
+      },
+      {
+        "id": "b",
+        "text": "Antibiotics and observation."
+      },
+      {
+        "id": "c",
+        "text": "Diagnostic laparoscopy."
+      },
+      {
+        "id": "d",
+        "text": "Exploratory laparotomy."
+      },
+      {
+        "id": "e",
+        "text": "Culdocenteses."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr09q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Regarding episiotomy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prevents irregular perineal tears."
+      },
+      {
+        "id": "b",
+        "text": "Prevents subsequent genital prolapse."
+      },
+      {
+        "id": "c",
+        "text": "Facilitates delivery in obstructed labor."
+      },
+      {
+        "id": "d",
+        "text": "Overcomes contracted pelvic outlet."
+      },
+      {
+        "id": "e",
+        "text": "Routinely done in primipara."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr09q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Timing of episiotomy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "When the presenting part reaches the ischial spines."
+      },
+      {
+        "id": "b",
+        "text": "With full flexion of the fetal head."
+      },
+      {
+        "id": "c",
+        "text": "With maximum stretch of the perineum."
+      },
+      {
+        "id": "d",
+        "text": "After head crowning and before external rotation."
+      },
+      {
+        "id": "e",
+        "text": "Should be done in between uterine contractions."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr09q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Operative Obstetrics",
+    "subtopic": "Operative Obstetrics",
+    "question": "Advantages of medio-lateral episiotomy over median ones include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Less extension to anal sphincter."
+      },
+      {
+        "id": "b",
+        "text": "Less blood loss."
+      },
+      {
+        "id": "c",
+        "text": "Easier repair."
+      },
+      {
+        "id": "d",
+        "text": "Less wound contamination."
+      },
+      {
+        "id": "e",
+        "text": "More cosmetic."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Operative Obstetrics",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr10q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "PROM",
+    "subtopic": "PROM",
+    "question": "A 32 weeks primigravida presents with some fluid escape from the vagina with vulval wetness. All the following may be a cause EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urine."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal infection."
+      },
+      {
+        "id": "c",
+        "text": "Hind water rupture of membranes."
+      },
+      {
+        "id": "d",
+        "text": "Excess normal cervical secretions (true leucorrhea)."
+      },
+      {
+        "id": "e",
+        "text": "Placenta previa covering the cervix."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "PROM",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr10q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "PROM",
+    "subtopic": "PROM",
+    "question": "In a conservative management of cases with premature rupture of membranes (PROM):",
+    "options": [
+      {
+        "id": "a",
+        "text": "It should continue so long no offensive vaginal discharge."
+      },
+      {
+        "id": "b",
+        "text": "Spontaneous labor pains are unlikely to occur in near term pregnancies."
+      },
+      {
+        "id": "c",
+        "text": "Tocolytics should be initiated."
+      },
+      {
+        "id": "d",
+        "text": "Antibiotics and corticosteroids should be given."
+      },
+      {
+        "id": "e",
+        "text": "Pregnancy is preferably terminated by cesarean section."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "PROM",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr10q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "PROM",
+    "subtopic": "PROM",
+    "question": "All the following are possible complications of prolonged rupture of membranes during pregnancy EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preterm delivery."
+      },
+      {
+        "id": "b",
+        "text": "Chorioamnionitis."
+      },
+      {
+        "id": "c",
+        "text": "Fetal lung hypoplasia."
+      },
+      {
+        "id": "d",
+        "text": "Amniotic band syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Hypertensive disorders with pregnancy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "PROM",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr10q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "PROM",
+    "subtopic": "PROM",
+    "question": "A 30 years old G3P2 with previous myomectomy, at 20 weeks gestation, presents with gush of fluid 1 week ago with no pains. Ultrasound revealed AFI of 1 cm. Temperature is 37.5 C, TLC is 18000. The fetus is living by ultrasound. How would you manage this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vaginal misoprostol."
+      },
+      {
+        "id": "b",
+        "text": "Hysterotomy."
+      },
+      {
+        "id": "c",
+        "text": "Emergency cerclage."
+      },
+      {
+        "id": "d",
+        "text": "Antibiotics and follow up."
+      },
+      {
+        "id": "e",
+        "text": "Non stress test (NST)."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "PROM",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr10q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "PROM",
+    "subtopic": "PROM",
+    "question": "Regarding the previous case: Expected complications for this fluid leak include?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Septic shock."
+      },
+      {
+        "id": "b",
+        "text": "Hypovolemic shock."
+      },
+      {
+        "id": "c",
+        "text": "Spontaneous scar dehiscence."
+      },
+      {
+        "id": "d",
+        "text": "Amniotic fluid embolism."
+      },
+      {
+        "id": "e",
+        "text": "Accidental hemorrhage."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "PROM",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr11q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "One week after delivery; the uterus should be felt at:",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 2 fingers above the umbilicus."
+      },
+      {
+        "id": "b",
+        "text": "At lower border of the umbilicus."
+      },
+      {
+        "id": "c",
+        "text": "Midway between the umbilicus and symphysis pubis."
+      },
+      {
+        "id": "d",
+        "text": "Just above the symphysis pubis."
+      },
+      {
+        "id": "e",
+        "text": "Just below the symphysis pubis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr11q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "Regarding post-natal instructions; all the followings are correct EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early ambulation is encouraged."
+      },
+      {
+        "id": "b",
+        "text": "Kegel's exercise can be started soon after vaginal delivery."
+      },
+      {
+        "id": "c",
+        "text": "Stop heparin if was used during pregnancy for prevention of DVT."
+      },
+      {
+        "id": "d",
+        "text": "Encourage repeated prone position."
+      },
+      {
+        "id": "e",
+        "text": "Abdominal binder is not mandatory."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr11q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "The most common cause of puerperal pyrexia is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Puerperal sepsis."
+      },
+      {
+        "id": "b",
+        "text": "Breast engorgement."
+      },
+      {
+        "id": "c",
+        "text": "Respiratory tract infection."
+      },
+      {
+        "id": "d",
+        "text": "Urinary tract infection."
+      },
+      {
+        "id": "e",
+        "text": "Deep vein thrombosis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr11q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "A primipara presented 1 week after delivery with a temperature of 39c, marked breast engorgement and pain during lactation. What do you suggest for her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Suppression of lactation."
+      },
+      {
+        "id": "b",
+        "text": "Wait for spontaneous resolution with proper breast support."
+      },
+      {
+        "id": "c",
+        "text": "Investigate other causes for puerperal pyrexia."
+      },
+      {
+        "id": "d",
+        "text": "Antibiotics, cold foment and encourage breast evacuation."
+      },
+      {
+        "id": "e",
+        "text": "Breast ultrasound should be performed 1st to evaluate."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr11q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "Investigations for a case of puerperal pyrexia may include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Swabs from vagina and cervix for culture and antibiotic sensitivity."
+      },
+      {
+        "id": "b",
+        "text": "Urine analysis."
+      },
+      {
+        "id": "c",
+        "text": "Pelvic ultrasound."
+      },
+      {
+        "id": "d",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "e",
+        "text": "CT chest."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr11q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "Causes of puerperal sepsis include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chest infection during puerperium."
+      },
+      {
+        "id": "b",
+        "text": "Endometritis."
+      },
+      {
+        "id": "c",
+        "text": "Mastitis."
+      },
+      {
+        "id": "d",
+        "text": "Severe diarrhea."
+      },
+      {
+        "id": "e",
+        "text": "Meningitis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr11q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "Predisposing factors for puerperal sepsis include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal diabetes."
+      },
+      {
+        "id": "b",
+        "text": "Premature rupture of membranes."
+      },
+      {
+        "id": "c",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "d",
+        "text": "Prolonged labor."
+      },
+      {
+        "id": "e",
+        "text": "Retained parts of placenta or membranes."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr11q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "A bloody lochia persisting for 2 weeks after delivery denotes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterus subinvolution."
+      },
+      {
+        "id": "b",
+        "text": "Puerperal infection."
+      },
+      {
+        "id": "c",
+        "text": "Hidden genital tract laceration."
+      },
+      {
+        "id": "d",
+        "text": "Choriocarcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Cervical erosion."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr11q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "In which of the following conditions lactation may be suppressed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mastitis."
+      },
+      {
+        "id": "b",
+        "text": "Uncontrolled diabetes."
+      },
+      {
+        "id": "c",
+        "text": "Mother's abdominal colics associating lactation."
+      },
+      {
+        "id": "d",
+        "text": "Preterm baby."
+      },
+      {
+        "id": "e",
+        "text": "Baby with cleft palate."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr11q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Puerperium and Puerperal Pyrexia",
+    "subtopic": "Puerperium and Puerperal Pyrexia",
+    "question": "Post-partum baby blues are characterized by all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dramatic drop of hormonal level after labor may be an etiological factor."
+      },
+      {
+        "id": "b",
+        "text": "Mood swings, anxiety and insomnia that develop after labor."
+      },
+      {
+        "id": "c",
+        "text": "Usually self-limited during 1st 2 weeks postpartum."
+      },
+      {
+        "id": "d",
+        "text": "The mother usually can take care of her baby."
+      },
+      {
+        "id": "e",
+        "text": "Panic attacks, hallucinations usually develop."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Puerperium and Puerperal Pyrexia",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr13q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Regarding the clinical examination of the gynecologic patient:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abdominal examination is mandatory as part of the gynecologic examination."
+      },
+      {
+        "id": "b",
+        "text": "Palpation below a pelvic mass is possible."
+      },
+      {
+        "id": "c",
+        "text": "Shifting dullness and fluid thrill can be seen due to urinary retention."
+      },
+      {
+        "id": "d",
+        "text": "Bimanual examination cannot determine whether a pelvic mass is ovarian or uterine in origin."
+      },
+      {
+        "id": "e",
+        "text": "PV examination can be done in absence of chaperon; so long the gynecologist is a female."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr13q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "What encourages the patient to communicate well is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A good-looking doctor."
+      },
+      {
+        "id": "b",
+        "text": "Polite attitude."
+      },
+      {
+        "id": "c",
+        "text": "Trust."
+      },
+      {
+        "id": "d",
+        "text": "Paternalistic attitude of the doctor."
+      },
+      {
+        "id": "e",
+        "text": "Leading questions."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr13q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "In order to improve your communication skills, you need to do all EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Secure a friendly atmosphere as much as possible in the dialogue."
+      },
+      {
+        "id": "b",
+        "text": "Answering the patient's questions about the disease and its treatment, side effects, and possible outcomes."
+      },
+      {
+        "id": "c",
+        "text": "Making sure that the patient clearly understands the explanation of the medical treatment procedures."
+      },
+      {
+        "id": "d",
+        "text": "Encouraging the patient to develop an attitude of hope and optimism concerning treatment outcome."
+      },
+      {
+        "id": "e",
+        "text": "A and B."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr13q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The best technique in history taking should:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Be controlled by the doctor so as not to give a chance for the patient for spontaneous talking."
+      },
+      {
+        "id": "b",
+        "text": "Go into two phases one of patient talk then clarification by the doctor."
+      },
+      {
+        "id": "c",
+        "text": "Be the less time consuming one to analyze the chief complaint."
+      },
+      {
+        "id": "d",
+        "text": "Always reach a definite diagnosis."
+      },
+      {
+        "id": "e",
+        "text": "Always led by leading questions."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr13q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "In PR examination all is true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's not an essential part of gynecological examination except in virgins."
+      },
+      {
+        "id": "b",
+        "text": "Is essential in a woman complaining of vaginal bleeding with normal bimanual examination."
+      },
+      {
+        "id": "c",
+        "text": "Can evaluate the anal canal, rectum, posterior part of the uterus and cervix."
+      },
+      {
+        "id": "d",
+        "text": "Can evaluate tone of the external sphincter muscle and the anorectal ring at the anorectal junction."
+      },
+      {
+        "id": "e",
+        "text": "C and D."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr13q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Bimanual examination can detect:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine size, shape consistency and contour."
+      },
+      {
+        "id": "b",
+        "text": "Uterine position (AVF or RVF)."
+      },
+      {
+        "id": "c",
+        "text": "Uterine tenderness and mobility."
+      },
+      {
+        "id": "d",
+        "text": "Presence of adnexal masses."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr13q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The following statements are comparisons of male and female reproduction; choose the statement that is INCORRECT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The reproductive organs of both sexes are homologous."
+      },
+      {
+        "id": "b",
+        "text": "Both sexes have reproductive capabilities throughout adulthood."
+      },
+      {
+        "id": "c",
+        "text": "Both systems experience latent development."
+      },
+      {
+        "id": "d",
+        "text": "Differentiation of internal genital organs starts at 5th week."
+      },
+      {
+        "id": "e",
+        "text": "Both systems have gonads that produce gametes and sex hormones."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr13q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The internal pudendal artery is a branch of which artery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Femoral artery."
+      },
+      {
+        "id": "b",
+        "text": "External iliac artery."
+      },
+      {
+        "id": "c",
+        "text": "Internal iliac artery."
+      },
+      {
+        "id": "d",
+        "text": "Common iliac artery."
+      },
+      {
+        "id": "e",
+        "text": "Superficial pudendal artery."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr13q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Regarding the round ligament, choose the best answer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is antero-lateral to the uterus."
+      },
+      {
+        "id": "b",
+        "text": "It supports the fundus of the uterus."
+      },
+      {
+        "id": "c",
+        "text": "It passes through the femoral canal."
+      },
+      {
+        "id": "d",
+        "text": "It is closely related to the pelvic part of the ureter."
+      },
+      {
+        "id": "e",
+        "text": "It contains the neuromuscular bundle supplying the ovary."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr13q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The Wolffian duct in the female:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Develops into the fallopian tube."
+      },
+      {
+        "id": "b",
+        "text": "Forms the ovary."
+      },
+      {
+        "id": "c",
+        "text": "Forms the round ligament."
+      },
+      {
+        "id": "d",
+        "text": "Regresses and becomes vestigial."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr13q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The levator ani muscle:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is a voluntary muscle."
+      },
+      {
+        "id": "b",
+        "text": "Is attached laterally to the \"white line of the pelvis\"."
+      },
+      {
+        "id": "c",
+        "text": "Is composed of pubococcygeus and iliococcygeus muscle."
+      },
+      {
+        "id": "d",
+        "text": "Contracts to prevent spillage of urine during strain."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr13q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The function of round ligament is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vestigial with no apparent function."
+      },
+      {
+        "id": "b",
+        "text": "To prevent retrodisplacement of the uterus."
+      },
+      {
+        "id": "c",
+        "text": "To prevent uterine prolapse."
+      },
+      {
+        "id": "d",
+        "text": "To provide nerve supply of the upper vagina."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr13q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The definitive epithelium of the lower vagina is derived from:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wolffian duct."
+      },
+      {
+        "id": "b",
+        "text": "Mullerian duct."
+      },
+      {
+        "id": "c",
+        "text": "Urogenital epithelium."
+      },
+      {
+        "id": "d",
+        "text": "Coelomic."
+      },
+      {
+        "id": "e",
+        "text": "Mesothelium."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr13q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The primary drainage of the lower vagina is to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "External iliac nodes."
+      },
+      {
+        "id": "b",
+        "text": "Sacral nodes."
+      },
+      {
+        "id": "c",
+        "text": "Femoral nodes."
+      },
+      {
+        "id": "d",
+        "text": "Superficial inguinal nodes."
+      },
+      {
+        "id": "e",
+        "text": "Internal iliac nodes."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr13q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The uterine artery supplies the:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vagina."
+      },
+      {
+        "id": "b",
+        "text": "Lower cervix."
+      },
+      {
+        "id": "c",
+        "text": "Uterus."
+      },
+      {
+        "id": "d",
+        "text": "Ovary."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr13q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The following is correct about the ovarian ligaments:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contain ureters."
+      },
+      {
+        "id": "b",
+        "text": "Contain ovarian arteries."
+      },
+      {
+        "id": "c",
+        "text": "Are attached laterally to pelvic wall."
+      },
+      {
+        "id": "d",
+        "text": "Lie anterior to the broad ligament."
+      },
+      {
+        "id": "e",
+        "text": "Are homologous to part of the gubernaculum testis in the male."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr13q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Main uterine support is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterosacral ligaments."
+      },
+      {
+        "id": "b",
+        "text": "Round ligaments."
+      },
+      {
+        "id": "c",
+        "text": "Transverse cervical ligaments."
+      },
+      {
+        "id": "d",
+        "text": "Ovarian ligaments."
+      },
+      {
+        "id": "e",
+        "text": "Broad ligaments."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr13q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Infundibulo-pelvic ligament contains one of the following structures:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine vessels."
+      },
+      {
+        "id": "b",
+        "text": "Ovarian vessels."
+      },
+      {
+        "id": "c",
+        "text": "Parametrial lymphatics."
+      },
+      {
+        "id": "d",
+        "text": "Ureters."
+      },
+      {
+        "id": "e",
+        "text": "Sympathetic and parasympathetic nerves."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr13q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Which of the following has no role in pelvic support of the uterus:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Utero-sacral ligament."
+      },
+      {
+        "id": "b",
+        "text": "Mackenrodt' ligament."
+      },
+      {
+        "id": "c",
+        "text": "Pubocervical ligament."
+      },
+      {
+        "id": "d",
+        "text": "Infundibulo-pelvic ligament."
+      },
+      {
+        "id": "e",
+        "text": "Anteverted uterine position."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr13q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "All the following statements are correct concerning embryologic sources of genitalia EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wolffian duct for male genitalia."
+      },
+      {
+        "id": "b",
+        "text": "Mullerian duct for female genitalia."
+      },
+      {
+        "id": "c",
+        "text": "Urogenital ridge for male gonads."
+      },
+      {
+        "id": "d",
+        "text": "Urogenital ridge for female gonads."
+      },
+      {
+        "id": "e",
+        "text": "Urogenital sinus for female gonads."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr13q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The Mullerian duct is the origin of all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ovaries."
+      },
+      {
+        "id": "b",
+        "text": "Fallopian tubes."
+      },
+      {
+        "id": "c",
+        "text": "Uterus."
+      },
+      {
+        "id": "d",
+        "text": "Cervix."
+      },
+      {
+        "id": "e",
+        "text": "Upper 4/5 of the vagina."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr13q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Remnants of the wolffian duct includes all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kobalt's tubules."
+      },
+      {
+        "id": "b",
+        "text": "Epoophoron."
+      },
+      {
+        "id": "c",
+        "text": "Paraophoron."
+      },
+      {
+        "id": "d",
+        "text": "Hydatid cyst of Morgagni."
+      },
+      {
+        "id": "e",
+        "text": "Urogenital tubercle."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr13q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Improper Mullerian development may lead to any of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rokitansky syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Uterine hypoplasia."
+      },
+      {
+        "id": "c",
+        "text": "Absence of fallopian tubes."
+      },
+      {
+        "id": "d",
+        "text": "Absence of the ovary."
+      },
+      {
+        "id": "e",
+        "text": "Absence of the upper vagina."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr13q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Clinical presentation of uterine anomalies may include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Primary amenorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Ectopic pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "d",
+        "text": "Infertility."
+      },
+      {
+        "id": "e",
+        "text": "Multiple pregnancy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr13q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "All the following are correct concerning imperforate hymen EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is due to improper fusion of Mullerian ducts."
+      },
+      {
+        "id": "b",
+        "text": "It is due to improper canalization of the urogenital sinus."
+      },
+      {
+        "id": "c",
+        "text": "It presents by 1ry amenorrhea."
+      },
+      {
+        "id": "d",
+        "text": "It is diagnosed by examination and ultrasound."
+      },
+      {
+        "id": "e",
+        "text": "It requires surgical correction."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr13q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Aplasia of the fallopian tube is usually associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tubal diverticulum."
+      },
+      {
+        "id": "b",
+        "text": "Absence of the upper 3/4th of the vagina."
+      },
+      {
+        "id": "c",
+        "text": "Absence of the ipsi-lateral ovary."
+      },
+      {
+        "id": "d",
+        "text": "Ectopic pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Recurrent pregnancy loss."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr13q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "The following is due to remnants of Wolffian ducts in females:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dermoid cyst."
+      },
+      {
+        "id": "b",
+        "text": "Sebaceous cyst."
+      },
+      {
+        "id": "c",
+        "text": "Bartholin cyst."
+      },
+      {
+        "id": "d",
+        "text": "Endometriotic cyst."
+      },
+      {
+        "id": "e",
+        "text": "Gartner cyst."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr13q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Basic Gynecology",
+    "subtopic": "Basic Gynecology",
+    "question": "Congenital absence of the vagina is most commonly associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Absent secondary sexual characteristics."
+      },
+      {
+        "id": "b",
+        "text": "Absent uterus."
+      },
+      {
+        "id": "c",
+        "text": "Exposure to diethyl stilbestrol in utero."
+      },
+      {
+        "id": "d",
+        "text": "Turner's syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Imperforate anus."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Basic Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr14q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The luteal phase of the menstrual cycle is associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "High progesterone level."
+      },
+      {
+        "id": "b",
+        "text": "High LH levels."
+      },
+      {
+        "id": "c",
+        "text": "Low basal body temperature."
+      },
+      {
+        "id": "d",
+        "text": "Low prolactin level."
+      },
+      {
+        "id": "e",
+        "text": "Rising FSH levels."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr14q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "After ovulation all of the following happens EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thick cervical mucous."
+      },
+      {
+        "id": "b",
+        "text": "Progesterone secretion."
+      },
+      {
+        "id": "c",
+        "text": "Proliferative endometrium."
+      },
+      {
+        "id": "d",
+        "text": "Corpus luteum."
+      },
+      {
+        "id": "e",
+        "text": "Higher basal body temperature."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr14q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Menarche usually occurs at the age of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "8-10 years."
+      },
+      {
+        "id": "b",
+        "text": "11-13 years."
+      },
+      {
+        "id": "c",
+        "text": "14-16 years."
+      },
+      {
+        "id": "d",
+        "text": "17-18 years."
+      },
+      {
+        "id": "e",
+        "text": "18 and above."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr14q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Under the effect of progesterone, cervical mucus shows:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Profuse amount."
+      },
+      {
+        "id": "b",
+        "text": "Decreased viscosity."
+      },
+      {
+        "id": "c",
+        "text": "Decreased leucocytes."
+      },
+      {
+        "id": "d",
+        "text": "Maximum Ferning test."
+      },
+      {
+        "id": "e",
+        "text": "Positive Thread test."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr14q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 19 years old, unmarried female, presented to ER with sudden onset of right lower abdominal pain 1 week after the end of her menses. This pain is associated with a mild increase in vaginal secretions and blood spotting. Ultrasound revealed a normal sized AVF uterus and right adnexal clear cystic structure 20 mm in diameter. What is your provisional diagnosis for this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mild PID."
+      },
+      {
+        "id": "b",
+        "text": "Ovulatory pain."
+      },
+      {
+        "id": "c",
+        "text": "Endometriosis."
+      },
+      {
+        "id": "d",
+        "text": "Ectopic pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Ovarian torsion."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr14q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Selection of the dominant follicle in the menstrual cycle is mainly due to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "High level of FSH at start of the follicular phase."
+      },
+      {
+        "id": "b",
+        "text": "Low level of LH at early follicular phase."
+      },
+      {
+        "id": "c",
+        "text": "Increased FSH receptors in the selected follicle."
+      },
+      {
+        "id": "d",
+        "text": "Least aromatase activity in the selected follicle."
+      },
+      {
+        "id": "e",
+        "text": "Decreasing inhibin level."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr14q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Regarding luteal phase defect, choose the correct answer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum progesterone is less than 5ng/ml in day 21."
+      },
+      {
+        "id": "b",
+        "text": "Basal body temperature is monophasic."
+      },
+      {
+        "id": "c",
+        "text": "Premenstrual endometrial biopsy shows proliferative endometrium."
+      },
+      {
+        "id": "d",
+        "text": "Common cause of recurrent 2nd trimester abortion."
+      },
+      {
+        "id": "e",
+        "text": "Common to occur with clomiphene citrate use for ovulation induction."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr14q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Normal luteal phase vaginal cytology shows:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Superficial cells with non-rolled edges."
+      },
+      {
+        "id": "b",
+        "text": "Eosinophilic cytoplasm."
+      },
+      {
+        "id": "c",
+        "text": "Pyknotic nucleus."
+      },
+      {
+        "id": "d",
+        "text": "Few lymphocytes."
+      },
+      {
+        "id": "e",
+        "text": "Maturation index 0-70-30."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr14q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following is not controlled by hypothalamic releasing hormones?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prolactin."
+      },
+      {
+        "id": "b",
+        "text": "FSH and LH."
+      },
+      {
+        "id": "c",
+        "text": "TSH."
+      },
+      {
+        "id": "d",
+        "text": "ACTH."
+      },
+      {
+        "id": "e",
+        "text": "Growth hormone."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr14q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The functions of mid-cycle LH surge include the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enhances thecal cell androgen production."
+      },
+      {
+        "id": "b",
+        "text": "Induces final maturation of the dominant follicle."
+      },
+      {
+        "id": "c",
+        "text": "Initiates resumption of meiosis."
+      },
+      {
+        "id": "d",
+        "text": "Facilitates oocyte expulsion."
+      },
+      {
+        "id": "e",
+        "text": "Produces luteolysis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr14q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "When do the oogonia begin meiosis in the female?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At puberty."
+      },
+      {
+        "id": "b",
+        "text": "Monthly during menstruation."
+      },
+      {
+        "id": "c",
+        "text": "At age 20."
+      },
+      {
+        "id": "d",
+        "text": "Toward the end of gestation of the female fetus."
+      },
+      {
+        "id": "e",
+        "text": "During the luteal phase of the cycle."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr14q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Which of the following is suggestive of ovulation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Basal body temperature drops at least 0.5C in the second half of the cycle."
+      },
+      {
+        "id": "b",
+        "text": "Day 21 estrogen level is elevated."
+      },
+      {
+        "id": "c",
+        "text": "Progesterone level on day 10 of the cycle is elevated."
+      },
+      {
+        "id": "d",
+        "text": "Regular cycle with dysmenorrhea."
+      },
+      {
+        "id": "e",
+        "text": "Oligomenorrhoea."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr14q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The luteal phase of the menstrual cycle is associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "High luteinizing hormone level."
+      },
+      {
+        "id": "b",
+        "text": "High progesterone levels."
+      },
+      {
+        "id": "c",
+        "text": "High prolactin level."
+      },
+      {
+        "id": "d",
+        "text": "Low basal body temperature."
+      },
+      {
+        "id": "e",
+        "text": "Proliferative changes in the endometrium."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr14q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The follicular phase of menstrual cycle is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endometrial gland proliferation."
+      },
+      {
+        "id": "b",
+        "text": "Decreased ovarian estradiol production."
+      },
+      {
+        "id": "c",
+        "text": "Progesterone dominance."
+      },
+      {
+        "id": "d",
+        "text": "A fixed length of 8 days."
+      },
+      {
+        "id": "e",
+        "text": "A reduction in aromatase activity."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr14q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "An involuted corpus luteum becomes a hyalinized mass known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Corpus delicti."
+      },
+      {
+        "id": "b",
+        "text": "Corpus granulosa."
+      },
+      {
+        "id": "c",
+        "text": "Graafian follicle."
+      },
+      {
+        "id": "d",
+        "text": "Corpus atretic."
+      },
+      {
+        "id": "e",
+        "text": "Corpus albicans."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr14q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Luteal phase defect:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Has inadequate luteal progesterone production."
+      },
+      {
+        "id": "b",
+        "text": "Has inadequate follicular estrogen production."
+      },
+      {
+        "id": "c",
+        "text": "Can be corrected by estrogen."
+      },
+      {
+        "id": "d",
+        "text": "Associated with delayed menstruation."
+      },
+      {
+        "id": "e",
+        "text": "Can lead to hypo-prolactinemia."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr14q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "On examination of endometrial tissue, simple columnar epithelium with no sub nuclear vacuoles is detected. The stroma is edematous, & a tortuous gland contains secretions. These findings are consistent with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early proliferative phase."
+      },
+      {
+        "id": "b",
+        "text": "Mid-proliferative phase."
+      },
+      {
+        "id": "c",
+        "text": "Late proliferative."
+      },
+      {
+        "id": "d",
+        "text": "Mid-secretory."
+      },
+      {
+        "id": "e",
+        "text": "Non-ovulatory cycle."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr14q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Ovulation occurs:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediately after LH surge."
+      },
+      {
+        "id": "b",
+        "text": "6-8 hours after LH surge."
+      },
+      {
+        "id": "c",
+        "text": "After Prolactin surge."
+      },
+      {
+        "id": "d",
+        "text": "After follicles ripened in the ovary."
+      },
+      {
+        "id": "e",
+        "text": "36 hours after LH surge."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr14q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Precocious puberty has many physical and psychological effects. One of the effects is not correctable and has major long-term implications:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Epiphyseal closure."
+      },
+      {
+        "id": "b",
+        "text": "Hair growth."
+      },
+      {
+        "id": "c",
+        "text": "Genital development."
+      },
+      {
+        "id": "d",
+        "text": "Breast tissue development."
+      },
+      {
+        "id": "e",
+        "text": "Start of menstruation."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr14q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 6-year-old girl is brought in to you by her mother as she has developed breasts and few pubic hairs. Her hormonal profile shows follicular levels of FSH, LH. These findings are with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Theca cell tumor."
+      },
+      {
+        "id": "b",
+        "text": "Iatrogenic sexual precocious puberty."
+      },
+      {
+        "id": "c",
+        "text": "Premature thelarche."
+      },
+      {
+        "id": "d",
+        "text": "Granulosa cell tumors."
+      },
+      {
+        "id": "e",
+        "text": "Central precocious puberty."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr14q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In the previous patient, what is the most suitable treatment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exogenous gonadotropins."
+      },
+      {
+        "id": "b",
+        "text": "Ethinyl estradiol."
+      },
+      {
+        "id": "c",
+        "text": "GnRH agonists."
+      },
+      {
+        "id": "d",
+        "text": "Clomiphene citrate."
+      },
+      {
+        "id": "e",
+        "text": "No treatment; just reassurance."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr14q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The most common cause of precocious puberty is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Constitutional"
+      },
+      {
+        "id": "b",
+        "text": "CNS tumors."
+      },
+      {
+        "id": "c",
+        "text": "Albright syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Hypothyroidism."
+      },
+      {
+        "id": "e",
+        "text": "Gonadal tumors."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr14q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Which of the following statement is true about the sequence of puberty:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Growth spurt, adrenarche, thelarche, axilarche then menarche."
+      },
+      {
+        "id": "b",
+        "text": "Growth spurt, thelarche, adrenarche, menarche then axilarche."
+      },
+      {
+        "id": "c",
+        "text": "Menarche, axillarche, growth spurt, thelarche, adrenarche."
+      },
+      {
+        "id": "d",
+        "text": "Pubarche, growth spurt, axilarche, pubarche, then menarche."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr14q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 13 years old young girl presents in the ER with acute pain in the lower abdomen. She has history of cyclical pain for the last 6 months and she has not attained her menarche yet. On local examination, a tense bulge in the region of hymen was seen. The most probable diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vulval fibroma."
+      },
+      {
+        "id": "b",
+        "text": "Mid vaginal transverse septum."
+      },
+      {
+        "id": "c",
+        "text": "Bartholin cyst."
+      },
+      {
+        "id": "d",
+        "text": "Imperforate hymen."
+      },
+      {
+        "id": "e",
+        "text": "Clitoridal cyst."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr14q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A mother attending gynecology outpatient clinic with her girl who is 16 years old with no menarche till now, on examination she has well developed breast (Tanner stage IV) and pubic and axillary hair and pelvi-abdominal swelling what are the most common possibility for the case:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mullerian duct agenesis."
+      },
+      {
+        "id": "b",
+        "text": "Outflow tract obstruction."
+      },
+      {
+        "id": "c",
+        "text": "Turner syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Kallmann syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Testicular feminization syndrome."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr14q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 29-year-old patient presented with 2ry amenorrhea following dilatation and curettage for a missed abortion. The most probable diagnosis/ investigation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Asherman's syndrome, for laparoscopy."
+      },
+      {
+        "id": "b",
+        "text": "Sheehan's syndrome, for hormonal assay."
+      },
+      {
+        "id": "c",
+        "text": "Sheehan's syndrome, for pituitary imaging."
+      },
+      {
+        "id": "d",
+        "text": "Asherman's syndrome, hysteroscopy."
+      },
+      {
+        "id": "e",
+        "text": "Physiological amenorrhea, no investigations are required."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr14q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 35-year-old woman complains of amenorrhea for 10 months following severe postpartum haemorrhage. She has positive withdrawal on estrogen/progestogen injection. What is the most probable diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sheehan's syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Asherman's syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Polycystic ovarian disease."
+      },
+      {
+        "id": "d",
+        "text": "Hyperprolactinemia."
+      },
+      {
+        "id": "e",
+        "text": "Thyroid dysfunction."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr14q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "All of the following are causes of heterosexual precocious puberty EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Constitutional."
+      },
+      {
+        "id": "b",
+        "text": "Congenital adrenal hyperplasia."
+      },
+      {
+        "id": "c",
+        "text": "Exogenous androgen intake."
+      },
+      {
+        "id": "d",
+        "text": "Androgen secreting ovarian tumors."
+      },
+      {
+        "id": "e",
+        "text": "Androgen secreting adrenal tumors."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr14q029",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 28yrs old G2P2 delivered her last child 2yrs ago. She breastfed exclusively for 8 months and stopped breastfeeding several months ago, but can still express milk from both breasts daily. She takes no medications and uses barrier method for contraception. Physical examination is unremarkable. The most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pituitary macroadenoma."
+      },
+      {
+        "id": "b",
+        "text": "Breast fibroadenosis."
+      },
+      {
+        "id": "c",
+        "text": "Hypothyroidism."
+      },
+      {
+        "id": "d",
+        "text": "Empty sella syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Physiologic galactorrhea."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29
+  },
+  {
+    "id": "kasr14q030",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In the previous patient, management should be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thyroxine supplementation."
+      },
+      {
+        "id": "b",
+        "text": "Cabergoline to suppress milk formation."
+      },
+      {
+        "id": "c",
+        "text": "Prolactin agonist medication."
+      },
+      {
+        "id": "d",
+        "text": "Daily breast milk expression and tight binder."
+      },
+      {
+        "id": "e",
+        "text": "Bilateral mastectomy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30
+  },
+  {
+    "id": "kasr14q031",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Which of the following change in puberty is influenced by the estrogen:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Growth of the acinar buds of the breast."
+      },
+      {
+        "id": "b",
+        "text": "Epiphyseal fusion."
+      },
+      {
+        "id": "c",
+        "text": "Proliferative phase of the endometrium."
+      },
+      {
+        "id": "d",
+        "text": "All of the above."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31
+  },
+  {
+    "id": "kasr14q032",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Puberty is associated with all EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Growth spurt."
+      },
+      {
+        "id": "b",
+        "text": "Onset of menstruation."
+      },
+      {
+        "id": "c",
+        "text": "Alteration in the distribution of body fat."
+      },
+      {
+        "id": "d",
+        "text": "Characteristic reduction in FSH."
+      },
+      {
+        "id": "e",
+        "text": "Anovulatory cycles."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32
+  },
+  {
+    "id": "kasr14q033",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Regarding puberty, all are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Breast development usually starts about the age of nine."
+      },
+      {
+        "id": "b",
+        "text": "The appearance of pubic hair around the age of 10."
+      },
+      {
+        "id": "c",
+        "text": "Menstruation at 12-13 years of age."
+      },
+      {
+        "id": "d",
+        "text": "Every fetus will develop female external genitalia unless exposed to testosterone."
+      },
+      {
+        "id": "e",
+        "text": "Puberty is defined as menarche."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 33
+  },
+  {
+    "id": "kasr14q034",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "What is the 1st sign of puberty in females?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Growth spurt."
+      },
+      {
+        "id": "b",
+        "text": "Thelarche."
+      },
+      {
+        "id": "c",
+        "text": "Pubarche."
+      },
+      {
+        "id": "d",
+        "text": "Menarche."
+      },
+      {
+        "id": "e",
+        "text": "Axillarche."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34
+  },
+  {
+    "id": "kasr14q035",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Complications that could be attributed to post-menopausal hormonal changes include the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Procidentia."
+      },
+      {
+        "id": "b",
+        "text": "Coronary heart diseases."
+      },
+      {
+        "id": "c",
+        "text": "Cancer breast."
+      },
+      {
+        "id": "d",
+        "text": "Stress urinary incontinence."
+      },
+      {
+        "id": "e",
+        "text": "Depression."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35
+  },
+  {
+    "id": "kasr14q036",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The cause of menopause is",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deficient gonadotrophin production."
+      },
+      {
+        "id": "b",
+        "text": "Depletion of ovarian store of follicles."
+      },
+      {
+        "id": "c",
+        "text": "Endometrial atrophy."
+      },
+      {
+        "id": "d",
+        "text": "Increase ovarian androgen production."
+      },
+      {
+        "id": "e",
+        "text": "Increase Estrone level."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36
+  },
+  {
+    "id": "kasr14q037",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following can be used to treat postmenopausal osteoporosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Selective estrogen receptor modulators."
+      },
+      {
+        "id": "b",
+        "text": "Bisphosphonates."
+      },
+      {
+        "id": "c",
+        "text": "Calcitonin."
+      },
+      {
+        "id": "d",
+        "text": "Vitamin D."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37
+  },
+  {
+    "id": "kasr14q038",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following are contraindications for hormone replacement therapy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Impaired liver functions."
+      },
+      {
+        "id": "b",
+        "text": "Gall bladder disease."
+      },
+      {
+        "id": "c",
+        "text": "High serum triglycerides."
+      },
+      {
+        "id": "d",
+        "text": "Vascular thrombosis."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38
+  },
+  {
+    "id": "kasr14q039",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 52yearold woman presents for her annual exam and gives a history that she has not had a menstrual period in 2 years. The following is least likely to be associated with menopause:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Osteoporosis."
+      },
+      {
+        "id": "b",
+        "text": "Weight loss."
+      },
+      {
+        "id": "c",
+        "text": "Vasomotor instability."
+      },
+      {
+        "id": "d",
+        "text": "Genital atrophy."
+      },
+      {
+        "id": "e",
+        "text": "Mood disturbances."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39
+  },
+  {
+    "id": "kasr14q040",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Diagnosis of menopause includes the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amenorrhea for 1y in premenopausal women."
+      },
+      {
+        "id": "b",
+        "text": "Decreased FSH levels & high E2 levels."
+      },
+      {
+        "id": "c",
+        "text": "Symptoms as flushes, irritability, insomnia & weight gain."
+      },
+      {
+        "id": "d",
+        "text": "Increased risk of coronary heart disease, & osteoporosis."
+      },
+      {
+        "id": "e",
+        "text": "Decrease levels of inhibin."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40
+  },
+  {
+    "id": "kasr14q041",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Contraindications of hormone therapy in menopause include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Active liver disease"
+      },
+      {
+        "id": "b",
+        "text": "Suspected breast cancer"
+      },
+      {
+        "id": "c",
+        "text": "Undiagnosed abnormal genital tract bleeding"
+      },
+      {
+        "id": "d",
+        "text": "History of DVT."
+      },
+      {
+        "id": "e",
+        "text": "All of the above"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41
+  },
+  {
+    "id": "kasr14q042",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Women with postmenopausal bleeding need endometrial sampling if endometrial on US is thicker than:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1mm."
+      },
+      {
+        "id": "b",
+        "text": "2mm."
+      },
+      {
+        "id": "c",
+        "text": "5mm."
+      },
+      {
+        "id": "d",
+        "text": "8mm."
+      },
+      {
+        "id": "e",
+        "text": "10mm."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42
+  },
+  {
+    "id": "kasr14q043",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Mean age for menopause is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "40 years."
+      },
+      {
+        "id": "b",
+        "text": "45 years."
+      },
+      {
+        "id": "c",
+        "text": "51 years."
+      },
+      {
+        "id": "d",
+        "text": "48 years."
+      },
+      {
+        "id": "e",
+        "text": "39 years."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43
+  },
+  {
+    "id": "kasr14q044",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Regarding menopausal osteoporosis, which is true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Characteristically serum Ca is increased."
+      },
+      {
+        "id": "b",
+        "text": "Fracture shaft of humerus is common."
+      },
+      {
+        "id": "c",
+        "text": "More common in women with sedentary life."
+      },
+      {
+        "id": "d",
+        "text": "Treated normally with rest."
+      },
+      {
+        "id": "e",
+        "text": "Iron supplements can be of help."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44
+  },
+  {
+    "id": "kasr14q045",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Menopause is characterized by one of the following:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increased basal metabolic rate."
+      },
+      {
+        "id": "b",
+        "text": "High FSH and LH levels."
+      },
+      {
+        "id": "c",
+        "text": "Main circulating estrogen is estradiol."
+      },
+      {
+        "id": "d",
+        "text": "Hot flushes usually start few years after complete cessation of menstruation."
+      },
+      {
+        "id": "e",
+        "text": "Risk of osteoporosis is the same as elderly men in the same age."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45
+  },
+  {
+    "id": "kasr14q046",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 50 years old woman had undergone total hysterectomy and bilateral salpingo-oophorectomy for uterine leiomyoma. After uneventful postoperative course, she attended outpatient clinic for counseling about hormone replacement therapy (HRT). What is the best therapy for her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Combined HRT."
+      },
+      {
+        "id": "b",
+        "text": "Corticosteroids."
+      },
+      {
+        "id": "c",
+        "text": "Eltroxin."
+      },
+      {
+        "id": "d",
+        "text": "Mineralocorticoids."
+      },
+      {
+        "id": "e",
+        "text": "Estrogen only HRT."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46
+  },
+  {
+    "id": "kasr14q047",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 49 years-old woman complains of irregular menses over the past 6months, with vaginal dryness, difficulty sleeping, and episodes of warmth and sweating at night. BP: 120/68, HR: 90 bpm, and temp 37.2. Her medical history and examination are unremarkable. Most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Climacteric (perimenopausal state)."
+      },
+      {
+        "id": "b",
+        "text": "Endometrial carcinoma."
+      },
+      {
+        "id": "c",
+        "text": "Vaginal dystrophy."
+      },
+      {
+        "id": "d",
+        "text": "Hypothyroidism."
+      },
+      {
+        "id": "e",
+        "text": "Hyperthyroidism."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47
+  },
+  {
+    "id": "kasr14q048",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In the previous patient, what is your next diagnostic step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum FSH level."
+      },
+      {
+        "id": "b",
+        "text": "Serum LH level."
+      },
+      {
+        "id": "c",
+        "text": "AMH level."
+      },
+      {
+        "id": "d",
+        "text": "Ultrasound examination."
+      },
+      {
+        "id": "e",
+        "text": "Vaginal smear."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48
+  },
+  {
+    "id": "kasr14q049",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "An increased risk of Osteoporosis is associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bromocriptine use."
+      },
+      {
+        "id": "b",
+        "text": "Excess corticosteroid usage."
+      },
+      {
+        "id": "c",
+        "text": "Androgen excess in the female."
+      },
+      {
+        "id": "d",
+        "text": "Early menarche."
+      },
+      {
+        "id": "e",
+        "text": "Excessive protein intake."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49
+  },
+  {
+    "id": "kasr14q050",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The use of estrogen alone in menopausal women increase the risk of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endometrial cancer."
+      },
+      {
+        "id": "b",
+        "text": "Ovarian cancer."
+      },
+      {
+        "id": "c",
+        "text": "Bone cancer."
+      },
+      {
+        "id": "d",
+        "text": "Bowel cancer."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50
+  },
+  {
+    "id": "kasr14q051",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In the menopause:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Osteoporosis is common in Afro-American women."
+      },
+      {
+        "id": "b",
+        "text": "They have increase tendency of fracture."
+      },
+      {
+        "id": "c",
+        "text": "Post-menopausal bleeding is always due to endometrial carcinoma."
+      },
+      {
+        "id": "d",
+        "text": "HRT is always indicated."
+      },
+      {
+        "id": "e",
+        "text": "Minipills can be used as hormone replacement therapy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51
+  },
+  {
+    "id": "kasr14q052",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Postmenopausal women:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Malignancy is the commonest cause of postmenopausal bleeding."
+      },
+      {
+        "id": "b",
+        "text": "FSH and LH are characteristically low."
+      },
+      {
+        "id": "c",
+        "text": "Fibroid uterus tends to grow bigger."
+      },
+      {
+        "id": "d",
+        "text": "Hormonal replacement therapy increases the risk of breast cancer."
+      },
+      {
+        "id": "e",
+        "text": "Endometrium is characteristically thick on US."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52
+  },
+  {
+    "id": "kasr14q053",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Which of the following is an indication for estrogen treatment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fibroid."
+      },
+      {
+        "id": "b",
+        "text": "Threatened abortion."
+      },
+      {
+        "id": "c",
+        "text": "Endometriosis."
+      },
+      {
+        "id": "d",
+        "text": "Postmenopausal atrophic vaginitis."
+      },
+      {
+        "id": "e",
+        "text": "Induction of ovulation for anovulatory cycle."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53
+  },
+  {
+    "id": "kasr14q054",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 32yrs old G1P1 woman presents with an 8 months amenorrhea. A pregnancy test is negative. TSH, PRL are normal. FSH is above 40IU/L. Most likely complication for this patient:",
+    "options": [
+      {
+        "id": "a",
+        "text": "She is at significant risk for endometrial cancer."
+      },
+      {
+        "id": "b",
+        "text": "She is at significant risk for ovarian cancer."
+      },
+      {
+        "id": "c",
+        "text": "She is at significant risk for osteoporosis."
+      },
+      {
+        "id": "d",
+        "text": "She is at significant risk for breast cancer."
+      },
+      {
+        "id": "e",
+        "text": "She is at significant risk for multiple gestations."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 54
+  },
+  {
+    "id": "kasr14q055",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In the previous patient diagnostic work up, the most likely to be noted is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obliterated uterine cavity on saline infusion sonography."
+      },
+      {
+        "id": "b",
+        "text": "No bleeding with progestin challenge test."
+      },
+      {
+        "id": "c",
+        "text": "Normal estradiol level."
+      },
+      {
+        "id": "d",
+        "text": "Abnormal HSG."
+      },
+      {
+        "id": "e",
+        "text": "Abnormal MRI brain."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 55
+  },
+  {
+    "id": "kasr14q056",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following is the commonest distressing symptom of menopause:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obesity."
+      },
+      {
+        "id": "b",
+        "text": "Premenstrual tension."
+      },
+      {
+        "id": "c",
+        "text": "Hot flushes."
+      },
+      {
+        "id": "d",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "e",
+        "text": "Bone fractures."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 56
+  },
+  {
+    "id": "kasr14q057",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 68 years old healthy woman presents for advice regarding the risk of developing osteoporosis. Her height is 155 cm, her weight is 45 kg with regular treadmill walks. She was menopausal at 42yrs old. She doesn't take HRT or medications. What is the best method to screen her for osteoporosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Peripheral measurement for her heel with photon absorptiometry."
+      },
+      {
+        "id": "b",
+        "text": "Standard X-Ray for her spine."
+      },
+      {
+        "id": "c",
+        "text": "Dual-Energy X-Ray Absorptiometry (DEXA)."
+      },
+      {
+        "id": "d",
+        "text": "Measure biochemical markers of bone remodeling."
+      },
+      {
+        "id": "e",
+        "text": "CT scan to measure the bone density."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 57
+  },
+  {
+    "id": "kasr14q058",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In the previous patient, if the investigation needed, demonstrated osteoporosis, next step is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Begin a bisphosphonate."
+      },
+      {
+        "id": "b",
+        "text": "Encourage her to engage in weight bearing exercise and take calcium."
+      },
+      {
+        "id": "c",
+        "text": "Repeat the study in 1 year."
+      },
+      {
+        "id": "d",
+        "text": "Begin raloxifene therapy."
+      },
+      {
+        "id": "e",
+        "text": "Recommend she begins combined HRT."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 58
+  },
+  {
+    "id": "kasr14q059",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 29-year-old G2P0 woman presents with amenorrhea of 10 months duration. Her menses had been regular previously. A pregnancy test is -ve, TSH, prolactin, FSH, and LH were normal. The patient had sequential estrogen and progestin therapy without vaginal bleeding. Her presumptive diagnosis was intrauterine adhesions, which was confirmed with imaging. Which of the following statements is most accurate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Her condition usually occurs after uterine curettage for a pregnancy related process."
+      },
+      {
+        "id": "b",
+        "text": "She would best be diagnosed by laparoscopy."
+      },
+      {
+        "id": "c",
+        "text": "The patient will have cramping pain every month."
+      },
+      {
+        "id": "d",
+        "text": "Her treatment includes endometrial ablation."
+      },
+      {
+        "id": "e",
+        "text": "Her treatment includes regular gestagens intake."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 59
+  },
+  {
+    "id": "kasr14q060",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 24-year-old G1P1 woman presents with secondary amenorrhea after delivery. She was diagnosed of Sheehan syndrome. The following is consistent with her presumed diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Usually associated with hypertensive crisis at or soon after a delivery."
+      },
+      {
+        "id": "b",
+        "text": "Caused by an ischemic necrosis of the posterior pituitary gland."
+      },
+      {
+        "id": "c",
+        "text": "Associated with decreased prolactin levels."
+      },
+      {
+        "id": "d",
+        "text": "Often associated with elevated TSH levels."
+      },
+      {
+        "id": "e",
+        "text": "Often associated with elevated ACTH levels."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 60
+  },
+  {
+    "id": "kasr14q061",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 19-year-old woman has primary amenorrhea, Tanner stage IV breast development, and a pelvic kidney. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Müllerian agenesis."
+      },
+      {
+        "id": "b",
+        "text": "Androgen insensitivity syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Gonadal dysgenesis."
+      },
+      {
+        "id": "d",
+        "text": "Polycystic ovarian syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Kallmann syndrome."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 61
+  },
+  {
+    "id": "kasr14q062",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 16-year-old girl has 1ry amenorrhea. Examination shows absence of breast development and small but otherwise normal female pelvic organs. The first investigation to determine the etiology of the amenorrhea is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum follicle-stimulating hormone (FSH)."
+      },
+      {
+        "id": "b",
+        "text": "Serum estradiol."
+      },
+      {
+        "id": "c",
+        "text": "Serum testosterone."
+      },
+      {
+        "id": "d",
+        "text": "Magnetic resonance imaging (MRI) of the head."
+      },
+      {
+        "id": "e",
+        "text": "Ovarian biopsy."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 62
+  },
+  {
+    "id": "kasr14q063",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The LEAST of the following to cause primary amenorrhea is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turner syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Imperforate hymen"
+      },
+      {
+        "id": "c",
+        "text": "Asherman syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Mayer Rokitansky Kuster Hauser syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Androgen insensitivity syndrome."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 63
+  },
+  {
+    "id": "kasr14q064",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Recognized associations of hyperprolactinemia include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stress."
+      },
+      {
+        "id": "b",
+        "text": "Phenothiazines use."
+      },
+      {
+        "id": "c",
+        "text": "Bromocriptine use."
+      },
+      {
+        "id": "d",
+        "text": "Chest trauma."
+      },
+      {
+        "id": "e",
+        "text": "Chest varicella zoster infection."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 64
+  },
+  {
+    "id": "kasr14q065",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Prolactinomas can be associated with all the followings EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral Contraceptive pills."
+      },
+      {
+        "id": "b",
+        "text": "Excessive milk secretion."
+      },
+      {
+        "id": "c",
+        "text": "Increased size of sella turcica."
+      },
+      {
+        "id": "d",
+        "text": "Acromegaly."
+      },
+      {
+        "id": "e",
+        "text": "Infertility."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 65
+  },
+  {
+    "id": "kasr14q066",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Crypto menorrhea is caused by one of the following pathologies:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complete Mullerian agenesis."
+      },
+      {
+        "id": "b",
+        "text": "Testicular feminization syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Cervical atresia."
+      },
+      {
+        "id": "d",
+        "text": "Ashermann syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Turner syndrome."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 66
+  },
+  {
+    "id": "kasr14q067",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 30 years old P0+1 presented by 2ry amenorrhea for 1 year following surgical evacuation of 10 weeks pregnancy. She received cyclic oral contraceptive pills for few months but no withdrawal bleeding occurred. What is your provisional diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sheehan syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Asherman syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Turner syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Polycystic ovarian disease."
+      },
+      {
+        "id": "e",
+        "text": "Premature ovarian failure."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 67
+  },
+  {
+    "id": "kasr14q068",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 17 years old girl is presented with 1ry amenorrhea. On examination, there were; short stature, absent 2ry sex characters, neck webbing and coarctation of the aorta. Abdominal ultrasound visualized a uterus and small sized ovaries with no growing follicles. What is your provisional diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Congenital adrenal hyperplasia."
+      },
+      {
+        "id": "b",
+        "text": "Kallmann's syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Polycystic ovary syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Testicular feminization syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Turner's syndrome."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 68
+  },
+  {
+    "id": "kasr14q069",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 35 years old P0+1 presented by 2ry amenorrhea for 1 year following spontaneous abortion of 10 weeks pregnancy. She received cyclic oral contraceptive pills for few months with positive withdrawal bleeding occurred. What is your next step in evaluation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysteroscopic evaluation of uterine cavity."
+      },
+      {
+        "id": "b",
+        "text": "Karyotyping."
+      },
+      {
+        "id": "c",
+        "text": "FSH and LH levels."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopic evaluation of pelvic cavity."
+      },
+      {
+        "id": "e",
+        "text": "M.R.I pelvis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 69
+  },
+  {
+    "id": "kasr14q070",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 30 years old woman complaining of breast pain, tenderness and galactorrhea. Serum prolactin level was 700ng/ml. The most valuable investigation required for this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thyroid function tests."
+      },
+      {
+        "id": "b",
+        "text": "Soft tissue mammography."
+      },
+      {
+        "id": "c",
+        "text": "FSH and LH level."
+      },
+      {
+        "id": "d",
+        "text": "Pelvic ultrasound."
+      },
+      {
+        "id": "e",
+        "text": "CT brain"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 70
+  },
+  {
+    "id": "kasr14q071",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 30 years old nullipara presented with 2ry amenorrhea for 6 months. Pelvic ultrasound was normal, -ve pregnancy test and FSH was 50 mIU/ml. and LH was 30 mIU/ml. Which of the following is the most probable cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Polycystic ovarian disease."
+      },
+      {
+        "id": "b",
+        "text": "Hypothalamic amenorrhea."
+      },
+      {
+        "id": "c",
+        "text": "Thyroid disorders should be excluded 1st."
+      },
+      {
+        "id": "d",
+        "text": "Premature ovarian failure."
+      },
+      {
+        "id": "e",
+        "text": "Sheehan syndrome."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 71
+  },
+  {
+    "id": "kasr14q072",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A healthy 16-year-old female is referred for never having menstruated. She denies excessive exercise or an eating aversion. On examination, she is 150cm tall and weighs 70kg. The neck is supple and without masses. Her breasts and pubic hair are both Tanner stage I. abdominal examination reveals no masses. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gonadal dysgenesis (Turner's syndrome)."
+      },
+      {
+        "id": "b",
+        "text": "Premature ovarian failure."
+      },
+      {
+        "id": "c",
+        "text": "Kallmann Syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Sheehan Syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Androgen Insensitivity Syndrome."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 72
+  },
+  {
+    "id": "kasr14q073",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In the previous patient, what is the next step in diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum FSH level."
+      },
+      {
+        "id": "b",
+        "text": "Serum Prolactin Level."
+      },
+      {
+        "id": "c",
+        "text": "Karyotyping."
+      },
+      {
+        "id": "d",
+        "text": "Ultrasound."
+      },
+      {
+        "id": "e",
+        "text": "DHEAS level."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 73
+  },
+  {
+    "id": "kasr14q074",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In Turner syndrome: the following is true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Genetically is 46 XO."
+      },
+      {
+        "id": "b",
+        "text": "Has testis in inguinal area."
+      },
+      {
+        "id": "c",
+        "text": "Usually presents with primary amenorrhea."
+      },
+      {
+        "id": "d",
+        "text": "Has low I.Q."
+      },
+      {
+        "id": "e",
+        "text": "Usually tall."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 74
+  },
+  {
+    "id": "kasr14q075",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 17-year-old girl presents with primary amenorrhea. She has normal secondary sexual characteristics and is of average height and normal BMI. Further investigations show normal FSH, LH and estrogen levels. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Androgen insensitivity syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Congenital adrenal hyperplasia."
+      },
+      {
+        "id": "c",
+        "text": "Klinefelter syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Rokitansky syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Turner syndrome."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 75
+  },
+  {
+    "id": "kasr14q076",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 17-year-old girl is brought to the gynecology clinic by her mother as she has not yet started menstruation. She has a short stature. Blood tests show high FSH and LH. Secondary sexual characteristics have not yet developed. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anorexia."
+      },
+      {
+        "id": "b",
+        "text": "Craniopharyngioma."
+      },
+      {
+        "id": "c",
+        "text": "Male karyotype."
+      },
+      {
+        "id": "d",
+        "text": "Rokitansky syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Turner syndrome."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 76
+  },
+  {
+    "id": "kasr14q077",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 16-year-old girl presents with primary amenorrhea. She has normal external genitalia and normal 2ry sexual characteristics. Ultrasound scan, FSH/LH & karyotyping are normal. Her BMI is 22. Most likely reason for primary amenorrhea is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Androgen insensitivity syndrome"
+      },
+      {
+        "id": "b",
+        "text": "Familial delayed puberty"
+      },
+      {
+        "id": "c",
+        "text": "Polycystic ovary syndrome"
+      },
+      {
+        "id": "d",
+        "text": "Premature ovarian failure"
+      },
+      {
+        "id": "e",
+        "text": "Turner syndrome"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 77
+  },
+  {
+    "id": "kasr14q078",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 35-year-old woman with regular periods until 3 months previously suddenly develops amenorrhea. Her hormone levels show increased FSH levels of 16, with reduced estradiol and normal prolactin levels. Her BMI is 20. There is similar history of amenorrhea in her sister who is 38 years of age. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hyperprolactinemia."
+      },
+      {
+        "id": "b",
+        "text": "Simmonds disease."
+      },
+      {
+        "id": "c",
+        "text": "Hypogonadotropic hypogonadism."
+      },
+      {
+        "id": "d",
+        "text": "Pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Premature ovarian failure."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 78
+  },
+  {
+    "id": "kasr14q079",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "An 18-year-old tall girl with a BMI of 19 presents with primary amenorrhea. On examination, her breast is well developed, pubic and axillary hair are sparse, and her external genitalia appears normal. A small inguinal swelling is detected on her right groin. What is your most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Androgen insensitivity syndrome"
+      },
+      {
+        "id": "b",
+        "text": "Congenital adrenal hyperplasia"
+      },
+      {
+        "id": "c",
+        "text": "Kallmann's syndrome"
+      },
+      {
+        "id": "d",
+        "text": "Rokitansky syndrome"
+      },
+      {
+        "id": "e",
+        "text": "Turner syndrome"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 79
+  },
+  {
+    "id": "kasr14q080",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following are likely causing of 1ry amenorrhea in a 16-year-old woman with normal breast, pelvic and axillary hair development EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Androgen insensitivity syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Uterine agenesis."
+      },
+      {
+        "id": "c",
+        "text": "Kallman's syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Vaginal atresia."
+      },
+      {
+        "id": "e",
+        "text": "Imperforate hymen."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 80
+  },
+  {
+    "id": "kasr14q081",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following are likely causing of 1ry amenorrhea in a 16-year-old woman with raised LH and FSH levels:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turner's syndrome."
+      },
+      {
+        "id": "b",
+        "text": "Pituitary tumors."
+      },
+      {
+        "id": "c",
+        "text": "Sheehan syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Kallmann syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Anorexia nervosa."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 81
+  },
+  {
+    "id": "kasr14q082",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Androgen insensitivity syndrome:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Typically, due to 5-alpha-reductase deficiency."
+      },
+      {
+        "id": "b",
+        "text": "Typically presents at puberty with primary amenorrhea."
+      },
+      {
+        "id": "c",
+        "text": "Is associated with 46XX karyotype."
+      },
+      {
+        "id": "d",
+        "text": "The uterus and fallopian tubes are usually present."
+      },
+      {
+        "id": "e",
+        "text": "Presents with hirsutism."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 82
+  },
+  {
+    "id": "kasr14q083",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following are recognized causes of secondary amenorrhea EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excessive weight loss."
+      },
+      {
+        "id": "b",
+        "text": "Excessive exercise."
+      },
+      {
+        "id": "c",
+        "text": "Androgen insensitivity syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Prolactin-secreting adenoma."
+      },
+      {
+        "id": "e",
+        "text": "Pregnancy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 83
+  },
+  {
+    "id": "kasr14q084",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "All of the following regarding prolactin is correct EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is a polypeptide hormone."
+      },
+      {
+        "id": "b",
+        "text": "Is produced by posterior pituitary lactotrophs."
+      },
+      {
+        "id": "c",
+        "text": "Is produced by the endometrium."
+      },
+      {
+        "id": "d",
+        "text": "Is produced by decidua."
+      },
+      {
+        "id": "e",
+        "text": "Can cause galactorrhea."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 84
+  },
+  {
+    "id": "kasr14q085",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Features of untreated Turner's syndrome (45X) include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low serum gonadotropin levels."
+      },
+      {
+        "id": "b",
+        "text": "Low serum E2 levels."
+      },
+      {
+        "id": "c",
+        "text": "Hot flashes."
+      },
+      {
+        "id": "d",
+        "text": "Increased incidence of gonadal malignant tumors."
+      },
+      {
+        "id": "e",
+        "text": "High serum E2 levels."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 85
+  },
+  {
+    "id": "kasr14q086",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following is NOT a component of Rotterdam criteria for diagnosing polycystic ovarian syndrome (PCOS):",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oligomenorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Polycystic appearing ovaries on sonography."
+      },
+      {
+        "id": "c",
+        "text": "Clinical or biochemical signs of hyperandrogenism."
+      },
+      {
+        "id": "d",
+        "text": "Peripheral presence of dominant ovarian follicles on sonography."
+      },
+      {
+        "id": "e",
+        "text": "Anovulation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 86
+  },
+  {
+    "id": "kasr14q087",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 41-year-old woman is diagnosed with intrauterine adhesions after having an abortion 18 months ago. The following history and laboratory findings would support this diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Presence of hot flushes."
+      },
+      {
+        "id": "b",
+        "text": "FSH level too low to be measurable."
+      },
+      {
+        "id": "c",
+        "text": "Normal estradiol levels for a reproductive-aged woman."
+      },
+      {
+        "id": "d",
+        "text": "Monophasic basal body temperature chart."
+      },
+      {
+        "id": "e",
+        "text": "Presence of basal cells in vaginal mucosa."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 87
+  },
+  {
+    "id": "kasr14q088",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A hirsute unmarried 44yearold woman presents with irregular periods, pelvic sonogram demonstrates bilateral ovaries with multiple peripheral follicles. The most appropriate management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endometrial ablation."
+      },
+      {
+        "id": "b",
+        "text": "Laparoscopic bilateral ovarian cystectomy."
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopic bilateral oophorectomy."
+      },
+      {
+        "id": "d",
+        "text": "Combined oral contraceptives."
+      },
+      {
+        "id": "e",
+        "text": "Danazol, gestrinone."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 88
+  },
+  {
+    "id": "kasr14q089",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following drugs can be used for induction of ovulation in PCO patients EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Letrozole."
+      },
+      {
+        "id": "b",
+        "text": "Tamoxifen."
+      },
+      {
+        "id": "c",
+        "text": "Human menopausal gonadotropin (HMG)."
+      },
+      {
+        "id": "d",
+        "text": "Clomiphene citrate."
+      },
+      {
+        "id": "e",
+        "text": "Cyproterone acetate."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 89
+  },
+  {
+    "id": "kasr14q090",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In a case of PCOS, all of the following may be present EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elevated androgens."
+      },
+      {
+        "id": "b",
+        "text": "Oligomenorrhea."
+      },
+      {
+        "id": "c",
+        "text": "Infertility."
+      },
+      {
+        "id": "d",
+        "text": "Elevated progesterone."
+      },
+      {
+        "id": "e",
+        "text": "Obesity."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 90
+  },
+  {
+    "id": "kasr14q091",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In PCOS, the following are correct EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The hirsutism is dependent on the degree of 5-alpha reductase activity in the skin."
+      },
+      {
+        "id": "b",
+        "text": "There is an increased risk of endometrial cancer."
+      },
+      {
+        "id": "c",
+        "text": "Androstenedione levels are high."
+      },
+      {
+        "id": "d",
+        "text": "There is increased sensitivity to insulin."
+      },
+      {
+        "id": "e",
+        "text": "There is bilateral increase in ovarian volume."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 91
+  },
+  {
+    "id": "kasr14q092",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Concerning luteal phase defect, all are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Can be diagnosed by premenstrual endometrial biopsy."
+      },
+      {
+        "id": "b",
+        "text": "May be associated with recurrent abortions."
+      },
+      {
+        "id": "c",
+        "text": "May be found in cases of hyperprolactinemia."
+      },
+      {
+        "id": "d",
+        "text": "Clomiphene citrate from second day of cycle is a recognized treatment."
+      },
+      {
+        "id": "e",
+        "text": "Can be treated with natural progesterone."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 92
+  },
+  {
+    "id": "kasr14q093",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Regarding hirsutism, which is TRUE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shaving increases hair growth."
+      },
+      {
+        "id": "b",
+        "text": "Occurs in congenital adrenal hyperplasia."
+      },
+      {
+        "id": "c",
+        "text": "Occurs in anorexia nervosa."
+      },
+      {
+        "id": "d",
+        "text": "Is associated with the use of 4th generation gestagens."
+      },
+      {
+        "id": "e",
+        "text": "Is associated with cimetidine administration."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 93
+  },
+  {
+    "id": "kasr14q094",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Regarding Clomiphene citrate:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Improves endometrial receptivity."
+      },
+      {
+        "id": "b",
+        "text": "Enhances cervical mucus characteristics."
+      },
+      {
+        "id": "c",
+        "text": "May result in ovarian hyperstimulation."
+      },
+      {
+        "id": "d",
+        "text": "The treatment of choice in adolescent girls with menstrual irregularities."
+      },
+      {
+        "id": "e",
+        "text": "Directly stimulates follicular growth."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 94
+  },
+  {
+    "id": "kasr14q095",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "An unmarried 18 years female, presented with excess facial hair growth in a disagreeable manner. She had regular cycles and pelvic ultrasound revealed bilateral increase in ovarian size with dense stroma and peripherally arranged equal size small follicles. Most suitable treatment for her:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medical induction of ovulation."
+      },
+      {
+        "id": "b",
+        "text": "Laparoscopic ovarian drilling."
+      },
+      {
+        "id": "c",
+        "text": "Prolonged corticosteroid therapy."
+      },
+      {
+        "id": "d",
+        "text": "LHRH analogues."
+      },
+      {
+        "id": "e",
+        "text": "Cyproterone acetate."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 95
+  },
+  {
+    "id": "kasr14q096",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Regarding induction of ovulation using human pituitary gonadotropins, choose the CORRECT statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hostile cervical secretions may occur as a side effect."
+      },
+      {
+        "id": "b",
+        "text": "Decreased endometrial receptivity may result after repeated injections."
+      },
+      {
+        "id": "c",
+        "text": "Less risk of hyperstimulation than in clomiphene citrate use."
+      },
+      {
+        "id": "d",
+        "text": "Could be used in hypogonadotrophic anovulation."
+      },
+      {
+        "id": "e",
+        "text": "No need to give human chorionic gonadotropins."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 96
+  },
+  {
+    "id": "kasr14q097",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "What is the most common cause of hirsutism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Idiopathic."
+      },
+      {
+        "id": "b",
+        "text": "Anabolic containing androgen."
+      },
+      {
+        "id": "c",
+        "text": "Congenital adrenal hyperplasia."
+      },
+      {
+        "id": "d",
+        "text": "Ovarian arrhenoblastoma."
+      },
+      {
+        "id": "e",
+        "text": "Polycystic ovarian disease."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 97
+  },
+  {
+    "id": "kasr14q098",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Patients with androgen insensitivity syndrome are characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "46 XY karyotype."
+      },
+      {
+        "id": "b",
+        "text": "Hypoplastic uterus and ovaries."
+      },
+      {
+        "id": "c",
+        "text": "Absent breast development."
+      },
+      {
+        "id": "d",
+        "text": "Marked hirsutism."
+      },
+      {
+        "id": "e",
+        "text": "Secondary amenorrhea."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 98
+  },
+  {
+    "id": "kasr14q099",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Regarding surgical induction of ovulation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is done under hysteroscopy guide."
+      },
+      {
+        "id": "b",
+        "text": "Effective in cases with high FSH."
+      },
+      {
+        "id": "c",
+        "text": "It aims to decrease ovarian estrogen level."
+      },
+      {
+        "id": "d",
+        "text": "It gives better permanent results than repeated medical induction."
+      },
+      {
+        "id": "e",
+        "text": "It can affect the ovarian reserve."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 99
+  },
+  {
+    "id": "kasr14q100",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following increases ovarian hyperstimulation during ICSI:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low AMH level."
+      },
+      {
+        "id": "b",
+        "text": "Hypothalamic anovulatory disorders."
+      },
+      {
+        "id": "c",
+        "text": "Use of GnRH antagonists."
+      },
+      {
+        "id": "d",
+        "text": "Polycystic ovarian disease."
+      },
+      {
+        "id": "e",
+        "text": "Associated thyroid gland disorders."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 100
+  },
+  {
+    "id": "kasr14q101",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 28-year-old woman, presents with PCOS and primary infertility. Her cycles are very irregular and she is currently amenorrheic and on metformin. Her BMI is 28. HSG confirmed bilaterally patent tubes. What is the most appropriate next step for management of her subfertility?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Advice on weight loss and review in 6 months"
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine insemination for six cycles"
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopic drilling to ovaries"
+      },
+      {
+        "id": "d",
+        "text": "Start ovulation induction with clomiphene citrate 50 mg twice daily."
+      },
+      {
+        "id": "e",
+        "text": "Recommend one cycle of IVF treatment"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 101
+  },
+  {
+    "id": "kasr14q102",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The following are long-term consequences of PCOS, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increased risk of cardiovascular disease."
+      },
+      {
+        "id": "b",
+        "text": "Increased risk of breast cancer."
+      },
+      {
+        "id": "c",
+        "text": "Increased risk of endometrial cancer."
+      },
+      {
+        "id": "d",
+        "text": "Increased risk of type I diabetes mellitus."
+      },
+      {
+        "id": "e",
+        "text": "Lipid abnormalities."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 102
+  },
+  {
+    "id": "kasr14q103",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In women with PCOS, treatment with metformin is associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Significant weight loss."
+      },
+      {
+        "id": "b",
+        "text": "Ovarian hyperstimulation syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Increased risk of multiple pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Increased fasting insulin concentration."
+      },
+      {
+        "id": "e",
+        "text": "Increased sensitization to the normal amount of circulating insulin."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 103
+  },
+  {
+    "id": "kasr14q104",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Regarding Hirsutism in females, the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "When idiopathic is associated with normal plasma testosterone levels."
+      },
+      {
+        "id": "b",
+        "text": "Can be caused by phenytoin."
+      },
+      {
+        "id": "c",
+        "text": "Is a presenting symptom of hyperprolactinemia"
+      },
+      {
+        "id": "d",
+        "text": "May be due to congenital adrenal hyperplasia."
+      },
+      {
+        "id": "e",
+        "text": "Is mostly idiopathic."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 104
+  },
+  {
+    "id": "kasr14q105",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 22-year-old woman consults you for treatment of hirsutism. She is obese and has facial acne. LH level is 35 mIU/mL and FSH is 9 mIU/mL. Androstenedione and testosterone levels are mildly elevated, but serum DHAS is normal. The patient does not wish to conceive at this time. The following single agent is the most appropriate treatment of her condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral contraceptives."
+      },
+      {
+        "id": "b",
+        "text": "Corticosteroids."
+      },
+      {
+        "id": "c",
+        "text": "GnRH."
+      },
+      {
+        "id": "d",
+        "text": "Bromocriptine."
+      },
+      {
+        "id": "e",
+        "text": "Wedge resection."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 105
+  },
+  {
+    "id": "kasr14q106",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 22-year-old G0P0 presents with hirsutism and acne. Her menarche was at age 13 and very irregular. She denies any medical problems. Height is 150cm, weight is 60kg. BP is 100/60. On physical exam, there is sparse hair around the nipples, chin, and upper lip. No galactorrhoea. Pelvic exam is normal and there is no evidence of clitoromegaly. The following are differential diagnosis for her EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Idiopathic hirsutism."
+      },
+      {
+        "id": "b",
+        "text": "Constitutional hirsutism."
+      },
+      {
+        "id": "c",
+        "text": "Polycystic ovarian syndrome."
+      },
+      {
+        "id": "d",
+        "text": "Late-onset congenital adrenal hyperplasia."
+      },
+      {
+        "id": "e",
+        "text": "Sertoli-Leydig cell tumor."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 106
+  },
+  {
+    "id": "kasr14q107",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In the previous patient, all of the following blood tests would be appropriate to order in the work up of this patient EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Total testosterone."
+      },
+      {
+        "id": "b",
+        "text": "Free testosterone."
+      },
+      {
+        "id": "c",
+        "text": "DHEAS."
+      },
+      {
+        "id": "d",
+        "text": "Estrone."
+      },
+      {
+        "id": "e",
+        "text": "Thyroid profile."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 107
+  },
+  {
+    "id": "kasr14q108",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "In the same patient, after all the appropriate lab studies are drawn, you conclude that the patient has PCO. All of the following are appropriate treatments for this disorder EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dexamethasone."
+      },
+      {
+        "id": "b",
+        "text": "Oral contraceptives."
+      },
+      {
+        "id": "c",
+        "text": "Spironolactone."
+      },
+      {
+        "id": "d",
+        "text": "Metformin."
+      },
+      {
+        "id": "e",
+        "text": "Weight reduction."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 108
+  },
+  {
+    "id": "kasr14q109",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Which of the following drugs are not associated with hirsutism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Danazol."
+      },
+      {
+        "id": "b",
+        "text": "Phenytoin."
+      },
+      {
+        "id": "c",
+        "text": "Cyclosporin."
+      },
+      {
+        "id": "d",
+        "text": "Norethisterone."
+      },
+      {
+        "id": "e",
+        "text": "Finasteride."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 109
+  },
+  {
+    "id": "kasr14q110",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Premenstrual syndrome (PMS) has a constellation of possible symptoms. Which of the following would not be expected?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abdominal bloating."
+      },
+      {
+        "id": "b",
+        "text": "Weight loss."
+      },
+      {
+        "id": "c",
+        "text": "Constipation."
+      },
+      {
+        "id": "d",
+        "text": "Anxiety."
+      },
+      {
+        "id": "e",
+        "text": "Breast tenderness."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 110
+  },
+  {
+    "id": "kasr14q111",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "The clots passed with menorrhagia perhaps indicate:",
+    "options": [
+      {
+        "id": "a",
+        "text": "No endometrial regeneration."
+      },
+      {
+        "id": "b",
+        "text": "No terminal arteriolar spasm."
+      },
+      {
+        "id": "c",
+        "text": "Large amount of bleeding."
+      },
+      {
+        "id": "d",
+        "text": "All of the above."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 111
+  },
+  {
+    "id": "kasr14q112",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Treatments of primary dysmenorrhea are directed toward addressing the cause, which is associated with elevations of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estrogen."
+      },
+      {
+        "id": "b",
+        "text": "Progesterone."
+      },
+      {
+        "id": "c",
+        "text": "FSH."
+      },
+      {
+        "id": "d",
+        "text": "Prostaglandin F2 alpha."
+      },
+      {
+        "id": "e",
+        "text": "Prostaglandin E2."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 112
+  },
+  {
+    "id": "kasr14q113",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 60 years old multipara, menopausal for 10 years; presented by vaginal bleeding in the form of few drops of blood. She is known to be hypertensive with poor control. Speculum examination was free and ultrasound revealed anteverted normal sized uterus with a 10 mm endometrial thickness. How can you manage this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Check FSH and E2 before taking an action."
+      },
+      {
+        "id": "b",
+        "text": "Control hypertension and follow up."
+      },
+      {
+        "id": "c",
+        "text": "Progestogens could be used for 6 months."
+      },
+      {
+        "id": "d",
+        "text": "Fractional curettage."
+      },
+      {
+        "id": "e",
+        "text": "Pelvic MRI for further uterine evaluation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 113
+  },
+  {
+    "id": "kasr14q114",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "A 60 years old multipara, menopausal for 5years; presented by vaginal bleeding in the form of few drops of blood. She is known to be hypertensive with poor control. Speculum examination was free and ultrasound revealed anteverted normal sized uterus with a 3 mm endometrial thickness. How can you manage this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Check F.SH and E2 before taking an action."
+      },
+      {
+        "id": "b",
+        "text": "Control hypertension and follow up."
+      },
+      {
+        "id": "c",
+        "text": "Gestagens could be used for 6 months."
+      },
+      {
+        "id": "d",
+        "text": "Fractional curettage."
+      },
+      {
+        "id": "e",
+        "text": "Pelvic MRI for further uterine evaluation."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 114
+  },
+  {
+    "id": "kasr14q115",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Menorrhagia could by caused by all of the following conditions EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sub mucus fibroid."
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine contraceptive device."
+      },
+      {
+        "id": "c",
+        "text": "Endometrial hyperplasia."
+      },
+      {
+        "id": "d",
+        "text": "Corpus luteum cyst of the ovary."
+      },
+      {
+        "id": "e",
+        "text": "Diffuse adenomyosis."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 115
+  },
+  {
+    "id": "kasr14q116",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Dysfunctional uterine bleeding (DUB) is frequently associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endometrial polyps."
+      },
+      {
+        "id": "b",
+        "text": "Anovulation."
+      },
+      {
+        "id": "c",
+        "text": "Cervicitis."
+      },
+      {
+        "id": "d",
+        "text": "Systemic lupus erythematosus."
+      },
+      {
+        "id": "e",
+        "text": "Von Willebrand's disease."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 116
+  },
+  {
+    "id": "kasr14q117",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Endocrinology",
+    "subtopic": "Gynecologic Endocrinology",
+    "question": "Most suitable management of a 36 years old nulligravida with menometrorrhagia due to complex endometrial hyperplasia with atypia is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Induction of ovulation."
+      },
+      {
+        "id": "b",
+        "text": "Administration of GnRH analogues to induce menopause."
+      },
+      {
+        "id": "c",
+        "text": "Repeated gestagens followed by follow up."
+      },
+      {
+        "id": "d",
+        "text": "Selective embolization of the uterine vessels."
+      },
+      {
+        "id": "e",
+        "text": "Total hysterectomy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Endocrinology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 117
+  },
+  {
+    "id": "kasr15q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "An 18-year-old G1P0 presents at 30 weeks gestation complaining of malodorous vaginal discharge. A wet prep reveals motile flagellated organisms. The treatment plan would include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ampicillin."
+      },
+      {
+        "id": "b",
+        "text": "Metronidazole."
+      },
+      {
+        "id": "c",
+        "text": "Fluconazole."
+      },
+      {
+        "id": "d",
+        "text": "Gentamicin."
+      },
+      {
+        "id": "e",
+        "text": "Ciprofloxacin."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr15q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "All the following about Candida vaginal infection are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The infection rate rises with pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal pH is usually alkaline."
+      },
+      {
+        "id": "c",
+        "text": "Vaginal or miconazole are effective."
+      },
+      {
+        "id": "d",
+        "text": "Diagnosis is usually made without need for culture."
+      },
+      {
+        "id": "e",
+        "text": "More common in pregnant females"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr15q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The following statements about Trichomonas vaginalis are correct EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trichomonas vaginalis (TV) may be a sexually transmitted disease."
+      },
+      {
+        "id": "b",
+        "text": "Most patients, having TV, have symptoms."
+      },
+      {
+        "id": "c",
+        "text": "Unlike bacterial vaginosis, metronidazole is ineffective therapy."
+      },
+      {
+        "id": "d",
+        "text": "It may cause a strawberry appearance of the cervix."
+      },
+      {
+        "id": "e",
+        "text": "Treatment of the sexual partners is a must."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr15q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Regarding bacterial vaginosis all of the following are correct EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is the commonest cause of vaginal infection."
+      },
+      {
+        "id": "b",
+        "text": "The vaginal pH is usually below 4.5."
+      },
+      {
+        "id": "c",
+        "text": "It may present with a fishy smell discharge."
+      },
+      {
+        "id": "d",
+        "text": "It can be diagnosed by clue cells on Gram staining of vaginal discharge."
+      },
+      {
+        "id": "e",
+        "text": "It is due to the predominance of anaerobes which are already present in the vagina."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr15q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Trichomonas vaginalis infection:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Symptoms always occur after sexual intercourse."
+      },
+      {
+        "id": "b",
+        "text": "Is characterized by a purulent offensive discharge and a \"strawberry\" cervix."
+      },
+      {
+        "id": "c",
+        "text": "Light-background microscopy readily identifies the multi flagellate organisms."
+      },
+      {
+        "id": "d",
+        "text": "Usually coexists with bacterial vaginosis."
+      },
+      {
+        "id": "e",
+        "text": "Management is usually with antifungal drugs."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr15q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A patient presents with vulvar irritation and pruritis. Speculum examination reveals a hyperemic vagina with odorless curdy discharge. The pH is 4.0. What is the MOST likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bacterial vaginosis (BV)"
+      },
+      {
+        "id": "b",
+        "text": "Candidiasis"
+      },
+      {
+        "id": "c",
+        "text": "Trichomoniasis"
+      },
+      {
+        "id": "d",
+        "text": "Gonococcal vaginitis"
+      },
+      {
+        "id": "e",
+        "text": "Hidradenitis suppurativa"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr15q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Regarding candida infection, the following are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Incidence is increased in pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Incidence is increased with the use of oral contraceptive pills."
+      },
+      {
+        "id": "c",
+        "text": "Incidence is decreased with the use of broad-spectrum antibiotics."
+      },
+      {
+        "id": "d",
+        "text": "Is the commonest cause of abnormal vaginal discharge child bearing age."
+      },
+      {
+        "id": "e",
+        "text": "It can be treated by clotrimazole."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr15q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A 27 years old woman complaining of copious frothy offensive discharge. Speculum examination revealed erythematous vagina and cervical punctuations. Which is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bacterial vaginosis."
+      },
+      {
+        "id": "b",
+        "text": "Candida Vaginalis."
+      },
+      {
+        "id": "c",
+        "text": "Human papilloma virus infection."
+      },
+      {
+        "id": "d",
+        "text": "Herpes simplex virus infection."
+      },
+      {
+        "id": "e",
+        "text": "Trichomonas vaginalis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr15q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A 28 years old pregnant woman in 8 weeks suffers from profuse vaginal discharge with characteristic fishy odor smell. Examination of the discharge revealed clue cells. The most proper diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candida vaginalis vaginitis."
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas vaginalis vaginitis."
+      },
+      {
+        "id": "c",
+        "text": "Atrophic vaginitis with pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Tuberculous vaginitis."
+      },
+      {
+        "id": "e",
+        "text": "Bacterial vaginosis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr15q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The treatment of this case (in previous question) is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral metronidazole."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal metronidazole."
+      },
+      {
+        "id": "c",
+        "text": "Vaginal clindamycin cream."
+      },
+      {
+        "id": "d",
+        "text": "Oral fluconazole."
+      },
+      {
+        "id": "e",
+        "text": "Oral 3rd generation cephalosporins."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr15q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A 28 years old woman consults you for a painful swelling of her left labium that has progressively worsened over the past 3 days. She has been treating the discomfort with analgesics and warm sitz baths. On examination, a 6 cm swollen, red, tender, tense cystic mass in the base of the left labium majus. What is the next step in the care of this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excision of the mass."
+      },
+      {
+        "id": "b",
+        "text": "Dry heat."
+      },
+      {
+        "id": "c",
+        "text": "Oral antibiotics."
+      },
+      {
+        "id": "d",
+        "text": "IM or IV antibiotics."
+      },
+      {
+        "id": "e",
+        "text": "Incision and drainage of the mass."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr15q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A 20 years old, sexually active, G2P0 with a LMP 5 days ago, presents with severe pelvic pain, chills and fever. Pregnancy test is negative. Urine analysis is normal. WBC is 18.000. Temperature is 39.8. On examination, her abdomen shows diffuse tenderness, rebound tenderness, with voluntary guarding. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ovarian torsion."
+      },
+      {
+        "id": "b",
+        "text": "Endometriosis."
+      },
+      {
+        "id": "c",
+        "text": "Pelvic inflammatory disease."
+      },
+      {
+        "id": "d",
+        "text": "Kidney stone."
+      },
+      {
+        "id": "e",
+        "text": "Ectopic pregnancy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr15q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "In the previous patient, the most appropriate initial antibiotic regimen is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Doxycycline 100 mg PO twice daily for 14 days."
+      },
+      {
+        "id": "b",
+        "text": "Clindamycin 450 mg IV / 8 hours + gentamycin 1 mg/kg every 12 hours."
+      },
+      {
+        "id": "c",
+        "text": "Ceftriaxone 250 mg IM + doxycycline 100 mg PO twice daily for 14 days."
+      },
+      {
+        "id": "d",
+        "text": "Cefoxitin 2 gm IV every 6 hours + doxycycline 100 mg IV twice daily."
+      },
+      {
+        "id": "e",
+        "text": "Ofloxacin 400 mg + metronidazole 500 mg PO twice daily for 14 days."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr15q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Which of the following is most likely to cause vulvar pruritis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vaginal trichomoniasis."
+      },
+      {
+        "id": "b",
+        "text": "Leukemia."
+      },
+      {
+        "id": "c",
+        "text": "Personal hygiene products."
+      },
+      {
+        "id": "d",
+        "text": "Secondary Syphilis."
+      },
+      {
+        "id": "e",
+        "text": "Hidradenitis suppurativa."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr15q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A 63-year-old patient presents with vaginal itching, dryness and dyspareunia. Which of the following is the most appropriate medical therapy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral administered DES"
+      },
+      {
+        "id": "b",
+        "text": "Vaginal estrogen cream daily."
+      },
+      {
+        "id": "c",
+        "text": "Oral administered progesterone"
+      },
+      {
+        "id": "d",
+        "text": "Testosterone tablets 10 mg/day"
+      },
+      {
+        "id": "e",
+        "text": "Estrogen 20 mg IV."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr15q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Genital candidiasis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is the commonest cause of vaginal discharge."
+      },
+      {
+        "id": "b",
+        "text": "Usually treated with triazoles."
+      },
+      {
+        "id": "c",
+        "text": "Usually resistant to topical and oral preparations."
+      },
+      {
+        "id": "d",
+        "text": "Can cause fissuring of the perineum."
+      },
+      {
+        "id": "e",
+        "text": "Is considered a sexually transmitted disease."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr15q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Typical symptoms are an offensive grey discharge, vulval irritation and superficial dyspareunia. Treatment is with metronidazole:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treponema pallidum."
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas vaginalis."
+      },
+      {
+        "id": "c",
+        "text": "Human papilloma virus."
+      },
+      {
+        "id": "d",
+        "text": "Neisseria Gonorrhea."
+      },
+      {
+        "id": "e",
+        "text": "Herpes simplex virus."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr15q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Diagnosis is established by a raised vaginal pH, the typical discharge, a positive \"whiff test\" and the presence of clue cells on microscopy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bacterial vaginosis."
+      },
+      {
+        "id": "b",
+        "text": "Lichen vaginosis."
+      },
+      {
+        "id": "c",
+        "text": "Candida albicans."
+      },
+      {
+        "id": "d",
+        "text": "Lichen sclerosis."
+      },
+      {
+        "id": "e",
+        "text": "Trichomonas vaginalis."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr15q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The normal vagina is richly colonized by a bacterial flora predominantly:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mycoplasma hominis."
+      },
+      {
+        "id": "b",
+        "text": "Gardnerella."
+      },
+      {
+        "id": "c",
+        "text": "Actinomyces."
+      },
+      {
+        "id": "d",
+        "text": "Chlamydia trachomatis."
+      },
+      {
+        "id": "e",
+        "text": "Lactobacillus."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr15q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The development of opportunistic infections or malignancy or a high CD4 count are diagnostic of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Genital herpes."
+      },
+      {
+        "id": "b",
+        "text": "Condyloma accuminata."
+      },
+      {
+        "id": "c",
+        "text": "AIDS."
+      },
+      {
+        "id": "d",
+        "text": "Chlamydia."
+      },
+      {
+        "id": "e",
+        "text": "Gonorrhea."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr15q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The most common organism of acute bartholinitis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Staphyloccocus."
+      },
+      {
+        "id": "b",
+        "text": "Streptococcus."
+      },
+      {
+        "id": "c",
+        "text": "E. coli."
+      },
+      {
+        "id": "d",
+        "text": "Gonococcus."
+      },
+      {
+        "id": "e",
+        "text": "Trichomonas."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr15q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Concerning trichomonas infection, all are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Usually co-exists with bacterial vaginosis."
+      },
+      {
+        "id": "b",
+        "text": "Is characterized by offensive discharge and a strawberry cervix."
+      },
+      {
+        "id": "c",
+        "text": "Dark ground microscopy readily identifies the clue cells."
+      },
+      {
+        "id": "d",
+        "text": "Can be asymptomatic for several months after being acquired."
+      },
+      {
+        "id": "e",
+        "text": "Management is usually with metronidazole and contact tracing."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr15q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Of the following, the most acceptable treatment for monilia vaginitis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gentian violet."
+      },
+      {
+        "id": "b",
+        "text": "Powdered aluminum."
+      },
+      {
+        "id": "c",
+        "text": "Nystatin suppositories."
+      },
+      {
+        "id": "d",
+        "text": "Acid douches."
+      },
+      {
+        "id": "e",
+        "text": "Systemic actinomycin B."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr15q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Monilial vaginal discharge has the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thick."
+      },
+      {
+        "id": "b",
+        "text": "White"
+      },
+      {
+        "id": "c",
+        "text": "Curdy."
+      },
+      {
+        "id": "d",
+        "text": "Little."
+      },
+      {
+        "id": "e",
+        "text": "Malodor."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr15q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "What is the current first-line treatment for gonorrhoea?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Azithromycin 1 g orally as a single dose."
+      },
+      {
+        "id": "b",
+        "text": "Cefixime 400 mg orally three times daily for 14 days."
+      },
+      {
+        "id": "c",
+        "text": "Ceftriaxone 500 mg intramuscularly as a single dose with azithromycin 1 g oral as a single dose."
+      },
+      {
+        "id": "d",
+        "text": "Erythromycin 500 mg four times daily for 14 days."
+      },
+      {
+        "id": "e",
+        "text": "Penicillin 1.2 g intramuscularly as a single dose."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr15q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The following symptoms are typical for Trichomonas vaginalis infection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Little grey vaginal discharge."
+      },
+      {
+        "id": "b",
+        "text": "Frothy yellow vaginal discharge."
+      },
+      {
+        "id": "c",
+        "text": "Grey fishy vaginal discharge."
+      },
+      {
+        "id": "d",
+        "text": "White thick vaginal discharge."
+      },
+      {
+        "id": "e",
+        "text": "Yellow fishy vaginal discharge."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr15q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Diagnosis may require vaginoscopy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candida vaginal infections."
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas."
+      },
+      {
+        "id": "c",
+        "text": "Bacterial vaginosis."
+      },
+      {
+        "id": "d",
+        "text": "Atrophic vaginitis."
+      },
+      {
+        "id": "e",
+        "text": "Foreign body."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr15q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The treatment should include intravaginal estrogen therapy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candida vaginal infections."
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas."
+      },
+      {
+        "id": "c",
+        "text": "Bacterial vaginosis."
+      },
+      {
+        "id": "d",
+        "text": "Atrophic vaginitis."
+      },
+      {
+        "id": "e",
+        "text": "Foreign body."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr15q029",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A 23-year-old woman with confirmed pelvic inflammatory disease (PID) presents with right upper quadrant pain. What is the MOST likely etiology?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cholecystitis."
+      },
+      {
+        "id": "b",
+        "text": "Nephrolithiasis."
+      },
+      {
+        "id": "c",
+        "text": "Perihepatic abscess."
+      },
+      {
+        "id": "d",
+        "text": "Ashermann syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Fitz-Hugh-Curtis syndrome."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29
+  },
+  {
+    "id": "kasr15q030",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The following is NOT a risk factor for PID:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use of a diaphragm for contraception."
+      },
+      {
+        "id": "b",
+        "text": "Frequent vaginal douching."
+      },
+      {
+        "id": "c",
+        "text": "Multiple sexual partners."
+      },
+      {
+        "id": "d",
+        "text": "Recent IUD placement."
+      },
+      {
+        "id": "e",
+        "text": "Prior episode of PID."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30
+  },
+  {
+    "id": "kasr15q031",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "All the following are predisposing factors for PID, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "IUCD."
+      },
+      {
+        "id": "b",
+        "text": "Sexual intercourse."
+      },
+      {
+        "id": "c",
+        "text": "Vaginal douching"
+      },
+      {
+        "id": "d",
+        "text": "Oral contraceptive pills."
+      },
+      {
+        "id": "e",
+        "text": "Appendicitis."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31
+  },
+  {
+    "id": "kasr15q032",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A patient is found to have bilaterally equal adnexal pain; cervical motion tenderness; direct abdominal tenderness; temperature 38.3, and WBC 12000/ml. The most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ectopic pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Acute PID."
+      },
+      {
+        "id": "c",
+        "text": "Endometritis."
+      },
+      {
+        "id": "d",
+        "text": "Urinary tract infection."
+      },
+      {
+        "id": "e",
+        "text": "Ruptured corpus luteum cyst."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32
+  },
+  {
+    "id": "kasr15q033",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "An 18 years old woman with history of PID undergoes a laparoscopic ovarian cystectomy for a 5 cm ovarian mass containing a tooth. The contents of the cyst spill during removal and contain thick sebaceous material and hair. Copious irrigation was used to remove this material. She is noted to have marked bowel adhesions in the pelvis, which require dissection to reach the cyst. 4 days postoperatively she returns to ER with temp 39, abdominal pain, nausea, vomiting. TLC 15000. The most probable diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paralytic ileus."
+      },
+      {
+        "id": "b",
+        "text": "Narcotic induced constipation."
+      },
+      {
+        "id": "c",
+        "text": "Chemical peritonitis."
+      },
+      {
+        "id": "d",
+        "text": "Influenza."
+      },
+      {
+        "id": "e",
+        "text": "Bowel perforation."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 33
+  },
+  {
+    "id": "kasr15q034",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Three days after D&C, a 29 years old woman presents to ER with a history of mild abdominal pain and fever, a physical examination showing pelvic tenderness, and a purulent cervical discharge. A gram stain of discharge shows gram-negative intracellular diplococci. Most probable causative agent is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Neisseria gonorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Chlamydia trachomatis."
+      },
+      {
+        "id": "c",
+        "text": "Escherichia Coli."
+      },
+      {
+        "id": "d",
+        "text": "Treponema Pallidum."
+      },
+      {
+        "id": "e",
+        "text": "Staphylococcus aureus."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34
+  },
+  {
+    "id": "kasr15q035",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "All the following are late complication of PID, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Raised WBC count."
+      },
+      {
+        "id": "b",
+        "text": "Ectopic pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Subfertility."
+      },
+      {
+        "id": "d",
+        "text": "Chronic PID."
+      },
+      {
+        "id": "e",
+        "text": "Chronic pelvic pain."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35
+  },
+  {
+    "id": "kasr15q036",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "All the following is a common risk factor for PID, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Smoking."
+      },
+      {
+        "id": "b",
+        "text": "Condom use."
+      },
+      {
+        "id": "c",
+        "text": "Multiple partners."
+      },
+      {
+        "id": "d",
+        "text": "Young age."
+      },
+      {
+        "id": "e",
+        "text": "IUD."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36
+  },
+  {
+    "id": "kasr15q037",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A 24-year-old patient with pelvic peritonitis, mild ileus, and an endocervical culture of gonococcus has developed a left-sided enlarging pelvic mass and a spiking temperature curve. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Diverticulitis."
+      },
+      {
+        "id": "b",
+        "text": "Appendicitis."
+      },
+      {
+        "id": "c",
+        "text": "Ovarian cyst."
+      },
+      {
+        "id": "d",
+        "text": "Ruptured ectopic."
+      },
+      {
+        "id": "e",
+        "text": "Tubo-ovarian abscess."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37
+  },
+  {
+    "id": "kasr15q038",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Initial treatment for this patient should be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exploratory laparotomy."
+      },
+      {
+        "id": "b",
+        "text": "Rest and antibiotics."
+      },
+      {
+        "id": "c",
+        "text": "Colpotomy and drainage."
+      },
+      {
+        "id": "d",
+        "text": "Retroperitoneal drainage above the inguinal ligament."
+      },
+      {
+        "id": "e",
+        "text": "Hysterectomy and BSO."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38
+  },
+  {
+    "id": "kasr15q039",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Then the previous patient, suddenly gets worse, with temperature over 40 degrees C and a rigid abdomen. Repeat pelvic exam reveals no pelvic mass. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pyelitis."
+      },
+      {
+        "id": "b",
+        "text": "Ruptured tubo-ovarian abscess."
+      },
+      {
+        "id": "c",
+        "text": "Ruptured infected dermoid cyst."
+      },
+      {
+        "id": "d",
+        "text": "Ruptured diverticula."
+      },
+      {
+        "id": "e",
+        "text": "Ruptured appendix."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39
+  },
+  {
+    "id": "kasr15q040",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "So your management should be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increased antibiotics."
+      },
+      {
+        "id": "b",
+        "text": "Exploratory Laparotomy and deal accordingly."
+      },
+      {
+        "id": "c",
+        "text": "Colostomy."
+      },
+      {
+        "id": "d",
+        "text": "Unilateral salpingo-oophorectomy."
+      },
+      {
+        "id": "e",
+        "text": "Appendectomy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40
+  },
+  {
+    "id": "kasr15q041",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The terminology of PID indicates:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Infection of the vagina."
+      },
+      {
+        "id": "b",
+        "text": "Infection of Bartholin's glands"
+      },
+      {
+        "id": "c",
+        "text": "Infection of Skene's glands."
+      },
+      {
+        "id": "d",
+        "text": "Infection of the urinary bladder."
+      },
+      {
+        "id": "e",
+        "text": "Endometritis and salpingo-oophoritis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41
+  },
+  {
+    "id": "kasr15q042",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Regarding acute PID:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is generally caused by a sexually transmitted pathogen."
+      },
+      {
+        "id": "b",
+        "text": "Penicillin and metronidazole are sufficient in treating the majority of infections."
+      },
+      {
+        "id": "c",
+        "text": "Bacterial vaginosis is a major risk."
+      },
+      {
+        "id": "d",
+        "text": "Up to 80% of women with gonococcal infection develop salpingitis."
+      },
+      {
+        "id": "e",
+        "text": "Mostly affects postmenopausal women."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42
+  },
+  {
+    "id": "kasr15q043",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Regarding tuberculosis of the female genital tract:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is almost always 1ry T.B."
+      },
+      {
+        "id": "b",
+        "text": "Contributes to 5 to 10% of infertility cases in developing countries."
+      },
+      {
+        "id": "c",
+        "text": "Endometrium is the most common involved site in the genital tract."
+      },
+      {
+        "id": "d",
+        "text": "Endometrial biopsy should be done in the post-menstrual period."
+      },
+      {
+        "id": "e",
+        "text": "+ve tuberculin test is diagnostic of active disease."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43
+  },
+  {
+    "id": "kasr15q044",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A 45-year-old woman presents with frequent intermenstrual bleeding. Her endometrial biopsy shows: few giant cells, caseous necrosis and granuloma formation. The most likely cause is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Syphilis."
+      },
+      {
+        "id": "b",
+        "text": "C.Trachomatis."
+      },
+      {
+        "id": "c",
+        "text": "Tuberculosis."
+      },
+      {
+        "id": "d",
+        "text": "Neisseria gonorrhea."
+      },
+      {
+        "id": "e",
+        "text": "L.monocytogens."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44
+  },
+  {
+    "id": "kasr15q045",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "In the previous patient, the lesions are most commonly found in the:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterus."
+      },
+      {
+        "id": "b",
+        "text": "Cervix."
+      },
+      {
+        "id": "c",
+        "text": "Tube."
+      },
+      {
+        "id": "d",
+        "text": "Vulva."
+      },
+      {
+        "id": "e",
+        "text": "Ovary."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45
+  },
+  {
+    "id": "kasr15q046",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Genital ulcers may result from all the following organisms EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gonorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Chlamydia trachomatis."
+      },
+      {
+        "id": "c",
+        "text": "Granuloma inguinale."
+      },
+      {
+        "id": "d",
+        "text": "Hemophilus ducreyi."
+      },
+      {
+        "id": "e",
+        "text": "Herpes virus."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46
+  },
+  {
+    "id": "kasr15q047",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "An association exists between genital actinomycosis and the following contraceptive method:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral contraceptive"
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine devices."
+      },
+      {
+        "id": "c",
+        "text": "Tubal fulguration"
+      },
+      {
+        "id": "d",
+        "text": "Diaphragm and spermicidal jelly."
+      },
+      {
+        "id": "e",
+        "text": "Vasectomy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47
+  },
+  {
+    "id": "kasr15q048",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Which of the following infections are sexually transmitted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HIV."
+      },
+      {
+        "id": "b",
+        "text": "Herpes."
+      },
+      {
+        "id": "c",
+        "text": "Syphilis."
+      },
+      {
+        "id": "d",
+        "text": "Chlamydia infection."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48
+  },
+  {
+    "id": "kasr15q049",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A sexually transmitted infection commonly presenting with vulval discharge and itching, dysuria and offensive odor. Overall, 10-50% of women are asymptomatic. Of women that are infected, the urethra is colonized in 90%, and 2% of women will have a 'strawberry cervix'. What is the most likely organism that is being described?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candida albicans."
+      },
+      {
+        "id": "b",
+        "text": "Chlamydia trachomatis."
+      },
+      {
+        "id": "c",
+        "text": "Treponema pallidum."
+      },
+      {
+        "id": "d",
+        "text": "Gardnerella vaginalis."
+      },
+      {
+        "id": "e",
+        "text": "Trichomonas vaginalis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49
+  },
+  {
+    "id": "kasr15q050",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The principal sexually transmitted cause of PID:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chlamydia trachomatis."
+      },
+      {
+        "id": "b",
+        "text": "Treponema pallidum."
+      },
+      {
+        "id": "c",
+        "text": "HIV."
+      },
+      {
+        "id": "d",
+        "text": "Trichomonas vaginalis."
+      },
+      {
+        "id": "e",
+        "text": "Haemophilus Ducreyi."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50
+  },
+  {
+    "id": "kasr15q051",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A treatment for condyloma accuminata is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Metronidazole."
+      },
+      {
+        "id": "b",
+        "text": "Ceftriaxone."
+      },
+      {
+        "id": "c",
+        "text": "Acyclovir."
+      },
+      {
+        "id": "d",
+        "text": "Topical podophyllin or imiquimod cream."
+      },
+      {
+        "id": "e",
+        "text": "Doxycycline or azithromycin."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51
+  },
+  {
+    "id": "kasr15q052",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Condyloma accuminata is caused by",
+    "options": [
+      {
+        "id": "a",
+        "text": "Neisseria gonorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Treponema pallidum."
+      },
+      {
+        "id": "c",
+        "text": "Chlamydia trachomatis."
+      },
+      {
+        "id": "d",
+        "text": "Herpes simplex virus."
+      },
+      {
+        "id": "e",
+        "text": "Human papilloma virus."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52
+  },
+  {
+    "id": "kasr15q053",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "The virus lies dormant in the dorsal root ganglia and in about 75% of patients reactivation occurs:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Genital herpes."
+      },
+      {
+        "id": "b",
+        "text": "Condylomata accuminata."
+      },
+      {
+        "id": "c",
+        "text": "Syphilis."
+      },
+      {
+        "id": "d",
+        "text": "Gonorrhoea."
+      },
+      {
+        "id": "e",
+        "text": "Chlamydia."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53
+  },
+  {
+    "id": "kasr15q054",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Commonly asymptomatic in women although vaginal discharge, urethritis, bartholinitis and cervicitis can occur. Men usually develop urethritis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Syphilis."
+      },
+      {
+        "id": "b",
+        "text": "Chlamydia."
+      },
+      {
+        "id": "c",
+        "text": "Condylomata accuminata."
+      },
+      {
+        "id": "d",
+        "text": "Gonorrhea."
+      },
+      {
+        "id": "e",
+        "text": "Genital herpes."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 54
+  },
+  {
+    "id": "kasr15q055",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Certain oncogenic types are associated with the development of CIN:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chlamydia."
+      },
+      {
+        "id": "b",
+        "text": "Genital herpes."
+      },
+      {
+        "id": "c",
+        "text": "Syphilis."
+      },
+      {
+        "id": "d",
+        "text": "Human papilloma virus."
+      },
+      {
+        "id": "e",
+        "text": "Gonorrhoea."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 55
+  },
+  {
+    "id": "kasr15q056",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Which are the HPV subtypes that are responsible for most cancers:",
+    "options": [
+      {
+        "id": "a",
+        "text": "12 and 16."
+      },
+      {
+        "id": "b",
+        "text": "14 and 15."
+      },
+      {
+        "id": "c",
+        "text": "16 and 18."
+      },
+      {
+        "id": "d",
+        "text": "31 and 33."
+      },
+      {
+        "id": "e",
+        "text": "36 and 45."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 56
+  },
+  {
+    "id": "kasr15q057",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "A 19-year-old woman attends the ER with acute urinary retention. She also describes myalgia, feeling feverish and headache, as well as pain when she urinates. When the nurse catheterises, her she notices widespread labial blisters. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coxsackiae virus."
+      },
+      {
+        "id": "b",
+        "text": "Herpes simplex virus."
+      },
+      {
+        "id": "c",
+        "text": "Human papillomavirus."
+      },
+      {
+        "id": "d",
+        "text": "Syphilis."
+      },
+      {
+        "id": "e",
+        "text": "Varicella zoster virus."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 57
+  },
+  {
+    "id": "kasr15q058",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Female Genital Infections",
+    "subtopic": "Female Genital Infections",
+    "question": "Chancoid is a painful ulcer, most commonly of the vaginal vestibule, that is caused by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disseminated gonococcal infection."
+      },
+      {
+        "id": "b",
+        "text": "Syphilis."
+      },
+      {
+        "id": "c",
+        "text": "Haemophilus Ducreyi."
+      },
+      {
+        "id": "d",
+        "text": "Chlamydia trachomatis."
+      },
+      {
+        "id": "e",
+        "text": "Donovanosis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Female Genital Infections",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 58
+  },
+  {
+    "id": "kasr16q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 34 year old woman presents with primary infertility and inability to get pregnant over the past 18 months. She and her husband are in good health. Which test would not be part of the basic workup?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Menstrual calendar."
+      },
+      {
+        "id": "b",
+        "text": "Diagnostic laparoscopy."
+      },
+      {
+        "id": "c",
+        "text": "Semen analysis."
+      },
+      {
+        "id": "d",
+        "text": "Day 3 FSH test."
+      },
+      {
+        "id": "e",
+        "text": "Thyroid panel."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr16q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Symptoms suggestive of ovulation include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Regular cycles."
+      },
+      {
+        "id": "b",
+        "text": "Mid cycle pain."
+      },
+      {
+        "id": "c",
+        "text": "Premenstrual mastalgia."
+      },
+      {
+        "id": "d",
+        "text": "Spasmodic dysmenorrhea."
+      },
+      {
+        "id": "e",
+        "text": "Premenstrual yellow discharge."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr16q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 28 years old patient with infertility has bilateral proximal tubal block by HSG. Best management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Laparoscopy."
+      },
+      {
+        "id": "b",
+        "text": "Hydrotubation."
+      },
+      {
+        "id": "c",
+        "text": "IVF."
+      },
+      {
+        "id": "d",
+        "text": "Tuboplasty."
+      },
+      {
+        "id": "e",
+        "text": "IUI."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr16q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following is the gold standard to diagnose Asherman's syndrome:",
+    "options": [
+      {
+        "id": "a",
+        "text": "3D ultrasonography."
+      },
+      {
+        "id": "b",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "c",
+        "text": "3D ultrasonography."
+      },
+      {
+        "id": "d",
+        "text": "MRI."
+      },
+      {
+        "id": "e",
+        "text": "HSG."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr16q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "HSG of an infertile patient shows Asherman's syndrome. Your treatment plan is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Laparoscopic lysis of the adhesions + clomiphene citrate therapy."
+      },
+      {
+        "id": "b",
+        "text": "Hysteroscopic lysis of adhesions + estrogen therapy."
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopic lysis of adhesions + gestagens therapy."
+      },
+      {
+        "id": "d",
+        "text": "Hysteroscopic lysis of the adhesions + GnRH analogues."
+      },
+      {
+        "id": "e",
+        "text": "Laparotomy for adhesiolysis and timed intercourse."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr16q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A couple with 1ry infertility for 10 years presents with male semen count of 6 million/ml with sluggish motility. Female partner was 37 years old with normal HSG and normal hormonal profile and DHL. Considering the mentioned variables, what is the most suitable line of treatment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat the husband and redo semen analysis after 3-6 months."
+      },
+      {
+        "id": "b",
+        "text": "Treat the husband and do another recent laparoscopy to exclude female factor."
+      },
+      {
+        "id": "c",
+        "text": "Proceed to ICSI."
+      },
+      {
+        "id": "d",
+        "text": "IUI for 6 cycles."
+      },
+      {
+        "id": "e",
+        "text": "Induce ovulation with timed intercourse for 6 months."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr16q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Therapeutic value of hysteroscopy in infertile cases includes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lysis of peri-tubal adhesions."
+      },
+      {
+        "id": "b",
+        "text": "Ovarian drilling."
+      },
+      {
+        "id": "c",
+        "text": "Removal of intramural cervical fibroid."
+      },
+      {
+        "id": "d",
+        "text": "Cervical cauterization."
+      },
+      {
+        "id": "e",
+        "text": "Treatment of Ashermann syndrome."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr16q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding infertility, the following should be scheduled at mid cycle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum progesterone level."
+      },
+      {
+        "id": "b",
+        "text": "FSH and LH levels."
+      },
+      {
+        "id": "c",
+        "text": "Prolactin level."
+      },
+      {
+        "id": "d",
+        "text": "Hysterosalpingography."
+      },
+      {
+        "id": "e",
+        "text": "Ultrasound folliculometry."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr16q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regard infertility, the following should be scheduled at day2-3 of the cycle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum progesterone level."
+      },
+      {
+        "id": "b",
+        "text": "FSH and LH levels."
+      },
+      {
+        "id": "c",
+        "text": "Prolactin level."
+      },
+      {
+        "id": "d",
+        "text": "Hysterosalpingography."
+      },
+      {
+        "id": "e",
+        "text": "Ultrasound folliculometry."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr16q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Normal parameters of semen analysis include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Volume: At least 5 ml or more."
+      },
+      {
+        "id": "b",
+        "text": "Count: 15 million or more/ml."
+      },
+      {
+        "id": "c",
+        "text": "PH: 3.5."
+      },
+      {
+        "id": "d",
+        "text": "Motility: At least 80% or more with progressive motility."
+      },
+      {
+        "id": "e",
+        "text": "Morphology: At least 90% or more with normal forms."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr16q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Hormonal assays commonly required for infertility assessment include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum FSH & LH at day 21 of the cycle."
+      },
+      {
+        "id": "b",
+        "text": "Urinary estriol level to detect impending ovulation within 48 hours."
+      },
+      {
+        "id": "c",
+        "text": "Mid-luteal progesterone at day 14 of the cycle."
+      },
+      {
+        "id": "d",
+        "text": "Serum cortisol level."
+      },
+      {
+        "id": "e",
+        "text": "Thyroid function tests."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr16q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 25 years female presents with 1ry infertility for 3 years. Semen analysis is normal. Her TVS revealed bilateral hydrosalpinx. Ideal management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Monthly intrauterine insemination for 3 cycles."
+      },
+      {
+        "id": "b",
+        "text": "Induction of ovulation."
+      },
+      {
+        "id": "c",
+        "text": "Proceed to I.C.S.I"
+      },
+      {
+        "id": "d",
+        "text": "Prolonged antibiotic therapy for 3 months."
+      },
+      {
+        "id": "e",
+        "text": "Tubal disconnection should be performed."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr16q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A couple has 1ry infertility for 1 year. Male semen analysis showed azoospermia. Female partner was 25 years old with normal laparoscopy/hysteroscopy. How can you counsel this couple?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Male testicular biopsy should be performed 1st to assess."
+      },
+      {
+        "id": "b",
+        "text": "Induce ovulation with timed intercourse for 6 months."
+      },
+      {
+        "id": "c",
+        "text": "IUI could be attempted for 6 cycles."
+      },
+      {
+        "id": "d",
+        "text": "ICSI is the most suitable option."
+      },
+      {
+        "id": "e",
+        "text": "Wait for spontaneous pregnancy for another 1 year."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr16q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following investigation can be done at any time of the menstrual cycle:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum estrogen level."
+      },
+      {
+        "id": "b",
+        "text": "Serum progesterone level."
+      },
+      {
+        "id": "c",
+        "text": "F.S.H and L.H."
+      },
+      {
+        "id": "d",
+        "text": "Serum prolactin."
+      },
+      {
+        "id": "e",
+        "text": "Ultrasound folliculometry."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr16q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding surgical induction of ovulation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is the most preferred induction method."
+      },
+      {
+        "id": "b",
+        "text": "It has an extended ovulation effect up to 3 years."
+      },
+      {
+        "id": "c",
+        "text": "Can cause peritoneal adhesions."
+      },
+      {
+        "id": "d",
+        "text": "Has no effect on ovarian reserve."
+      },
+      {
+        "id": "e",
+        "text": "Effective in all forms of anovulation."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr16q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "What is the most serious complication in IVF/ICSI procedures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Allergic reactions to ovulation induction agents."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic infection."
+      },
+      {
+        "id": "c",
+        "text": "Multiple pregnancies."
+      },
+      {
+        "id": "d",
+        "text": "Ovarian hyperstimulation."
+      },
+      {
+        "id": "e",
+        "text": "Ectopic pregnancy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr16q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 32 years infertile woman had a recent HSG. Three days after the procedure, she presented with fever, headache, malaise, acute lower abdominal pain with increased vaginal discharge. Pelvic ultrasound examination revealed a tubo-ovarian complex with small amount of turbid fluid in Douglas pouch. The most proper diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Torsion ovary and adnexa."
+      },
+      {
+        "id": "b",
+        "text": "Ectopic pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Ovarian endometrioma."
+      },
+      {
+        "id": "d",
+        "text": "Acute PID."
+      },
+      {
+        "id": "e",
+        "text": "Rupture ovarian cyst."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr16q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "What is the most important determinant factor affecting ovarian reserve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maternal age."
+      },
+      {
+        "id": "b",
+        "text": "Maternal body mass index."
+      },
+      {
+        "id": "c",
+        "text": "Hereditary factors."
+      },
+      {
+        "id": "d",
+        "text": "Associated thyroid disorders."
+      },
+      {
+        "id": "e",
+        "text": "Associated polycystic ovaries."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr16q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "What is the most important determinant factor affecting fertility potential?",
+    "options": [
+      {
+        "id": "a",
+        "text": "High FSH level."
+      },
+      {
+        "id": "b",
+        "text": "Maternal body mass index."
+      },
+      {
+        "id": "c",
+        "text": "Hereditary factor."
+      },
+      {
+        "id": "d",
+        "text": "Associated thyroid disorders."
+      },
+      {
+        "id": "e",
+        "text": "Associated polycystic ovaries."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr16q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding luteal phase defect, choose the correct answer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum progesterone from 5 to 9 ng/ml in midluteal phase."
+      },
+      {
+        "id": "b",
+        "text": "Basal body temperature is monophasic."
+      },
+      {
+        "id": "c",
+        "text": "Premenstrual endometrial biopsy shows proliferative endometrium."
+      },
+      {
+        "id": "d",
+        "text": "Common cause of recurrent 2nd trimester abortion."
+      },
+      {
+        "id": "e",
+        "text": "Common to occur with use of FSH and LH derivatives for ovulation induction."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr16q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Hormonal assays commonly required for infertility assessment include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum FSH & LH at day 2-3 of the cycle."
+      },
+      {
+        "id": "b",
+        "text": "Serum progesterone at day 22 of the cycle."
+      },
+      {
+        "id": "c",
+        "text": "Serum prolactin at any day of the cycle."
+      },
+      {
+        "id": "d",
+        "text": "8 am serum cortisol level."
+      },
+      {
+        "id": "e",
+        "text": "Thyroid function tests."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr16q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 25 years female presented with 1ry infertility for 3 years. Semen analysis was normal. Her TVS revealed bilateral hydrosalpinx. What is the recommended management for this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Monthly intrauterine insemination for 3 cycles."
+      },
+      {
+        "id": "b",
+        "text": "Induction of ovulation."
+      },
+      {
+        "id": "c",
+        "text": "Intracytoplasmic sperm injection."
+      },
+      {
+        "id": "d",
+        "text": "Prolonged antibiotic therapy."
+      },
+      {
+        "id": "e",
+        "text": "Laparoscopic tubal disconnection."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr16q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following is recommended to be done at any time of the menstrual cycle:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum progesterone level."
+      },
+      {
+        "id": "b",
+        "text": "FSH and LH."
+      },
+      {
+        "id": "c",
+        "text": "TSH, T3, T4"
+      },
+      {
+        "id": "d",
+        "text": "Ultrasound folliculometry."
+      },
+      {
+        "id": "e",
+        "text": "Hysterosalpingography."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr16q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 29-year-old woman presents with 2 years of primary infertility. Her BMI is 36 and she confirms she has irregular menstrual cycles ranging from 35 to 50 days. She is found to have patent tubes and her progesterone concentration on day 21 is 15 ng/mL. Her partner's semen analysis is normal. What is the most important next step in the management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clomiphene induction."
+      },
+      {
+        "id": "b",
+        "text": "Dietary and weight reduction advice."
+      },
+      {
+        "id": "c",
+        "text": "Gonadotrophins induction."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopic ovarian drilling."
+      },
+      {
+        "id": "e",
+        "text": "Metformin."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr16q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "All of the following are essential to evaluate infertile couple EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Midluteal serum progesterone."
+      },
+      {
+        "id": "b",
+        "text": "Endometrial biopsy."
+      },
+      {
+        "id": "c",
+        "text": "Semen analysis."
+      },
+      {
+        "id": "d",
+        "text": "Hysterosalpingogram."
+      },
+      {
+        "id": "e",
+        "text": "FSH/ LH on day 2."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr16q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The first investigation to be done in a 26 years female patient with history of infertility, headache and white discharge from the breast is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endometrial biopsy."
+      },
+      {
+        "id": "b",
+        "text": "Serum FSH and LH."
+      },
+      {
+        "id": "c",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "d",
+        "text": "Serum prolactin."
+      },
+      {
+        "id": "e",
+        "text": "Hysterosalpingogram."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr16q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Best management for couple with primary infertility 3 years with normal semen analysis, patent tubes is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Folliculometry and scheduled intercourse."
+      },
+      {
+        "id": "b",
+        "text": "Adoption."
+      },
+      {
+        "id": "c",
+        "text": "ICSI."
+      },
+      {
+        "id": "d",
+        "text": "Intrauterine insemination."
+      },
+      {
+        "id": "e",
+        "text": "Reassurance."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr16q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The gold standard for the diagnosis of endometriosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Laparoscopy."
+      },
+      {
+        "id": "b",
+        "text": "Transvaginal ultrasound."
+      },
+      {
+        "id": "c",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "d",
+        "text": "Midluteal serum progesterone level."
+      },
+      {
+        "id": "e",
+        "text": "Hysterosalpingogram."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr16q029",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "PCO can be associated by all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inverted FSH/LH ratio."
+      },
+      {
+        "id": "b",
+        "text": "Elevated serum AMH."
+      },
+      {
+        "id": "c",
+        "text": "Reduced level of total and free testosterone."
+      },
+      {
+        "id": "d",
+        "text": "Increased insulin resistance."
+      },
+      {
+        "id": "e",
+        "text": "Reduced serum progesterone."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29
+  },
+  {
+    "id": "kasr16q030",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 22 years old female with history of 4 years primary infertility, suffers from recurrent attacks of fever, iliac fossa pain and offensive vaginal discharge, the cause of infertility is mostly:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ovarian factor."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal factor."
+      },
+      {
+        "id": "c",
+        "text": "Tubal factor."
+      },
+      {
+        "id": "d",
+        "text": "Uterine factor."
+      },
+      {
+        "id": "e",
+        "text": "Cervical factor."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30
+  },
+  {
+    "id": "kasr16q031",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Azoospermia is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Absent sperm count."
+      },
+      {
+        "id": "b",
+        "text": "Low sperm count."
+      },
+      {
+        "id": "c",
+        "text": "Abnormal sperm morphology."
+      },
+      {
+        "id": "d",
+        "text": "Absent semen deposition."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31
+  },
+  {
+    "id": "kasr16q032",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Hypothyroidism can affect fertility by causing:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blocked fallopian tubes."
+      },
+      {
+        "id": "b",
+        "text": "Anti-sperm antibodies."
+      },
+      {
+        "id": "c",
+        "text": "Thick cervical mucus."
+      },
+      {
+        "id": "d",
+        "text": "Ovulation problems."
+      },
+      {
+        "id": "e",
+        "text": "Endometriosis."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32
+  },
+  {
+    "id": "kasr16q033",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Drug of choice for induction of ovulation in IVF- ICSI protocols is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "GnRH antagonist."
+      },
+      {
+        "id": "b",
+        "text": "Androgen antagonist."
+      },
+      {
+        "id": "c",
+        "text": "GnRH agonist."
+      },
+      {
+        "id": "d",
+        "text": "Selective estrogen receptor modulator."
+      },
+      {
+        "id": "e",
+        "text": "Glucocorticoid."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 33
+  },
+  {
+    "id": "kasr16q034",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Tests to detect of ovulation include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Midluteal serum progesterone."
+      },
+      {
+        "id": "b",
+        "text": "Basal body temperature."
+      },
+      {
+        "id": "c",
+        "text": "Detection of LH surge in urine dipstick."
+      },
+      {
+        "id": "d",
+        "text": "Folliculometry."
+      },
+      {
+        "id": "e",
+        "text": "Postmenstrual endometrial biopsy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34
+  },
+  {
+    "id": "kasr16q035",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following is true about GnRH analogues:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Continuous administration stimulates follicular growth."
+      },
+      {
+        "id": "b",
+        "text": "Their long-term use causes osteoporosis."
+      },
+      {
+        "id": "c",
+        "text": "They are commonly used as a contraceptive method."
+      },
+      {
+        "id": "d",
+        "text": "They are commonly used for induction of ovulation."
+      },
+      {
+        "id": "e",
+        "text": "They are commonly used for treatment of PCO."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35
+  },
+  {
+    "id": "kasr16q036",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The peak secretion of progesterone occurs on:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1st day of cycle."
+      },
+      {
+        "id": "b",
+        "text": "7th day of cycle."
+      },
+      {
+        "id": "c",
+        "text": "14th day of cycle."
+      },
+      {
+        "id": "d",
+        "text": "21st day of cycle."
+      },
+      {
+        "id": "e",
+        "text": "27th day of cycle."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36
+  },
+  {
+    "id": "kasr16q037",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following hormone is elevated in PCO:",
+    "options": [
+      {
+        "id": "a",
+        "text": "17-OH progesterone."
+      },
+      {
+        "id": "b",
+        "text": "Follicular stimulating hormone."
+      },
+      {
+        "id": "c",
+        "text": "Luteinizing hormone."
+      },
+      {
+        "id": "d",
+        "text": "Thyroid stimulating hormone."
+      },
+      {
+        "id": "e",
+        "text": "Cortisone."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37
+  },
+  {
+    "id": "kasr16q038",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding ovarian hyperstimulation syndrome all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is a complication of IUI."
+      },
+      {
+        "id": "b",
+        "text": "Can cause pericardial effusion."
+      },
+      {
+        "id": "c",
+        "text": "Can cause renal failure."
+      },
+      {
+        "id": "d",
+        "text": "Can cause ARDS."
+      },
+      {
+        "id": "e",
+        "text": "Complication of induction of ovulation."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38
+  },
+  {
+    "id": "kasr16q039",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 30-year-old woman presents with primary infertility and dysmenorrhea. TVS shows a 6 cm endometrioma in the left ovary. Best initial management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "GnRH agonist for six months."
+      },
+      {
+        "id": "b",
+        "text": "IVF."
+      },
+      {
+        "id": "c",
+        "text": "IUI."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopic drainage of the endometrioma."
+      },
+      {
+        "id": "e",
+        "text": "Laparoscopic excision of the endometrioma."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39
+  },
+  {
+    "id": "kasr16q040",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "During the evaluation of infertility in a 25 years old female, a HSG showed Ashermann syndrome. The following symptom is expected in this patient:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oligomenorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Hypomenorrhea."
+      },
+      {
+        "id": "c",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "d",
+        "text": "Metrorrhagia."
+      },
+      {
+        "id": "e",
+        "text": "Leucorrhea."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40
+  },
+  {
+    "id": "kasr16q041",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "If you suspect luteal phase defect as a cause of infertility, endometrial biopsy should be done on which day of the menstrual cycles:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Day 3."
+      },
+      {
+        "id": "b",
+        "text": "Day 8."
+      },
+      {
+        "id": "c",
+        "text": "Day 14."
+      },
+      {
+        "id": "d",
+        "text": "Day 21."
+      },
+      {
+        "id": "e",
+        "text": "Day 26."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41
+  },
+  {
+    "id": "kasr16q042",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Which day of menstrual cycle is the best to perform HSG:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Day 2."
+      },
+      {
+        "id": "b",
+        "text": "Day 7."
+      },
+      {
+        "id": "c",
+        "text": "Day 14."
+      },
+      {
+        "id": "d",
+        "text": "Day 21."
+      },
+      {
+        "id": "e",
+        "text": "Day 26."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42
+  },
+  {
+    "id": "kasr16q043",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Which day of menstrual cycle is the best to perform serum progesterone:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Day 3."
+      },
+      {
+        "id": "b",
+        "text": "Day 8."
+      },
+      {
+        "id": "c",
+        "text": "Day 14."
+      },
+      {
+        "id": "d",
+        "text": "Day 21."
+      },
+      {
+        "id": "e",
+        "text": "Day 26."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43
+  },
+  {
+    "id": "kasr16q044",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Which is true concerning infertility?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A woman who has never been pregnant is considered secondary infertility."
+      },
+      {
+        "id": "b",
+        "text": "80-90% of married couples will get pregnant within 12 months of marriage."
+      },
+      {
+        "id": "c",
+        "text": "Male factor of infertility is not common."
+      },
+      {
+        "id": "d",
+        "text": "Premature ovarian failure is the commonest cause."
+      },
+      {
+        "id": "e",
+        "text": "Uterine septum is the commonest cause of female factor."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44
+  },
+  {
+    "id": "kasr16q045",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following is true about PCOS:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Commonest cause of ovarian factor of infertility."
+      },
+      {
+        "id": "b",
+        "text": "Those complaining of infertility are best managed by oral contraception."
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopic drilling is the best line of treatment for oligomenorrhea."
+      },
+      {
+        "id": "d",
+        "text": "Are less likely to develop diabetes mellitus."
+      },
+      {
+        "id": "e",
+        "text": "Hirsutism is unlikely."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45
+  },
+  {
+    "id": "kasr16q046",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 26-year-old lady presents with primary infertility for 1 year. She has irregular cycles, BMI 35, mild hirsutism and normal HSG and semen analysis. The next best management to help her get pregnant is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Perform laparoscopic drilling."
+      },
+      {
+        "id": "b",
+        "text": "Give oral contraception to regulate her cycle."
+      },
+      {
+        "id": "c",
+        "text": "Prescribe spironolactone for hirsutism."
+      },
+      {
+        "id": "d",
+        "text": "Lose weight and start induction of ovulation."
+      },
+      {
+        "id": "e",
+        "text": "Wait for another year for spontaneous pregnancy to occur."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46
+  },
+  {
+    "id": "kasr16q047",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 30-year-old lady presents with 3 years primary infertility. HSG shows bilateral proximal tubal block. What is the best management for her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Perform laparoscopy and hysteroscopy to confirm the tubal block."
+      },
+      {
+        "id": "b",
+        "text": "Start induction of ovulation after performing semen analysis."
+      },
+      {
+        "id": "c",
+        "text": "Repeat hysterogram to confirm diagnosis of tubal block."
+      },
+      {
+        "id": "d",
+        "text": "Offer her IUI."
+      },
+      {
+        "id": "e",
+        "text": "Offer IVF- ICSI."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47
+  },
+  {
+    "id": "kasr16q048",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding endometriosis, all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Commonly presents with infertility and pain."
+      },
+      {
+        "id": "b",
+        "text": "CA-125 can be elevated."
+      },
+      {
+        "id": "c",
+        "text": "Dyspareunia can be the chief complaint."
+      },
+      {
+        "id": "d",
+        "text": "Only presents after marriage."
+      },
+      {
+        "id": "e",
+        "text": "Can cause fallopian tube block."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48
+  },
+  {
+    "id": "kasr16q049",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Which of the following is true concerning endometriotic cysts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Does not present with pain."
+      },
+      {
+        "id": "b",
+        "text": "Usually diagnosed with MRI pelvis."
+      },
+      {
+        "id": "c",
+        "text": "Gives a ground-glass appearance in the ultrasound scan."
+      },
+      {
+        "id": "d",
+        "text": "Does not recur after excision."
+      },
+      {
+        "id": "e",
+        "text": "Rarely associated with infertility."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49
+  },
+  {
+    "id": "kasr16q050",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A patient with high FSH and LH levels and low AMH probably suffers from:",
+    "options": [
+      {
+        "id": "a",
+        "text": "PCOS."
+      },
+      {
+        "id": "b",
+        "text": "Endometriosis."
+      },
+      {
+        "id": "c",
+        "text": "Premature ovarian failure."
+      },
+      {
+        "id": "d",
+        "text": "Hypogonadotropic hypogonadism."
+      },
+      {
+        "id": "e",
+        "text": "Sheehan Syndrome."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50
+  },
+  {
+    "id": "kasr16q051",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Compared with clomiphene citrate, HMG have:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lower incidence of twin pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Lower incidence of ectopic pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Lower cost."
+      },
+      {
+        "id": "d",
+        "text": "Higher incidence of ovarian hyperstimulation (OHSS)."
+      },
+      {
+        "id": "e",
+        "text": "Lower incidence of abortion."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51
+  },
+  {
+    "id": "kasr16q052",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Which method is a reliable method for prevention of pregnancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rhythm method."
+      },
+      {
+        "id": "b",
+        "text": "Coitus interruptus."
+      },
+      {
+        "id": "c",
+        "text": "Postcoital douching."
+      },
+      {
+        "id": "d",
+        "text": "Prolonged breastfeeding."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52
+  },
+  {
+    "id": "kasr16q053",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Mechanisms of COCPs include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ovulation suppression."
+      },
+      {
+        "id": "b",
+        "text": "Enhanced ovarian androgen production."
+      },
+      {
+        "id": "c",
+        "text": "Altered cervical mucus."
+      },
+      {
+        "id": "d",
+        "text": "Altered endometrium."
+      },
+      {
+        "id": "e",
+        "text": "Altered tubal motility."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53
+  },
+  {
+    "id": "kasr16q054",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding injectable progesterone contraception, all of the following are true, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medroxyprogesterone acetate is the most commonly used."
+      },
+      {
+        "id": "b",
+        "text": "May cause irregular uterine bleeding."
+      },
+      {
+        "id": "c",
+        "text": "May cause amenorrhea."
+      },
+      {
+        "id": "d",
+        "text": "Should not be given to lactating mother."
+      },
+      {
+        "id": "e",
+        "text": "Does not carry a risk of venous thrombosis."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 54
+  },
+  {
+    "id": "kasr16q055",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 6 weeks pregnant woman presents with invisible IUD threads. Ultrasonography confirms a pulsating intra uterine pregnancy. The appropriate management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follow up."
+      },
+      {
+        "id": "b",
+        "text": "Induction of abortion."
+      },
+      {
+        "id": "c",
+        "text": "Hysteroscopic removal of the IUD."
+      },
+      {
+        "id": "d",
+        "text": "Antibiotics for the rest of pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Laparoscopic evaluation of the situation."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 55
+  },
+  {
+    "id": "kasr16q056",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Side effect of COCP include all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Break through bleeding."
+      },
+      {
+        "id": "b",
+        "text": "Dysmenorrhea."
+      },
+      {
+        "id": "c",
+        "text": "Nausea."
+      },
+      {
+        "id": "d",
+        "text": "Mastalgia."
+      },
+      {
+        "id": "e",
+        "text": "Chloasma."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 56
+  },
+  {
+    "id": "kasr16q057",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Expulsion of an intrauterine contraceptive device:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Occurs after the first three months in the majority of cases."
+      },
+      {
+        "id": "b",
+        "text": "Is more common among young women."
+      },
+      {
+        "id": "c",
+        "text": "Is more common in multiparous women."
+      },
+      {
+        "id": "d",
+        "text": "The first step in diagnosing is a pelvic X-ray."
+      },
+      {
+        "id": "e",
+        "text": "Is a contraindication to fitting a further device."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 57
+  },
+  {
+    "id": "kasr16q058",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Progesterone-containing IUCD (Mirena):",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is less effective than the copper IUCD."
+      },
+      {
+        "id": "b",
+        "text": "Leads to amenorrhea in 60% of women within 6 months of insertion."
+      },
+      {
+        "id": "c",
+        "text": "Requires a paracervical block for insertion."
+      },
+      {
+        "id": "d",
+        "text": "Is effective for five years."
+      },
+      {
+        "id": "e",
+        "text": "Is associated with a decreased risk of tubal pregnancy compared to a copper IUCD."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 58
+  },
+  {
+    "id": "kasr16q059",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 35-year-old woman comes requesting long-term reversible contraception. The method that can provide the longest protection is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contraceptive implant."
+      },
+      {
+        "id": "b",
+        "text": "Copper intrauterine device."
+      },
+      {
+        "id": "c",
+        "text": "Depo-provera injection."
+      },
+      {
+        "id": "d",
+        "text": "Levonorgestrel- IUS."
+      },
+      {
+        "id": "e",
+        "text": "Laparoscopic sterilization."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 59
+  },
+  {
+    "id": "kasr16q060",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following are contra-indications for the use IUCD, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nulligravida."
+      },
+      {
+        "id": "b",
+        "text": "Uterine subserous myoma."
+      },
+      {
+        "id": "c",
+        "text": "History of ectopic pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "History of PID."
+      },
+      {
+        "id": "e",
+        "text": "Septate uterus."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 60
+  },
+  {
+    "id": "kasr16q061",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "25 years old P1+0 is seeking for a method for contraception. She delivered by C.S 3months ago and she is nursing her baby with amenorrhea since delivery. She was planning to delay next pregnancy for 3 to 5 years. Most appropriate contraceptive method for this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lactation suppresses ovulation and no need for extra protection."
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine contraceptive device."
+      },
+      {
+        "id": "c",
+        "text": "Combined oral contraceptive pills."
+      },
+      {
+        "id": "d",
+        "text": "Minipills."
+      },
+      {
+        "id": "e",
+        "text": "Safe period."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 61
+  },
+  {
+    "id": "kasr16q062",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "40 years old, P2 +0, diabetic multipara presents for contraceptive advice. She had regular cycles but she is used to have more than average blood loss for about 7 days. Examination and TVS were normal. Most appropriate method of contraception for this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copper IUD."
+      },
+      {
+        "id": "b",
+        "text": "Progesterone medicated IUD."
+      },
+      {
+        "id": "c",
+        "text": "Oral contraceptive pills."
+      },
+      {
+        "id": "d",
+        "text": "Progesterone only pills."
+      },
+      {
+        "id": "e",
+        "text": "Safe period."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 62
+  },
+  {
+    "id": "kasr16q063",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 35 years old P1+0 is asking for a temporary method of birth control for few months till she decides her plan. She delivered by C.S 2months ago and she is nursing her baby with amenorrhea since delivery. Most appropriate contraceptive method is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "No need as long as she is lactating."
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine contraceptive device."
+      },
+      {
+        "id": "c",
+        "text": "Combined oral contraceptive pills."
+      },
+      {
+        "id": "d",
+        "text": "Progestogen only pills."
+      },
+      {
+        "id": "e",
+        "text": "Safe period."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 63
+  },
+  {
+    "id": "kasr16q064",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following is considered a contraindication to IUD:",
+    "options": [
+      {
+        "id": "a",
+        "text": "During lactation."
+      },
+      {
+        "id": "b",
+        "text": "Previous CS."
+      },
+      {
+        "id": "c",
+        "text": "Previous missed IUD threads."
+      },
+      {
+        "id": "d",
+        "text": "Previous ectopic pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Patients with scanty cycles."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 64
+  },
+  {
+    "id": "kasr16q065",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The commonest contraceptive method used in developing countries is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "IUCD"
+      },
+      {
+        "id": "b",
+        "text": "Monophasic combined pills."
+      },
+      {
+        "id": "c",
+        "text": "Biphasic combined pills."
+      },
+      {
+        "id": "d",
+        "text": "Progesterone only pills."
+      },
+      {
+        "id": "e",
+        "text": "Male condom."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 65
+  },
+  {
+    "id": "kasr16q066",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 35-year-old woman presents with inability to feel the threads of IUCD which was applied 2 years ago. Threads are not seen on speculum examination. All the following could be an etiology EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine perforation."
+      },
+      {
+        "id": "b",
+        "text": "IUCD expulsion."
+      },
+      {
+        "id": "c",
+        "text": "Pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Retraction of threads into cervical canal."
+      },
+      {
+        "id": "e",
+        "text": "Cervical atresia."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 66
+  },
+  {
+    "id": "kasr16q067",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding the previous case, most appropriate next step is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pelvic plain X-ray."
+      },
+      {
+        "id": "b",
+        "text": "Pregnancy test."
+      },
+      {
+        "id": "c",
+        "text": "Transvaginal ultrasound."
+      },
+      {
+        "id": "d",
+        "text": "Diagnostic laparoscopy."
+      },
+      {
+        "id": "e",
+        "text": "Office hysteroscopy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 67
+  },
+  {
+    "id": "kasr16q068",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "COCP increases the risk of all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ischemic stroke."
+      },
+      {
+        "id": "b",
+        "text": "Breast cancer."
+      },
+      {
+        "id": "c",
+        "text": "Ischemic coronary heart disease."
+      },
+      {
+        "id": "d",
+        "text": "Ovarian cancer"
+      },
+      {
+        "id": "e",
+        "text": "Transient elevation of liver enzymes."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 68
+  },
+  {
+    "id": "kasr16q069",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Side effects of oral contraceptive pills include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertension."
+      },
+      {
+        "id": "b",
+        "text": "Diabetes."
+      },
+      {
+        "id": "c",
+        "text": "Breakthrough bleeding."
+      },
+      {
+        "id": "d",
+        "text": "Amenorrhea after prolonged use."
+      },
+      {
+        "id": "e",
+        "text": "Menorrhagia."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 69
+  },
+  {
+    "id": "kasr16q070",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following is considered absolute contraindications to COCP:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Previous deep venous thrombosis."
+      },
+      {
+        "id": "b",
+        "text": "Previous C.S."
+      },
+      {
+        "id": "c",
+        "text": "Previous ectopic pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Previous acute PID."
+      },
+      {
+        "id": "e",
+        "text": "Patients with peptic ulcer."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 70
+  },
+  {
+    "id": "kasr16q071",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Non contraceptive benefits of COCP include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Can be used to delay menstruation."
+      },
+      {
+        "id": "b",
+        "text": "Treatment of dysfunctional uterine bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Treatment of 2ry dysmenorrhea."
+      },
+      {
+        "id": "d",
+        "text": "Less risk of non- neoplastic ovarian functional cyst."
+      },
+      {
+        "id": "e",
+        "text": "Less risk of pelvic inflammatory disease."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 71
+  },
+  {
+    "id": "kasr16q072",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 30-year-old multipara attended to the clinic 2 days after unprotected intercourse at day 8 of the cycle. She was worried that unplanned pregnancy may occur. How can you counsel this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No fear of pregnancy as she was still in the safe period."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal spermicidal gel should be applied immediately."
+      },
+      {
+        "id": "c",
+        "text": "Start daily oral combined contraceptive pills for 21 days."
+      },
+      {
+        "id": "d",
+        "text": "Urgent application of IUCD."
+      },
+      {
+        "id": "e",
+        "text": "Start depot medroxy progesterone acetate injection I.M and repeat every 12 weeks."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 72
+  },
+  {
+    "id": "kasr16q073",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 35-year-old woman presented with inability to feel the threads of IUCD which was applied 2 years ago. Threads were not seen on speculum examination. Pregnancy test was -ve and TVS revealed empty uterus. What is the next step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassurance and apply another one."
+      },
+      {
+        "id": "b",
+        "text": "Examination under anesthesia."
+      },
+      {
+        "id": "c",
+        "text": "Plain pelvic x ray."
+      },
+      {
+        "id": "d",
+        "text": "Hysteroscopic evaluation of uterine cavity."
+      },
+      {
+        "id": "e",
+        "text": "Laparoscopic evaluation."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 73
+  },
+  {
+    "id": "kasr16q074",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "COCP increase the risk of which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cerebrovascular accidents."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic inflammatory disease."
+      },
+      {
+        "id": "c",
+        "text": "Cancer cervix."
+      },
+      {
+        "id": "d",
+        "text": "Endometrial carcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Ovarian cancer."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 74
+  },
+  {
+    "id": "kasr16q075",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following is considered absolute contraindications to COCP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Superficial thrombophlebitis."
+      },
+      {
+        "id": "b",
+        "text": "Breast cancer."
+      },
+      {
+        "id": "c",
+        "text": "Age more than 35 years."
+      },
+      {
+        "id": "d",
+        "text": "Previous acute PID."
+      },
+      {
+        "id": "e",
+        "text": "Patients with peptic ulcer."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 75
+  },
+  {
+    "id": "kasr16q076",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 22-year-old woman presents for postnatal contraception 40 days after delivery. She is breastfeeding her baby. She and her partner are keen to space out child bearing by 2-3 years and requesting for the most reliable form of contraception. She admits to having difficulty in remembering to take contraceptive medication. Most appropriate option is;",
+    "options": [
+      {
+        "id": "a",
+        "text": "Combined contraceptive vaginal ring."
+      },
+      {
+        "id": "b",
+        "text": "Combined oral contraceptive pill."
+      },
+      {
+        "id": "c",
+        "text": "Condoms."
+      },
+      {
+        "id": "d",
+        "text": "Lactational amenorrhea."
+      },
+      {
+        "id": "e",
+        "text": "Progestogen only implant."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 76
+  },
+  {
+    "id": "kasr16q077",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 22-year-old woman presents for postnatal contraception 3 weeks after vaginal delivery. She is bottle feeding her baby. She and her partner are keen to space out child bearing by 1-2 years and wishing a reliable form of contraception. She has a history of irregular menstrual cycles and polycystic ovarian syndrome. Most appropriate option is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Combined oral contraceptive pill."
+      },
+      {
+        "id": "b",
+        "text": "Copper intrauterine device."
+      },
+      {
+        "id": "c",
+        "text": "Levonorgestrel-releasing intrauterine system (Mirena)."
+      },
+      {
+        "id": "d",
+        "text": "Progestogen only pill."
+      },
+      {
+        "id": "e",
+        "text": "Progestogen only injectable."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 77
+  },
+  {
+    "id": "kasr16q078",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding emergency contraception:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is teratogenic."
+      },
+      {
+        "id": "b",
+        "text": "It decreases the risk of ectopic pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "It is ineffective if it is taken 24 hours after unprotected sexual intercourse"
+      },
+      {
+        "id": "d",
+        "text": "Can be administrated as a single dose of 1.5 mg or 2 doses of 750ug 12 hours apart."
+      },
+      {
+        "id": "e",
+        "text": "Tablets could be taken orally or vaginally."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 78
+  },
+  {
+    "id": "kasr16q079",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 36 years old woman attends the family planning clinic as she wants to use combined oral contraceptive pills (COCP) for the next 3 years and she is asking about the risks of thromboembolism. When does she have the highest risk of venous thromboembolism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "After 5 years of use."
+      },
+      {
+        "id": "b",
+        "text": "After 4 years of use."
+      },
+      {
+        "id": "c",
+        "text": "After 3 years of use."
+      },
+      {
+        "id": "d",
+        "text": "In the second year of use."
+      },
+      {
+        "id": "e",
+        "text": "In the first year of use."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 79
+  },
+  {
+    "id": "kasr16q080",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The contraceptive injection, which lasts for 3 months, contains:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Depot medroxyprogesterone acetate."
+      },
+      {
+        "id": "b",
+        "text": "Ethinyl estradiol."
+      },
+      {
+        "id": "c",
+        "text": "Etonogestrel."
+      },
+      {
+        "id": "d",
+        "text": "Levonorgestrel."
+      },
+      {
+        "id": "e",
+        "text": "Norethindrone."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 80
+  },
+  {
+    "id": "kasr16q081",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following is associated with the use of progestogen-only pill contraceptive:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Causes reduced bone mineral density."
+      },
+      {
+        "id": "b",
+        "text": "Decreases the risk of breast cancer."
+      },
+      {
+        "id": "c",
+        "text": "Decreases the risk of functional ovarian cysts."
+      },
+      {
+        "id": "d",
+        "text": "Inhibits lactation."
+      },
+      {
+        "id": "e",
+        "text": "Menstrual irregularities."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 81
+  },
+  {
+    "id": "kasr16q082",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "26 years old woman requests emergency contraception (EC). She had unprotected intercourse 5 days ago. She is not currently using any contraception. The first day of her last period was 15 days. What emergency contraception option, if any, would you advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A copper bearing intrauterine device."
+      },
+      {
+        "id": "b",
+        "text": "A Mirena IUD."
+      },
+      {
+        "id": "c",
+        "text": "It is too late for emergency contraception."
+      },
+      {
+        "id": "d",
+        "text": "Levonorgestrel oral tablets."
+      },
+      {
+        "id": "e",
+        "text": "Progesterone only injectable."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 82
+  },
+  {
+    "id": "kasr16q083",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding levonorgestrel IUS, all the following are correct EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It reduces menstrual loss by an average of 90% after 3 months."
+      },
+      {
+        "id": "b",
+        "text": "Breakthrough bleeding is common post-insertion."
+      },
+      {
+        "id": "c",
+        "text": "It increases weight gain when used for contraceptive use."
+      },
+      {
+        "id": "d",
+        "text": "It can cause mood swings in some women."
+      },
+      {
+        "id": "e",
+        "text": "It can cause mastalgia in some women."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 83
+  },
+  {
+    "id": "kasr16q084",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding Copper IUCD, all the following are correct EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prevents implantation."
+      },
+      {
+        "id": "b",
+        "text": "Not contraindicated in women when breastfeeding."
+      },
+      {
+        "id": "c",
+        "text": "Increases menstrual blood loss by an average of 80%."
+      },
+      {
+        "id": "d",
+        "text": "It could be used after adhesiolysis in Ashermann syndrome to keep the uterine cavity open."
+      },
+      {
+        "id": "e",
+        "text": "Increases the risk of PID in the first 3 weeks post-insertion."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 84
+  },
+  {
+    "id": "kasr16q085",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Amenorrhea is often seen in women using:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copper IUD."
+      },
+      {
+        "id": "b",
+        "text": "Combined oral contraceptive pill."
+      },
+      {
+        "id": "c",
+        "text": "Depot medroxy progesterone acetate."
+      },
+      {
+        "id": "d",
+        "text": "Vaginal contraceptive ring."
+      },
+      {
+        "id": "e",
+        "text": "Contraceptive transdermal patch."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 85
+  },
+  {
+    "id": "kasr16q086",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following are contraindications to the use of copper IUD EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unexplained uterine bleeding."
+      },
+      {
+        "id": "b",
+        "text": "Suspected pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Current breast cancer."
+      },
+      {
+        "id": "d",
+        "text": "Uterine anomalies."
+      },
+      {
+        "id": "e",
+        "text": "Past history of pelvic infection."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 86
+  },
+  {
+    "id": "kasr16q087",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 24 years old woman had unprotected sexual intercourse 24 hours ago. Her last menstrual period was seven days ago. The following contraceptive options are appropriate for her:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give her 1.5 mg of levonorgestrel."
+      },
+      {
+        "id": "b",
+        "text": "Insertion of IUD."
+      },
+      {
+        "id": "c",
+        "text": "Perform a pregnancy test."
+      },
+      {
+        "id": "d",
+        "text": "Reassurance that she may not be ovulating."
+      },
+      {
+        "id": "e",
+        "text": "Start combined oral contraceptive pill."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 87
+  },
+  {
+    "id": "kasr16q088",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding COCPs; their primary mechanism of action is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical mucus changes."
+      },
+      {
+        "id": "b",
+        "text": "Prevents implantation."
+      },
+      {
+        "id": "c",
+        "text": "Prevents ovulation."
+      },
+      {
+        "id": "d",
+        "text": "Spermicidal."
+      },
+      {
+        "id": "e",
+        "text": "Decrease sperm motility."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 88
+  },
+  {
+    "id": "kasr16q089",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding copper IUD; their primary mechanism of action is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical mucus changes."
+      },
+      {
+        "id": "b",
+        "text": "Prevents implantation"
+      },
+      {
+        "id": "c",
+        "text": "Prevents ovulation"
+      },
+      {
+        "id": "d",
+        "text": "Spermicidal."
+      },
+      {
+        "id": "e",
+        "text": "Decrease sperm motility."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 89
+  },
+  {
+    "id": "kasr16q090",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following are absolute contra-indications to the use of COCP:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prosthetic heart valves."
+      },
+      {
+        "id": "b",
+        "text": "Sickle cell disease."
+      },
+      {
+        "id": "c",
+        "text": "Active liver disease."
+      },
+      {
+        "id": "d",
+        "text": "Age under 18 years."
+      },
+      {
+        "id": "e",
+        "text": "Bronchial asthma."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 90
+  },
+  {
+    "id": "kasr16q091",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The progesterone-only oral contraceptive pill:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is taken for 21 days with a 7 day break each month."
+      },
+      {
+        "id": "b",
+        "text": "Suppresses ovulation in all patients."
+      },
+      {
+        "id": "c",
+        "text": "Efficacy is increased in over-weight women."
+      },
+      {
+        "id": "d",
+        "text": "Efficacy increases with increasing age of user."
+      },
+      {
+        "id": "e",
+        "text": "Spermicidal."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 91
+  },
+  {
+    "id": "kasr16q092",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 58-year-old G2P2 patient presents with severe vulvar pruritus. She is 10 years postmenopausal. Her examination is consistent with atrophic vulvitis. The most effective treatment for her is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Antihistamines"
+      },
+      {
+        "id": "b",
+        "text": "Hydrocortisone"
+      },
+      {
+        "id": "c",
+        "text": "Alcohol injections"
+      },
+      {
+        "id": "d",
+        "text": "Tranquilizers"
+      },
+      {
+        "id": "e",
+        "text": "Topical estrogen therapy"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 92
+  },
+  {
+    "id": "kasr16q093",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 20 years old nulligravida, presented by a swelling in the posterior wall of labia majora. What is your 1st differential diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endometriotic cyst."
+      },
+      {
+        "id": "b",
+        "text": "Sebaceous cyst."
+      },
+      {
+        "id": "c",
+        "text": "Inclusion dermoid cyst."
+      },
+      {
+        "id": "d",
+        "text": "Gartner cyst."
+      },
+      {
+        "id": "e",
+        "text": "Bartholin cyst."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 93
+  },
+  {
+    "id": "kasr16q094",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 35 years old lady presented with a painful swelling in the post part of the labium majus. By examination, there was a tense tender cyst surrounded by a vulval swelling, redness and edema. This swelling is mostly:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Varicose vein swelling."
+      },
+      {
+        "id": "b",
+        "text": "Bartholin cyst."
+      },
+      {
+        "id": "c",
+        "text": "Hydrocele of canal of Nuck."
+      },
+      {
+        "id": "d",
+        "text": "Endometrioma."
+      },
+      {
+        "id": "e",
+        "text": "Bartholin abscess."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 94
+  },
+  {
+    "id": "kasr16q095",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 26 years old newly married female attended with her husband due to severe dyspareunia since their wedding. All of the following can contribute to this condition EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tough rigid hymen."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic endometriosis."
+      },
+      {
+        "id": "c",
+        "text": "Hydatid cyst of Morgagni."
+      },
+      {
+        "id": "d",
+        "text": "Longitudinal vaginal septum."
+      },
+      {
+        "id": "e",
+        "text": "Vaginismus."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 95
+  },
+  {
+    "id": "kasr16q096",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Bartholin cyst:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Should always be excised to prevent recurrence."
+      },
+      {
+        "id": "b",
+        "text": "Are situated on the inner side of the anterior end of the labium majora."
+      },
+      {
+        "id": "c",
+        "text": "May become infected by gonorrhoea."
+      },
+      {
+        "id": "d",
+        "text": "Usually develops bilaterally."
+      },
+      {
+        "id": "e",
+        "text": "May be easily confused with hidradenoma."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 96
+  },
+  {
+    "id": "kasr16q097",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "20-year-old patient complains of painful vulvar ulcers present for 3 days. Examination reveals three tender, punched-out lesions with a yellow exudate but no induration. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chancroid"
+      },
+      {
+        "id": "b",
+        "text": "Granuloma inguinale"
+      },
+      {
+        "id": "c",
+        "text": "Herpes"
+      },
+      {
+        "id": "d",
+        "text": "Lymphogranuloma venereum"
+      },
+      {
+        "id": "e",
+        "text": "Syphilis"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 97
+  },
+  {
+    "id": "kasr16q098",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 63-year-old patient is seen for routine examination. An excoriated 2-cm lesion is found on her left labium majus, which has been present for at least 3 months. Next best step in the management of this patient:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prescribe hydrocortisone cream."
+      },
+      {
+        "id": "b",
+        "text": "Schedule colposcopy."
+      },
+      {
+        "id": "c",
+        "text": "Perform excisional biopsy."
+      },
+      {
+        "id": "d",
+        "text": "Prescribe Borik's solution soaks."
+      },
+      {
+        "id": "e",
+        "text": "Paint the area with toluidine blue stain."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 98
+  },
+  {
+    "id": "kasr16q099",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "An 88 year old medically unfit patient is brought by her daughter with worsening pelvic pain. Examination reveals uterine procidentia. Most appropriate intervention:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Colpocleisis."
+      },
+      {
+        "id": "b",
+        "text": "Abdominal Sacro colpopexy."
+      },
+      {
+        "id": "c",
+        "text": "Sacrospinous ligament suspension."
+      },
+      {
+        "id": "d",
+        "text": "Total vaginal hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Ring pessary."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 99
+  },
+  {
+    "id": "kasr16q100",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Vault prolapse can be treated by the following abdominal operation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Burch colpo-suspension."
+      },
+      {
+        "id": "b",
+        "text": "Sacrospinous fixation."
+      },
+      {
+        "id": "c",
+        "text": "Manchester (Fothergill's operation)."
+      },
+      {
+        "id": "d",
+        "text": "Sacro-colpopexy."
+      },
+      {
+        "id": "e",
+        "text": "Le Fort's operation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 100
+  },
+  {
+    "id": "kasr16q101",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 45 years multipara, presented with a mass protruding from the vulva on straining and lack of sexual satisfaction. Examination revealed a descent of posterior vaginal wall with deficient perineum. Cervix was felt at level of ischial spines. What is the most suitable treatment for her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pelvic floor exercise."
+      },
+      {
+        "id": "b",
+        "text": "Posterior colpo-perineorrhaphy."
+      },
+      {
+        "id": "c",
+        "text": "Classical repair."
+      },
+      {
+        "id": "d",
+        "text": "Colposacropexy."
+      },
+      {
+        "id": "e",
+        "text": "Manchester (Fothergill's) operation."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 101
+  },
+  {
+    "id": "kasr16q102",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 50 years patient had undergone a vaginal hysterectomy 3 months ago for a complete uterine prolapse. Since the operation she complains of involuntary continuous urine leakage although she feels normal desire of micturition. What is the provisional cause for this incontinence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Severe cystitis following surgery."
+      },
+      {
+        "id": "b",
+        "text": "Detrusor instability following surgical manipulations."
+      },
+      {
+        "id": "c",
+        "text": "Untreated stress incontinence."
+      },
+      {
+        "id": "d",
+        "text": "Vesico- vaginal fistula."
+      },
+      {
+        "id": "e",
+        "text": "Uretro-vaginal fistula."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 102
+  },
+  {
+    "id": "kasr16q103",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The most common risk factor for pelvic organ prolapse is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Congenital pelvic floor weakness."
+      },
+      {
+        "id": "b",
+        "text": "Menopausal atrophy."
+      },
+      {
+        "id": "c",
+        "text": "Iatrogenic weakness following improperly formed hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "Old complete perineal tear."
+      },
+      {
+        "id": "e",
+        "text": "Short interval successive deliveries."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 103
+  },
+  {
+    "id": "kasr16q104",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 45 years multipara, presented with a mass protruding from the vulva on straining. This was associated with some urinary frequency and lack of sexual satisfaction. Examination revealed a descent of both anterior and posterior vaginal wall with deficient perineum. Cervix was felt at level of ischial spines. What is the most suitable treatment for her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pelvic floor exercise."
+      },
+      {
+        "id": "b",
+        "text": "Posterior colpo-perineorrhaphy."
+      },
+      {
+        "id": "c",
+        "text": "Classical repair."
+      },
+      {
+        "id": "d",
+        "text": "Colposacropexy."
+      },
+      {
+        "id": "e",
+        "text": "Vaginal hysterectomy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 104
+  },
+  {
+    "id": "kasr16q105",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 20-year nulliparous woman, presented with complete extrusion of the uterus outside the vulva is best treated by which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pessary treatment."
+      },
+      {
+        "id": "b",
+        "text": "Classical repair."
+      },
+      {
+        "id": "c",
+        "text": "Manchester operation."
+      },
+      {
+        "id": "d",
+        "text": "Abdominal sacro-colpopexy."
+      },
+      {
+        "id": "e",
+        "text": "Vaginal hysterectomy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 105
+  },
+  {
+    "id": "kasr16q106",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "All of the following are supports of the uterus EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mackenrodt's ligaments."
+      },
+      {
+        "id": "b",
+        "text": "Uterosacral ligaments."
+      },
+      {
+        "id": "c",
+        "text": "Broad ligament."
+      },
+      {
+        "id": "d",
+        "text": "Pubocervical fascia."
+      },
+      {
+        "id": "e",
+        "text": "Rectovaginal fascia."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 106
+  },
+  {
+    "id": "kasr16q107",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 40 years old multiparous woman complains of involuntary loss of urine associated with coughing. The history is most suggestive of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fistula."
+      },
+      {
+        "id": "b",
+        "text": "Stress incontinence."
+      },
+      {
+        "id": "c",
+        "text": "Urge incontinence."
+      },
+      {
+        "id": "d",
+        "text": "Urethral diverticulum."
+      },
+      {
+        "id": "e",
+        "text": "Urinary tract infection."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 107
+  },
+  {
+    "id": "kasr16q108",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "An 88-year-old female presents with a prolapsed uterus. She has difficulty urinating and defecating. She has a history of heart failure and chronic obstruction pulmonary disease. On examination, she has a palpable reducible mass in the vagina. Most appropriate management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pessary."
+      },
+      {
+        "id": "b",
+        "text": "Kegel exercises (Pelvic floor strengthening exercises)."
+      },
+      {
+        "id": "c",
+        "text": "Topical application of estrogen."
+      },
+      {
+        "id": "d",
+        "text": "Vaginal hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Sacrocolpopexy."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 108
+  },
+  {
+    "id": "kasr16q109",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "An operation to lift the bladder neck where permanent stitches are placed near the neck of the bladder and fixed to the back of the pubic bone:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vaginopexy."
+      },
+      {
+        "id": "b",
+        "text": "Obturator tape."
+      },
+      {
+        "id": "c",
+        "text": "Tension free vaginal tape."
+      },
+      {
+        "id": "d",
+        "text": "Colposuspension operation."
+      },
+      {
+        "id": "e",
+        "text": "Burch Colposuspension."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 109
+  },
+  {
+    "id": "kasr16q110",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A prolapse of the pouch of Douglas bulging into the posterior vaginal wall just behind the uterus, producing a gurgling sensation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rectocele."
+      },
+      {
+        "id": "b",
+        "text": "Urethrocele."
+      },
+      {
+        "id": "c",
+        "text": "Colpocele."
+      },
+      {
+        "id": "d",
+        "text": "Enterocele."
+      },
+      {
+        "id": "e",
+        "text": "Cystocele."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 110
+  },
+  {
+    "id": "kasr16q111",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Pelvic organ support is maintained by levator ani which is composed of all EXCEPT?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Puborectalis."
+      },
+      {
+        "id": "b",
+        "text": "Iliococcygeus."
+      },
+      {
+        "id": "c",
+        "text": "Pubococcygeus."
+      },
+      {
+        "id": "d",
+        "text": "Ischiococcygeus."
+      },
+      {
+        "id": "e",
+        "text": "Obturator internus."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 111
+  },
+  {
+    "id": "kasr16q112",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The symptom that is reliably associated with prolapse & usually worsens as prolapse progresses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pelvic pain."
+      },
+      {
+        "id": "b",
+        "text": "Constipation."
+      },
+      {
+        "id": "c",
+        "text": "Anal incontinence."
+      },
+      {
+        "id": "d",
+        "text": "Urinary incontinence."
+      },
+      {
+        "id": "e",
+        "text": "Sensation of pelvic heaviness."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 112
+  },
+  {
+    "id": "kasr16q113",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The most common cause of rectovaginal fistula is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obstetrical."
+      },
+      {
+        "id": "b",
+        "text": "Irradiation of the pelvis."
+      },
+      {
+        "id": "c",
+        "text": "Carcinoma."
+      },
+      {
+        "id": "d",
+        "text": "Crohn's disease."
+      },
+      {
+        "id": "e",
+        "text": "Endometriosis."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 113
+  },
+  {
+    "id": "kasr16q114",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A patient sustained a perineal laceration during delivery, it involved vagina, perineal skin and perineal muscles including external anal sphincter but rectal mucosa is still intact. This laceration is classified as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1st degree perineal tear."
+      },
+      {
+        "id": "b",
+        "text": "2nd degree perineal tear."
+      },
+      {
+        "id": "c",
+        "text": "3rd degree perineal tear."
+      },
+      {
+        "id": "d",
+        "text": "4th degree perineal tear."
+      },
+      {
+        "id": "e",
+        "text": "Just incomplete perineal tear."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 114
+  },
+  {
+    "id": "kasr16q115",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Which degree of perineal tear during labor that involves vaginal mucosa, perineal skin and transverse perineal muscles?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1st degree perineal tear."
+      },
+      {
+        "id": "b",
+        "text": "2nd degree perineal tear."
+      },
+      {
+        "id": "c",
+        "text": "3rd degree perineal tear."
+      },
+      {
+        "id": "d",
+        "text": "4th degree perineal tear."
+      },
+      {
+        "id": "e",
+        "text": "Hidden perineal tear."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 115
+  },
+  {
+    "id": "kasr16q116",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "True incontinence occurs in all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vesicovaginal fistula."
+      },
+      {
+        "id": "b",
+        "text": "Vesicocervical fistula."
+      },
+      {
+        "id": "c",
+        "text": "Bilateral ureterovaginal fistula."
+      },
+      {
+        "id": "d",
+        "text": "Unilateral ureterovaginal fistula."
+      },
+      {
+        "id": "e",
+        "text": "Urethrovaginal fistula."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 116
+  },
+  {
+    "id": "kasr16q117",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The following is a normal parameter in cystometry:",
+    "options": [
+      {
+        "id": "a",
+        "text": "First desire to void is at 80 ml."
+      },
+      {
+        "id": "b",
+        "text": "Bladder capacity 300 ml."
+      },
+      {
+        "id": "c",
+        "text": "Detrusor pressure during filling is < 15 cm H2O."
+      },
+      {
+        "id": "d",
+        "text": "Presence of detrusor contractions."
+      },
+      {
+        "id": "e",
+        "text": "Residual volume 100 ml."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 117
+  },
+  {
+    "id": "kasr16q118",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "The commonest cause of stress incontinence is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Constipation."
+      },
+      {
+        "id": "b",
+        "text": "Raised intra-abdominal pressure."
+      },
+      {
+        "id": "c",
+        "text": "Congenital weakness of sphincter."
+      },
+      {
+        "id": "d",
+        "text": "Repeated childbirth trauma."
+      },
+      {
+        "id": "e",
+        "text": "Estrogen deficiency."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 118
+  },
+  {
+    "id": "kasr16q119",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Concerning overactive bladder syndrome:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Usually occurs due to bladder neck surgery."
+      },
+      {
+        "id": "b",
+        "text": "A pressure rises during filling of 5-15 Cm H2O."
+      },
+      {
+        "id": "c",
+        "text": "Always asymptomatic."
+      },
+      {
+        "id": "d",
+        "text": "Implies a neurological disorder in all cases."
+      },
+      {
+        "id": "e",
+        "text": "Cystometry is abnormal while urethral pressure profile is normal."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 119
+  },
+  {
+    "id": "kasr16q120",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding vesicovaginal fistula:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Usually presents with stress incontinence of urine."
+      },
+      {
+        "id": "b",
+        "text": "Present with true urinary incontinence which may be complete or incomplete."
+      },
+      {
+        "id": "c",
+        "text": "Is more often due to ventouse delivery than forceps, due to the vaginal wall being caught within the cup."
+      },
+      {
+        "id": "d",
+        "text": "Cannot be repaired vaginally."
+      },
+      {
+        "id": "e",
+        "text": "Usually heal spontaneously without any management."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 120
+  },
+  {
+    "id": "kasr16q121",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 50 years patient had undergone a vaginal hysterectomy 3 months ago for a complete uterine prolapse. Since the operation she complains of continuous urine leakage and does not feel bladder filling. What is the provisional cause for this incontinence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Severe cystitis following surgery."
+      },
+      {
+        "id": "b",
+        "text": "Detrusor instability following surgical manipulations."
+      },
+      {
+        "id": "c",
+        "text": "Untreated stress incontinence."
+      },
+      {
+        "id": "d",
+        "text": "Vesico- vaginal fistula."
+      },
+      {
+        "id": "e",
+        "text": "Uretro-vaginal fistula."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 121
+  },
+  {
+    "id": "kasr16q122",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "Regarding parameters of normal bladder functions on cystometry:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Detrusor pressure filling <30cm H2O."
+      },
+      {
+        "id": "b",
+        "text": "Presence of detrusor contractions during filling."
+      },
+      {
+        "id": "c",
+        "text": "1st desire to void at 400 ml."
+      },
+      {
+        "id": "d",
+        "text": "No leakage during cough."
+      },
+      {
+        "id": "e",
+        "text": "Residual urine <100ml."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 122
+  },
+  {
+    "id": "kasr16q123",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "General Gynecology",
+    "subtopic": "General Gynecology",
+    "question": "A 55 years old woman had undergone vaginal hysterectomy for a 2nd degree uterine prolapse 1 year ago. Three months after the surgery she developed frequency of micturition and involuntary of urine when having a desire of micturition before going to W.C. Urine analysis was done repeatedly to her and showed normal values. What is your provisional diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vesico-vaginal fistula."
+      },
+      {
+        "id": "b",
+        "text": "Uretro-vaginal fistula."
+      },
+      {
+        "id": "c",
+        "text": "Severe cystitis."
+      },
+      {
+        "id": "d",
+        "text": "Overactive bladder."
+      },
+      {
+        "id": "e",
+        "text": "Genuine stress incontinence."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "General Gynecology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 123
+  },
+  {
+    "id": "kasr17q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Fibroid uterus may present with all of the following EXCEPT?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amenorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic mass."
+      },
+      {
+        "id": "c",
+        "text": "Infertility."
+      },
+      {
+        "id": "d",
+        "text": "Polymennorhoea."
+      },
+      {
+        "id": "e",
+        "text": "Abdominal pain."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr17q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following are risk factors to developing uterine myomata EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low parity."
+      },
+      {
+        "id": "b",
+        "text": "Late menarche."
+      },
+      {
+        "id": "c",
+        "text": "Afro-American race."
+      },
+      {
+        "id": "d",
+        "text": "Positive family history of the disease."
+      },
+      {
+        "id": "e",
+        "text": "Associated endometriosis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr17q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The most common site of uterine myoma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subserous."
+      },
+      {
+        "id": "b",
+        "text": "Interstitial."
+      },
+      {
+        "id": "c",
+        "text": "Submucous."
+      },
+      {
+        "id": "d",
+        "text": "Cornual."
+      },
+      {
+        "id": "e",
+        "text": "Cervical."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr17q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding red degeneration of fibroid, all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Usually occurs during pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "The main-pathology is ischemia of part of the tumor."
+      },
+      {
+        "id": "c",
+        "text": "Abdominal pain and vomiting are common symptoms."
+      },
+      {
+        "id": "d",
+        "text": "Surgical treatment is the main line of management."
+      },
+      {
+        "id": "e",
+        "text": "May lead to preterm labor."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr17q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All the following might be a complication of fibroid EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anemia."
+      },
+      {
+        "id": "b",
+        "text": "Polycythemia."
+      },
+      {
+        "id": "c",
+        "text": "Endometrial carcinoma."
+      },
+      {
+        "id": "d",
+        "text": "Obstructed labor."
+      },
+      {
+        "id": "e",
+        "text": "Inversion of the uterus."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr17q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following are possible complications of fibroid with pregnancy EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fibroid necrosis and degeneration."
+      },
+      {
+        "id": "b",
+        "text": "Fetal malpresentation."
+      },
+      {
+        "id": "c",
+        "text": "Progression to leiomyosarcoma."
+      },
+      {
+        "id": "d",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "e",
+        "text": "Uterine atony."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr17q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is NOT a common clinical presentation of uterine fibroids:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Infertility."
+      },
+      {
+        "id": "b",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "Ureteral obstruction."
+      },
+      {
+        "id": "d",
+        "text": "Pelvic pain."
+      },
+      {
+        "id": "e",
+        "text": "Recurrent abortion."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr17q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is true regarding methods of detection of fibroid:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Submucous fibroid can be detected by laparoscopy."
+      },
+      {
+        "id": "b",
+        "text": "Subserous fibroids cannot be detected by ultrasound."
+      },
+      {
+        "id": "c",
+        "text": "Interstitial myoma are detected by hysteroscopy."
+      },
+      {
+        "id": "d",
+        "text": "Fibroid is never detected by x ray."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr17q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All the following is true regarding cervical fibroid, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "May cause ureteric colic or retention of urine."
+      },
+      {
+        "id": "b",
+        "text": "Menorrhagia is the main symptom."
+      },
+      {
+        "id": "c",
+        "text": "May cause infertility."
+      },
+      {
+        "id": "d",
+        "text": "IVP is essential before surgical removal."
+      },
+      {
+        "id": "e",
+        "text": "Abdominal myomectomy is difficult."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr17q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is true regarding uterine fibroids:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Associated with theca lutein cyst of the ovary in 20% of cases."
+      },
+      {
+        "id": "b",
+        "text": "Associated with pyosalpinx in 80% of cases."
+      },
+      {
+        "id": "c",
+        "text": "Consent for hysterectomy should be taken before abdominal myomectomy."
+      },
+      {
+        "id": "d",
+        "text": "Myomectomy is best carried post-menopausal."
+      },
+      {
+        "id": "e",
+        "text": "The risk of recurrent fibroid is 50%."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr17q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Fibroids in pregnancy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "May cause obstructed labor."
+      },
+      {
+        "id": "b",
+        "text": "Should be removed by myomectomy during pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Should be removed by myomectomy at Cesarean section."
+      },
+      {
+        "id": "d",
+        "text": "Increase in size markedly after delivery."
+      },
+      {
+        "id": "e",
+        "text": "Never causes abdominal pain during pregnancy."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr17q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All of the following is true regarding uterine leiomyomata EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The commonest benign tumor of the female genital tract."
+      },
+      {
+        "id": "b",
+        "text": "May be very small or reach large size."
+      },
+      {
+        "id": "c",
+        "text": "May be asymptomatic or produce a variety of gynecological symptoms."
+      },
+      {
+        "id": "d",
+        "text": "May be are of a high malignant potential."
+      },
+      {
+        "id": "e",
+        "text": "Seen more frequently in Afro-American races."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr17q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Red degeneration of myomata is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A state of incomplete necrosis that results from thrombosis of capsular vessels."
+      },
+      {
+        "id": "b",
+        "text": "Patients present with acute pelvic pain & mild pyrexia."
+      },
+      {
+        "id": "c",
+        "text": "Is seen in pregnant women."
+      },
+      {
+        "id": "d",
+        "text": "Management is essentially conservative."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr17q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 30-year-old nulliparous complains of menorrhagia. On examination her uterus is enlarged, regular and non-tender. Her hemoglobin is 9 gm%. Most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subserous uterine fibroid."
+      },
+      {
+        "id": "b",
+        "text": "Interstitial uterine fibroid."
+      },
+      {
+        "id": "c",
+        "text": "Submucous uterine fibroid."
+      },
+      {
+        "id": "d",
+        "text": "Cervical fibroid."
+      },
+      {
+        "id": "e",
+        "text": "Adenomyosis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr17q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 50 years old P1+2, presented with heavy menstrual flow for 1 year. TVS revealed a submucous fibroid 4 cm filling the uterine cavity. Best treatment is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medical treatment with LHRH analogue."
+      },
+      {
+        "id": "b",
+        "text": "Medical treatment with gestagens."
+      },
+      {
+        "id": "c",
+        "text": "Myomectomy."
+      },
+      {
+        "id": "d",
+        "text": "Hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Insertion of hormone releasing IUCD."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr17q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 45-year-old patient with uterine leiomyomata found on pelvic examination, complains of metrorrhagia. Ultrasound confirmed the presence of 5cm interstitial myoma and endometrial thickness of 13mm. Best next step in the management of this patient:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Myomectomy."
+      },
+      {
+        "id": "b",
+        "text": "Hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "d",
+        "text": "Endometrial biopsy."
+      },
+      {
+        "id": "e",
+        "text": "Hysterosalpingography."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr17q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The first line of therapy for red degeneration of fibroid during pregnancy is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "GnRH analogues."
+      },
+      {
+        "id": "b",
+        "text": "Antibiotics."
+      },
+      {
+        "id": "c",
+        "text": "Analgesics."
+      },
+      {
+        "id": "d",
+        "text": "Immediate pregnancy termination."
+      },
+      {
+        "id": "e",
+        "text": "Immediate myomectomy without termination of pregnancy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr17q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is the commonest symptom of myomas:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dyspareunia."
+      },
+      {
+        "id": "b",
+        "text": "Pain."
+      },
+      {
+        "id": "c",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "d",
+        "text": "Infertility."
+      },
+      {
+        "id": "e",
+        "text": "Pressure symptoms."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr17q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The least common complication of fibroid is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Calcification."
+      },
+      {
+        "id": "b",
+        "text": "Red degeneration."
+      },
+      {
+        "id": "c",
+        "text": "Hyaline change."
+      },
+      {
+        "id": "d",
+        "text": "Malignancy."
+      },
+      {
+        "id": "e",
+        "text": "Necrosis of a fibroid polyp."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr17q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "What is the most common presentation of myoma:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "b",
+        "text": "Metrorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "Pelvic pain."
+      },
+      {
+        "id": "d",
+        "text": "Infertility."
+      },
+      {
+        "id": "e",
+        "text": "Asymptomatic."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr17q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Indications to interfere in asymptomatic myoma include one of the following:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine size reached 10 weeks size."
+      },
+      {
+        "id": "b",
+        "text": "Intramural fibroid of 2 cm."
+      },
+      {
+        "id": "c",
+        "text": "Non pedunculated subserous myoma."
+      },
+      {
+        "id": "d",
+        "text": "Large Broad ligament fibroid."
+      },
+      {
+        "id": "e",
+        "text": "Fibroid with hyaline degeneration."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr17q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 30 years old P1+2, presented by heavy menstrual flow for 1 year. Trans-vaginal ultrasound revealed a sub mucus fibroid 4 cm filling the uterine cavity. What is the best treatment option with best chance to preserve fertility?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medical treatment with LHRH analogue."
+      },
+      {
+        "id": "b",
+        "text": "Medical treatment by progestagens."
+      },
+      {
+        "id": "c",
+        "text": "Open abdominal myomectomy."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopic myomectomy."
+      },
+      {
+        "id": "e",
+        "text": "Hysteroscopic myomectomy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr17q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "An infertile 30 years old woman suffers from menorrhagia with pelvic pain. U/S revealed a pedunculated submucous 3cm myoma. Best treatment for her:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conservative, hoping spontaneous pregnancy to occur."
+      },
+      {
+        "id": "b",
+        "text": "Abdominal myomectomy."
+      },
+      {
+        "id": "c",
+        "text": "Hormonal treatment by progestins."
+      },
+      {
+        "id": "d",
+        "text": "Hysteroscopic myomectomy."
+      },
+      {
+        "id": "e",
+        "text": "Medical treatment by non-steroidal anti-inflammatory drugs."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr17q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "What is the incidence of sarcomatous degeneration in a uterine leiomyoma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Less than 1%."
+      },
+      {
+        "id": "b",
+        "text": "About 3%."
+      },
+      {
+        "id": "c",
+        "text": "Ranges from 5 to 10%."
+      },
+      {
+        "id": "d",
+        "text": "About 15%."
+      },
+      {
+        "id": "e",
+        "text": "About 30%."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr17q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 35 years multiparous woman discovered accidently that she has an intramural myoma 3 cm. The proper management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Total abdominal hysterectomy with ovarian preservation."
+      },
+      {
+        "id": "b",
+        "text": "Total abdominal hysterectomy with bilateral salpingo oophorectomy."
+      },
+      {
+        "id": "c",
+        "text": "Conservative management."
+      },
+      {
+        "id": "d",
+        "text": "Myomectomy."
+      },
+      {
+        "id": "e",
+        "text": "Uterine artery embolization."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr17q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 32 years old woman, 3rdG P2 of African-American origin, presents to labor ward at 32 weeks gestation with severe constant left sided abdominal pain. This is a singleton pregnancy. On examination: Symphyso-fundal height is 36 cm. Her uterus is soft but irregular, with marked tenderness over left side of the uterus. Maternal pulse is 114 bpm, BP is 119/62 and Temp is 37 C. Fetal heart is 146 bpm. Urine analysis is negative. Most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choriocarcinoma."
+      },
+      {
+        "id": "b",
+        "text": "Abdominal ectopic pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Red degeneration in fibroid."
+      },
+      {
+        "id": "d",
+        "text": "Polyhydramnios."
+      },
+      {
+        "id": "e",
+        "text": "Complicated ovarian cyst."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr17q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 37-year-old nulliparous woman is admitted with acute urine retention, fever and dysuria. She has regular heavy periods lasting for 7 days every month. Ultrasound shows a 15-cm cervical fibroid. What is the initial best management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate abdominal myomectomy."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Total abdominal hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "Catheterization and antibiotics."
+      },
+      {
+        "id": "e",
+        "text": "Uterine artery embolization."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr17q029",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The gold standard investigation for uterine leiomyomata is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "MRI."
+      },
+      {
+        "id": "b",
+        "text": "IVP."
+      },
+      {
+        "id": "c",
+        "text": "US."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopy."
+      },
+      {
+        "id": "e",
+        "text": "Hysteroscopy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29
+  },
+  {
+    "id": "kasr17q030",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The commonest change in fibroid during child-bearing period is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atrophy."
+      },
+      {
+        "id": "b",
+        "text": "Cystic degeneration."
+      },
+      {
+        "id": "c",
+        "text": "Hyaline degeneration."
+      },
+      {
+        "id": "d",
+        "text": "Fatty degeneration."
+      },
+      {
+        "id": "e",
+        "text": "Calcification."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30
+  },
+  {
+    "id": "kasr17q031",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 65-year-old woman is noted to have suspected uterine fibroids on physical examination. Over the course of 1 year, she is noted to have a progressive abdominal enlargement of her uterus from 12 weeks size to 20 weeks size. Best management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Continued careful observation."
+      },
+      {
+        "id": "b",
+        "text": "Gn RH agonist."
+      },
+      {
+        "id": "c",
+        "text": "Abdominal myomectomy."
+      },
+      {
+        "id": "d",
+        "text": "Exploratory laparotomy with hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Progestins therapy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31
+  },
+  {
+    "id": "kasr17q032",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Cellular leiomyoma has:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mitotic counts 5-10/10 HPF with lack of cytological atypia."
+      },
+      {
+        "id": "b",
+        "text": "Mitotic counts 5-10/10 HPF with cytological atypia."
+      },
+      {
+        "id": "c",
+        "text": "Mitotic counts >10/10 HPF with lack of cytological atypia."
+      },
+      {
+        "id": "d",
+        "text": "Mitotic counts >10/10 HPF with cytological atypia."
+      },
+      {
+        "id": "e",
+        "text": "Mitotic counts 50/HPF with or without cytological atypia."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32
+  },
+  {
+    "id": "kasr17q033",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Interstitial uterine myomas most often cause menorrhagia due to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Secondary degeneration."
+      },
+      {
+        "id": "b",
+        "text": "Rupture into endometrial cavity."
+      },
+      {
+        "id": "c",
+        "text": "Pressure necrosis."
+      },
+      {
+        "id": "d",
+        "text": "Inhibition of uterine contractility."
+      },
+      {
+        "id": "e",
+        "text": "Prolapse."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 33
+  },
+  {
+    "id": "kasr17q034",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Following is not a risk factor for uterine fibroids:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obesity."
+      },
+      {
+        "id": "b",
+        "text": "Early menopause."
+      },
+      {
+        "id": "c",
+        "text": "Nulliparous women."
+      },
+      {
+        "id": "d",
+        "text": "Afro-American races."
+      },
+      {
+        "id": "e",
+        "text": "Strong family history."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34
+  },
+  {
+    "id": "kasr17q035",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Expectant management for fibroid is practiced in the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Women near menopause."
+      },
+      {
+        "id": "b",
+        "text": "Asymptomatic fibroids."
+      },
+      {
+        "id": "c",
+        "text": "Intramural myomas."
+      },
+      {
+        "id": "d",
+        "text": "Rapidly enlarging fibroids."
+      },
+      {
+        "id": "e",
+        "text": "Compliant with regular follow up."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35
+  },
+  {
+    "id": "kasr17q036",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All the followings are medical modality of treatment of fibroids, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "GnRH agonists."
+      },
+      {
+        "id": "b",
+        "text": "Antiprogesterone."
+      },
+      {
+        "id": "c",
+        "text": "LNG-IUD."
+      },
+      {
+        "id": "d",
+        "text": "Estrogen therapy."
+      },
+      {
+        "id": "e",
+        "text": "Aromatase inhibitors."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36
+  },
+  {
+    "id": "kasr17q037",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All the followings are theories to explain the pathogenesis of endometriosis EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retrograde menstruation."
+      },
+      {
+        "id": "b",
+        "text": "Celomic metaplasia."
+      },
+      {
+        "id": "c",
+        "text": "Hematogenous dissemination."
+      },
+      {
+        "id": "d",
+        "text": "Lymphatic exfoliation."
+      },
+      {
+        "id": "e",
+        "text": "Autoimmune disease."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37
+  },
+  {
+    "id": "kasr17q038",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Pelvic endometriosis is characteristically associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dyspareunia."
+      },
+      {
+        "id": "b",
+        "text": "Hydronephrosis."
+      },
+      {
+        "id": "c",
+        "text": "Rectal bleeding."
+      },
+      {
+        "id": "d",
+        "text": "Prolonged use of IUCD."
+      },
+      {
+        "id": "e",
+        "text": "Haematometra."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38
+  },
+  {
+    "id": "kasr17q039",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Adenomyosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "May lead to primary dysmenorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Causes polymenorrhea."
+      },
+      {
+        "id": "c",
+        "text": "Can be diagnosed by endometrial biopsy."
+      },
+      {
+        "id": "d",
+        "text": "Causes uterine enlargement."
+      },
+      {
+        "id": "e",
+        "text": "May lead to infertility."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39
+  },
+  {
+    "id": "kasr17q040",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The most common symptom associated with adenomyosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Infertility."
+      },
+      {
+        "id": "b",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "Haematometra."
+      },
+      {
+        "id": "d",
+        "text": "Dyspareunia."
+      },
+      {
+        "id": "e",
+        "text": "Metrorrhagia."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40
+  },
+  {
+    "id": "kasr17q041",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 33-year-old patient has been diagnosed as having adenomyosis. Most consistent symptom with this diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dyspareunia."
+      },
+      {
+        "id": "b",
+        "text": "Mood swings."
+      },
+      {
+        "id": "c",
+        "text": "Painful defecation."
+      },
+      {
+        "id": "d",
+        "text": "Secondary dysmenorrhea."
+      },
+      {
+        "id": "e",
+        "text": "Infertility."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41
+  },
+  {
+    "id": "kasr17q042",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 35 years old multiparous woman has a chronic pelvic pain with bilateral endometriomas. The gold standard modality for diagnosis and staging is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transvaginal pelvic ultrasound."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic MRI."
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopy."
+      },
+      {
+        "id": "d",
+        "text": "Staging laparotomy."
+      },
+      {
+        "id": "e",
+        "text": "Sonohysterography."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42
+  },
+  {
+    "id": "kasr17q043",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Choose the correct statement regarding treatment of endometriosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cyclic OCP could be used for 6 months."
+      },
+      {
+        "id": "b",
+        "text": "Danazole is the treatment of choice for 1 to 2 years."
+      },
+      {
+        "id": "c",
+        "text": "Long acting GnRH agonists could be used for 6 months."
+      },
+      {
+        "id": "d",
+        "text": "Small dose estrogen can reduce the associated pain."
+      },
+      {
+        "id": "e",
+        "text": "Surgical excision should be offered in all cases."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43
+  },
+  {
+    "id": "kasr17q044",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 45 years old multiparous woman had 2ry dysmenorrhea and menorrhagia for 2 years. Examination revealed mild symmetric enlarged tender uterus. TVS revealed diffuse thickening of uterine muscles. Most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endometrial hyperplasia."
+      },
+      {
+        "id": "b",
+        "text": "Uterine leiomyoma."
+      },
+      {
+        "id": "c",
+        "text": "Adenomyosis."
+      },
+      {
+        "id": "d",
+        "text": "Endometriosis."
+      },
+      {
+        "id": "e",
+        "text": "Congenital hypertrophy of uterine muscle."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44
+  },
+  {
+    "id": "kasr17q045",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Choose the correct statement regarding treatment of endometriosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Continuous OCP could be used for 6 months to induce pseudo-pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Danazole is the treatment of choice for 1 to 2 years."
+      },
+      {
+        "id": "c",
+        "text": "GnRH agonists can cause disease progression."
+      },
+      {
+        "id": "d",
+        "text": "Expectant management is indicated in cases with large endometrioma."
+      },
+      {
+        "id": "e",
+        "text": "Surgical excision should be offered in all cases."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45
+  },
+  {
+    "id": "kasr17q046",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 50-year-old multipara with regular cycles, presented by repeated attacks of contact bleeding. Causes include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical cancer."
+      },
+      {
+        "id": "b",
+        "text": "Cervical erosion."
+      },
+      {
+        "id": "c",
+        "text": "Large submucus fibroid polyp."
+      },
+      {
+        "id": "d",
+        "text": "Atrophic vaginitis."
+      },
+      {
+        "id": "e",
+        "text": "Pelvic endometriosis"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46
+  },
+  {
+    "id": "kasr17q047",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All the following statements regarding endometriosis are correct EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is associated with fixed retroversion of the uterus."
+      },
+      {
+        "id": "b",
+        "text": "Typically presents with menorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "May present with bilateral pelvic masses."
+      },
+      {
+        "id": "d",
+        "text": "Is a recognized cause of infertility."
+      },
+      {
+        "id": "e",
+        "text": "May present with dysmenorrhea and dyspareunia."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47
+  },
+  {
+    "id": "kasr17q048",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The gold standard investigation for endometriosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "CT."
+      },
+      {
+        "id": "b",
+        "text": "MRI."
+      },
+      {
+        "id": "c",
+        "text": "US."
+      },
+      {
+        "id": "d",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "e",
+        "text": "Laparoscopy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48
+  },
+  {
+    "id": "kasr17q049",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The cut-off size for excision of ovarian endometrioma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 cm."
+      },
+      {
+        "id": "b",
+        "text": "2 cm."
+      },
+      {
+        "id": "c",
+        "text": "4 cm."
+      },
+      {
+        "id": "d",
+        "text": "5 cm."
+      },
+      {
+        "id": "e",
+        "text": "10 cm."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49
+  },
+  {
+    "id": "kasr17q050",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 33 years old woman presents with progressive severe lower pelvic cramps and diarrhea with a sharp stabbing pain during urination at the time of her menstrual flow. What is the most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adenomyosis."
+      },
+      {
+        "id": "b",
+        "text": "Endometriosis."
+      },
+      {
+        "id": "c",
+        "text": "Uterine fibroid."
+      },
+      {
+        "id": "d",
+        "text": "PID."
+      },
+      {
+        "id": "e",
+        "text": "Crhon's disease."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50
+  },
+  {
+    "id": "kasr17q051",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Most common symptom of endometriosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dysmenorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "Amenorrhea."
+      },
+      {
+        "id": "d",
+        "text": "Polymenorrhea."
+      },
+      {
+        "id": "e",
+        "text": "Pelvic mass."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51
+  },
+  {
+    "id": "kasr17q052",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The most common symptom of endometrial hyperplasia is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vaginal discharge."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Amenorrhea."
+      },
+      {
+        "id": "d",
+        "text": "Pelvic pain."
+      },
+      {
+        "id": "e",
+        "text": "Abdominal distention."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52
+  },
+  {
+    "id": "kasr17q053",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 60 years old hypertensive multipara, menopausal for 10 years, presented by an attack of mild vaginal bleeding. TVS revealed normal size AVF uterus with a 10 mm endometrial thickness. How can you counsel this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Just control hypertension and follow up."
+      },
+      {
+        "id": "b",
+        "text": "Progestagens for few months will stop bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Fractional curettage is mandatory."
+      },
+      {
+        "id": "d",
+        "text": "Check F.SH and L.H. before taking an action."
+      },
+      {
+        "id": "e",
+        "text": "Hysterosalpingography should be done for further uterine evaluation."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53
+  },
+  {
+    "id": "kasr17q054",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 45 years old multipara with regular cycles, presented by attacks of contact bleeding. Possible causes include one of the following:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical erosion."
+      },
+      {
+        "id": "b",
+        "text": "Endometrial hyperplasia."
+      },
+      {
+        "id": "c",
+        "text": "Tubo-ovarian abscess."
+      },
+      {
+        "id": "d",
+        "text": "Pelvic endometriosis."
+      },
+      {
+        "id": "e",
+        "text": "Hematometra."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 54
+  },
+  {
+    "id": "kasr17q055",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "In the previous case, which of the following investigations should be included?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fractional curettage."
+      },
+      {
+        "id": "b",
+        "text": "Pap smear."
+      },
+      {
+        "id": "c",
+        "text": "C.T pelvis."
+      },
+      {
+        "id": "d",
+        "text": "CA 125."
+      },
+      {
+        "id": "e",
+        "text": "Diagnostic laparoscopy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 55
+  },
+  {
+    "id": "kasr17q056",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 35 years old P1 + 0, presented with irregular vaginal bleeding. Endometrial curettage revealed simple endometrial hyperplasia without atypia. She had not yet completed her family. How can you counsel this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterectomy should be done."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic irradiation is an alternative option."
+      },
+      {
+        "id": "c",
+        "text": "Endometrial ablation is the preferred option."
+      },
+      {
+        "id": "d",
+        "text": "Follow up till her family is complete."
+      },
+      {
+        "id": "e",
+        "text": "Medical treatment by progestagens for about 6 months."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 56
+  },
+  {
+    "id": "kasr17q057",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 45 years old P2, presented with irregular vaginal bleeding. Endometrial curettage revealed complex endometrial hyperplasia with atypia. How can you counsel this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterectomy should be done."
+      },
+      {
+        "id": "b",
+        "text": "Endometrial ablation is the preferred option."
+      },
+      {
+        "id": "c",
+        "text": "Pelvic irradiation is an alternative option."
+      },
+      {
+        "id": "d",
+        "text": "Medical treatment by progestagens for about 6 months."
+      },
+      {
+        "id": "e",
+        "text": "Follow up and repeat curettage after 6 months."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 57
+  },
+  {
+    "id": "kasr17q058",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Which of the following is a predisposing factor for endometrial carcinoma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early age of 1st intercourse."
+      },
+      {
+        "id": "b",
+        "text": "Late menopause."
+      },
+      {
+        "id": "c",
+        "text": "Sexually transmitted diseases."
+      },
+      {
+        "id": "d",
+        "text": "Multiparity."
+      },
+      {
+        "id": "e",
+        "text": "Prolonged combined oral contraceptive pill use."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 58
+  },
+  {
+    "id": "kasr17q059",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Colposcope permits one to do which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "View the cervix at 1 to 4 power magnification."
+      },
+      {
+        "id": "b",
+        "text": "See the entire transition zone in all cases."
+      },
+      {
+        "id": "c",
+        "text": "Choose the most suspicious areas on cervical portion to biopsy."
+      },
+      {
+        "id": "d",
+        "text": "To confirm cancer staging."
+      },
+      {
+        "id": "e",
+        "text": "Could be used for treatment of invasive cancer."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 59
+  },
+  {
+    "id": "kasr17q060",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 60-year-old, obese, hypertensive and diabetic woman presented by recurrent attacks of mild vaginal bleeding after about 10 years of complete cessation of menstruation. All of the following are etiology EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uncontrolled hypertension."
+      },
+      {
+        "id": "b",
+        "text": "Atrophic vaginitis."
+      },
+      {
+        "id": "c",
+        "text": "Cervical polyp."
+      },
+      {
+        "id": "d",
+        "text": "Endometrial carcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Benign leiomyoma."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 60
+  },
+  {
+    "id": "kasr17q061",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 25years old nullipara, presented with irregular vaginal bleeding and delayed conception. Endometrial curettage revealed complex endometrial hyperplasia without atypia. How can you counsel this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterectomy should be done."
+      },
+      {
+        "id": "b",
+        "text": "Endometrial ablation is the preferred option."
+      },
+      {
+        "id": "c",
+        "text": "Pelvic irradiation is an alternative option."
+      },
+      {
+        "id": "d",
+        "text": "Cyclic gestagens for about 6 months."
+      },
+      {
+        "id": "e",
+        "text": "Tranexamic acid and wait spontaneous pregnancy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 61
+  },
+  {
+    "id": "kasr17q062",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 54-year-old woman is found to have endometrial hyperplasia on endometrial biopsy. A functional ovarian tumor to be suspected is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lipid cell tumor."
+      },
+      {
+        "id": "b",
+        "text": "Granulosa-theca cell tumor."
+      },
+      {
+        "id": "c",
+        "text": "Sertoli-Leydig tumor."
+      },
+      {
+        "id": "d",
+        "text": "Mutinous cystadenocarcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Polycystic ovary."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 62
+  },
+  {
+    "id": "kasr17q063",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Complex endometrial hyperplasia without atypia in a woman aged 41 years could be treated with the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Progestins."
+      },
+      {
+        "id": "b",
+        "text": "Estrogens."
+      },
+      {
+        "id": "c",
+        "text": "Progestins plus estrogens."
+      },
+      {
+        "id": "d",
+        "text": "Hormone released intrauterine device (Mirena)."
+      },
+      {
+        "id": "e",
+        "text": "Hysterectomy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 63
+  },
+  {
+    "id": "kasr17q064",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 50-year-old woman had a Mirena IUS inserted 2 years ago for heavy menstrual periods. She was initially amenorrhoeic but has now developed heavy menstrual bleeding. Endometrial biopsy shows complex endometrial hyperplasia with atypia. What is the best treatment option?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral contraceptive pills in addition to Mirena in situ."
+      },
+      {
+        "id": "b",
+        "text": "Reinsert another new Mirena coil."
+      },
+      {
+        "id": "c",
+        "text": "Total abdominal hysterectomy and bilateral salpingo-oophorectomy."
+      },
+      {
+        "id": "d",
+        "text": "Total abdominal hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Tranexamic acid in addition to Mirena coil."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 64
+  },
+  {
+    "id": "kasr17q065",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A TVS done for a 55-year-old woman who is on tamoxifen for 5 years for breast cancer, showed the presence of cystic spaces in the endometrium and an endometrial thickness of 15 mm. Best management option:",
+    "options": [
+      {
+        "id": "a",
+        "text": "High dose oral progestogens."
+      },
+      {
+        "id": "b",
+        "text": "Do nothing as she did not have any bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Hysteroscopy and endometrial biopsy."
+      },
+      {
+        "id": "d",
+        "text": "Mirena IUS insertion."
+      },
+      {
+        "id": "e",
+        "text": "MRI."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 65
+  },
+  {
+    "id": "kasr17q066",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 48-year-old P4 presented with heavy menstrual bleeding for 3 years. Cervical smears are normal and her BMI is 39. TVS reveals a bulky uterus of 11 mm endometrial thickness and three intramural fibroids of 2, 4 and 5 cm size respectively. On PV you find mild cystocele, moderate rectocele and second-degree uterine descent. Most appropriate next step:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arrange for classical repair operation."
+      },
+      {
+        "id": "b",
+        "text": "Arrange for total abdominal hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Counsel regarding endometrial ablation."
+      },
+      {
+        "id": "d",
+        "text": "Insert Mirena intrauterine system and follow up in 6 months."
+      },
+      {
+        "id": "e",
+        "text": "Perform endometrial biopsy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 66
+  },
+  {
+    "id": "kasr17q067",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 46-year-old P2 presents with painful heavy menstrual bleeding for 1 year. Her BMI is 44, but fit and well. She is currently on iron supplements for anaemia. TVS shows an endometrial thickness of 12 mm with a bulky uterus and normal ovaries with no pelvic pathology. A pipelle biopsy suggests a proliferative endometrium. What treatment is most suited to her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Combined oral contraceptive pill."
+      },
+      {
+        "id": "b",
+        "text": "GnRH Analogues."
+      },
+      {
+        "id": "c",
+        "text": "Mefenamic acid."
+      },
+      {
+        "id": "d",
+        "text": "Mirena IUS."
+      },
+      {
+        "id": "e",
+        "text": "Tranexamic acid."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 67
+  },
+  {
+    "id": "kasr17q068",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Risk factors of cervical carcinoma include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prolonged unopposed effect of estrogen."
+      },
+      {
+        "id": "b",
+        "text": "Nulliparity or low parity."
+      },
+      {
+        "id": "c",
+        "text": "Infection with HPV."
+      },
+      {
+        "id": "d",
+        "text": "Late age of marriage."
+      },
+      {
+        "id": "e",
+        "text": "Late menopause."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 68
+  },
+  {
+    "id": "kasr17q069",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 34-year-old woman is diagnosed to have VIN3 on a punch biopsy from a vulval lesion. What is the recommended treatment for this condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interferon therapy."
+      },
+      {
+        "id": "b",
+        "text": "Laser ablation of the lesion."
+      },
+      {
+        "id": "c",
+        "text": "Local surgical excision."
+      },
+      {
+        "id": "d",
+        "text": "Simple vulvectomy."
+      },
+      {
+        "id": "e",
+        "text": "Topical imiquimod cream."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 69
+  },
+  {
+    "id": "kasr17q070",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following best describes the transformation zone of the cervix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Glandular transformation of squamous epithelium."
+      },
+      {
+        "id": "b",
+        "text": "Metaplastic transformation of columnar to squamous epithelium."
+      },
+      {
+        "id": "c",
+        "text": "Precancerous transformation of squamous epithelium."
+      },
+      {
+        "id": "d",
+        "text": "Transformation from columnar to transitional epithelium."
+      },
+      {
+        "id": "e",
+        "text": "Transformation from squamous to transitional epithelium."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 70
+  },
+  {
+    "id": "kasr17q071",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Schiller's iodine applied the cervix will stain:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A dysplastic area."
+      },
+      {
+        "id": "b",
+        "text": "A carcinoma."
+      },
+      {
+        "id": "c",
+        "text": "An erosion."
+      },
+      {
+        "id": "d",
+        "text": "Normal columnar epithelium."
+      },
+      {
+        "id": "e",
+        "text": "Mature squamous epithelium."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 71
+  },
+  {
+    "id": "kasr17q072",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 34-year-old woman is 16 weeks pregnant and has a Pap smear suspicious for cancer. How do you advise her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Have a colposcopy with biopsy."
+      },
+      {
+        "id": "b",
+        "text": "Have colposcopy, but biopsy is too risky in pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Have a repeat Pap smear at 3 months."
+      },
+      {
+        "id": "d",
+        "text": "Undergo a termination of pregnancy and then undergo complete evaluation."
+      },
+      {
+        "id": "e",
+        "text": "Have cervical conization."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 72
+  },
+  {
+    "id": "kasr17q073",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following associated with increased risk of endometrial cancer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Use of combined oral contraceptive pill."
+      },
+      {
+        "id": "c",
+        "text": "Family history of cervical cancer."
+      },
+      {
+        "id": "d",
+        "text": "Polycystic ovary syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Early menopause."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 73
+  },
+  {
+    "id": "kasr17q074",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Protective factor for endometrial cancer is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early menarche."
+      },
+      {
+        "id": "b",
+        "text": "Obesity."
+      },
+      {
+        "id": "c",
+        "text": "Nulliparity."
+      },
+      {
+        "id": "d",
+        "text": "Early menopause."
+      },
+      {
+        "id": "e",
+        "text": "Old age."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 74
+  },
+  {
+    "id": "kasr17q075",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding transformation zone (TZ), the following are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Squamous metaplasia occurring within the TZ is abnormal."
+      },
+      {
+        "id": "b",
+        "text": "Most cervical neoplasia arises within the TZ."
+      },
+      {
+        "id": "c",
+        "text": "TZ is the first area from which a biopsy should be taken."
+      },
+      {
+        "id": "d",
+        "text": "TZ lies between the original squamous epithelium and columnar epithelium."
+      },
+      {
+        "id": "e",
+        "text": "The location and size of TZ changes through the process of squamous metaplasia."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 75
+  },
+  {
+    "id": "kasr17q076",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is the LEAST common outcome of HPV infection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Condylomata."
+      },
+      {
+        "id": "b",
+        "text": "Latent infection."
+      },
+      {
+        "id": "c",
+        "text": "Subclinical infection."
+      },
+      {
+        "id": "d",
+        "text": "Cervical erosion."
+      },
+      {
+        "id": "e",
+        "text": "Neoplasia (dysplasia or cancer)."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 76
+  },
+  {
+    "id": "kasr17q077",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The location of the squamocolumnar junction (SCJ) varies with age and hormonal status. The SCJ tends to move outward onto the ectocervix with which of the following conditions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At birth."
+      },
+      {
+        "id": "b",
+        "text": "Menopause."
+      },
+      {
+        "id": "c",
+        "text": "Pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Prolonged lactation."
+      },
+      {
+        "id": "e",
+        "text": "Use of progestin-only contraceptives."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 77
+  },
+  {
+    "id": "kasr17q078",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "For which of the following women would discontinuation of cervical cancer screening be acceptable? All of their Pap tests to date have been negative and performed at intervals adherent to current screening guidelines.",
+    "options": [
+      {
+        "id": "a",
+        "text": "42-year-old woman with past hysterectomy for leiomyomas."
+      },
+      {
+        "id": "b",
+        "text": "72-year-old woman in good health with one longstanding sexual partner."
+      },
+      {
+        "id": "c",
+        "text": "55-year-old woman with metastatic breast cancer refusing further therapeutic cancer interventions."
+      },
+      {
+        "id": "d",
+        "text": "35-year-old unmarried, but with positive sexual life."
+      },
+      {
+        "id": "e",
+        "text": "All of the above are reasonable candidates for discontinuation of cervical cancer screening."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 78
+  },
+  {
+    "id": "kasr17q079",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 35-year-old has a Pap test result of HSIL. Subsequent colposcopy shows incomplete visualization of the squamocolumnar junction. Cervical biopsy confirms a CIN 3 lesion; there is also histologic CIN 2 presents in the endocervical curettage specimen. Most appropriate procedure for her:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cryosurgery."
+      },
+      {
+        "id": "b",
+        "text": "Diathermy."
+      },
+      {
+        "id": "c",
+        "text": "Hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "Loop excision."
+      },
+      {
+        "id": "e",
+        "text": "Laser ablation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 79
+  },
+  {
+    "id": "kasr17q080",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 40 years old woman is seen for routine examination. Her menses are regular, she has no complaints. Pelvic examination is normal. Her pap smear shows HSIL. The best next step is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate hysterectomy."
+      },
+      {
+        "id": "b",
+        "text": "Repeat Pap smear at 3 months interval."
+      },
+      {
+        "id": "c",
+        "text": "Punch biopsy of anterior cervical lip."
+      },
+      {
+        "id": "d",
+        "text": "Colposcopy with biopsy."
+      },
+      {
+        "id": "e",
+        "text": "Endocervical curettage."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 80
+  },
+  {
+    "id": "kasr17q081",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Based on 2009 American College of Obstetricians and Gynecologists (ACOG) guidelines, at what interval should a 52-year-old woman undergo cervical cancer cytologic screening if she has an average risk for this cancer and if her three previous, consecutive Pap test results are negative?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Annually."
+      },
+      {
+        "id": "b",
+        "text": "Every 2 years."
+      },
+      {
+        "id": "c",
+        "text": "Every 4 years."
+      },
+      {
+        "id": "d",
+        "text": "Every 3 years."
+      },
+      {
+        "id": "e",
+        "text": "Every 5 years."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 81
+  },
+  {
+    "id": "kasr17q082",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The most important investigation to be done for a suspected case of endometrial carcinoma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transvaginal ultrasound."
+      },
+      {
+        "id": "b",
+        "text": "Fractional curettage."
+      },
+      {
+        "id": "c",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "d",
+        "text": "Tumor markers."
+      },
+      {
+        "id": "e",
+        "text": "Investigations to detect distant spread."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 82
+  },
+  {
+    "id": "kasr17q083",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The operation of choice for a stage Ia endometrial carcinoma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subtotal hysterectomy."
+      },
+      {
+        "id": "b",
+        "text": "Total hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Pan-hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "Radical hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Pelvic excentration."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 83
+  },
+  {
+    "id": "kasr17q084",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is a predisposing factor for endometrial carcinoma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early age of 1st intercourse."
+      },
+      {
+        "id": "b",
+        "text": "Sexually transmitted diseases."
+      },
+      {
+        "id": "c",
+        "text": "Multiparity."
+      },
+      {
+        "id": "d",
+        "text": "Obesity."
+      },
+      {
+        "id": "e",
+        "text": "Prolonged oral contraceptive use."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 84
+  },
+  {
+    "id": "kasr17q085",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "What is the most common gynecologic malignancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical carcinoma."
+      },
+      {
+        "id": "b",
+        "text": "Uterine sarcoma."
+      },
+      {
+        "id": "c",
+        "text": "Tubal carcinoma."
+      },
+      {
+        "id": "d",
+        "text": "Ovarian malignancy."
+      },
+      {
+        "id": "e",
+        "text": "Endometrial carcinoma."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 85
+  },
+  {
+    "id": "kasr17q086",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Risk factors of endometrial carcinoma include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Late menopause."
+      },
+      {
+        "id": "c",
+        "text": "Unopposed estrogen therapy."
+      },
+      {
+        "id": "d",
+        "text": "Atypical endometrial hyperplasia."
+      },
+      {
+        "id": "e",
+        "text": "Granulosa-theca cell tumor."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 86
+  },
+  {
+    "id": "kasr17q087",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Commonest presenting symptom of endometrial carcinoma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Postmenopausal bleeding."
+      },
+      {
+        "id": "b",
+        "text": "Metrorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "Offensive vaginal discharge."
+      },
+      {
+        "id": "d",
+        "text": "Deep pelvic pain."
+      },
+      {
+        "id": "e",
+        "text": "Menstrual cramps."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 87
+  },
+  {
+    "id": "kasr17q088",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "According to the FIGO, stage III endometrial carcinoma is characterized by which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "More than half of myometrial invasion."
+      },
+      {
+        "id": "b",
+        "text": "Tumor involving the cervical stroma."
+      },
+      {
+        "id": "c",
+        "text": "Tumor invading the bladder."
+      },
+      {
+        "id": "d",
+        "text": "Tumor invading the bowel mucosa."
+      },
+      {
+        "id": "e",
+        "text": "Local and/or regional spread."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 88
+  },
+  {
+    "id": "kasr17q089",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The gold standard treatment for stage I endometrial carcinoma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Surgery with staging laparotomy."
+      },
+      {
+        "id": "b",
+        "text": "External beam pelvic radiation."
+      },
+      {
+        "id": "c",
+        "text": "Extended field radiation."
+      },
+      {
+        "id": "d",
+        "text": "Medroxyprogesterone acetate."
+      },
+      {
+        "id": "e",
+        "text": "Follow up by fractional curettage annually."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 89
+  },
+  {
+    "id": "kasr17q090",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding uterine sarcoma, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is a common tumor arising in the myometrium."
+      },
+      {
+        "id": "b",
+        "text": "Prognosis is usually favorable. Spread is mainly lymphatic NO, SPREAD IS MAINLY BLOOD"
+      },
+      {
+        "id": "c",
+        "text": "It arises in > 5% of benign leiomyomas."
+      },
+      {
+        "id": "d",
+        "text": "Usually suspected when rapid recurrence occurs after myomectomy."
+      },
+      {
+        "id": "e",
+        "text": "Treatment of choice is external radiotherapy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 90
+  },
+  {
+    "id": "kasr17q091",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Risk factors of endometrial carcinoma include which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Early menopause."
+      },
+      {
+        "id": "c",
+        "text": "Prolonged human papilloma virus infection."
+      },
+      {
+        "id": "d",
+        "text": "Complex hyperplasia with atypia."
+      },
+      {
+        "id": "e",
+        "text": "Ovarian teratoma."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 91
+  },
+  {
+    "id": "kasr17q092",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "According FIGO, stage II endometrial carcinoma is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More than half of myometrial invasion."
+      },
+      {
+        "id": "b",
+        "text": "Tumor involving the cervical stroma."
+      },
+      {
+        "id": "c",
+        "text": "Tumor invading the bladder."
+      },
+      {
+        "id": "d",
+        "text": "Tumor invading the bowel mucosa."
+      },
+      {
+        "id": "e",
+        "text": "Regional spread to pelvic L.N."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 92
+  },
+  {
+    "id": "kasr17q093",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Gestational Choriocarcinoma is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mostly develop after molar pregnancy evacuation."
+      },
+      {
+        "id": "b",
+        "text": "It does not invade the myometrium."
+      },
+      {
+        "id": "c",
+        "text": "It shows late hematogenous spread."
+      },
+      {
+        "id": "d",
+        "text": "It never occurs after term pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Biopsy is mandatory for before initiation of treatment."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 93
+  },
+  {
+    "id": "kasr17q094",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The best contraceptive method for patients with gestational trophoblastic diseases is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Combined oral contraceptive pills."
+      },
+      {
+        "id": "b",
+        "text": "Progestin only pills."
+      },
+      {
+        "id": "c",
+        "text": "Injectables."
+      },
+      {
+        "id": "d",
+        "text": "Intra uterine contraceptive device."
+      },
+      {
+        "id": "e",
+        "text": "Tubal ligation."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 94
+  },
+  {
+    "id": "kasr17q095",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding cervical cancer, all are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Squamous cell carcinoma is the most common type."
+      },
+      {
+        "id": "b",
+        "text": "Ectocervical cancer is more common than endocervical ones."
+      },
+      {
+        "id": "c",
+        "text": "HPV is the primary cause in most of the cases."
+      },
+      {
+        "id": "d",
+        "text": "Rectal examination is essential for proper staging."
+      },
+      {
+        "id": "e",
+        "text": "Radiotherapy is better than surgery in stage 2a"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 95
+  },
+  {
+    "id": "kasr17q096",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A cervical erosion:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is more common among women taking the oral contraceptive pill."
+      },
+      {
+        "id": "b",
+        "text": "Is a true ulcer."
+      },
+      {
+        "id": "c",
+        "text": "May lead to menorrhagia."
+      },
+      {
+        "id": "d",
+        "text": "Is mostly associated with CIN."
+      },
+      {
+        "id": "e",
+        "text": "Is common in postmenopausal women."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 96
+  },
+  {
+    "id": "kasr17q097",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding cervical cancer, which is the true statement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HPV types 6 and 12 are high risk for developing cervical cancer."
+      },
+      {
+        "id": "b",
+        "text": "The new vaccines can prevent invasive carcinoma but not CIN."
+      },
+      {
+        "id": "c",
+        "text": "As soon as the new vaccination is introduced, cervical screening programs can stop."
+      },
+      {
+        "id": "d",
+        "text": "HPV types 16 and 18 account for most of the cervical cancer."
+      },
+      {
+        "id": "e",
+        "text": "HPV is an oncogenic virus for squamous cell but not adenocarcinoma of the cervix."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 97
+  },
+  {
+    "id": "kasr17q098",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding cancer cervix, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1ry prevention by HPV vaccine is not yet effective."
+      },
+      {
+        "id": "b",
+        "text": "Staging of definite cases should be surgical."
+      },
+      {
+        "id": "c",
+        "text": "Spread is mainly through lymphatic spread."
+      },
+      {
+        "id": "d",
+        "text": "Clinical presentation is usually delayed."
+      },
+      {
+        "id": "e",
+        "text": "Radiotherapy is preferred in young patients to preserve ovaries."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 98
+  },
+  {
+    "id": "kasr17q099",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding cervical in situ carcinoma, choose the correct answer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dysplastic cells occupy the basal 1/3 of the epithelium."
+      },
+      {
+        "id": "b",
+        "text": "Dysplastic cells occupy the basal 1/2 of the epithelium."
+      },
+      {
+        "id": "c",
+        "text": "Dysplastic cells occupy the whole thickness without invasion of the basement membrane."
+      },
+      {
+        "id": "d",
+        "text": "Dysplastic cells occupy the whole thickness with invasion of the basement membrane."
+      },
+      {
+        "id": "e",
+        "text": "Dysplastic cells form papillae."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 99
+  },
+  {
+    "id": "kasr17q100",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 30 years old woman with a proved diagnosis of cancer cervix stage 1B, which of the following is the most suitable treatment for this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conization of the cervix."
+      },
+      {
+        "id": "b",
+        "text": "Extrafascial simple Hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Radical hysterectomy with ovarian preservation."
+      },
+      {
+        "id": "d",
+        "text": "Radical hysterectomy with ovarian removal to avoid recurrence."
+      },
+      {
+        "id": "e",
+        "text": "Radiotherapy to avoid surgical risk."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 100
+  },
+  {
+    "id": "kasr17q101",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following about invasive cancer of the vulva is correct:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is usually squamous in type."
+      },
+      {
+        "id": "b",
+        "text": "Carries a poor prognosis even if early."
+      },
+      {
+        "id": "c",
+        "text": "Best prognosis by local vulvectomy."
+      },
+      {
+        "id": "d",
+        "text": "Must be painful."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 101
+  },
+  {
+    "id": "kasr17q102",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Squamous cell carcinoma of the vulva is 3 cm in diameter and located on the labia majora. The inguinal lymph nodes are palpable, but not firm or enlarged. No signs of metastasis are evident. The clinical stage would be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "I"
+      },
+      {
+        "id": "b",
+        "text": "II"
+      },
+      {
+        "id": "c",
+        "text": "III"
+      },
+      {
+        "id": "d",
+        "text": "IV"
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 102
+  },
+  {
+    "id": "kasr17q103",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Commonest symptom of vulvar carcinoma in elderly women is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abnormal bleeding."
+      },
+      {
+        "id": "b",
+        "text": "A foul smell."
+      },
+      {
+        "id": "c",
+        "text": "Pruritus."
+      },
+      {
+        "id": "d",
+        "text": "Vulvar atrophy."
+      },
+      {
+        "id": "e",
+        "text": "Painful intercourse."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 103
+  },
+  {
+    "id": "kasr17q104",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 19 years old girl has inter-menstrual spotting with mild pelvic pain. Pelvic ultrasonography revealed a unilateral unilocular thin wall cyst, 5 cm with clear fluid. The cyst is mostly:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follicular cyst."
+      },
+      {
+        "id": "b",
+        "text": "Endometriotic cyst."
+      },
+      {
+        "id": "c",
+        "text": "Inflammatory cyst."
+      },
+      {
+        "id": "d",
+        "text": "Torsion ovarian cyst."
+      },
+      {
+        "id": "e",
+        "text": "Hemorrhagic cyst."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 104
+  },
+  {
+    "id": "kasr17q105",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "In the previous case, the best initial management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Laparoscopic cystectomy."
+      },
+      {
+        "id": "b",
+        "text": "Laparotomy for removal of the cyst."
+      },
+      {
+        "id": "c",
+        "text": "Follow up by pelvic ultrasonography."
+      },
+      {
+        "id": "d",
+        "text": "Oral contraceptive pills."
+      },
+      {
+        "id": "e",
+        "text": "Prophylactic antibiotics."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 105
+  },
+  {
+    "id": "kasr17q106",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following adnexal masses can give rise to Meig's syndrome?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ovarian fibroma."
+      },
+      {
+        "id": "b",
+        "text": "Paratubal cyst."
+      },
+      {
+        "id": "c",
+        "text": "Hydrosalpinx."
+      },
+      {
+        "id": "d",
+        "text": "Endometrioma."
+      },
+      {
+        "id": "e",
+        "text": "Mature cystic teratoma."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 106
+  },
+  {
+    "id": "kasr17q107",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Commonest presenting symptom in a woman with a benign cystic teratoma of the ovary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Virilizing symptoms."
+      },
+      {
+        "id": "b",
+        "text": "Abdominal pain."
+      },
+      {
+        "id": "c",
+        "text": "GIT manifestation."
+      },
+      {
+        "id": "d",
+        "text": "Menstrual abnormality."
+      },
+      {
+        "id": "e",
+        "text": "Fainting attacks."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 107
+  },
+  {
+    "id": "kasr17q108",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following ovarian tumor is most prone to undergo torsion:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serous cystadenoma."
+      },
+      {
+        "id": "b",
+        "text": "Mucinous cystadenoma."
+      },
+      {
+        "id": "c",
+        "text": "Dermoid cyst."
+      },
+      {
+        "id": "d",
+        "text": "Theca lutein cyst."
+      },
+      {
+        "id": "e",
+        "text": "Follicular cyst."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 108
+  },
+  {
+    "id": "kasr17q109",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "An unmarried 20 years old female has an accidently discovered ovarian endometrioma 2cm on ultrasound. Best treatment for her is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aspiration of the cyst guided by ultrasound."
+      },
+      {
+        "id": "b",
+        "text": "Unilateral ovariectomy for fear of subsequent malignancy."
+      },
+      {
+        "id": "c",
+        "text": "Ovarian cystectomy."
+      },
+      {
+        "id": "d",
+        "text": "Reassurance, conservative medical treatment and follow up."
+      },
+      {
+        "id": "e",
+        "text": "Small dose androgen for 6 months."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 109
+  },
+  {
+    "id": "kasr17q110",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "An unmarried 18-year-old girl had developed high fever, abdominal pain, nausea and vomiting 4 days after laparoscopic ovarian cystectomy for a 6 cm cyst containing hair and teeth. What is the most probable diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paralytic ileus."
+      },
+      {
+        "id": "b",
+        "text": "Chemical peritonitis."
+      },
+      {
+        "id": "c",
+        "text": "Missed towel."
+      },
+      {
+        "id": "d",
+        "text": "Severe urinary tract infection."
+      },
+      {
+        "id": "e",
+        "text": "Postoperative colitis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 110
+  },
+  {
+    "id": "kasr17q111",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A uni-locular ovarian cyst measuring 5 cm found on routine ultrasonography during the 8th week of gestation. Best management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observation and repeated ultrasonography."
+      },
+      {
+        "id": "b",
+        "text": "Laparoscopic aspiration of the cyst."
+      },
+      {
+        "id": "c",
+        "text": "Immediate laparotomy and cystectomy."
+      },
+      {
+        "id": "d",
+        "text": "Immediate laparotomy and ovariectomy."
+      },
+      {
+        "id": "e",
+        "text": "Laparotomy and cystectomy postponed to 14 weeks."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 111
+  },
+  {
+    "id": "kasr17q112",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 54-year-old woman is found to have endometrial hyperplasia on endometrial biopsy. A functional ovarian tumor to be suspected is a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lipid cell tumor."
+      },
+      {
+        "id": "b",
+        "text": "Granulosa-theca cell tumor."
+      },
+      {
+        "id": "c",
+        "text": "Sertoli-Leydig tumor."
+      },
+      {
+        "id": "d",
+        "text": "Mucinous cystadenocarcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Polycystic ovary."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 112
+  },
+  {
+    "id": "kasr17q113",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "In contrast to a malignant ovarian tumor, a benign tumor has:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excrecences on the surface."
+      },
+      {
+        "id": "b",
+        "text": "Peritoneal implants."
+      },
+      {
+        "id": "c",
+        "text": "Intra-cystic papillae."
+      },
+      {
+        "id": "d",
+        "text": "Free mobility."
+      },
+      {
+        "id": "e",
+        "text": "Capsule rupture."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 113
+  },
+  {
+    "id": "kasr17q114",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Female patient with history of menstrual disorders, is complaining of pain on right iliac fossa 4 days after her menses ended, on examination there was tenderness on right iliac fossa with no rebound tenderness nor rigidity, CBC is normal, ultrasound shows an adnexal cyst, the most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Peritonitis."
+      },
+      {
+        "id": "b",
+        "text": "Meckel's diverticulum."
+      },
+      {
+        "id": "c",
+        "text": "Appendicular mass."
+      },
+      {
+        "id": "d",
+        "text": "Follicular cyst."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 114
+  },
+  {
+    "id": "kasr17q115",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "For endometriotic cyst all are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ground glass appearance on TVS."
+      },
+      {
+        "id": "b",
+        "text": "Laparoscope is gold standard for diagnosis."
+      },
+      {
+        "id": "c",
+        "text": "C125 is a specific test."
+      },
+      {
+        "id": "d",
+        "text": "Associated with dysmenorrhoea."
+      },
+      {
+        "id": "e",
+        "text": "Typically, only 10 per cent of them are bilateral."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 115
+  },
+  {
+    "id": "kasr17q116",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "19-year-old female presents with progressive intermittent left lower abdominal pain for 2 months. Urine hCG is negative. Pelvic ultrasound shows a 6 cm adnexal mass with features consistent with a dermoid cyst. Most appropriate next step is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repeat pelvic examination in 1 year."
+      },
+      {
+        "id": "b",
+        "text": "Repeat pelvic ultrasound in 6 weeks."
+      },
+      {
+        "id": "c",
+        "text": "Prescribe the oral contraceptive pill."
+      },
+      {
+        "id": "d",
+        "text": "Perform hysteroscopy."
+      },
+      {
+        "id": "e",
+        "text": "Perform laparotomy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 116
+  },
+  {
+    "id": "kasr17q117",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Non-neoplastic ovarian cysts include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follicular cyst."
+      },
+      {
+        "id": "b",
+        "text": "Theca lutein cyst."
+      },
+      {
+        "id": "c",
+        "text": "Dermoid cyst."
+      },
+      {
+        "id": "d",
+        "text": "Corpus luteum cyst."
+      },
+      {
+        "id": "e",
+        "text": "Endometroid cyst."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 117
+  },
+  {
+    "id": "kasr17q118",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Theca lutein cysts may be associated with all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vesicular mole."
+      },
+      {
+        "id": "b",
+        "text": "Choriocarcinoma."
+      },
+      {
+        "id": "c",
+        "text": "Stein-Leventhal syndrome (PCO)."
+      },
+      {
+        "id": "d",
+        "text": "Pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Placental site tumor."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 118
+  },
+  {
+    "id": "kasr17q119",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Which tumor marker is likely to be raised in granulosa cell tumor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "beta-hCG."
+      },
+      {
+        "id": "b",
+        "text": "alpha-fetoprotein."
+      },
+      {
+        "id": "c",
+        "text": "Inhibin B."
+      },
+      {
+        "id": "d",
+        "text": "CA-125."
+      },
+      {
+        "id": "e",
+        "text": "OC-125."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 119
+  },
+  {
+    "id": "kasr17q120",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Which tumor marker is likely to be raised in dysgerminoma of ovary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum HCG."
+      },
+      {
+        "id": "b",
+        "text": "Serum alpha-fetoprotein."
+      },
+      {
+        "id": "c",
+        "text": "Serum lactate dehydrogenase."
+      },
+      {
+        "id": "d",
+        "text": "Serum inhibin."
+      },
+      {
+        "id": "e",
+        "text": "Serum albumin."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 120
+  },
+  {
+    "id": "kasr17q121",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Krukenberg tumor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A rare form of metastatic cancer to the ovary."
+      },
+      {
+        "id": "b",
+        "text": "Unilateral solid ovarian tumor retaining the shape of the ovary."
+      },
+      {
+        "id": "c",
+        "text": "The 1ry tumor is usually the pylorus of the stomach, less commonly the colon, breast or biliary tract."
+      },
+      {
+        "id": "d",
+        "text": "Malignant cells reach the ovary through vascular spread."
+      },
+      {
+        "id": "e",
+        "text": "It is the commonest primary tumor of the ovary."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 121
+  },
+  {
+    "id": "kasr17q122",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is true regarding malignant ovarian neoplasms:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ovarian cancer is the 3rd most common malignancy of the female genital tract."
+      },
+      {
+        "id": "b",
+        "text": "Carry poor prognosis."
+      },
+      {
+        "id": "c",
+        "text": "Majority are epithelial in origin."
+      },
+      {
+        "id": "d",
+        "text": "It is more common in elderly patients."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 122
+  },
+  {
+    "id": "kasr17q123",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "An 8-cm cystic ovarian tumor is detected during routine ANC. Commonest complication of such a tumor during the first trimester is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Torsion."
+      },
+      {
+        "id": "b",
+        "text": "Rupture."
+      },
+      {
+        "id": "c",
+        "text": "Intracystic hemorrhage."
+      },
+      {
+        "id": "d",
+        "text": "Solid degeneration."
+      },
+      {
+        "id": "e",
+        "text": "Luteinization."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 123
+  },
+  {
+    "id": "kasr17q124",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "An unmarried 20 years old female with an accidently discovered dermoid cyst 8 cm during ultrasound. Best treatment for her is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aspiration of the cyst guided by ultrasound."
+      },
+      {
+        "id": "b",
+        "text": "Unilateral ovariectomy."
+      },
+      {
+        "id": "c",
+        "text": "Ovarian cystectomy."
+      },
+      {
+        "id": "d",
+        "text": "Reassurance, conservative management and follow up."
+      },
+      {
+        "id": "e",
+        "text": "Combined oral contraceptive pills for 3 months."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 124
+  },
+  {
+    "id": "kasr17q125",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following ovarian tumors has a higher incidence for malignant transformation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Papillary serous cystadenoma."
+      },
+      {
+        "id": "b",
+        "text": "Mucinous cystadenoma."
+      },
+      {
+        "id": "c",
+        "text": "Benign teratoma."
+      },
+      {
+        "id": "d",
+        "text": "Brenner tumor."
+      },
+      {
+        "id": "e",
+        "text": "Theca cell tumor."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 125
+  },
+  {
+    "id": "kasr17q126",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 60 years old woman with 5 x 5 cm adnexal mass. After a workup, she is diagnosed with ovarian cancer. Most appropriate next step in management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exploratory laparotomy."
+      },
+      {
+        "id": "b",
+        "text": "Chemotherapy."
+      },
+      {
+        "id": "c",
+        "text": "Radiotherapy."
+      },
+      {
+        "id": "d",
+        "text": "Hormone treatment."
+      },
+      {
+        "id": "e",
+        "text": "Expectant follow up."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 126
+  },
+  {
+    "id": "kasr17q127",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Functioning ovarian tumors include one of the following:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dermoid cyst."
+      },
+      {
+        "id": "b",
+        "text": "Mucinous cystadenoma."
+      },
+      {
+        "id": "c",
+        "text": "Corpus luteum cyst."
+      },
+      {
+        "id": "d",
+        "text": "Granulosa theca cell tumor."
+      },
+      {
+        "id": "e",
+        "text": "Ovarian fibroma."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 127
+  },
+  {
+    "id": "kasr17q128",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Functioning ovarian tumors include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dermoid cyst."
+      },
+      {
+        "id": "b",
+        "text": "Papillary serous cyst."
+      },
+      {
+        "id": "c",
+        "text": "Mucinous cystadenoma."
+      },
+      {
+        "id": "d",
+        "text": "Theca lutein cyst."
+      },
+      {
+        "id": "e",
+        "text": "Androblastoma."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 128
+  },
+  {
+    "id": "kasr17q129",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Predisposing factors for torsion of an ovarian mass include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Large sized mass."
+      },
+      {
+        "id": "b",
+        "text": "Infected mass."
+      },
+      {
+        "id": "c",
+        "text": "Malignant nature of the mass."
+      },
+      {
+        "id": "d",
+        "text": "Dense surrounding adhesions."
+      },
+      {
+        "id": "e",
+        "text": "Pregnancy and early puerperium."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 129
+  },
+  {
+    "id": "kasr17q130",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Predisposing factors for ovarian malignancy include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Smoking."
+      },
+      {
+        "id": "c",
+        "text": "Polycystic ovarian disease."
+      },
+      {
+        "id": "d",
+        "text": "Prolonged use of oral contraceptive pills."
+      },
+      {
+        "id": "e",
+        "text": "Family history of ovarian malignancy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 130
+  },
+  {
+    "id": "kasr17q131",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 60-year-old multipara, diabetic and hypertensive, presented with vague lower abdominal pain. Pelvic ultrasound revealed a normal sized AVF uterus with endometrial thickness of 4 mm and a Right adnexal cystic structure 7 cm in diameter with internal solid areas. How can you counsel her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mostly functional cyst for follow up."
+      },
+      {
+        "id": "b",
+        "text": "Request for CA 125 and MRI pelvis and abdomen before taking an action."
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopy for evaluation and biopsy is mandatory."
+      },
+      {
+        "id": "d",
+        "text": "Ovariectomy is highly considered."
+      },
+      {
+        "id": "e",
+        "text": "Ultrasonography guided aspiration is a diagnostic and therapeutic non-invasive procedure."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 131
+  },
+  {
+    "id": "kasr17q132",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "During a gynecologic assessment of a 65 year old woman with a recent history of cancer stomach and still under treatment by oncologist, bilateral solid ovarian swellings about 5 cm were discovered. Most probable diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Non neoplastic ovarian mass."
+      },
+      {
+        "id": "b",
+        "text": "Coincidental ovarian pathology."
+      },
+      {
+        "id": "c",
+        "text": "Krukenberg tumor."
+      },
+      {
+        "id": "d",
+        "text": "Dysgerminoma."
+      },
+      {
+        "id": "e",
+        "text": "Malignant teratoma."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 132
+  },
+  {
+    "id": "kasr17q133",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Comparing various gynecologic malignancies as regard prognosis, which of the following gynecologic malignancy is considered to be the worse?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cancer breast."
+      },
+      {
+        "id": "b",
+        "text": "Cancer cervix."
+      },
+      {
+        "id": "c",
+        "text": "Endometrial carcinoma."
+      },
+      {
+        "id": "d",
+        "text": "Choriocarcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Ovarian carcinoma."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 133
+  },
+  {
+    "id": "kasr17q134",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Why this malignancy, chosen in the previous question, has the worst prognosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early vascular spread."
+      },
+      {
+        "id": "b",
+        "text": "Early lymphatic dissemination."
+      },
+      {
+        "id": "c",
+        "text": "Late clinical presentation."
+      },
+      {
+        "id": "d",
+        "text": "Chemotherapy is ineffective."
+      },
+      {
+        "id": "e",
+        "text": "Patient is usually old and unfit for surgery."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 134
+  },
+  {
+    "id": "kasr17q135",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The ovarian tumor that is best responds to radiotherapy is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serous cystadenocarcinoma."
+      },
+      {
+        "id": "b",
+        "text": "Mucinous cystadenocarcinoma."
+      },
+      {
+        "id": "c",
+        "text": "Transitional adenocarcinoma."
+      },
+      {
+        "id": "d",
+        "text": "Dysgerminoma."
+      },
+      {
+        "id": "e",
+        "text": "Granulosa cell tumor."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 135
+  },
+  {
+    "id": "kasr17q136",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 4-year-old girl is noted to have breast enlargement and vaginal bleeding. On physical examination, she is noted to have a 9-cm pelvic mass. The following is the most likely etiology:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cystic teratoma."
+      },
+      {
+        "id": "b",
+        "text": "Dysgerminoma."
+      },
+      {
+        "id": "c",
+        "text": "Endodermal sinus tumor."
+      },
+      {
+        "id": "d",
+        "text": "Granulosa cell tumor."
+      },
+      {
+        "id": "e",
+        "text": "Mucinous tumor."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 136
+  },
+  {
+    "id": "kasr17q137",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 47-year-old woman has noted a pressure sensation in her pelvic region for the past 5 months. On physical examination there is a right adnexal mass. An ultrasound scan shows a 10 cm fluid-filled cystic mass in the right ovary. A fine needle aspirate of the mass reveals clusters of malignant epithelial cells surrounding psammoma bodies. Most likely tumor is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endometrial adenocarcinoma."
+      },
+      {
+        "id": "b",
+        "text": "Ovarian serous cystadenocarcinoma."
+      },
+      {
+        "id": "c",
+        "text": "Mesothelioma."
+      },
+      {
+        "id": "d",
+        "text": "Ovarian mature cystic teratoma."
+      },
+      {
+        "id": "e",
+        "text": "Adenocarcinoma of fallopian tube."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 137
+  },
+  {
+    "id": "kasr18q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "Transvaginal ultrasound of the pelvis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Requires a full bladder."
+      },
+      {
+        "id": "b",
+        "text": "Should not be performed in a woman who is menstruating."
+      },
+      {
+        "id": "c",
+        "text": "Can detect a fetal heart rate at six weeks' gestation."
+      },
+      {
+        "id": "d",
+        "text": "Should not be performed in a woman with suspected genital herpes."
+      },
+      {
+        "id": "e",
+        "text": "Can accurately diagnose deposits of endometriosis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr18q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "The following is an advantage of vaginal over abdominal hysterectomy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More suitable for cases with suspected marked pelvic adhesions."
+      },
+      {
+        "id": "b",
+        "text": "Ovaries could be removed safely as in abdominal hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Lower incidences of bladder and ureteric injury."
+      },
+      {
+        "id": "d",
+        "text": "Lower incidence of intestinal complications and peritonitis."
+      },
+      {
+        "id": "e",
+        "text": "Less incidence of vault prolapse."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr18q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "Hysterosalpingography complications include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oil embolism."
+      },
+      {
+        "id": "b",
+        "text": "Pain with neurogenic shock."
+      },
+      {
+        "id": "c",
+        "text": "Ascending infection."
+      },
+      {
+        "id": "d",
+        "text": "Disturbance of undiagnosed pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Uterine perforation."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr18q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "What is the most serious complication specific to hysteroscopy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fluid overload."
+      },
+      {
+        "id": "b",
+        "text": "Uterine perforation."
+      },
+      {
+        "id": "c",
+        "text": "Injury of a major pelvic vessel."
+      },
+      {
+        "id": "d",
+        "text": "Bowel injury."
+      },
+      {
+        "id": "e",
+        "text": "Surgical emphysema."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr18q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "The following is the least site for ureteric injury during hysterectomy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "During clamping infundibulo-pelvic ligament."
+      },
+      {
+        "id": "b",
+        "text": "During clamping of utero-sacral ligament."
+      },
+      {
+        "id": "c",
+        "text": "During clamping of round ligament."
+      },
+      {
+        "id": "d",
+        "text": "During clamping of vaginal angles."
+      },
+      {
+        "id": "e",
+        "text": "During paramertial dissection and lymph node removal in radical surgery."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr18q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "Rectal examination in gynecology has all the following uses EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pelvic examination in virgins."
+      },
+      {
+        "id": "b",
+        "text": "Cases with atrophic vaginitis."
+      },
+      {
+        "id": "c",
+        "text": "Cases with cancer cervix."
+      },
+      {
+        "id": "d",
+        "text": "Cases with old complete perineal tear."
+      },
+      {
+        "id": "e",
+        "text": "Differentiate rectocele from enterocele."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr18q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "On examining a 35 years old multipara complaining of lower abdominal heaviness, uterus was felt symmetrically enlarged of about 12 weeks size. All of the following could be an etiology EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine fibroid."
+      },
+      {
+        "id": "b",
+        "text": "Adenomyosis."
+      },
+      {
+        "id": "c",
+        "text": "pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Hematometra."
+      },
+      {
+        "id": "e",
+        "text": "Chronic hypertrophic cervicitis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
   }
 ];
