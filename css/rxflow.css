@@ -1450,7 +1450,7 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 /* Module practice: one card per set, and a set's parts on a screen of their own. */
 .set-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 12px;
   padding: 4px 0 8px;
 }
@@ -1486,13 +1486,14 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .set-card-check { flex: none; color: var(--accent); font-weight: 700; }
 .set-card-meta {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 2px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
   color: var(--muted);
   font-size: 14px;
 }
-.set-card-progress { font-variant-numeric: tabular-nums; }
+.set-card-meta .set-chip { margin-left: 0; }
+.set-card-count, .set-card-progress { font-variant-numeric: tabular-nums; }
 .set-card-hint { color: var(--muted); font-size: 14px; }
 .set-card-bar { height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; }
 .set-card-bar > span { display: block; height: 100%; background: var(--accent); }
@@ -1534,3 +1535,5 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .part-box.is-done .part-box-count { color: var(--accent); }
 .part-box-foot { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 14px; }
 .part-box-check { color: var(--accent); font-weight: 650; }
+/* The end-of-part buttons sit in a row; two of them are primary and used to touch. */
+.quiz-summary > button { margin: 4px 3px 0; }
