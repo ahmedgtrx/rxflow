@@ -40803,5 +40803,6011 @@ window.practiceQuestions = [
       "size": 25
     },
     "paperNumber": 123
+  },
+  {
+    "id": "kasr17q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Fibroid uterus may present with all of the following EXCEPT?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amenorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic mass."
+      },
+      {
+        "id": "c",
+        "text": "Infertility."
+      },
+      {
+        "id": "d",
+        "text": "Polymennorhoea."
+      },
+      {
+        "id": "e",
+        "text": "Abdominal pain."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr17q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following are risk factors to developing uterine myomata EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low parity."
+      },
+      {
+        "id": "b",
+        "text": "Late menarche."
+      },
+      {
+        "id": "c",
+        "text": "Afro-American race."
+      },
+      {
+        "id": "d",
+        "text": "Positive family history of the disease."
+      },
+      {
+        "id": "e",
+        "text": "Associated endometriosis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr17q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The most common site of uterine myoma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subserous."
+      },
+      {
+        "id": "b",
+        "text": "Interstitial."
+      },
+      {
+        "id": "c",
+        "text": "Submucous."
+      },
+      {
+        "id": "d",
+        "text": "Cornual."
+      },
+      {
+        "id": "e",
+        "text": "Cervical."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr17q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding red degeneration of fibroid, all the followings are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Usually occurs during pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "The main-pathology is ischemia of part of the tumor."
+      },
+      {
+        "id": "c",
+        "text": "Abdominal pain and vomiting are common symptoms."
+      },
+      {
+        "id": "d",
+        "text": "Surgical treatment is the main line of management."
+      },
+      {
+        "id": "e",
+        "text": "May lead to preterm labor."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr17q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All the following might be a complication of fibroid EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anemia."
+      },
+      {
+        "id": "b",
+        "text": "Polycythemia."
+      },
+      {
+        "id": "c",
+        "text": "Endometrial carcinoma."
+      },
+      {
+        "id": "d",
+        "text": "Obstructed labor."
+      },
+      {
+        "id": "e",
+        "text": "Inversion of the uterus."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr17q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following are possible complications of fibroid with pregnancy EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fibroid necrosis and degeneration."
+      },
+      {
+        "id": "b",
+        "text": "Fetal malpresentation."
+      },
+      {
+        "id": "c",
+        "text": "Progression to leiomyosarcoma."
+      },
+      {
+        "id": "d",
+        "text": "Preterm labor."
+      },
+      {
+        "id": "e",
+        "text": "Uterine atony."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
+  },
+  {
+    "id": "kasr17q008",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is NOT a common clinical presentation of uterine fibroids:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Infertility."
+      },
+      {
+        "id": "b",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "Ureteral obstruction."
+      },
+      {
+        "id": "d",
+        "text": "Pelvic pain."
+      },
+      {
+        "id": "e",
+        "text": "Recurrent abortion."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8
+  },
+  {
+    "id": "kasr17q009",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is true regarding methods of detection of fibroid:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Submucous fibroid can be detected by laparoscopy."
+      },
+      {
+        "id": "b",
+        "text": "Subserous fibroids cannot be detected by ultrasound."
+      },
+      {
+        "id": "c",
+        "text": "Interstitial myoma are detected by hysteroscopy."
+      },
+      {
+        "id": "d",
+        "text": "Fibroid is never detected by x ray."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9
+  },
+  {
+    "id": "kasr17q010",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All the following is true regarding cervical fibroid, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "May cause ureteric colic or retention of urine."
+      },
+      {
+        "id": "b",
+        "text": "Menorrhagia is the main symptom."
+      },
+      {
+        "id": "c",
+        "text": "May cause infertility."
+      },
+      {
+        "id": "d",
+        "text": "IVP is essential before surgical removal."
+      },
+      {
+        "id": "e",
+        "text": "Abdominal myomectomy is difficult."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10
+  },
+  {
+    "id": "kasr17q011",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is true regarding uterine fibroids:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Associated with theca lutein cyst of the ovary in 20% of cases."
+      },
+      {
+        "id": "b",
+        "text": "Associated with pyosalpinx in 80% of cases."
+      },
+      {
+        "id": "c",
+        "text": "Consent for hysterectomy should be taken before abdominal myomectomy."
+      },
+      {
+        "id": "d",
+        "text": "Myomectomy is best carried post-menopausal."
+      },
+      {
+        "id": "e",
+        "text": "The risk of recurrent fibroid is 50%."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11
+  },
+  {
+    "id": "kasr17q012",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Fibroids in pregnancy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "May cause obstructed labor."
+      },
+      {
+        "id": "b",
+        "text": "Should be removed by myomectomy during pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Should be removed by myomectomy at Cesarean section."
+      },
+      {
+        "id": "d",
+        "text": "Increase in size markedly after delivery."
+      },
+      {
+        "id": "e",
+        "text": "Never causes abdominal pain during pregnancy."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12
+  },
+  {
+    "id": "kasr17q013",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All of the following is true regarding uterine leiomyomata EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The commonest benign tumor of the female genital tract."
+      },
+      {
+        "id": "b",
+        "text": "May be very small or reach large size."
+      },
+      {
+        "id": "c",
+        "text": "May be asymptomatic or produce a variety of gynecological symptoms."
+      },
+      {
+        "id": "d",
+        "text": "May be are of a high malignant potential."
+      },
+      {
+        "id": "e",
+        "text": "Seen more frequently in Afro-American races."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13
+  },
+  {
+    "id": "kasr17q014",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Red degeneration of myomata is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A state of incomplete necrosis that results from thrombosis of capsular vessels."
+      },
+      {
+        "id": "b",
+        "text": "Patients present with acute pelvic pain & mild pyrexia."
+      },
+      {
+        "id": "c",
+        "text": "Is seen in pregnant women."
+      },
+      {
+        "id": "d",
+        "text": "Management is essentially conservative."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14
+  },
+  {
+    "id": "kasr17q015",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 30-year-old nulliparous complains of menorrhagia. On examination her uterus is enlarged, regular and non-tender. Her hemoglobin is 9 gm%. Most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subserous uterine fibroid."
+      },
+      {
+        "id": "b",
+        "text": "Interstitial uterine fibroid."
+      },
+      {
+        "id": "c",
+        "text": "Submucous uterine fibroid."
+      },
+      {
+        "id": "d",
+        "text": "Cervical fibroid."
+      },
+      {
+        "id": "e",
+        "text": "Adenomyosis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15
+  },
+  {
+    "id": "kasr17q016",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 50 years old P1+2, presented with heavy menstrual flow for 1 year. TVS revealed a submucous fibroid 4 cm filling the uterine cavity. Best treatment is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medical treatment with LHRH analogue."
+      },
+      {
+        "id": "b",
+        "text": "Medical treatment with gestagens."
+      },
+      {
+        "id": "c",
+        "text": "Myomectomy."
+      },
+      {
+        "id": "d",
+        "text": "Hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Insertion of hormone releasing IUCD."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16
+  },
+  {
+    "id": "kasr17q017",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 45-year-old patient with uterine leiomyomata found on pelvic examination, complains of metrorrhagia. Ultrasound confirmed the presence of 5cm interstitial myoma and endometrial thickness of 13mm. Best next step in the management of this patient:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Myomectomy."
+      },
+      {
+        "id": "b",
+        "text": "Hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "d",
+        "text": "Endometrial biopsy."
+      },
+      {
+        "id": "e",
+        "text": "Hysterosalpingography."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17
+  },
+  {
+    "id": "kasr17q018",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The first line of therapy for red degeneration of fibroid during pregnancy is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "GnRH analogues."
+      },
+      {
+        "id": "b",
+        "text": "Antibiotics."
+      },
+      {
+        "id": "c",
+        "text": "Analgesics."
+      },
+      {
+        "id": "d",
+        "text": "Immediate pregnancy termination."
+      },
+      {
+        "id": "e",
+        "text": "Immediate myomectomy without termination of pregnancy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18
+  },
+  {
+    "id": "kasr17q019",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is the commonest symptom of myomas:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dyspareunia."
+      },
+      {
+        "id": "b",
+        "text": "Pain."
+      },
+      {
+        "id": "c",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "d",
+        "text": "Infertility."
+      },
+      {
+        "id": "e",
+        "text": "Pressure symptoms."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19
+  },
+  {
+    "id": "kasr17q020",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The least common complication of fibroid is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Calcification."
+      },
+      {
+        "id": "b",
+        "text": "Red degeneration."
+      },
+      {
+        "id": "c",
+        "text": "Hyaline change."
+      },
+      {
+        "id": "d",
+        "text": "Malignancy."
+      },
+      {
+        "id": "e",
+        "text": "Necrosis of a fibroid polyp."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20
+  },
+  {
+    "id": "kasr17q021",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "What is the most common presentation of myoma:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "b",
+        "text": "Metrorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "Pelvic pain."
+      },
+      {
+        "id": "d",
+        "text": "Infertility."
+      },
+      {
+        "id": "e",
+        "text": "Asymptomatic."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21
+  },
+  {
+    "id": "kasr17q022",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Indications to interfere in asymptomatic myoma include one of the following:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine size reached 10 weeks size."
+      },
+      {
+        "id": "b",
+        "text": "Intramural fibroid of 2 cm."
+      },
+      {
+        "id": "c",
+        "text": "Non pedunculated subserous myoma."
+      },
+      {
+        "id": "d",
+        "text": "Large Broad ligament fibroid."
+      },
+      {
+        "id": "e",
+        "text": "Fibroid with hyaline degeneration."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22
+  },
+  {
+    "id": "kasr17q023",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 30 years old P1+2, presented by heavy menstrual flow for 1 year. Trans-vaginal ultrasound revealed a sub mucus fibroid 4 cm filling the uterine cavity. What is the best treatment option with best chance to preserve fertility?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medical treatment with LHRH analogue."
+      },
+      {
+        "id": "b",
+        "text": "Medical treatment by progestagens."
+      },
+      {
+        "id": "c",
+        "text": "Open abdominal myomectomy."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopic myomectomy."
+      },
+      {
+        "id": "e",
+        "text": "Hysteroscopic myomectomy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23
+  },
+  {
+    "id": "kasr17q024",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "An infertile 30 years old woman suffers from menorrhagia with pelvic pain. U/S revealed a pedunculated submucous 3cm myoma. Best treatment for her:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conservative, hoping spontaneous pregnancy to occur."
+      },
+      {
+        "id": "b",
+        "text": "Abdominal myomectomy."
+      },
+      {
+        "id": "c",
+        "text": "Hormonal treatment by progestins."
+      },
+      {
+        "id": "d",
+        "text": "Hysteroscopic myomectomy."
+      },
+      {
+        "id": "e",
+        "text": "Medical treatment by non-steroidal anti-inflammatory drugs."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24
+  },
+  {
+    "id": "kasr17q025",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "What is the incidence of sarcomatous degeneration in a uterine leiomyoma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Less than 1%."
+      },
+      {
+        "id": "b",
+        "text": "About 3%."
+      },
+      {
+        "id": "c",
+        "text": "Ranges from 5 to 10%."
+      },
+      {
+        "id": "d",
+        "text": "About 15%."
+      },
+      {
+        "id": "e",
+        "text": "About 30%."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25
+  },
+  {
+    "id": "kasr17q026",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 35 years multiparous woman discovered accidently that she has an intramural myoma 3 cm. The proper management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Total abdominal hysterectomy with ovarian preservation."
+      },
+      {
+        "id": "b",
+        "text": "Total abdominal hysterectomy with bilateral salpingo oophorectomy."
+      },
+      {
+        "id": "c",
+        "text": "Conservative management."
+      },
+      {
+        "id": "d",
+        "text": "Myomectomy."
+      },
+      {
+        "id": "e",
+        "text": "Uterine artery embolization."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26
+  },
+  {
+    "id": "kasr17q027",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 32 years old woman, 3rdG P2 of African-American origin, presents to labor ward at 32 weeks gestation with severe constant left sided abdominal pain. This is a singleton pregnancy. On examination: Symphyso-fundal height is 36 cm. Her uterus is soft but irregular, with marked tenderness over left side of the uterus. Maternal pulse is 114 bpm, BP is 119/62 and Temp is 37 C. Fetal heart is 146 bpm. Urine analysis is negative. Most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choriocarcinoma."
+      },
+      {
+        "id": "b",
+        "text": "Abdominal ectopic pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Red degeneration in fibroid."
+      },
+      {
+        "id": "d",
+        "text": "Polyhydramnios."
+      },
+      {
+        "id": "e",
+        "text": "Complicated ovarian cyst."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27
+  },
+  {
+    "id": "kasr17q028",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 37-year-old nulliparous woman is admitted with acute urine retention, fever and dysuria. She has regular heavy periods lasting for 7 days every month. Ultrasound shows a 15-cm cervical fibroid. What is the initial best management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate abdominal myomectomy."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Total abdominal hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "Catheterization and antibiotics."
+      },
+      {
+        "id": "e",
+        "text": "Uterine artery embolization."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28
+  },
+  {
+    "id": "kasr17q029",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The gold standard investigation for uterine leiomyomata is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "MRI."
+      },
+      {
+        "id": "b",
+        "text": "IVP."
+      },
+      {
+        "id": "c",
+        "text": "US."
+      },
+      {
+        "id": "d",
+        "text": "Laparoscopy."
+      },
+      {
+        "id": "e",
+        "text": "Hysteroscopy."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29
+  },
+  {
+    "id": "kasr17q030",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The commonest change in fibroid during child-bearing period is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atrophy."
+      },
+      {
+        "id": "b",
+        "text": "Cystic degeneration."
+      },
+      {
+        "id": "c",
+        "text": "Hyaline degeneration."
+      },
+      {
+        "id": "d",
+        "text": "Fatty degeneration."
+      },
+      {
+        "id": "e",
+        "text": "Calcification."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30
+  },
+  {
+    "id": "kasr17q031",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 65-year-old woman is noted to have suspected uterine fibroids on physical examination. Over the course of 1 year, she is noted to have a progressive abdominal enlargement of her uterus from 12 weeks size to 20 weeks size. Best management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Continued careful observation."
+      },
+      {
+        "id": "b",
+        "text": "Gn RH agonist."
+      },
+      {
+        "id": "c",
+        "text": "Abdominal myomectomy."
+      },
+      {
+        "id": "d",
+        "text": "Exploratory laparotomy with hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Progestins therapy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31
+  },
+  {
+    "id": "kasr17q032",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Cellular leiomyoma has:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mitotic counts 5-10/10 HPF with lack of cytological atypia."
+      },
+      {
+        "id": "b",
+        "text": "Mitotic counts 5-10/10 HPF with cytological atypia."
+      },
+      {
+        "id": "c",
+        "text": "Mitotic counts >10/10 HPF with lack of cytological atypia."
+      },
+      {
+        "id": "d",
+        "text": "Mitotic counts >10/10 HPF with cytological atypia."
+      },
+      {
+        "id": "e",
+        "text": "Mitotic counts 50/HPF with or without cytological atypia."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32
+  },
+  {
+    "id": "kasr17q033",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Interstitial uterine myomas most often cause menorrhagia due to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Secondary degeneration."
+      },
+      {
+        "id": "b",
+        "text": "Rupture into endometrial cavity."
+      },
+      {
+        "id": "c",
+        "text": "Pressure necrosis."
+      },
+      {
+        "id": "d",
+        "text": "Inhibition of uterine contractility."
+      },
+      {
+        "id": "e",
+        "text": "Prolapse."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 33
+  },
+  {
+    "id": "kasr17q034",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Following is not a risk factor for uterine fibroids:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obesity."
+      },
+      {
+        "id": "b",
+        "text": "Early menopause."
+      },
+      {
+        "id": "c",
+        "text": "Nulliparous women."
+      },
+      {
+        "id": "d",
+        "text": "Afro-American races."
+      },
+      {
+        "id": "e",
+        "text": "Strong family history."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34
+  },
+  {
+    "id": "kasr17q035",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Expectant management for fibroid is practiced in the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Women near menopause."
+      },
+      {
+        "id": "b",
+        "text": "Asymptomatic fibroids."
+      },
+      {
+        "id": "c",
+        "text": "Intramural myomas."
+      },
+      {
+        "id": "d",
+        "text": "Rapidly enlarging fibroids."
+      },
+      {
+        "id": "e",
+        "text": "Compliant with regular follow up."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35
+  },
+  {
+    "id": "kasr17q036",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All the followings are medical modality of treatment of fibroids, EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "GnRH agonists."
+      },
+      {
+        "id": "b",
+        "text": "Antiprogesterone."
+      },
+      {
+        "id": "c",
+        "text": "LNG-IUD."
+      },
+      {
+        "id": "d",
+        "text": "Estrogen therapy."
+      },
+      {
+        "id": "e",
+        "text": "Aromatase inhibitors."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36
+  },
+  {
+    "id": "kasr17q037",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All the followings are theories to explain the pathogenesis of endometriosis EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retrograde menstruation."
+      },
+      {
+        "id": "b",
+        "text": "Celomic metaplasia."
+      },
+      {
+        "id": "c",
+        "text": "Hematogenous dissemination."
+      },
+      {
+        "id": "d",
+        "text": "Lymphatic exfoliation."
+      },
+      {
+        "id": "e",
+        "text": "Autoimmune disease."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37
+  },
+  {
+    "id": "kasr17q038",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Pelvic endometriosis is characteristically associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dyspareunia."
+      },
+      {
+        "id": "b",
+        "text": "Hydronephrosis."
+      },
+      {
+        "id": "c",
+        "text": "Rectal bleeding."
+      },
+      {
+        "id": "d",
+        "text": "Prolonged use of IUCD."
+      },
+      {
+        "id": "e",
+        "text": "Haematometra."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38
+  },
+  {
+    "id": "kasr17q039",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Adenomyosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "May lead to primary dysmenorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Causes polymenorrhea."
+      },
+      {
+        "id": "c",
+        "text": "Can be diagnosed by endometrial biopsy."
+      },
+      {
+        "id": "d",
+        "text": "Causes uterine enlargement."
+      },
+      {
+        "id": "e",
+        "text": "May lead to infertility."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39
+  },
+  {
+    "id": "kasr17q040",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The most common symptom associated with adenomyosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Infertility."
+      },
+      {
+        "id": "b",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "Haematometra."
+      },
+      {
+        "id": "d",
+        "text": "Dyspareunia."
+      },
+      {
+        "id": "e",
+        "text": "Metrorrhagia."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40
+  },
+  {
+    "id": "kasr17q041",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 33-year-old patient has been diagnosed as having adenomyosis. Most consistent symptom with this diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dyspareunia."
+      },
+      {
+        "id": "b",
+        "text": "Mood swings."
+      },
+      {
+        "id": "c",
+        "text": "Painful defecation."
+      },
+      {
+        "id": "d",
+        "text": "Secondary dysmenorrhea."
+      },
+      {
+        "id": "e",
+        "text": "Infertility."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41
+  },
+  {
+    "id": "kasr17q042",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 35 years old multiparous woman has a chronic pelvic pain with bilateral endometriomas. The gold standard modality for diagnosis and staging is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transvaginal pelvic ultrasound."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic MRI."
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopy."
+      },
+      {
+        "id": "d",
+        "text": "Staging laparotomy."
+      },
+      {
+        "id": "e",
+        "text": "Sonohysterography."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42
+  },
+  {
+    "id": "kasr17q043",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Choose the correct statement regarding treatment of endometriosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cyclic OCP could be used for 6 months."
+      },
+      {
+        "id": "b",
+        "text": "Danazole is the treatment of choice for 1 to 2 years."
+      },
+      {
+        "id": "c",
+        "text": "Long acting GnRH agonists could be used for 6 months."
+      },
+      {
+        "id": "d",
+        "text": "Small dose estrogen can reduce the associated pain."
+      },
+      {
+        "id": "e",
+        "text": "Surgical excision should be offered in all cases."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43
+  },
+  {
+    "id": "kasr17q044",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 45 years old multiparous woman had 2ry dysmenorrhea and menorrhagia for 2 years. Examination revealed mild symmetric enlarged tender uterus. TVS revealed diffuse thickening of uterine muscles. Most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endometrial hyperplasia."
+      },
+      {
+        "id": "b",
+        "text": "Uterine leiomyoma."
+      },
+      {
+        "id": "c",
+        "text": "Adenomyosis."
+      },
+      {
+        "id": "d",
+        "text": "Endometriosis."
+      },
+      {
+        "id": "e",
+        "text": "Congenital hypertrophy of uterine muscle."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44
+  },
+  {
+    "id": "kasr17q045",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Choose the correct statement regarding treatment of endometriosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Continuous OCP could be used for 6 months to induce pseudo-pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Danazole is the treatment of choice for 1 to 2 years."
+      },
+      {
+        "id": "c",
+        "text": "GnRH agonists can cause disease progression."
+      },
+      {
+        "id": "d",
+        "text": "Expectant management is indicated in cases with large endometrioma."
+      },
+      {
+        "id": "e",
+        "text": "Surgical excision should be offered in all cases."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45
+  },
+  {
+    "id": "kasr17q046",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 50-year-old multipara with regular cycles, presented by repeated attacks of contact bleeding. Causes include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical cancer."
+      },
+      {
+        "id": "b",
+        "text": "Cervical erosion."
+      },
+      {
+        "id": "c",
+        "text": "Large submucus fibroid polyp."
+      },
+      {
+        "id": "d",
+        "text": "Atrophic vaginitis."
+      },
+      {
+        "id": "e",
+        "text": "Pelvic endometriosis"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46
+  },
+  {
+    "id": "kasr17q047",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "All the following statements regarding endometriosis are correct EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is associated with fixed retroversion of the uterus."
+      },
+      {
+        "id": "b",
+        "text": "Typically presents with menorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "May present with bilateral pelvic masses."
+      },
+      {
+        "id": "d",
+        "text": "Is a recognized cause of infertility."
+      },
+      {
+        "id": "e",
+        "text": "May present with dysmenorrhea and dyspareunia."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47
+  },
+  {
+    "id": "kasr17q048",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The gold standard investigation for endometriosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "CT."
+      },
+      {
+        "id": "b",
+        "text": "MRI."
+      },
+      {
+        "id": "c",
+        "text": "US."
+      },
+      {
+        "id": "d",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "e",
+        "text": "Laparoscopy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48
+  },
+  {
+    "id": "kasr17q049",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The cut-off size for excision of ovarian endometrioma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 cm."
+      },
+      {
+        "id": "b",
+        "text": "2 cm."
+      },
+      {
+        "id": "c",
+        "text": "4 cm."
+      },
+      {
+        "id": "d",
+        "text": "5 cm."
+      },
+      {
+        "id": "e",
+        "text": "10 cm."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49
+  },
+  {
+    "id": "kasr17q050",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 33 years old woman presents with progressive severe lower pelvic cramps and diarrhea with a sharp stabbing pain during urination at the time of her menstrual flow. What is the most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adenomyosis."
+      },
+      {
+        "id": "b",
+        "text": "Endometriosis."
+      },
+      {
+        "id": "c",
+        "text": "Uterine fibroid."
+      },
+      {
+        "id": "d",
+        "text": "PID."
+      },
+      {
+        "id": "e",
+        "text": "Crhon's disease."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50
+  },
+  {
+    "id": "kasr17q051",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Most common symptom of endometriosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dysmenorrhea."
+      },
+      {
+        "id": "b",
+        "text": "Menorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "Amenorrhea."
+      },
+      {
+        "id": "d",
+        "text": "Polymenorrhea."
+      },
+      {
+        "id": "e",
+        "text": "Pelvic mass."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51
+  },
+  {
+    "id": "kasr17q052",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The most common symptom of endometrial hyperplasia is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vaginal discharge."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Amenorrhea."
+      },
+      {
+        "id": "d",
+        "text": "Pelvic pain."
+      },
+      {
+        "id": "e",
+        "text": "Abdominal distention."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52
+  },
+  {
+    "id": "kasr17q053",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 60 years old hypertensive multipara, menopausal for 10 years, presented by an attack of mild vaginal bleeding. TVS revealed normal size AVF uterus with a 10 mm endometrial thickness. How can you counsel this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Just control hypertension and follow up."
+      },
+      {
+        "id": "b",
+        "text": "Progestagens for few months will stop bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Fractional curettage is mandatory."
+      },
+      {
+        "id": "d",
+        "text": "Check F.SH and L.H. before taking an action."
+      },
+      {
+        "id": "e",
+        "text": "Hysterosalpingography should be done for further uterine evaluation."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53
+  },
+  {
+    "id": "kasr17q054",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 45 years old multipara with regular cycles, presented by attacks of contact bleeding. Possible causes include one of the following:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical erosion."
+      },
+      {
+        "id": "b",
+        "text": "Endometrial hyperplasia."
+      },
+      {
+        "id": "c",
+        "text": "Tubo-ovarian abscess."
+      },
+      {
+        "id": "d",
+        "text": "Pelvic endometriosis."
+      },
+      {
+        "id": "e",
+        "text": "Hematometra."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 54
+  },
+  {
+    "id": "kasr17q055",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "In the previous case, which of the following investigations should be included?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fractional curettage."
+      },
+      {
+        "id": "b",
+        "text": "Pap smear."
+      },
+      {
+        "id": "c",
+        "text": "C.T pelvis."
+      },
+      {
+        "id": "d",
+        "text": "CA 125."
+      },
+      {
+        "id": "e",
+        "text": "Diagnostic laparoscopy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 55
+  },
+  {
+    "id": "kasr17q056",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 35 years old P1 + 0, presented with irregular vaginal bleeding. Endometrial curettage revealed simple endometrial hyperplasia without atypia. She had not yet completed her family. How can you counsel this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterectomy should be done."
+      },
+      {
+        "id": "b",
+        "text": "Pelvic irradiation is an alternative option."
+      },
+      {
+        "id": "c",
+        "text": "Endometrial ablation is the preferred option."
+      },
+      {
+        "id": "d",
+        "text": "Follow up till her family is complete."
+      },
+      {
+        "id": "e",
+        "text": "Medical treatment by progestagens for about 6 months."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 56
+  },
+  {
+    "id": "kasr17q057",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 45 years old P2, presented with irregular vaginal bleeding. Endometrial curettage revealed complex endometrial hyperplasia with atypia. How can you counsel this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterectomy should be done."
+      },
+      {
+        "id": "b",
+        "text": "Endometrial ablation is the preferred option."
+      },
+      {
+        "id": "c",
+        "text": "Pelvic irradiation is an alternative option."
+      },
+      {
+        "id": "d",
+        "text": "Medical treatment by progestagens for about 6 months."
+      },
+      {
+        "id": "e",
+        "text": "Follow up and repeat curettage after 6 months."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 57
+  },
+  {
+    "id": "kasr17q058",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Which of the following is a predisposing factor for endometrial carcinoma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early age of 1st intercourse."
+      },
+      {
+        "id": "b",
+        "text": "Late menopause."
+      },
+      {
+        "id": "c",
+        "text": "Sexually transmitted diseases."
+      },
+      {
+        "id": "d",
+        "text": "Multiparity."
+      },
+      {
+        "id": "e",
+        "text": "Prolonged combined oral contraceptive pill use."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 58
+  },
+  {
+    "id": "kasr17q059",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Colposcope permits one to do which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "View the cervix at 1 to 4 power magnification."
+      },
+      {
+        "id": "b",
+        "text": "See the entire transition zone in all cases."
+      },
+      {
+        "id": "c",
+        "text": "Choose the most suspicious areas on cervical portion to biopsy."
+      },
+      {
+        "id": "d",
+        "text": "To confirm cancer staging."
+      },
+      {
+        "id": "e",
+        "text": "Could be used for treatment of invasive cancer."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 59
+  },
+  {
+    "id": "kasr17q060",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 60-year-old, obese, hypertensive and diabetic woman presented by recurrent attacks of mild vaginal bleeding after about 10 years of complete cessation of menstruation. All of the following are etiology EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uncontrolled hypertension."
+      },
+      {
+        "id": "b",
+        "text": "Atrophic vaginitis."
+      },
+      {
+        "id": "c",
+        "text": "Cervical polyp."
+      },
+      {
+        "id": "d",
+        "text": "Endometrial carcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Benign leiomyoma."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 60
+  },
+  {
+    "id": "kasr17q061",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 25years old nullipara, presented with irregular vaginal bleeding and delayed conception. Endometrial curettage revealed complex endometrial hyperplasia without atypia. How can you counsel this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterectomy should be done."
+      },
+      {
+        "id": "b",
+        "text": "Endometrial ablation is the preferred option."
+      },
+      {
+        "id": "c",
+        "text": "Pelvic irradiation is an alternative option."
+      },
+      {
+        "id": "d",
+        "text": "Cyclic gestagens for about 6 months."
+      },
+      {
+        "id": "e",
+        "text": "Tranexamic acid and wait spontaneous pregnancy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 61
+  },
+  {
+    "id": "kasr17q062",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 54-year-old woman is found to have endometrial hyperplasia on endometrial biopsy. A functional ovarian tumor to be suspected is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lipid cell tumor."
+      },
+      {
+        "id": "b",
+        "text": "Granulosa-theca cell tumor."
+      },
+      {
+        "id": "c",
+        "text": "Sertoli-Leydig tumor."
+      },
+      {
+        "id": "d",
+        "text": "Mutinous cystadenocarcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Polycystic ovary."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 62
+  },
+  {
+    "id": "kasr17q063",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Complex endometrial hyperplasia without atypia in a woman aged 41 years could be treated with the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Progestins."
+      },
+      {
+        "id": "b",
+        "text": "Estrogens."
+      },
+      {
+        "id": "c",
+        "text": "Progestins plus estrogens."
+      },
+      {
+        "id": "d",
+        "text": "Hormone released intrauterine device (Mirena)."
+      },
+      {
+        "id": "e",
+        "text": "Hysterectomy."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 63
+  },
+  {
+    "id": "kasr17q064",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 50-year-old woman had a Mirena IUS inserted 2 years ago for heavy menstrual periods. She was initially amenorrhoeic but has now developed heavy menstrual bleeding. Endometrial biopsy shows complex endometrial hyperplasia with atypia. What is the best treatment option?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral contraceptive pills in addition to Mirena in situ."
+      },
+      {
+        "id": "b",
+        "text": "Reinsert another new Mirena coil."
+      },
+      {
+        "id": "c",
+        "text": "Total abdominal hysterectomy and bilateral salpingo-oophorectomy."
+      },
+      {
+        "id": "d",
+        "text": "Total abdominal hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Tranexamic acid in addition to Mirena coil."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 64
+  },
+  {
+    "id": "kasr17q065",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A TVS done for a 55-year-old woman who is on tamoxifen for 5 years for breast cancer, showed the presence of cystic spaces in the endometrium and an endometrial thickness of 15 mm. Best management option:",
+    "options": [
+      {
+        "id": "a",
+        "text": "High dose oral progestogens."
+      },
+      {
+        "id": "b",
+        "text": "Do nothing as she did not have any bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Hysteroscopy and endometrial biopsy."
+      },
+      {
+        "id": "d",
+        "text": "Mirena IUS insertion."
+      },
+      {
+        "id": "e",
+        "text": "MRI."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 65
+  },
+  {
+    "id": "kasr17q066",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 48-year-old P4 presented with heavy menstrual bleeding for 3 years. Cervical smears are normal and her BMI is 39. TVS reveals a bulky uterus of 11 mm endometrial thickness and three intramural fibroids of 2, 4 and 5 cm size respectively. On PV you find mild cystocele, moderate rectocele and second-degree uterine descent. Most appropriate next step:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arrange for classical repair operation."
+      },
+      {
+        "id": "b",
+        "text": "Arrange for total abdominal hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Counsel regarding endometrial ablation."
+      },
+      {
+        "id": "d",
+        "text": "Insert Mirena intrauterine system and follow up in 6 months."
+      },
+      {
+        "id": "e",
+        "text": "Perform endometrial biopsy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 66
+  },
+  {
+    "id": "kasr17q067",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 46-year-old P2 presents with painful heavy menstrual bleeding for 1 year. Her BMI is 44, but fit and well. She is currently on iron supplements for anaemia. TVS shows an endometrial thickness of 12 mm with a bulky uterus and normal ovaries with no pelvic pathology. A pipelle biopsy suggests a proliferative endometrium. What treatment is most suited to her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Combined oral contraceptive pill."
+      },
+      {
+        "id": "b",
+        "text": "GnRH Analogues."
+      },
+      {
+        "id": "c",
+        "text": "Mefenamic acid."
+      },
+      {
+        "id": "d",
+        "text": "Mirena IUS."
+      },
+      {
+        "id": "e",
+        "text": "Tranexamic acid."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 67
+  },
+  {
+    "id": "kasr17q068",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Risk factors of cervical carcinoma include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prolonged unopposed effect of estrogen."
+      },
+      {
+        "id": "b",
+        "text": "Nulliparity or low parity."
+      },
+      {
+        "id": "c",
+        "text": "Infection with HPV."
+      },
+      {
+        "id": "d",
+        "text": "Late age of marriage."
+      },
+      {
+        "id": "e",
+        "text": "Late menopause."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 68
+  },
+  {
+    "id": "kasr17q069",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 34-year-old woman is diagnosed to have VIN3 on a punch biopsy from a vulval lesion. What is the recommended treatment for this condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interferon therapy."
+      },
+      {
+        "id": "b",
+        "text": "Laser ablation of the lesion."
+      },
+      {
+        "id": "c",
+        "text": "Local surgical excision."
+      },
+      {
+        "id": "d",
+        "text": "Simple vulvectomy."
+      },
+      {
+        "id": "e",
+        "text": "Topical imiquimod cream."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 69
+  },
+  {
+    "id": "kasr17q070",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following best describes the transformation zone of the cervix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Glandular transformation of squamous epithelium."
+      },
+      {
+        "id": "b",
+        "text": "Metaplastic transformation of columnar to squamous epithelium."
+      },
+      {
+        "id": "c",
+        "text": "Precancerous transformation of squamous epithelium."
+      },
+      {
+        "id": "d",
+        "text": "Transformation from columnar to transitional epithelium."
+      },
+      {
+        "id": "e",
+        "text": "Transformation from squamous to transitional epithelium."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 70
+  },
+  {
+    "id": "kasr17q071",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Schiller's iodine applied the cervix will stain:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A dysplastic area."
+      },
+      {
+        "id": "b",
+        "text": "A carcinoma."
+      },
+      {
+        "id": "c",
+        "text": "An erosion."
+      },
+      {
+        "id": "d",
+        "text": "Normal columnar epithelium."
+      },
+      {
+        "id": "e",
+        "text": "Mature squamous epithelium."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 71
+  },
+  {
+    "id": "kasr17q072",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 34-year-old woman is 16 weeks pregnant and has a Pap smear suspicious for cancer. How do you advise her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Have a colposcopy with biopsy."
+      },
+      {
+        "id": "b",
+        "text": "Have colposcopy, but biopsy is too risky in pregnancy."
+      },
+      {
+        "id": "c",
+        "text": "Have a repeat Pap smear at 3 months."
+      },
+      {
+        "id": "d",
+        "text": "Undergo a termination of pregnancy and then undergo complete evaluation."
+      },
+      {
+        "id": "e",
+        "text": "Have cervical conization."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 72
+  },
+  {
+    "id": "kasr17q073",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following associated with increased risk of endometrial cancer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Use of combined oral contraceptive pill."
+      },
+      {
+        "id": "c",
+        "text": "Family history of cervical cancer."
+      },
+      {
+        "id": "d",
+        "text": "Polycystic ovary syndrome."
+      },
+      {
+        "id": "e",
+        "text": "Early menopause."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 73
+  },
+  {
+    "id": "kasr17q074",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Protective factor for endometrial cancer is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early menarche."
+      },
+      {
+        "id": "b",
+        "text": "Obesity."
+      },
+      {
+        "id": "c",
+        "text": "Nulliparity."
+      },
+      {
+        "id": "d",
+        "text": "Early menopause."
+      },
+      {
+        "id": "e",
+        "text": "Old age."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 74
+  },
+  {
+    "id": "kasr17q075",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding transformation zone (TZ), the following are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Squamous metaplasia occurring within the TZ is abnormal."
+      },
+      {
+        "id": "b",
+        "text": "Most cervical neoplasia arises within the TZ."
+      },
+      {
+        "id": "c",
+        "text": "TZ is the first area from which a biopsy should be taken."
+      },
+      {
+        "id": "d",
+        "text": "TZ lies between the original squamous epithelium and columnar epithelium."
+      },
+      {
+        "id": "e",
+        "text": "The location and size of TZ changes through the process of squamous metaplasia."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 75
+  },
+  {
+    "id": "kasr17q076",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is the LEAST common outcome of HPV infection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Condylomata."
+      },
+      {
+        "id": "b",
+        "text": "Latent infection."
+      },
+      {
+        "id": "c",
+        "text": "Subclinical infection."
+      },
+      {
+        "id": "d",
+        "text": "Cervical erosion."
+      },
+      {
+        "id": "e",
+        "text": "Neoplasia (dysplasia or cancer)."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 76
+  },
+  {
+    "id": "kasr17q077",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The location of the squamocolumnar junction (SCJ) varies with age and hormonal status. The SCJ tends to move outward onto the ectocervix with which of the following conditions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At birth."
+      },
+      {
+        "id": "b",
+        "text": "Menopause."
+      },
+      {
+        "id": "c",
+        "text": "Pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Prolonged lactation."
+      },
+      {
+        "id": "e",
+        "text": "Use of progestin-only contraceptives."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 77
+  },
+  {
+    "id": "kasr17q078",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "For which of the following women would discontinuation of cervical cancer screening be acceptable? All of their Pap tests to date have been negative and performed at intervals adherent to current screening guidelines.",
+    "options": [
+      {
+        "id": "a",
+        "text": "42-year-old woman with past hysterectomy for leiomyomas."
+      },
+      {
+        "id": "b",
+        "text": "72-year-old woman in good health with one longstanding sexual partner."
+      },
+      {
+        "id": "c",
+        "text": "55-year-old woman with metastatic breast cancer refusing further therapeutic cancer interventions."
+      },
+      {
+        "id": "d",
+        "text": "35-year-old unmarried, but with positive sexual life."
+      },
+      {
+        "id": "e",
+        "text": "All of the above are reasonable candidates for discontinuation of cervical cancer screening."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 78
+  },
+  {
+    "id": "kasr17q079",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 35-year-old has a Pap test result of HSIL. Subsequent colposcopy shows incomplete visualization of the squamocolumnar junction. Cervical biopsy confirms a CIN 3 lesion; there is also histologic CIN 2 presents in the endocervical curettage specimen. Most appropriate procedure for her:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cryosurgery."
+      },
+      {
+        "id": "b",
+        "text": "Diathermy."
+      },
+      {
+        "id": "c",
+        "text": "Hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "Loop excision."
+      },
+      {
+        "id": "e",
+        "text": "Laser ablation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 79
+  },
+  {
+    "id": "kasr17q080",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 40 years old woman is seen for routine examination. Her menses are regular, she has no complaints. Pelvic examination is normal. Her pap smear shows HSIL. The best next step is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate hysterectomy."
+      },
+      {
+        "id": "b",
+        "text": "Repeat Pap smear at 3 months interval."
+      },
+      {
+        "id": "c",
+        "text": "Punch biopsy of anterior cervical lip."
+      },
+      {
+        "id": "d",
+        "text": "Colposcopy with biopsy."
+      },
+      {
+        "id": "e",
+        "text": "Endocervical curettage."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 80
+  },
+  {
+    "id": "kasr17q081",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Based on 2009 American College of Obstetricians and Gynecologists (ACOG) guidelines, at what interval should a 52-year-old woman undergo cervical cancer cytologic screening if she has an average risk for this cancer and if her three previous, consecutive Pap test results are negative?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Annually."
+      },
+      {
+        "id": "b",
+        "text": "Every 2 years."
+      },
+      {
+        "id": "c",
+        "text": "Every 4 years."
+      },
+      {
+        "id": "d",
+        "text": "Every 3 years."
+      },
+      {
+        "id": "e",
+        "text": "Every 5 years."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 81
+  },
+  {
+    "id": "kasr17q082",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The most important investigation to be done for a suspected case of endometrial carcinoma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transvaginal ultrasound."
+      },
+      {
+        "id": "b",
+        "text": "Fractional curettage."
+      },
+      {
+        "id": "c",
+        "text": "Hysteroscopy."
+      },
+      {
+        "id": "d",
+        "text": "Tumor markers."
+      },
+      {
+        "id": "e",
+        "text": "Investigations to detect distant spread."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 82
+  },
+  {
+    "id": "kasr17q083",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The operation of choice for a stage Ia endometrial carcinoma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Subtotal hysterectomy."
+      },
+      {
+        "id": "b",
+        "text": "Total hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Pan-hysterectomy."
+      },
+      {
+        "id": "d",
+        "text": "Radical hysterectomy."
+      },
+      {
+        "id": "e",
+        "text": "Pelvic excentration."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 83
+  },
+  {
+    "id": "kasr17q084",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is a predisposing factor for endometrial carcinoma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early age of 1st intercourse."
+      },
+      {
+        "id": "b",
+        "text": "Sexually transmitted diseases."
+      },
+      {
+        "id": "c",
+        "text": "Multiparity."
+      },
+      {
+        "id": "d",
+        "text": "Obesity."
+      },
+      {
+        "id": "e",
+        "text": "Prolonged oral contraceptive use."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 84
+  },
+  {
+    "id": "kasr17q085",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "What is the most common gynecologic malignancy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cervical carcinoma."
+      },
+      {
+        "id": "b",
+        "text": "Uterine sarcoma."
+      },
+      {
+        "id": "c",
+        "text": "Tubal carcinoma."
+      },
+      {
+        "id": "d",
+        "text": "Ovarian malignancy."
+      },
+      {
+        "id": "e",
+        "text": "Endometrial carcinoma."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 85
+  },
+  {
+    "id": "kasr17q086",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Risk factors of endometrial carcinoma include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Late menopause."
+      },
+      {
+        "id": "c",
+        "text": "Unopposed estrogen therapy."
+      },
+      {
+        "id": "d",
+        "text": "Atypical endometrial hyperplasia."
+      },
+      {
+        "id": "e",
+        "text": "Granulosa-theca cell tumor."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 86
+  },
+  {
+    "id": "kasr17q087",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Commonest presenting symptom of endometrial carcinoma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Postmenopausal bleeding."
+      },
+      {
+        "id": "b",
+        "text": "Metrorrhagia."
+      },
+      {
+        "id": "c",
+        "text": "Offensive vaginal discharge."
+      },
+      {
+        "id": "d",
+        "text": "Deep pelvic pain."
+      },
+      {
+        "id": "e",
+        "text": "Menstrual cramps."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 87
+  },
+  {
+    "id": "kasr17q088",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "According to the FIGO, stage III endometrial carcinoma is characterized by which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "More than half of myometrial invasion."
+      },
+      {
+        "id": "b",
+        "text": "Tumor involving the cervical stroma."
+      },
+      {
+        "id": "c",
+        "text": "Tumor invading the bladder."
+      },
+      {
+        "id": "d",
+        "text": "Tumor invading the bowel mucosa."
+      },
+      {
+        "id": "e",
+        "text": "Local and/or regional spread."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 88
+  },
+  {
+    "id": "kasr17q089",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The gold standard treatment for stage I endometrial carcinoma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Surgery with staging laparotomy."
+      },
+      {
+        "id": "b",
+        "text": "External beam pelvic radiation."
+      },
+      {
+        "id": "c",
+        "text": "Extended field radiation."
+      },
+      {
+        "id": "d",
+        "text": "Medroxyprogesterone acetate."
+      },
+      {
+        "id": "e",
+        "text": "Follow up by fractional curettage annually."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 89
+  },
+  {
+    "id": "kasr17q090",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding uterine sarcoma, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is a common tumor arising in the myometrium."
+      },
+      {
+        "id": "b",
+        "text": "Prognosis is usually favorable. Spread is mainly lymphatic NO, SPREAD IS MAINLY BLOOD"
+      },
+      {
+        "id": "c",
+        "text": "It arises in > 5% of benign leiomyomas."
+      },
+      {
+        "id": "d",
+        "text": "Usually suspected when rapid recurrence occurs after myomectomy."
+      },
+      {
+        "id": "e",
+        "text": "Treatment of choice is external radiotherapy."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 90
+  },
+  {
+    "id": "kasr17q091",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Risk factors of endometrial carcinoma include which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Early menopause."
+      },
+      {
+        "id": "c",
+        "text": "Prolonged human papilloma virus infection."
+      },
+      {
+        "id": "d",
+        "text": "Complex hyperplasia with atypia."
+      },
+      {
+        "id": "e",
+        "text": "Ovarian teratoma."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 91
+  },
+  {
+    "id": "kasr17q092",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "According FIGO, stage II endometrial carcinoma is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More than half of myometrial invasion."
+      },
+      {
+        "id": "b",
+        "text": "Tumor involving the cervical stroma."
+      },
+      {
+        "id": "c",
+        "text": "Tumor invading the bladder."
+      },
+      {
+        "id": "d",
+        "text": "Tumor invading the bowel mucosa."
+      },
+      {
+        "id": "e",
+        "text": "Regional spread to pelvic L.N."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 92
+  },
+  {
+    "id": "kasr17q093",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Gestational Choriocarcinoma is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mostly develop after molar pregnancy evacuation."
+      },
+      {
+        "id": "b",
+        "text": "It does not invade the myometrium."
+      },
+      {
+        "id": "c",
+        "text": "It shows late hematogenous spread."
+      },
+      {
+        "id": "d",
+        "text": "It never occurs after term pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Biopsy is mandatory for before initiation of treatment."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 93
+  },
+  {
+    "id": "kasr17q094",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The best contraceptive method for patients with gestational trophoblastic diseases is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Combined oral contraceptive pills."
+      },
+      {
+        "id": "b",
+        "text": "Progestin only pills."
+      },
+      {
+        "id": "c",
+        "text": "Injectables."
+      },
+      {
+        "id": "d",
+        "text": "Intra uterine contraceptive device."
+      },
+      {
+        "id": "e",
+        "text": "Tubal ligation."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 94
+  },
+  {
+    "id": "kasr17q095",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding cervical cancer, all are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Squamous cell carcinoma is the most common type."
+      },
+      {
+        "id": "b",
+        "text": "Ectocervical cancer is more common than endocervical ones."
+      },
+      {
+        "id": "c",
+        "text": "HPV is the primary cause in most of the cases."
+      },
+      {
+        "id": "d",
+        "text": "Rectal examination is essential for proper staging."
+      },
+      {
+        "id": "e",
+        "text": "Radiotherapy is better than surgery in stage 2a"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 95
+  },
+  {
+    "id": "kasr17q096",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A cervical erosion:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is more common among women taking the oral contraceptive pill."
+      },
+      {
+        "id": "b",
+        "text": "Is a true ulcer."
+      },
+      {
+        "id": "c",
+        "text": "May lead to menorrhagia."
+      },
+      {
+        "id": "d",
+        "text": "Is mostly associated with CIN."
+      },
+      {
+        "id": "e",
+        "text": "Is common in postmenopausal women."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 96
+  },
+  {
+    "id": "kasr17q097",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding cervical cancer, which is the true statement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HPV types 6 and 12 are high risk for developing cervical cancer."
+      },
+      {
+        "id": "b",
+        "text": "The new vaccines can prevent invasive carcinoma but not CIN."
+      },
+      {
+        "id": "c",
+        "text": "As soon as the new vaccination is introduced, cervical screening programs can stop."
+      },
+      {
+        "id": "d",
+        "text": "HPV types 16 and 18 account for most of the cervical cancer."
+      },
+      {
+        "id": "e",
+        "text": "HPV is an oncogenic virus for squamous cell but not adenocarcinoma of the cervix."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 97
+  },
+  {
+    "id": "kasr17q098",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding cancer cervix, choose the correct statement:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1ry prevention by HPV vaccine is not yet effective."
+      },
+      {
+        "id": "b",
+        "text": "Staging of definite cases should be surgical."
+      },
+      {
+        "id": "c",
+        "text": "Spread is mainly through lymphatic spread."
+      },
+      {
+        "id": "d",
+        "text": "Clinical presentation is usually delayed."
+      },
+      {
+        "id": "e",
+        "text": "Radiotherapy is preferred in young patients to preserve ovaries."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 98
+  },
+  {
+    "id": "kasr17q099",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Regarding cervical in situ carcinoma, choose the correct answer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dysplastic cells occupy the basal 1/3 of the epithelium."
+      },
+      {
+        "id": "b",
+        "text": "Dysplastic cells occupy the basal 1/2 of the epithelium."
+      },
+      {
+        "id": "c",
+        "text": "Dysplastic cells occupy the whole thickness without invasion of the basement membrane."
+      },
+      {
+        "id": "d",
+        "text": "Dysplastic cells occupy the whole thickness with invasion of the basement membrane."
+      },
+      {
+        "id": "e",
+        "text": "Dysplastic cells form papillae."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 99
+  },
+  {
+    "id": "kasr17q100",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 30 years old woman with a proved diagnosis of cancer cervix stage 1B, which of the following is the most suitable treatment for this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conization of the cervix."
+      },
+      {
+        "id": "b",
+        "text": "Extrafascial simple Hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Radical hysterectomy with ovarian preservation."
+      },
+      {
+        "id": "d",
+        "text": "Radical hysterectomy with ovarian removal to avoid recurrence."
+      },
+      {
+        "id": "e",
+        "text": "Radiotherapy to avoid surgical risk."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 100
+  },
+  {
+    "id": "kasr17q101",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following about invasive cancer of the vulva is correct:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is usually squamous in type."
+      },
+      {
+        "id": "b",
+        "text": "Carries a poor prognosis even if early."
+      },
+      {
+        "id": "c",
+        "text": "Best prognosis by local vulvectomy."
+      },
+      {
+        "id": "d",
+        "text": "Must be painful."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 101
+  },
+  {
+    "id": "kasr17q102",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Squamous cell carcinoma of the vulva is 3 cm in diameter and located on the labia majora. The inguinal lymph nodes are palpable, but not firm or enlarged. No signs of metastasis are evident. The clinical stage would be:",
+    "options": [
+      {
+        "id": "a",
+        "text": "I"
+      },
+      {
+        "id": "b",
+        "text": "II"
+      },
+      {
+        "id": "c",
+        "text": "III"
+      },
+      {
+        "id": "d",
+        "text": "IV"
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 102
+  },
+  {
+    "id": "kasr17q103",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Commonest symptom of vulvar carcinoma in elderly women is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abnormal bleeding."
+      },
+      {
+        "id": "b",
+        "text": "A foul smell."
+      },
+      {
+        "id": "c",
+        "text": "Pruritus."
+      },
+      {
+        "id": "d",
+        "text": "Vulvar atrophy."
+      },
+      {
+        "id": "e",
+        "text": "Painful intercourse."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 103
+  },
+  {
+    "id": "kasr17q104",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 19 years old girl has inter-menstrual spotting with mild pelvic pain. Pelvic ultrasonography revealed a unilateral unilocular thin wall cyst, 5 cm with clear fluid. The cyst is mostly:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follicular cyst."
+      },
+      {
+        "id": "b",
+        "text": "Endometriotic cyst."
+      },
+      {
+        "id": "c",
+        "text": "Inflammatory cyst."
+      },
+      {
+        "id": "d",
+        "text": "Torsion ovarian cyst."
+      },
+      {
+        "id": "e",
+        "text": "Hemorrhagic cyst."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 104
+  },
+  {
+    "id": "kasr17q105",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "In the previous case, the best initial management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Laparoscopic cystectomy."
+      },
+      {
+        "id": "b",
+        "text": "Laparotomy for removal of the cyst."
+      },
+      {
+        "id": "c",
+        "text": "Follow up by pelvic ultrasonography."
+      },
+      {
+        "id": "d",
+        "text": "Oral contraceptive pills."
+      },
+      {
+        "id": "e",
+        "text": "Prophylactic antibiotics."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 105
+  },
+  {
+    "id": "kasr17q106",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following adnexal masses can give rise to Meig's syndrome?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ovarian fibroma."
+      },
+      {
+        "id": "b",
+        "text": "Paratubal cyst."
+      },
+      {
+        "id": "c",
+        "text": "Hydrosalpinx."
+      },
+      {
+        "id": "d",
+        "text": "Endometrioma."
+      },
+      {
+        "id": "e",
+        "text": "Mature cystic teratoma."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 106
+  },
+  {
+    "id": "kasr17q107",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Commonest presenting symptom in a woman with a benign cystic teratoma of the ovary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Virilizing symptoms."
+      },
+      {
+        "id": "b",
+        "text": "Abdominal pain."
+      },
+      {
+        "id": "c",
+        "text": "GIT manifestation."
+      },
+      {
+        "id": "d",
+        "text": "Menstrual abnormality."
+      },
+      {
+        "id": "e",
+        "text": "Fainting attacks."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 107
+  },
+  {
+    "id": "kasr17q108",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following ovarian tumor is most prone to undergo torsion:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serous cystadenoma."
+      },
+      {
+        "id": "b",
+        "text": "Mucinous cystadenoma."
+      },
+      {
+        "id": "c",
+        "text": "Dermoid cyst."
+      },
+      {
+        "id": "d",
+        "text": "Theca lutein cyst."
+      },
+      {
+        "id": "e",
+        "text": "Follicular cyst."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 108
+  },
+  {
+    "id": "kasr17q109",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "An unmarried 20 years old female has an accidently discovered ovarian endometrioma 2cm on ultrasound. Best treatment for her is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aspiration of the cyst guided by ultrasound."
+      },
+      {
+        "id": "b",
+        "text": "Unilateral ovariectomy for fear of subsequent malignancy."
+      },
+      {
+        "id": "c",
+        "text": "Ovarian cystectomy."
+      },
+      {
+        "id": "d",
+        "text": "Reassurance, conservative medical treatment and follow up."
+      },
+      {
+        "id": "e",
+        "text": "Small dose androgen for 6 months."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 109
+  },
+  {
+    "id": "kasr17q110",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "An unmarried 18-year-old girl had developed high fever, abdominal pain, nausea and vomiting 4 days after laparoscopic ovarian cystectomy for a 6 cm cyst containing hair and teeth. What is the most probable diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paralytic ileus."
+      },
+      {
+        "id": "b",
+        "text": "Chemical peritonitis."
+      },
+      {
+        "id": "c",
+        "text": "Missed towel."
+      },
+      {
+        "id": "d",
+        "text": "Severe urinary tract infection."
+      },
+      {
+        "id": "e",
+        "text": "Postoperative colitis."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 110
+  },
+  {
+    "id": "kasr17q111",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A uni-locular ovarian cyst measuring 5 cm found on routine ultrasonography during the 8th week of gestation. Best management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observation and repeated ultrasonography."
+      },
+      {
+        "id": "b",
+        "text": "Laparoscopic aspiration of the cyst."
+      },
+      {
+        "id": "c",
+        "text": "Immediate laparotomy and cystectomy."
+      },
+      {
+        "id": "d",
+        "text": "Immediate laparotomy and ovariectomy."
+      },
+      {
+        "id": "e",
+        "text": "Laparotomy and cystectomy postponed to 14 weeks."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 111
+  },
+  {
+    "id": "kasr17q112",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 54-year-old woman is found to have endometrial hyperplasia on endometrial biopsy. A functional ovarian tumor to be suspected is a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lipid cell tumor."
+      },
+      {
+        "id": "b",
+        "text": "Granulosa-theca cell tumor."
+      },
+      {
+        "id": "c",
+        "text": "Sertoli-Leydig tumor."
+      },
+      {
+        "id": "d",
+        "text": "Mucinous cystadenocarcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Polycystic ovary."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 112
+  },
+  {
+    "id": "kasr17q113",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "In contrast to a malignant ovarian tumor, a benign tumor has:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excrecences on the surface."
+      },
+      {
+        "id": "b",
+        "text": "Peritoneal implants."
+      },
+      {
+        "id": "c",
+        "text": "Intra-cystic papillae."
+      },
+      {
+        "id": "d",
+        "text": "Free mobility."
+      },
+      {
+        "id": "e",
+        "text": "Capsule rupture."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 113
+  },
+  {
+    "id": "kasr17q114",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Female patient with history of menstrual disorders, is complaining of pain on right iliac fossa 4 days after her menses ended, on examination there was tenderness on right iliac fossa with no rebound tenderness nor rigidity, CBC is normal, ultrasound shows an adnexal cyst, the most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Peritonitis."
+      },
+      {
+        "id": "b",
+        "text": "Meckel's diverticulum."
+      },
+      {
+        "id": "c",
+        "text": "Appendicular mass."
+      },
+      {
+        "id": "d",
+        "text": "Follicular cyst."
+      },
+      {
+        "id": "e",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 114
+  },
+  {
+    "id": "kasr17q115",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "For endometriotic cyst all are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ground glass appearance on TVS."
+      },
+      {
+        "id": "b",
+        "text": "Laparoscope is gold standard for diagnosis."
+      },
+      {
+        "id": "c",
+        "text": "C125 is a specific test."
+      },
+      {
+        "id": "d",
+        "text": "Associated with dysmenorrhoea."
+      },
+      {
+        "id": "e",
+        "text": "Typically, only 10 per cent of them are bilateral."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 115
+  },
+  {
+    "id": "kasr17q116",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "19-year-old female presents with progressive intermittent left lower abdominal pain for 2 months. Urine hCG is negative. Pelvic ultrasound shows a 6 cm adnexal mass with features consistent with a dermoid cyst. Most appropriate next step is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repeat pelvic examination in 1 year."
+      },
+      {
+        "id": "b",
+        "text": "Repeat pelvic ultrasound in 6 weeks."
+      },
+      {
+        "id": "c",
+        "text": "Prescribe the oral contraceptive pill."
+      },
+      {
+        "id": "d",
+        "text": "Perform hysteroscopy."
+      },
+      {
+        "id": "e",
+        "text": "Perform laparotomy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 116
+  },
+  {
+    "id": "kasr17q117",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Non-neoplastic ovarian cysts include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follicular cyst."
+      },
+      {
+        "id": "b",
+        "text": "Theca lutein cyst."
+      },
+      {
+        "id": "c",
+        "text": "Dermoid cyst."
+      },
+      {
+        "id": "d",
+        "text": "Corpus luteum cyst."
+      },
+      {
+        "id": "e",
+        "text": "Endometroid cyst."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 117
+  },
+  {
+    "id": "kasr17q118",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Theca lutein cysts may be associated with all the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vesicular mole."
+      },
+      {
+        "id": "b",
+        "text": "Choriocarcinoma."
+      },
+      {
+        "id": "c",
+        "text": "Stein-Leventhal syndrome (PCO)."
+      },
+      {
+        "id": "d",
+        "text": "Pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Placental site tumor."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 118
+  },
+  {
+    "id": "kasr17q119",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Which tumor marker is likely to be raised in granulosa cell tumor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "beta-hCG."
+      },
+      {
+        "id": "b",
+        "text": "alpha-fetoprotein."
+      },
+      {
+        "id": "c",
+        "text": "Inhibin B."
+      },
+      {
+        "id": "d",
+        "text": "CA-125."
+      },
+      {
+        "id": "e",
+        "text": "OC-125."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 119
+  },
+  {
+    "id": "kasr17q120",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Which tumor marker is likely to be raised in dysgerminoma of ovary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum HCG."
+      },
+      {
+        "id": "b",
+        "text": "Serum alpha-fetoprotein."
+      },
+      {
+        "id": "c",
+        "text": "Serum lactate dehydrogenase."
+      },
+      {
+        "id": "d",
+        "text": "Serum inhibin."
+      },
+      {
+        "id": "e",
+        "text": "Serum albumin."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 120
+  },
+  {
+    "id": "kasr17q121",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Krukenberg tumor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A rare form of metastatic cancer to the ovary."
+      },
+      {
+        "id": "b",
+        "text": "Unilateral solid ovarian tumor retaining the shape of the ovary."
+      },
+      {
+        "id": "c",
+        "text": "The 1ry tumor is usually the pylorus of the stomach, less commonly the colon, breast or biliary tract."
+      },
+      {
+        "id": "d",
+        "text": "Malignant cells reach the ovary through vascular spread."
+      },
+      {
+        "id": "e",
+        "text": "It is the commonest primary tumor of the ovary."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 121
+  },
+  {
+    "id": "kasr17q122",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following is true regarding malignant ovarian neoplasms:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ovarian cancer is the 3rd most common malignancy of the female genital tract."
+      },
+      {
+        "id": "b",
+        "text": "Carry poor prognosis."
+      },
+      {
+        "id": "c",
+        "text": "Majority are epithelial in origin."
+      },
+      {
+        "id": "d",
+        "text": "It is more common in elderly patients."
+      },
+      {
+        "id": "e",
+        "text": "All of the above."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 122
+  },
+  {
+    "id": "kasr17q123",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "An 8-cm cystic ovarian tumor is detected during routine ANC. Commonest complication of such a tumor during the first trimester is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Torsion."
+      },
+      {
+        "id": "b",
+        "text": "Rupture."
+      },
+      {
+        "id": "c",
+        "text": "Intracystic hemorrhage."
+      },
+      {
+        "id": "d",
+        "text": "Solid degeneration."
+      },
+      {
+        "id": "e",
+        "text": "Luteinization."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 123
+  },
+  {
+    "id": "kasr17q124",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "An unmarried 20 years old female with an accidently discovered dermoid cyst 8 cm during ultrasound. Best treatment for her is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aspiration of the cyst guided by ultrasound."
+      },
+      {
+        "id": "b",
+        "text": "Unilateral ovariectomy."
+      },
+      {
+        "id": "c",
+        "text": "Ovarian cystectomy."
+      },
+      {
+        "id": "d",
+        "text": "Reassurance, conservative management and follow up."
+      },
+      {
+        "id": "e",
+        "text": "Combined oral contraceptive pills for 3 months."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 124
+  },
+  {
+    "id": "kasr17q125",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The following ovarian tumors has a higher incidence for malignant transformation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Papillary serous cystadenoma."
+      },
+      {
+        "id": "b",
+        "text": "Mucinous cystadenoma."
+      },
+      {
+        "id": "c",
+        "text": "Benign teratoma."
+      },
+      {
+        "id": "d",
+        "text": "Brenner tumor."
+      },
+      {
+        "id": "e",
+        "text": "Theca cell tumor."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 125
+  },
+  {
+    "id": "kasr17q126",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 60 years old woman with 5 x 5 cm adnexal mass. After a workup, she is diagnosed with ovarian cancer. Most appropriate next step in management is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exploratory laparotomy."
+      },
+      {
+        "id": "b",
+        "text": "Chemotherapy."
+      },
+      {
+        "id": "c",
+        "text": "Radiotherapy."
+      },
+      {
+        "id": "d",
+        "text": "Hormone treatment."
+      },
+      {
+        "id": "e",
+        "text": "Expectant follow up."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 126
+  },
+  {
+    "id": "kasr17q127",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Functioning ovarian tumors include one of the following:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dermoid cyst."
+      },
+      {
+        "id": "b",
+        "text": "Mucinous cystadenoma."
+      },
+      {
+        "id": "c",
+        "text": "Corpus luteum cyst."
+      },
+      {
+        "id": "d",
+        "text": "Granulosa theca cell tumor."
+      },
+      {
+        "id": "e",
+        "text": "Ovarian fibroma."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 127
+  },
+  {
+    "id": "kasr17q128",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Functioning ovarian tumors include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dermoid cyst."
+      },
+      {
+        "id": "b",
+        "text": "Papillary serous cyst."
+      },
+      {
+        "id": "c",
+        "text": "Mucinous cystadenoma."
+      },
+      {
+        "id": "d",
+        "text": "Theca lutein cyst."
+      },
+      {
+        "id": "e",
+        "text": "Androblastoma."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 128
+  },
+  {
+    "id": "kasr17q129",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Predisposing factors for torsion of an ovarian mass include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Large sized mass."
+      },
+      {
+        "id": "b",
+        "text": "Infected mass."
+      },
+      {
+        "id": "c",
+        "text": "Malignant nature of the mass."
+      },
+      {
+        "id": "d",
+        "text": "Dense surrounding adhesions."
+      },
+      {
+        "id": "e",
+        "text": "Pregnancy and early puerperium."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 129
+  },
+  {
+    "id": "kasr17q130",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Predisposing factors for ovarian malignancy include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiparity."
+      },
+      {
+        "id": "b",
+        "text": "Smoking."
+      },
+      {
+        "id": "c",
+        "text": "Polycystic ovarian disease."
+      },
+      {
+        "id": "d",
+        "text": "Prolonged use of oral contraceptive pills."
+      },
+      {
+        "id": "e",
+        "text": "Family history of ovarian malignancy."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 130
+  },
+  {
+    "id": "kasr17q131",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 60-year-old multipara, diabetic and hypertensive, presented with vague lower abdominal pain. Pelvic ultrasound revealed a normal sized AVF uterus with endometrial thickness of 4 mm and a Right adnexal cystic structure 7 cm in diameter with internal solid areas. How can you counsel her?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mostly functional cyst for follow up."
+      },
+      {
+        "id": "b",
+        "text": "Request for CA 125 and MRI pelvis and abdomen before taking an action."
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopy for evaluation and biopsy is mandatory."
+      },
+      {
+        "id": "d",
+        "text": "Ovariectomy is highly considered."
+      },
+      {
+        "id": "e",
+        "text": "Ultrasonography guided aspiration is a diagnostic and therapeutic non-invasive procedure."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 131
+  },
+  {
+    "id": "kasr17q132",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "During a gynecologic assessment of a 65 year old woman with a recent history of cancer stomach and still under treatment by oncologist, bilateral solid ovarian swellings about 5 cm were discovered. Most probable diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Non neoplastic ovarian mass."
+      },
+      {
+        "id": "b",
+        "text": "Coincidental ovarian pathology."
+      },
+      {
+        "id": "c",
+        "text": "Krukenberg tumor."
+      },
+      {
+        "id": "d",
+        "text": "Dysgerminoma."
+      },
+      {
+        "id": "e",
+        "text": "Malignant teratoma."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 132
+  },
+  {
+    "id": "kasr17q133",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Comparing various gynecologic malignancies as regard prognosis, which of the following gynecologic malignancy is considered to be the worse?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cancer breast."
+      },
+      {
+        "id": "b",
+        "text": "Cancer cervix."
+      },
+      {
+        "id": "c",
+        "text": "Endometrial carcinoma."
+      },
+      {
+        "id": "d",
+        "text": "Choriocarcinoma."
+      },
+      {
+        "id": "e",
+        "text": "Ovarian carcinoma."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 133
+  },
+  {
+    "id": "kasr17q134",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "Why this malignancy, chosen in the previous question, has the worst prognosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early vascular spread."
+      },
+      {
+        "id": "b",
+        "text": "Early lymphatic dissemination."
+      },
+      {
+        "id": "c",
+        "text": "Late clinical presentation."
+      },
+      {
+        "id": "d",
+        "text": "Chemotherapy is ineffective."
+      },
+      {
+        "id": "e",
+        "text": "Patient is usually old and unfit for surgery."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 134
+  },
+  {
+    "id": "kasr17q135",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "The ovarian tumor that is best responds to radiotherapy is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serous cystadenocarcinoma."
+      },
+      {
+        "id": "b",
+        "text": "Mucinous cystadenocarcinoma."
+      },
+      {
+        "id": "c",
+        "text": "Transitional adenocarcinoma."
+      },
+      {
+        "id": "d",
+        "text": "Dysgerminoma."
+      },
+      {
+        "id": "e",
+        "text": "Granulosa cell tumor."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 135
+  },
+  {
+    "id": "kasr17q136",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 4-year-old girl is noted to have breast enlargement and vaginal bleeding. On physical examination, she is noted to have a 9-cm pelvic mass. The following is the most likely etiology:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cystic teratoma."
+      },
+      {
+        "id": "b",
+        "text": "Dysgerminoma."
+      },
+      {
+        "id": "c",
+        "text": "Endodermal sinus tumor."
+      },
+      {
+        "id": "d",
+        "text": "Granulosa cell tumor."
+      },
+      {
+        "id": "e",
+        "text": "Mucinous tumor."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 136
+  },
+  {
+    "id": "kasr17q137",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Gynecologic Oncology",
+    "subtopic": "Gynecologic Oncology",
+    "question": "A 47-year-old woman has noted a pressure sensation in her pelvic region for the past 5 months. On physical examination there is a right adnexal mass. An ultrasound scan shows a 10 cm fluid-filled cystic mass in the right ovary. A fine needle aspirate of the mass reveals clusters of malignant epithelial cells surrounding psammoma bodies. Most likely tumor is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endometrial adenocarcinoma."
+      },
+      {
+        "id": "b",
+        "text": "Ovarian serous cystadenocarcinoma."
+      },
+      {
+        "id": "c",
+        "text": "Mesothelioma."
+      },
+      {
+        "id": "d",
+        "text": "Ovarian mature cystic teratoma."
+      },
+      {
+        "id": "e",
+        "text": "Adenocarcinoma of fallopian tube."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecologic Oncology",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 6,
+      "size": 25
+    },
+    "paperNumber": 137
+  },
+  {
+    "id": "kasr18q001",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "Transvaginal ultrasound of the pelvis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Requires a full bladder."
+      },
+      {
+        "id": "b",
+        "text": "Should not be performed in a woman who is menstruating."
+      },
+      {
+        "id": "c",
+        "text": "Can detect a fetal heart rate at six weeks' gestation."
+      },
+      {
+        "id": "d",
+        "text": "Should not be performed in a woman with suspected genital herpes."
+      },
+      {
+        "id": "e",
+        "text": "Can accurately diagnose deposits of endometriosis."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1
+  },
+  {
+    "id": "kasr18q002",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "The following is an advantage of vaginal over abdominal hysterectomy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "More suitable for cases with suspected marked pelvic adhesions."
+      },
+      {
+        "id": "b",
+        "text": "Ovaries could be removed safely as in abdominal hysterectomy."
+      },
+      {
+        "id": "c",
+        "text": "Lower incidences of bladder and ureteric injury."
+      },
+      {
+        "id": "d",
+        "text": "Lower incidence of intestinal complications and peritonitis."
+      },
+      {
+        "id": "e",
+        "text": "Less incidence of vault prolapse."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2
+  },
+  {
+    "id": "kasr18q003",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "Hysterosalpingography complications include all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oil embolism."
+      },
+      {
+        "id": "b",
+        "text": "Pain with neurogenic shock."
+      },
+      {
+        "id": "c",
+        "text": "Ascending infection."
+      },
+      {
+        "id": "d",
+        "text": "Disturbance of undiagnosed pregnancy."
+      },
+      {
+        "id": "e",
+        "text": "Uterine perforation."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3
+  },
+  {
+    "id": "kasr18q004",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "What is the most serious complication specific to hysteroscopy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fluid overload."
+      },
+      {
+        "id": "b",
+        "text": "Uterine perforation."
+      },
+      {
+        "id": "c",
+        "text": "Injury of a major pelvic vessel."
+      },
+      {
+        "id": "d",
+        "text": "Bowel injury."
+      },
+      {
+        "id": "e",
+        "text": "Surgical emphysema."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4
+  },
+  {
+    "id": "kasr18q005",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "The following is the least site for ureteric injury during hysterectomy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "During clamping infundibulo-pelvic ligament."
+      },
+      {
+        "id": "b",
+        "text": "During clamping of utero-sacral ligament."
+      },
+      {
+        "id": "c",
+        "text": "During clamping of round ligament."
+      },
+      {
+        "id": "d",
+        "text": "During clamping of vaginal angles."
+      },
+      {
+        "id": "e",
+        "text": "During paramertial dissection and lymph node removal in radical surgery."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5
+  },
+  {
+    "id": "kasr18q006",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "Rectal examination in gynecology has all the following uses EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pelvic examination in virgins."
+      },
+      {
+        "id": "b",
+        "text": "Cases with atrophic vaginitis."
+      },
+      {
+        "id": "c",
+        "text": "Cases with cancer cervix."
+      },
+      {
+        "id": "d",
+        "text": "Cases with old complete perineal tear."
+      },
+      {
+        "id": "e",
+        "text": "Differentiate rectocele from enterocele."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6
+  },
+  {
+    "id": "kasr18q007",
+    "moduleId": "gyna402",
+    "lectureIds": [],
+    "topic": "Diagnostic Procedures and Operations",
+    "subtopic": "Diagnostic Procedures and Operations",
+    "question": "On examining a 35 years old multipara complaining of lower abdominal heaviness, uterus was felt symmetrically enlarged of about 12 weeks size. All of the following could be an etiology EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uterine fibroid."
+      },
+      {
+        "id": "b",
+        "text": "Adenomyosis."
+      },
+      {
+        "id": "c",
+        "text": "pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Hematometra."
+      },
+      {
+        "id": "e",
+        "text": "Chronic hypertrophic cervicitis."
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Diagnostic Procedures and Operations",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7
   }
 ];
