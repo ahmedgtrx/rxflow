@@ -25,9 +25,25 @@ async function run(){
   const moduleFiles=['cloudflare/worker.mjs','cloudflare/auth.mjs','cloudflare/personal.mjs','cloudflare/content.mjs','cloudflare/push.mjs','supabase/functions/send-push/delivery.mjs'];
   const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript','.json':'application/json','.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.woff2':'font/woff2','.ico':'image/x-icon','.webmanifest':'application/manifest+json'};
   const dist=path.join(root,'dist');
+  // Stand-in Google endpoints run outside workerd only in this fixture. A
+  // fresh RSA key signs a real OIDC JWT; no actual Google credentials/network.
+  const oidcKey=await crypto.subtle.generateKey({name:'RSASSA-PKCS1-v1_5',modulusLength:2048,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-256'},true,['sign','verify']);
+  const jwk={...await crypto.subtle.exportKey('jwk',oidcKey.publicKey),kid:'fixture',alg:'RS256',use:'sig'};
+  let oidcExpected=null;
+  async function mockGoogle(request){
+    if(request.url==='https://www.googleapis.com/oauth2/v3/certs')return Response.json({keys:[jwk]});
+    if(request.url!=='https://oauth2.googleapis.com/token'||!oidcExpected)return new Response('Fixture blocked outbound request',{status:403});
+    const params=new URLSearchParams(await request.text());
+    assert.equal(params.get('code'),'fixture-code');assert.equal(params.get('redirect_uri'),origin+'/api/auth/callback');assert.equal(params.get('client_id'),'fixture-google');assert.equal(hash(params.get('code_verifier')),oidcExpected.challenge);
+    const b64=x=>Buffer.from(JSON.stringify(x)).toString('base64url');
+    const time=Math.floor(Date.now()/1000),jwt=b64({alg:'RS256',kid:'fixture'})+'.'+b64({iss:'https://accounts.google.com',aud:'fixture-google',iat:time,exp:time+180,nonce:oidcExpected.nonce,sub:'google-student',email:'changed@example.invalid',email_verified:true,name:'Fixture login'});
+    const signature=Buffer.from(await crypto.subtle.sign('RSASSA-PKCS1-v1_5',oidcKey.privateKey,new TextEncoder().encode(jwt))).toString('base64url');
+    return Response.json({id_token:jwt+'.'+signature});
+  }
   const options={https:true,host:'127.0.0.1',port,workers:[{name:'rxflow-synthetic',compatibilityDate:'2026-12-26',modulesRoot:root,
     modules:await Promise.all(moduleFiles.map(async file=>({type:'ESModule',path:path.join(root,file),contents:await fs.readFile(path.join(root,file),'utf8')}))),
     d1Databases:{DB:'rxflow-test'},
+    outboundService:mockGoogle,
     bindings:{APP_ORIGIN:origin,OWNER_USER_ID:ids.owner,GOOGLE_CLIENT_ID:'fixture-google',GOOGLE_CLIENT_SECRET:'not-a-real-secret',ALLOW_NEW_USERS:'false',ENABLE_PUSH_DELIVERY:'false',STAGING_PRIVATE:'true',STAGING_AUTH_HASH:stageHash},
     serviceBindings:{ASSETS:async request=>{
       let filename=new URL(request.url).pathname.slice(1)||'index.html';
@@ -60,6 +76,21 @@ async function run(){
       const invalid=await miniflare.dispatchFetch(origin+route,{headers:{Authorization:'Basic '+Buffer.from('staging:wrong-password').toString('base64')}});assert.equal(invalid.status,401);
       const allowed=await miniflare.dispatchFetch(origin+route,{headers:{Authorization:authorization}});assert.equal(allowed.status,200);assert.equal(allowed.headers.get('Cache-Control'),'private, no-store');
     }
+    const startResponse=await miniflare.dispatchFetch(origin+'/api/auth/start?next=library%3Fsemester%3D401',{headers:{Authorization:authorization},redirect:'manual'});
+    assert.equal(startResponse.status,303);const oauthUrl=new URL(startResponse.headers.get('Location'));
+    assert.equal(oauthUrl.hostname,'accounts.google.com');assert.equal(oauthUrl.searchParams.get('code_challenge_method'),'S256');
+    oidcExpected={nonce:oauthUrl.searchParams.get('nonce'),challenge:oauthUrl.searchParams.get('code_challenge')};
+    const stateCookie=startResponse.headers.getSetCookie().find(line=>line.startsWith('__Host-rxflow_oauth=')).split(';')[0];
+    const callbackPath='/api/auth/callback?code=fixture-code&state='+oauthUrl.searchParams.get('state');
+    const callback=await miniflare.dispatchFetch(origin+callbackPath,{headers:{Authorization:authorization,Cookie:stateCookie},redirect:'manual'});
+    assert.equal(callback.status,303);assert.match(callback.headers.get('Location'),/\/auth-callback\.html\?next=/);
+    const sessionLine=callback.headers.getSetCookie().find(line=>line.startsWith('__Host-rxflow_session='));
+    assert.match(sessionLine,/Secure; HttpOnly; SameSite=Lax/);
+    const sessionCookie=sessionLine.split(';')[0],loginToken=sessionCookie.split('=')[1];
+    assert.equal((await miniflare.dispatchFetch(origin+callbackPath,{headers:{Authorization:authorization,Cookie:stateCookie},redirect:'manual'})).status,400);
+    const signedIn=await miniflare.dispatchFetch(origin+'/api/auth/session',{headers:{Authorization:authorization,Cookie:sessionCookie}});
+    const signedInData=await signedIn.json();assert.equal(signedInData.session.user.id,ids.student);assert.equal(signedInData.session.user.email,'student@example.invalid');assert.ok(signedInData.session.csrf_token);
+    console.log('Actual workerd OIDC code, PKCE, signed JWT, immutable mapped user, callback cookie and replay rejection: PASS');
     const rpc=(name,args)=>({operation:'rpc',rpc:name,args});
     const select=(table,columns,filters=[])=>({operation:'select',table,columns,filters});
     const eq=(column,value)=>({column,op:'eq',value});
@@ -86,7 +117,7 @@ async function run(){
 
     browser=await chromium.launch({channel:'chrome',headless:true});
     const context=await browser.newContext({ignoreHTTPSErrors:true,viewport:{width:390,height:844},httpCredentials:{username:'staging',password,origin}});
-    await context.addCookies([{name:'__Host-rxflow_session',value:tokens.student,url:origin,secure:true,httpOnly:true,sameSite:'Lax'}]);
+    await context.addCookies([{name:'__Host-rxflow_session',value:loginToken,url:origin,secure:true,httpOnly:true,sameSite:'Lax'}]);
     // Fail if any Supabase request escapes the staging adapter. Block only
     // that legacy destination, leave local browser/API traffic intact.
     let legacyRequests=0;await context.route(/supabase\.co|cdn\.jsdelivr\.net\/npm\/@supabase\//,route=>{legacyRequests++;return route.abort();});
