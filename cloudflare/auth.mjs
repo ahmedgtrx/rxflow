@@ -107,7 +107,7 @@ export async function resolveGoogleUser(env, claims) {
   let user = await env.DB.prepare('SELECT id, email, full_name, avatar_url FROM users WHERE google_sub = ?').bind(claims.sub).first();
   if (user) return user; // Preserve imported UUID and profile. Never link by email.
   if (env.ALLOW_NEW_USERS !== 'true') throw new AuthError(403,'This account has not been migrated');
-  const id = crypto.randomUUID(); const name = bounded(claims.name, 300); const avatar = safeAvatar(claims.picture); const ts = iso();
+  const id = crypto.randomUUID(); const name = bounded(claims.name, 300); const avatar = safeAvatar(claims.picture); const ts = iso().replace('Z','000Z');
   // Block known-email collisions rather than silently duplicate/link an old user.
   // A concurrent login with the same Google subject uses the winner's original ID.
   await env.DB.batch([

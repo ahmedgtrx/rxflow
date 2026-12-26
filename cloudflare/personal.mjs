@@ -60,7 +60,7 @@ export async function handlePersonal(request) {
   const {db,user,table,operation,rpc,args,columns:selection,filters=[],single}=request;
   if(operation==='rpc'&&rpc==='set_my_semester') {
     exactKeys(args,['p_semester']); semester(args.p_semester);
-    const row=await db.prepare('UPDATE profiles SET semester=?, updated_at=? WHERE id=? RETURNING id').bind(args.p_semester,new Date().toISOString(),user.id).first();
+    const row=await db.prepare('UPDATE profiles SET semester=?, updated_at=? WHERE id=? RETURNING id').bind(args.p_semester,timestamp(new Date().toISOString()),user.id).first();
     if(!row) invalid('Profile not found','P0002',404);
     return ok(args.p_semester);
   }
@@ -82,7 +82,7 @@ export async function handlePersonal(request) {
       exactKeys(args,['migrated_at','full_name','avatar_url']);
       if(where.fields.id!==user.id||!Object.keys(args).length) invalid('Explicit profile ID required');
       const entries=Object.entries(args).map(([key,value])=>[key,key==='migrated_at'?timestamp(value,true):value==null?null:string(value,2048,key,true)]);
-      await db.prepare(`UPDATE profiles SET ${entries.map(([key])=>`${key}=?`).join(',')},updated_at=? WHERE id=?`).bind(...entries.map(([,v])=>v),new Date().toISOString(),user.id).run();
+      await db.prepare(`UPDATE profiles SET ${entries.map(([key])=>`${key}=?`).join(',')},updated_at=? WHERE id=?`).bind(...entries.map(([,v])=>v),timestamp(new Date().toISOString()),user.id).run();
     } else invalid('Unsupported profile operation','42501',403);
     if(!selection) return ok(null);
     const selected=columns(selection,profileColumns);

@@ -17,7 +17,7 @@ const jsonFields = new Set(['links','subject_ids','semesters']);
 const hiddenTables = new Set(['news_topics','news_items','assignments']);
 const own = (x, key) => Object.prototype.hasOwnProperty.call(x,key);
 const plainObject = x => x !== null && typeof x === 'object' && !Array.isArray(x);
-const stamp = () => new Date().toISOString();
+const stamp = () => new Date().toISOString().replace('Z','000Z');
 function fail(message, code='22023') { throw Object.assign(new Error(message), {publicCode:code}); }
 function permit(value) { if (!value) fail('Semester admin access required.', '42501'); }
 function validTerm(value) { if (!semesters.has(value)) fail('Invalid semester.'); return value; }
