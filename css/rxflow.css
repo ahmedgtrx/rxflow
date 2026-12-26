@@ -1216,6 +1216,20 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 .infographics-panel .topic-links { margin-left: 0; }
 .infographics-panel .infographic-file { margin: 2px 0 0; color: var(--muted); font-size: .8125rem; }
 .infographic-empty { margin: 6px 0; color: var(--muted); }
+.news-app .flashcard-start { cursor: pointer; }
+.news-app .flashcard-start::after { display: none; }
+dialog.flashcard-player { width: min(92vw, 580px); max-height: 88dvh; overflow-y: auto; }
+.flashcard-player h2 { font-size: clamp(1.15rem, 3vw, 1.4rem); margin-bottom: 4px; }
+.flashcard-progress { color: var(--muted); font-size: .875rem; margin: 0 0 14px; }
+.flashcard-content { background: var(--inset); border: 1px solid var(--line); border-radius: 14px; padding: 16px; min-height: 130px; }
+.flashcard-question, .flashcard-answer { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; margin: 0; }
+.flashcard-question { font-size: 1.05rem; font-weight: 620; }
+.flashcard-answer { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 14px; }
+.flashcard-controls { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 14px; }
+.flashcard-controls .segment-button { flex: 1 1 auto; min-height: 42px; border: 1px solid var(--line); }
+.flashcard-controls .flashcard-reveal { background: var(--accent); color: var(--accent-text); }
+.flashcard-controls .flashcard-reveal:hover { background: var(--accent); color: var(--accent-text); }
+.flashcard-controls .segment-button:disabled { opacity: 0.45; }
 @media (max-width: 560px) {
   .module-switch { gap: 2px; }
   .module-switch .segment-button { gap: 0; font-size: .78rem; padding-inline: 2px; min-height: 42px; }
