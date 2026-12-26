@@ -295,6 +295,8 @@ function routeAfterSignIn() {
       next = studyDestination(sessionStorage.getItem("rxflow:next"));
       sessionStorage.removeItem("rxflow:next");
     } catch {}
+    // The staged Worker carries the validated next route through OAuth state.
+    if (window.RxCloudflareClient) next = studyDestination(new URLSearchParams(location.search).get("next")) || next;
     location.replace(dashboardUrl(next));
   }
   else document.getElementById("callback-status").textContent = "Sign-in did not complete. Go back and try again.";

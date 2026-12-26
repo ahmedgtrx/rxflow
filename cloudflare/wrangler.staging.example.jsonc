@@ -1,0 +1,31 @@
+{
+  // Copy to an untracked local override ONLY after provisioning a separate
+  // staging D1 database. Never bind an existing production database here.
+  "name": "rxflow-d1-staging",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "vars": {
+    "APP_ORIGIN": "https://rxflow-d1-staging.01030469634ee.workers.dev",
+    "STAGING_PRIVATE": "true",
+    "ALLOW_NEW_USERS": "false",
+    "ENABLE_PUSH_DELIVERY": "false"
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "rxflow-d1-staging",
+    "database_id": "REPLACE_WITH_SEPARATE_STAGING_DATABASE_ID",
+    "migrations_dir": "migrations"
+  }]
+  // GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, OWNER_USER_ID and any VAPID
+  // credentials use authorized secure configuration, never source files.
+  // No Cron or public hostname is enabled before Access protection is verified.
+}
