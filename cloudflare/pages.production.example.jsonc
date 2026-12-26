@@ -1,0 +1,16 @@
+{
+  // Configuration reference for the EXISTING Pages project. Do not copy this
+  // over its live configuration or configure the preview environment with
+  // the production service binding. Production-only settings may instead be
+  // applied in the existing Pages project's dashboard at approved cutover.
+  "name": "rxflow",
+  "pages_build_output_dir": "../dist",
+  "compatibility_date": "2026-12-26",
+  "env": {
+    "production": {
+      "vars": { "RX_API_ENABLED": "true" },
+      "services": [{ "binding": "RX_API", "service": "rxflow-d1-production-api" }]
+    },
+    "preview": { "vars": { "RX_API_ENABLED": "false" }, "services": [] }
+  }
+}

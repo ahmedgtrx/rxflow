@@ -1,0 +1,34 @@
+{
+  // UNEXPOSED production API service. No DNS/route/custom domain, no static
+  // assets, no preview URLs, no cron. Bind only from production Pages after
+  // imported data integrity and cutover authorization are verified.
+  "name": "rxflow-d1-production-api",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": false,
+  "preview_urls": false,
+  "vars": {
+    "APP_ORIGIN": "https://ahmedsayed.app",
+    "PRODUCTION_INTERNAL": "true",
+    "PRODUCTION_ENABLED": "false",
+    "PRODUCTION_WRITES_ENABLED": "false",
+    "PRODUCTION_AUTH_ENABLED": "false",
+    "ALLOW_NEW_USERS": "false",
+    "ENABLE_PUSH_DELIVERY": "false",
+    "ENABLE_PUSH_ENROLLMENT": "false",
+    "PUSH_MIGRATION_REQUIRED": "true",
+    "PRODUCTION_RATE_LIMIT_REQUIRED": "true"
+  },
+  "ratelimits": [
+    {"name":"AUTH_RATE_LIMIT","namespace_id":"4022601","simple":{"limit":60,"period":60}},
+    {"name":"QUERY_RATE_LIMIT","namespace_id":"4022602","simple":{"limit":600,"period":60}}
+  ],
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "rxflow-d1-production",
+    "database_id": "643b0c07-00ab-4e62-b07b-3763d5269c81",
+    "migrations_dir": "migrations"
+  }]
+  // GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, OWNER_USER_ID: secure production
+  // bindings only. Keep new enrollment and push disabled until approved.
+}

@@ -73,3 +73,27 @@ test('RFC8291 encrypted payload round trip with generated synthetic keys',async(
  assert.equal(await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},keypair.publicKey,Buffer.from(sig,'base64url'),enc.encode(head+'.'+body)),true);
  await assert.rejects(()=>makeSigner({...env,VAPID_PRIVATE_KEY:''}),/incomplete/);
 });
+
+test('migration enrollment without delivery; imported devices require exact owner and keys',async()=>{
+ const f=fixture();await f.save(1,'u',{topics:false});f.sql.exec(readFileSync(new URL('./migrations/0003_push_migration.sql',import.meta.url),'utf8'));
+ const env={...f.env,PUSH_MIGRATION_REQUIRED:'true',ENABLE_PUSH_DELIVERY:'false',ENABLE_PUSH_ENROLLMENT:'true'};
+ const sub={endpoint:f.ep(1),keys:f.keys}, args={p_subscription:sub};
+ assert.equal((await f.rpc('push_public_key',{},'u',env)).data,pub);
+ assert.equal((await f.rpc('get_push_preferences',{p_endpoint:f.ep(1)},'u',env)).data,null);
+ assert.equal((await f.rpc('confirm_migrated_push_subscription',args,'v',env)).data,false);
+ assert.equal((await f.rpc('confirm_migrated_push_subscription',{p_subscription:{...sub,keys:{...sub.keys,auth:'B'.repeat(22)}}},'u',env)).data,false);
+ assert.equal((await f.rpc('confirm_migrated_push_subscription',args,'u',env)).data,true);
+ assert.equal((await f.rpc('get_push_preferences',{p_endpoint:f.ep(1)},'u',env)).data.topics,false);
+ assert.deepEqual(await runPush(env,null),{disabled:true});
+ await f.rpc('save_push_subscription',{p_subscription:{endpoint:f.ep(2),keys:f.keys},p_preferences:{}},'u',env);
+ assert.equal(f.sql.prepare('SELECT count(*) AS c FROM push_devices WHERE migration_confirmed=1').get().c,2);
+});
+test('migration scheduler never sends to an unconfirmed imported device or preexisting job',async()=>{
+ const f=fixture();await f.save(1);await f.save(2);f.sql.prepare('UPDATE push_devices SET registered=?').run(iso(start-1000));f.sql.exec(readFileSync(new URL('./migrations/0003_push_migration.sql',import.meta.url),'utf8'));
+ const env={...f.env,PUSH_MIGRATION_REQUIRED:'true'};await f.rpc('confirm_migrated_push_subscription',{p_subscription:{endpoint:f.ep(2),keys:f.keys}},'u',env);
+ await f.add('a',start);
+ const batch=f.sql.prepare('SELECT id FROM push_batches').get().id,device=f.sql.prepare('SELECT id FROM push_devices WHERE endpoint=?').get(f.ep(1)).id;
+ f.sql.prepare('INSERT INTO push_jobs(batch,device,due) VALUES (?,?,?)').run(batch,device,iso(start));
+ const sent=[];const opt={clock:()=>start+60000,signerFactory:async()=>async()=>({body:new Uint8Array([1]),headers:{}}),send:async url=>{sent.push(url);return new Response(null,{status:200})}};
+ assert.deepEqual(await runPush(env,null,opt),{sent:1});assert.deepEqual(sent,[f.ep(2)]);
+});

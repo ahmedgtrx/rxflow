@@ -5,8 +5,9 @@ import {handlePush, runPush} from './push.mjs';
 
 const operations = new Set(['select','insert','upsert','update','delete','rpc']);
 const tableNames = new Set(['profiles','lecture_progress','topic_progress','assignment_progress','news_progress','mcq_answers','news_topics','news_items','news_imports','site_admins','assignments','exam_schedule']);
-const names = new Set(['set_my_semester','is_site_owner','is_semester_admin','merge_mcq_answer','seed_news','reorder_topics','push_public_key','get_push_preferences','get_push_badge','save_push_subscription','remove_push_subscription']);
-const headers = {'Cache-Control':'no-store','Content-Type':'application/json; charset=utf-8','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer'};
+const names = new Set(['set_my_semester','is_site_owner','is_semester_admin','merge_mcq_answer','seed_news','reorder_topics','push_public_key','get_push_preferences','get_push_badge','save_push_subscription','remove_push_subscription','confirm_migrated_push_subscription']);
+const readOnlyRpcs=new Set(['is_site_owner','is_semester_admin','push_public_key','get_push_preferences','get_push_badge']);
+const headers = {'Strict-Transport-Security':'max-age=31536000','X-Frame-Options':'DENY','Permissions-Policy':'camera=(), microphone=(), geolocation=()','Cache-Control':'no-store','Content-Type':'application/json; charset=utf-8','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer'};
 const stagingHost='rxflow-d1-staging.01030469634ee.workers.dev';
 const stagingHeaders={'Cache-Control':'private, no-store','Vary':'Authorization','Referrer-Policy':'no-referrer','X-Robots-Tag':'noindex, nofollow'};
 function stagingEnabled(request,env){return env.STAGING_PRIVATE==='true'||new URL(request.url).hostname===stagingHost||env.APP_ORIGIN===`https://${stagingHost}`;}
@@ -27,6 +28,16 @@ export async function stagingGate(request,env){
 }
 function response(data,status=200) {return new Response(JSON.stringify(data),{status,headers});}
 function fail(status,message,code='22023') {return response({data:null,error:{message,code}},status);}
+async function limited(env,name,key) {
+  const binding=env[name];
+  if(!binding?.limit) {
+    if(env.PRODUCTION_RATE_LIMIT_REQUIRED==='true')throw new AuthError(503,'Request service temporarily unavailable');
+    return false;
+  }
+  return !(await binding.limit({key})).success;
+}
+function rateDenied(){return new Response(JSON.stringify({data:null,error:{message:'Too many requests; retry shortly.',code:'RX429'}}),{status:429,headers:{...headers,'Retry-After':'60'}});}
+
 function parseRequest(value) {
   if(!value||typeof value!=='object'||Array.isArray(value)||!operations.has(value.operation)) throw new AuthError(400,'Unsupported request');
   if(value.operation==='rpc'?!names.has(value.rpc):!tableNames.has(value.table)) throw new AuthError(400,'Unsupported request');
@@ -51,12 +62,27 @@ async function boundedBody(request) {
 }
 export async function handleApi(request,env) {
   try {
+    const path=new URL(request.url).pathname;
+    // Asset authorization does not return identity or session token. The
+    // Pages Function passes only the original browser Cookie to this internal service.
+    if(path==='/api/auth/asset') {
+      if(request.method!=='GET'||new URL(request.url).origin!==env.APP_ORIGIN)return fail(403,'Unknown endpoint','42501');
+      if(!await authenticate(request,env))return fail(401,'Sign in required','42501');
+      return new Response(null,{status:204,headers:{'Cache-Control':'private, no-store','Vary':'Cookie','X-Content-Type-Options':'nosniff'}});
+    }
+    const writeFence=env.PRODUCTION_INTERNAL==='true'&&env.PRODUCTION_WRITES_ENABLED!=='true';
+    // During the rollback window, allow existing sessions to read and log
+    // out, but do not start a new OAuth flow or mutate academic data.
+    if(writeFence&&(env.PRODUCTION_AUTH_ENABLED!=='true'||env.ALLOW_NEW_USERS==='true')&&['/api/auth/start','/api/auth/callback'].includes(path))return fail(503,'Sign-in temporarily paused. Please retry.','RX503');
+    if(['/api/auth/start','/api/auth/callback'].includes(path)&&await limited(env,'AUTH_RATE_LIMIT','oauth:'+String(request.headers.get('CF-Connecting-IP')||'unknown').slice(0,64)))return rateDenied();
     const authResult=await handleAuth(request,env); if(authResult)return authResult;
     if(new URL(request.url).pathname!=='/api/query'||request.method!=='POST')return fail(404,'Unknown endpoint');
     if(new URL(request.url).origin!==env.APP_ORIGIN)return fail(403,'Unexpected request origin','42501');
     if(!request.headers.get('Content-Type')?.startsWith('application/json'))return fail(415,'JSON required');
     const user=await authenticate(request,env); requireCsrf(request,env,user);
+    if(await limited(env,'QUERY_RATE_LIMIT','query:'+user.id))return rateDenied();
     const value=parseRequest(await boundedBody(request));
+    if(writeFence&&value.operation!=='select'&&!(value.operation==='rpc'&&readOnlyRpcs.has(value.rpc)))return fail(503,'Changes are temporarily paused. Please retry.','RX503');
     if(value.operation==='rpc'&&value.rpc==='is_site_owner')return response({data:isOwner(user,env),error:null});
     if(value.operation==='rpc'&&value.rpc==='is_semester_admin')return response({data:await isSemesterAdmin(env,user,value.args?.p_semester),error:null});
     const db=env.DB, scope={...value,db,user,env,isOwner:isOwner(user,env),isAdmin:semester=>isSemesterAdmin(env,user,semester)};
@@ -74,10 +100,20 @@ export async function handleApi(request,env) {
 }
 export default {
   async fetch(request,env) {
+    // The unpublished standalone production service must never expose a
+    // partially loaded database, even if a binding is accidentally enabled.
+    if(env.PRODUCTION_INTERNAL==='true'&&env.PRODUCTION_ENABLED!=='true')return fail(503,'Service temporarily unavailable','RX503');
     const denied=await stagingGate(request,env);if(denied)return denied;
-    const result=new URL(request.url).pathname.startsWith('/api/')?await handleApi(request,env):await env.ASSETS.fetch(request);
-    if(!stagingEnabled(request,env))return result;
+    const result=new URL(request.url).pathname.startsWith('/api/')?await handleApi(request,env):env.ASSETS?await env.ASSETS.fetch(request):fail(404,'Unknown endpoint');
+    if(!stagingEnabled(request,env)){
+      if(env.PRODUCTION_INTERNAL==='true'){
+        result.headers.set('Strict-Transport-Security','max-age=31536000');
+        result.headers.set('X-Frame-Options','DENY');
+        result.headers.set('Permissions-Policy','camera=(), microphone=(), geolocation=()');
+      }
+      return result;
+    }
     const privateResponse=new Response(result.body,result);for(const [key,value] of Object.entries(stagingHeaders))privateResponse.headers.set(key,value);return privateResponse;
   },
-  async scheduled(_event,env,ctx){if(env.ENABLE_PUSH_DELIVERY==='true')ctx.waitUntil(runPush(env,ctx));}
+  async scheduled(_event,env,ctx){if(env.ENABLE_PUSH_DELIVERY==='true'&&(env.PRODUCTION_INTERNAL!=='true'||env.PRODUCTION_ENABLED==='true'&&env.PRODUCTION_WRITES_ENABLED==='true'))ctx.waitUntil(runPush(env,ctx));}
 };

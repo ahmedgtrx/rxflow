@@ -5,6 +5,29 @@ let authFailed = false;
 const profileKey = "rxflow:navigation-profile";
 const rxRelease = "__RXFLOW_RELEASE__";
 const pushOwnerKey = "rxflow:push-owner";
+const pushMigrationKey = "rxflow:push-migration-v1";
+const pushMigrationActive = () => window.RxFlowPushMigration === true && location.origin === "https://ahmedsayed.app";
+function pushMigrationPending(user) {
+  if (!pushMigrationActive()) return false;
+  try {
+    const value = JSON.parse(localStorage.getItem(pushMigrationKey));
+    return !!value && value.owner === user && value.until > Date.now();
+  } catch { return false; }
+}
+function finishPushMigration() {
+  if (pushMigrationActive()) localStorage.setItem(pushMigrationKey, "done");
+}
+async function preservePushDuringMigration(userId) {
+  if (!pushMigrationActive()) return false;
+  const owner = localStorage.getItem(pushOwnerKey);
+  if (!owner || (userId && userId !== owner)) return false;
+  if (!localStorage.getItem(pushMigrationKey)) {
+    const reg = await navigator.serviceWorker?.getRegistration("/");
+    if (!await reg?.pushManager?.getSubscription()) return false;
+    localStorage.setItem(pushMigrationKey, JSON.stringify({owner,until:Date.now()+7*86400000}));
+  }
+  return pushMigrationPending(owner);
+}
 const rxAuthReady = startSession();
 const rxOwnerReady = rxAuthReady.then(async () => {
   if (authFailed || !rxSession || !document.querySelector(".page-navigation")) return false;
@@ -95,6 +118,7 @@ async function clearDevicePush(keepUser, removeRemote = false) {
     if (await registration.pushManager.getSubscription()) throw new Error("Could not unsubscribe");
   }
   localStorage.removeItem(pushOwnerKey);
+  finishPushMigration();
   try { await navigator.clearAppBadge?.(); } catch { /* Badges may be disabled. */ }
   try {
     const visible = await registration.getNotifications?.();
@@ -109,8 +133,15 @@ async function clearDevicePush(keepUser, removeRemote = false) {
   }
 }
 
-async function reconcileDevicePush(userId) {
-  try { await clearDevicePush(userId); }
+async function reconcileDevicePush(userId, initial = false) {
+  try {
+    if (initial && await preservePushDuringMigration(userId)) return;
+    if (pushMigrationActive() && localStorage.getItem(pushMigrationKey) !== "done" && !pushMigrationPending(userId)) {
+      if (userId && localStorage.getItem(pushOwnerKey) === userId) await clearDevicePush(null, true);
+      finishPushMigration();
+    }
+    await clearDevicePush(userId);
+  }
   catch { console.warn("Could not clear this device's previous push subscription."); }
 }
 
@@ -122,7 +153,7 @@ async function startSession() {
     rxSession = data.session;
     const page = location.pathname.split("/").pop() || "index.html";
     if (!rxSession) {
-      await reconcileDevicePush();
+      await reconcileDevicePush(undefined, true);
       cacheNavigationProfile(null);
       if (!["index.html", "auth-callback.html", "auth-callback"].includes(page)) {
         const next = page + location.search + location.hash;
@@ -131,7 +162,7 @@ async function startSession() {
       return;
     }
     const user = rxSession.user;
-    const pushReady = reconcileDevicePush(user.id);
+    const pushReady = reconcileDevicePush(user.id, true);
     supabaseClient.auth.onAuthStateChange?.((event, session) => {
       if (event === "SIGNED_OUT" || (session && session.user.id !== user.id)) {
         cacheNavigationProfile(null);

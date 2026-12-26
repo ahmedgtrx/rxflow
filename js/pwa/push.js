@@ -65,7 +65,7 @@
 
   function matchesKey(subscription, key) {
     const previous = new Uint8Array(subscription.options?.applicationServerKey);
-    return !previous.length || key.every((byte, index) => byte === previous[index]);
+    return previous.length === key.length && key.every((byte, index) => byte === previous[index]);
   }
 
   async function getState() {
@@ -78,6 +78,12 @@
     const subscription = await currentSubscription();
     if (!subscription || !matchesKey(subscription, key) || Notification.permission !== "granted"
       || localStorage.getItem(pushOwnerKey) !== user) return state("disabled");
+    if (pushMigrationPending(user)) {
+      try {
+        if (await rpc("confirm_migrated_push_subscription", {p_subscription: subscription.toJSON()}) && rxSession?.user.id === user) finishPushMigration();
+        else return state("disabled");
+      } catch { return state("unconfigured"); }
+    }
     const preferences = await rpc("get_push_preferences", { p_endpoint: subscription.endpoint });
     return preferences ? state("enabled", preferences) : state("disabled");
   }
@@ -116,6 +122,7 @@
       if (account() !== user) throw new Error("Account changed.");
       localStorage.setItem(pushOwnerKey, user);
       const result = await save(subscription, defaults, user);
+      finishPushMigration();
       void refreshBadge();
       localStorage.removeItem(promptKey(user));
       return result;
@@ -142,18 +149,22 @@
 
   const promptKey = user => `rxflow:${user}:push-prompt`;
   window.RxPush = { getState, enable, disable, refreshBadge };
-  whenSignedIn(refreshBadge);
+  async function refreshMigratedPush() {
+    if (rxSession && pushMigrationPending(rxSession.user.id)) try { await getState(); } catch { /* Retry on resume. */ }
+    return refreshBadge();
+  }
+  whenSignedIn(refreshMigratedPush);
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible") void refreshBadge();
+    if (document.visibilityState === "visible") void refreshMigratedPush();
   });
-  window.addEventListener("online", refreshBadge);
+  window.addEventListener("online", refreshMigratedPush);
 
   async function offerPush() {
     if (!rxProfile?.semester || document.getElementById("profile-push")) return;
     const key = promptKey(account());
     const previous = localStorage.getItem(key);
     if (previous === "off" || Number(previous) > Date.now()
-      || localStorage.getItem(pushOwnerKey) === account()) return;
+      || (localStorage.getItem(pushOwnerKey) === account() && !pushMigrationPending(account()))) return;
     const { status } = await getState();
     const install = status === "install-required";
     if (install) {
@@ -171,6 +182,7 @@
         <button class="segment-button" type="button">Enable notifications</button>
       </form>`;
     const message = dialog.querySelector("p");
+    if (pushMigrationPending(account())) message.textContent = "RxFlow has moved to a new backend. Re-enable notifications to keep receiving alerts.";
     const [later, activate] = dialog.querySelectorAll("button");
     if (install) activate.textContent = "How to enable";
     activate.onclick = async () => {
