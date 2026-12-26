@@ -1,5 +1,5 @@
 {
-  "installCommand": "",
-  "buildCommand": "node stamp-release.mjs",
-  "outputDirectory": "."
+ "installCommand": "",
+ "buildCommand": "node stamp-release.mjs",
+ "outputDirectory": "."
 }
