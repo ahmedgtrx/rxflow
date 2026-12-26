@@ -54,6 +54,7 @@ test('reject malformed date/timestamps, unknown fields, wrong bool/int types, in
     [s=>s.tables.mcq_answers[0].last_answered_at='2026-02-30T07:30:00.000001Z',/last_answered_at/],
     [s=>s.tables.mcq_answers[0].last_answered_at='2026-12-26T07:30:00.000Z',/last_answered_at/],
     [s=>s.tables.mcq_answers[0].wrong_count=-2,/wrong_count/],
+    [s=>s.tables.mcq_answers[0].wrong_count=2147483648,/wrong_count/],
     [s=>s.tables.news_topics[0].hidden=1,/hidden/],
     [s=>s.tables.news_topics[0].lecture_date='2027-13-01',/lecture_date/],
     [s=>s.tables.users[0].refresh_token='sensitive',/unexpected or missing field/],
@@ -61,11 +62,13 @@ test('reject malformed date/timestamps, unknown fields, wrong bool/int types, in
     [s=>s.tables.site_admins[0].semesters=['401'],/owner identity/],
     [s=>s.tables.users[1].google_sub=s.tables.users[0].google_sub,/duplicate Google subject/],
     [s=>s.tables.users[1].id=A,/duplicate primary key/],
+    [s=>s.tables.users[1].id='ABCDEF00-0000-4000-8000-000000000001',/\.id/],
     [s=>s.diagnostics.unverified_google_email=1,/not uniquely verified/],
     [s=>s.diagnostics.admin_email_mismatch=1,/not uniquely verified/],
     [s=>s.tables.topic_progress[0].user_id=MISS,/constraint\/FK failed/],
     [s=>s.tables.push_jobs[0].batch=MISS,/constraint\/FK failed/],
     [s=>s.tables.news_topics[0].links=[{kind:'drive',url:'https://drive.google.com.evil.invalid/'}],/constraint\/FK failed/],
+    [s=>s.tables.news_topics[0].links=[{kind:'drive',url:'https://drive.google.com/file',unexpected:9007199254740993}],/\.links/],
     [s=>s.tables.news_topics[0].updated_by='must-not-export-public-attribution',/updated_by/]
   ];
   for(const [mutate,error] of checks) { const s=fixture(); mutate(s); assert.throws(()=>convertSnapshot(s),error); }

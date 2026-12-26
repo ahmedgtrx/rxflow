@@ -8,7 +8,9 @@ import { fileURLToPath } from 'node:url';
 const schema = readFileSync(new URL('./migrations/0001_rxflow.sql', import.meta.url), 'utf8');
 const repo = fileURLToPath(new URL('../', import.meta.url));
 const term = /^(?:101|102|201|202|301|302|401|402|501|502)$/;
-const id = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+// PostgreSQL's UUID text output is lowercase; requiring that canonical form
+// prevents two case variants of a single logical UUID entering SQLite.
+const id = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const sourceVersion = 1;
 const maxInputBytes = 128 * 1024 * 1024;
 const fields = (s) => Object.fromEntries(s.trim().split(/\s+/).map(pair=>pair.split(':')));
@@ -69,8 +71,8 @@ function typeOK(v,t) {
     case 'stamp': return stampOK(v);
     case 'semester': return typeof v==='string'&&term.test(v);
     case 'termOrBlank': return v===''||typeOK(v,'semester');
-    case 'int': return Number.isSafeInteger(v);
-    case 'uint': return Number.isSafeInteger(v)&&v>=0;
+    case 'int': return Number.isInteger(v)&&v>=-2147483648&&v<=2147483647;
+    case 'uint': return Number.isSafeInteger(v)&&v>=0&&v<=2147483647;
     case 'bool': return typeof v==='boolean';
     case 'true': return v===true;
     case 'null': return v===null;

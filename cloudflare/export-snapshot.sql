@@ -106,4 +106,3 @@ SELECT jsonb_build_object(
     ) x)
   )
 ) AS snapshot;
-
