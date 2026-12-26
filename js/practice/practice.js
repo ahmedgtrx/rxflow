@@ -414,8 +414,10 @@ function sharedSetsFor(semester, bank) {
 
 // Resolve references before filtering since the original may belong to another lecture.
 async function loadPracticeBank(semester) {
-  await loadScript(`content/${semester}/mcqs.js`);
-  await loadSharedMcqSets();
+  await Promise.all([
+    loadScript(`content/${semester}/mcqs.js`),
+    loadSharedMcqSets()
+  ]);
   if (Array.isArray(window.practiceQuestions)) {
     return sharedSetsFor(semester, resolvePlacements(window.practiceQuestions));
   }

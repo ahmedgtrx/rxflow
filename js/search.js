@@ -89,6 +89,8 @@ function rankLectures(index, query, limit) {
   }
 
   return [...scores.entries()]
+    // Postings reference array positions, so leave the index intact.
+    .filter(([lecture]) => !hiddenLectureIds.has(index.lectures[lecture].id))
     .sort((a, b) => b[1] - a[1])
     .slice(0, limit)
     .map(([lecture, score]) => ({ kind: "passage", semester: index.semester, lecture: index.lectures[lecture], score }));

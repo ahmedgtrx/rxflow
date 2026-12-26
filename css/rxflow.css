@@ -1492,53 +1492,84 @@ dialog form .segment-button:last-child { background-color: var(--accent); color:
 /* Module practice: one card per set, and a set's parts on a screen of their own. */
 .set-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  gap: 12px;
-  padding: 4px 0 8px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: 10px;
+  padding: 4px 0 10px;
 }
-.set-cards > .set-cards-label {
+.set-summary, .set-card-wrong, .set-cards-heading, .set-cards-label, .set-card-mixed {
   grid-column: 1 / -1;
-  margin: 12px 0 -2px;
+}
+.set-summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  background: #105749;
+  color: white;
+  border-radius: 15px;
+  padding: 17px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.set-summary strong { font-size: 19px; letter-spacing: -.02em; }
+.set-card-bar { display: block; height: 5px; border-radius: 5px; background: var(--line); overflow: hidden; }
+.set-card-bar > span { display: block; height: 100%; background: var(--accent); border-radius: inherit; }
+.set-summary .set-card-bar { grid-column: 1 / -1; background: #ffffff38; height: 7px; }
+.set-summary .set-card-bar > span { background: #83edd0; }
+.set-cards > .set-cards-heading { font-size: 16px; margin: 10px 0 0; color: var(--text); }
+.set-cards > .set-cards-label {
+  margin: 6px 0 0;
   color: var(--accent);
   font-size: 12px;
   font-weight: 700;
-  letter-spacing: .1em;
+  letter-spacing: .08em;
   text-transform: uppercase;
 }
-.set-cards > .set-cards-label:first-child { margin-top: 0; }
 .set-card {
   display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding: 15px 16px;
+  align-items: center;
+  min-width: 0;
+  gap: 12px;
+  padding: 14px;
   border: 1px solid var(--line);
-  border-radius: var(--radius);
+  border-radius: 15px;
   background: var(--surface);
   color: var(--text);
   font: inherit;
   text-align: left;
   cursor: pointer;
 }
-.set-card:hover { border-color: var(--accent); }
+.set-card:hover, .set-card.is-done { border-color: var(--accent); }
 .set-card[hidden] { display: none; }
-.set-card.is-done { border-color: var(--accent); }
-.set-card-head { display: flex; align-items: baseline; gap: 8px; }
-.set-card-name { flex: 1; min-width: 0; font-weight: 620; overflow-wrap: anywhere; }
-.set-card-head .set-chip { flex: none; margin-left: 0; }
-.set-card-check { flex: none; color: var(--accent); font-weight: 700; }
-.set-card-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  color: var(--muted);
-  font-size: 14px;
+.set-card-body { display: grid; flex: 1; gap: 6px; min-width: 0; overflow-wrap: anywhere; }
+.set-card-body strong { font-size: 15px; font-weight: 680; line-height: 1.35; }
+.set-card-icon, .set-card-count {
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: var(--soft);
+  color: var(--accent);
+  border-radius: 11px;
 }
+.set-card-icon { width: 38px; height: 38px; }
+.set-card-icon svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.set-card-count { min-width: 30px; padding: 6px 9px; font-size: 13px; font-weight: 700; }
+.set-card-arrow { font-size: 22px; color: var(--muted); line-height: 1; }
+.is-done .set-card-arrow { color: var(--accent); font-size: 17px; }
+.set-card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; color: var(--muted); font-size: 13px; }
 .set-card-meta .set-chip { margin-left: 0; }
-.set-card-count, .set-card-progress { font-variant-numeric: tabular-nums; }
-.set-card-hint { color: var(--muted); font-size: 14px; }
-.set-card-bar { height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; }
-.set-card-bar > span { display: block; height: 100%; background: var(--accent); }
+.set-card-mixed {
+  margin-top: 6px;
+  border: 0;
+  border-radius: 12px;
+  padding: 15px;
+  background: var(--accent);
+  color: var(--accent-text);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.set-card-mixed:hover { filter: brightness(.94); }
 .set-screen { padding: 6px 0 10px; }
 .set-back {
   margin: 0 0 10px;

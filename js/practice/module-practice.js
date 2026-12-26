@@ -171,84 +171,97 @@ function createCollectionChip(collection) {
 // How much of a set is already answered. A set is read through its parts, so
 // the set's own count is the sum of the parts; a set with no parts reads the
 // answers saved against the set itself.
-function answeredIn(storeKey, questions) {
+function answeredIn(storeKey, questions, answeredKeys) {
   const saved = readSavedAnswers(storeKey);
-  return questions.filter(question => saved[questionKey(question)] ?? saved[oldPromptKey(question)]).length;
+  let count = 0;
+  for (const question of questions) {
+    const key = questionKey(question);
+    if (question.correctOptionId && (saved[key] ?? saved[oldPromptKey(question)])) {
+      answeredKeys?.add(key);
+      count++;
+    }
+  }
+  return count;
 }
 
-function collectionProgress(collection, moduleTitle) {
-  const total = collection.questions.length;
+function collectionProgress(collection, moduleTitle, answeredKeys) {
+  const key = moduleTitle + "|" + collection.key;
   const parts = collection.parts ?? [];
   const answered = parts.length
-    ? parts.reduce((sum, part) => sum + answeredIn(`${moduleTitle}|${collection.key}|${part.key}`, part.questions), 0)
-    : answeredIn(`${moduleTitle}|${collection.key}`, collection.questions);
-  return { total, answered, done: total > 0 && answered >= total };
+    ? parts.reduce((sum, part) => sum + answeredIn(key + "|" + part.key, part.questions, answeredKeys), 0)
+    : answeredIn(key, collection.questions, answeredKeys);
+  return { total: scorable(collection.questions).length, answered };
 }
 
-// The module's practice tab is a grid of cards, one per set, plus the two that
-// cut across sets. Nothing is nested: a set long enough to be sat in parts opens
-// on its own screen with one box per part, so a student sees the parts and
-// nothing else, one tap from the set.
-function createSetCard(collection, moduleTitle, onOpen) {
+function practiceBar(percent) {
+  const bar = document.createElement("span");
+  const fill = document.createElement("span");
+  bar.className = "set-card-bar";
+  fill.style.width = percent + "%";
+  bar.append(fill);
+  return bar;
+}
+
+function practiceSummary(answered, total) {
+  const percent = total ? Math.floor(answered / total * 100) : 0;
+  const summary = document.createElement("div");
+  summary.className = "set-summary";
+  summary.append(
+    createTextElement("strong", answered + " of " + total + " answered"),
+    createTextElement("span", percent + "%"),
+    practiceBar(percent)
+  );
+  return summary;
+}
+
+function practiceCard(title, review = false) {
   const card = document.createElement("button");
-  const head = document.createElement("span");
-  const name = createTextElement("span", collection.name);
-  const meta = document.createElement("span");
-  const total = collection.questions.length;
-  const parts = collection.parts ?? [];
-  const { answered, done } = collectionProgress(collection, moduleTitle);
-  const count = createTextElement("span", `${total} ${total === 1 ? "question" : "questions"}${parts.length ? ` · ${parts.length} parts` : ""}`);
-  const progress = createTextElement("span", answered ? `${answered}/${total} answered` : "Not started");
   card.type = "button";
-  card.className = "set-card";
-  head.className = "set-card-head";
-  name.className = "set-card-name";
+  card.className = review ? "set-card set-card-wrong" : "set-card";
+  const icon = document.createElement("span");
+  icon.className = "set-card-icon";
+  icon.setAttribute("aria-hidden", "true");
+  icon.innerHTML = review
+    ? '<svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 2 8M4 4v6h6M12 8v5l3 2"/></svg>'
+    : '<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8 10 2 2 5-5M8 16h8"/></svg>';
+  const body = document.createElement("span");
+  body.className = "set-card-body";
+  body.append(createTextElement("strong", title));
+  const meta = document.createElement("span");
   meta.className = "set-card-meta";
-  count.className = "set-card-count";
-  progress.className = "set-card-progress";
-  head.append(name);
-  if (done) {
-    card.classList.add("is-done");
-    const check = createTextElement("span", "✓");
-    check.className = "set-card-check";
-    check.setAttribute("aria-label", "Finished");
-    head.append(check);
-  }
-  // The chip sits with the count, not beside the name: real set names are long,
-  // and a chip on the first line broke them into short ragged rows.
+  body.append(meta);
+  const arrow = createTextElement("span", "›");
+  arrow.className = "set-card-arrow";
+  arrow.setAttribute("aria-hidden", "true");
+  card.append(icon, body, arrow);
+  return { card, body, meta, arrow };
+}
+
+function createSetCard(collection, progress, onOpen) {
+  const { card, body, meta, arrow } = practiceCard(collection.name);
+  const { total, answered } = progress;
+  const size = collection.questions.length;
+  const parts = collection.parts?.length;
   const chip = createCollectionChip(collection);
   if (chip) meta.append(chip);
-  meta.append(count);
-  card.append(head, meta, progress);
-  if (answered) {
-    const bar = document.createElement("span");
-    const fill = document.createElement("span");
-    bar.className = "set-card-bar";
-    fill.style.width = `${Math.min(100, Math.round(answered / total * 100))}%`;
-    bar.append(fill);
-    card.append(bar);
+  let label = answered ? answered + " of " + total + " answered"
+    : total ? total + (total === 1 ? " question" : " questions") + " · Not started" : "No keyed questions";
+  if (size !== total) label += " · " + size + " on paper";
+  if (parts) label += " · " + parts + " parts";
+  meta.append(createTextElement("span", label));
+  if (answered) body.append(practiceBar(answered / total * 100));
+  if (total && answered === total) {
+    card.classList.add("is-done");
+    arrow.textContent = "✓";
   }
   card.addEventListener("click", onOpen);
   return card;
 }
 
-function createMixedPracticeCard(total, onOpen) {
-  const card = document.createElement("button");
-  const head = document.createElement("span");
-  const name = createTextElement("span", "Mixed practice");
-  const meta = document.createElement("span");
-  const count = createTextElement("span", `${total} questions`);
-  const hint = createTextElement("span", "Pick the topics you want mixed into one session");
+function createMixedPracticeCard(onOpen) {
+  const card = createTextElement("button", "Start mixed practice →");
   card.type = "button";
-  card.className = "set-card set-card-mixed";
-  head.className = "set-card-head";
-  name.className = "set-card-name";
-  meta.className = "set-card-meta";
-  count.className = "set-card-progress";
-  hint.className = "set-card-hint";
-  head.append(name);
-  meta.append(count);
-  card.append(head, meta, hint);
+  card.className = "set-card-mixed";
   card.addEventListener("click", onOpen);
   return card;
 }
@@ -275,22 +288,11 @@ function createWrongAnswersCard(groups, moduleTitle, quiz, { onExit, onStart }) 
   const bank = window.rxWrongAnswers;
   if (!bank) return null;
   const byKey = new Map(modulePracticeQuestions(groups).map(question => [questionKey(question), question]));
-  const card = document.createElement("button");
-  const head = document.createElement("span");
-  const name = createTextElement("span", "Wrong answers");
-  const meta = document.createElement("span");
-  const count = createTextElement("span", "");
-  const hint = createTextElement("span", "Questions you have missed in this module. One leaves the list once you answer it right.");
-  card.type = "button";
-  card.className = "set-card set-card-wrong";
-  head.className = "set-card-head";
-  name.className = "set-card-name";
-  meta.className = "set-card-meta";
-  count.className = "set-card-progress";
-  hint.className = "set-card-hint";
-  head.append(name);
-  meta.append(count);
-  card.append(head, meta, hint);
+  const { card, meta, arrow } = practiceCard("Wrong answers", true);
+  const count = document.createElement("span");
+  count.className = "set-card-count";
+  meta.textContent = "Review missed questions";
+  arrow.before(count);
 
   function wrongQuestions() {
     return bank.rows()
@@ -302,7 +304,7 @@ function createWrongAnswersCard(groups, moduleTitle, quiz, { onExit, onStart }) 
   function paint() {
     const questions = wrongQuestions();
     card.hidden = questions.length === 0;
-    count.textContent = `${questions.length} ${questions.length === 1 ? "question" : "questions"}`;
+    count.textContent = String(questions.length);
   }
 
   card.addEventListener("click", () => {
@@ -389,11 +391,17 @@ function createMixedPracticeForm(subjects, moduleTitle, quiz, onExit, onStart) {
 
 function displayPracticeList(panel, groups, moduleTitle, quiz, { onExit, onStart }) {
   const subjects = groups.filter(group => group.collections.length);
-  const mixedTotal = uniqueQuestions(subjects.flatMap(group => group.collections.flatMap(collection => collection.questions))).length;
+  const total = modulePracticeQuestions(subjects).length;
+  const wrong = createWrongAnswersCard(groups, moduleTitle, quiz, { onExit, onStart });
+
+  function returnToSets() {
+    onExit();
+    showModule();
+  }
 
   function launch(title, questions, options, push = true) {
     if (push) onStart();
-    openModuleQuiz(quiz, title, questions, onExit, options);
+    openModuleQuiz(quiz, title, questions, returnToSets, options);
   }
 
   // A part keeps the answers it already saved and the set it belongs to, so a
@@ -508,9 +516,11 @@ function displayPracticeList(panel, groups, moduleTitle, quiz, { onExit, onStart
     }
     const cards = document.createElement("div");
     cards.className = "set-cards";
-    cards.append(createMixedPracticeCard(mixedTotal, showMixed));
-    const wrong = createWrongAnswersCard(groups, moduleTitle, quiz, { onExit, onStart });
+    const answeredKeys = new Set();
     if (wrong) cards.append(wrong);
+    const heading = createTextElement("h3", "Choose a set");
+    heading.className = "set-cards-heading";
+    cards.append(heading);
     const labelled = subjects.length > 1;
     for (const group of subjects) {
       if (labelled) {
@@ -519,7 +529,8 @@ function displayPracticeList(panel, groups, moduleTitle, quiz, { onExit, onStart
         cards.append(label);
       }
       for (const collection of group.collections) {
-        cards.append(createSetCard(collection, moduleTitle, () => {
+        const progress = collectionProgress(collection, moduleTitle, answeredKeys);
+        cards.append(createSetCard(collection, progress, () => {
           if (collection.parts) showSet(collection);
           else launch(`${moduleTitle} · ${collection.name}`, scorable(collection.questions), {
             storeKey: `${moduleTitle}|${collection.key}`
@@ -527,6 +538,8 @@ function displayPracticeList(panel, groups, moduleTitle, quiz, { onExit, onStart
         }));
       }
     }
+    cards.prepend(practiceSummary(answeredKeys.size, total));
+    cards.append(createMixedPracticeCard(showMixed));
     panel.append(cards);
   }
 

@@ -33,9 +33,7 @@ function topicToRow(topic, semester) {
   // written from it, so one save keeps both shapes saying the same thing.
   const typed = topicLinksNormalise(topic.links);
   const links = typed.length ? typed : topicLinksFromLegacy(topic);
-  const ofKind = kind => links.filter(link => link.kind === kind);
-  const drive = ofKind("drive");
-  const telegram = ofKind("telegram");
+  const { slots } = topicLinkSlots({ links });
   return {
     id: topic.id,
     ...(topicStatusAvailable && {
@@ -50,11 +48,11 @@ function topicToRow(topic, semester) {
     lecture_id: topic.lectureId === topic.id ? null : topic.lectureId || null,
     title: String(topic.title ?? "").trim(),
     note: topic.note || null,
-    sheet_url: drive[0]?.url ?? null,
-    sheet_label: drive[0]?.label || null,
-    audio_url: drive[1]?.url ?? null,
-    ...(telegramSheetsAvailable && { telegram_sheet_url: telegram[0]?.url ?? null }),
-    telegram_url: telegram[1]?.url ?? null,
+    sheet_url: slots.driveLecture?.url ?? (telegramSheetsAvailable ? null : slots.telegramLecture?.url ?? null),
+    sheet_label: slots.driveLecture?.label || null,
+    audio_url: slots.driveAudio?.url ?? null,
+    ...(telegramSheetsAvailable && { telegram_sheet_url: slots.telegramLecture?.url ?? null }),
+    telegram_url: slots.telegramAudio?.url ?? null,
     ...(typedLinksAvailable && { links }),
     position: Number.isFinite(topic.position) ? topic.position : 0,
     hidden: false,
@@ -240,11 +238,12 @@ async function saveNewsTopic(topic, semester) {
   if (!topicStatusAvailable && topic.status === "upcoming") {
     throw new Error("Apply the Next Lecture database update and reload before announcing lectures.");
   }
-  if (!typedLinksAvailable && topicLinks(topic).some(link => link.kind === "youtube")) {
-    throw new Error("Saving a YouTube link needs the topic links database update. Your changes are still here.");
-  }
-  if (!telegramSheetsAvailable && topic.telegramSheetUrl && topic.sheetUrl) {
-    throw new Error("Saving both lecture links requires the topic links database update. Your changes are still here.");
+  if (!typedLinksAvailable) {
+    const { slots, extras } = topicLinkSlots(topic);
+    if (slots.youtube.length || slots.sharepoint || extras.length ||
+        (!telegramSheetsAvailable && slots.driveLecture && slots.telegramLecture)) {
+      throw new Error("Saving these links requires the topic links database update. Your changes are still here.");
+    }
   }
   const { id, position, ...fields } = topicToRow(topic, semester);
   const existing = bulletinTopics.get(semester)?.some(entry => entry.id === id);

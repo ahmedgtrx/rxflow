@@ -3,7 +3,7 @@ const returnLink = document.getElementById('go-back')
 if (new URLSearchParams(location.search).get('from') === 'library') {
   const library = new URL('library.html',location.href)
   const previous = document.referrer ? new URL(document.referrer) : null
-  const cameFromLibrary = previous && previous.origin === library.origin && previous.pathname === library.pathname
+  const cameFromLibrary = previous && previous.origin === library.origin && [library.pathname, '/library'].includes(previous.pathname)
   if (cameFromLibrary) library.search = previous.search
   returnLink.href = library.href
   returnLink.classList.add('from-library')

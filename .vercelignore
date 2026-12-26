@@ -1,4 +1,5 @@
 tools/
+dist/
 supabase/
 lessons/
 scripts/

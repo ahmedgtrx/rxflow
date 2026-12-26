@@ -240,3 +240,28 @@ test("a new topic asks for its link rows before the topic exists", () => {
   assert.deepEqual(plain(app.topicLinks(undefined)), []);
   assert.deepEqual(plain(app.topicLinks({})), []);
 });
+
+test("recordings without lecture links stay in the audio columns", () => {
+  const row = app.topicToRow({ links: [
+    { kind: "drive", url: "https://drive.google.com/file/d/1B/view", label: "Audio" },
+    { kind: "telegram", url: "https://t.me/rxflowinfographics/267", label: "Audio" }
+  ] }, "401");
+  assert.equal(row.sheet_url, null);
+  assert.equal(row.telegram_sheet_url, null);
+  assert.equal(row.audio_url, "https://drive.google.com/file/d/1B/view");
+  assert.equal(row.telegram_url, "https://t.me/rxflowinfographics/267");
+});
+
+test("legacy schemas keep Telegram sheets and refuse unrepresentable links before saving", async () => {
+  vm.runInContext("typedLinksAvailable = telegramSheetsAvailable = false", app);
+  try {
+    const telegram = { kind: "telegram", url: "https://t.me/rxflowinfographics/266" };
+    const drive = { kind: "drive", url: "https://drive.google.com/file/d/1B/view" };
+    const sharepoint = { kind: "sharepoint", url: "https://contoso.sharepoint.com/sites/x/a.mp4" };
+    await assert.rejects(app.saveNewsTopic({ links: [sharepoint] }, "401"), /database update/);
+    await assert.rejects(app.saveNewsTopic({ links: [drive, telegram] }, "401"), /database update/);
+    assert.equal(app.topicToRow({ links: [telegram] }, "401").sheet_url, telegram.url);
+  } finally {
+    vm.runInContext("typedLinksAvailable = telegramSheetsAvailable = true", app);
+  }
+});

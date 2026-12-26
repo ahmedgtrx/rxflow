@@ -12,12 +12,21 @@ export function loadExamHalls() {
   return hallsRequest;
 }
 
-export function courseNames(catalog) {
-  const courses = new Map();
-  for (const subject of catalog.subjects ?? catalog.lectures.map(lecture => lecture.subject)) {
-    courses.set(subject.id, subject.title);
+export function examCourses(catalog) {
+  // In semesters without modules, the catalog subjects are the top-level courses.
+  const modules = new Map((catalog.subjects ?? []).map(subject => [subject.id, subject]));
+  const names = new Map();
+  for (const { module, subject } of catalog.lectures) {
+    if (module && module.id !== "reference-books") modules.set(module.id, module);
+    // Keep older subject-based exams readable without offering subjects for new exams.
+    if (subject) names.set(subject.id, subject.title);
   }
-  return courses;
+  const choices = new Map();
+  for (const course of [...modules.values()].sort((a, b) => (a.order ?? 0) - (b.order ?? 0))) {
+    choices.set(course.id, course.title);
+    names.set(course.id, course.title);
+  }
+  return { choices, names };
 }
 
 function examFromRow(row, courses) {

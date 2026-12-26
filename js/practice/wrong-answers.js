@@ -16,7 +16,7 @@ const wrongAnswersGuestKey = "rxflow:guest:mcq-answers:v1";
 const wrongAnswersListeners = new Set();
 let wrongAnswersState = null;
 let wrongAnswersStateUser = null;
-let wrongAnswersFlushing = false;
+const wrongAnswersFlushing = new WeakSet();
 let wrongAnswersReading = null;
 
 function wrongAnswersUserId() {
@@ -38,6 +38,7 @@ function wrongAnswersRead(userId) {
 }
 
 function wrongAnswersWrite(state) {
+  if (state !== wrongAnswersState || wrongAnswersStateUser !== wrongAnswersUserId()) return false;
   try {
     localStorage.setItem(wrongAnswersKey(wrongAnswersStateUser), JSON.stringify(state));
     return true;
@@ -61,8 +62,7 @@ function wrongAnswersNotify() {
   for (const render of wrongAnswersListeners) render();
 }
 
-// What the device collected while signed out joins the account on the next
-// sign-in. Rows the account already has a newer answer for are left alone.
+// Keep unacknowledged misses even if the account has a newer answer.
 function wrongAnswersAdoptGuest() {
   if (!wrongAnswersUserId()) return;
   let guest = null;
@@ -72,14 +72,24 @@ function wrongAnswersAdoptGuest() {
   for (const [key, row] of Object.entries(guest.rows)) {
     if (!row) continue;
     const local = state.rows[key];
-    if (!local || String(row.lastAnsweredAt ?? "") > String(local.lastAnsweredAt ?? "")) {
-      state.rows[key] = row;
-      state.pending[key] = true;
-    }
+    const latest = !local || Date.parse(row.lastAnsweredAt) > Date.parse(local.lastAnsweredAt) ? row : local;
+    state.rows[key] = {
+      ...latest,
+      wrongCount: Math.max(row.wrongCount ?? 0, local?.wrongCount ?? 0),
+      firstWrongAt: earliestMiss(local?.firstWrongAt, row.firstWrongAt),
+      missIds: [...new Set([...(local?.missIds ?? []), ...(row.missIds ?? [])])]
+    };
+    state.pending[key] = true;
   }
-  wrongAnswersWrite(state);
-  try { localStorage.removeItem(wrongAnswersGuestKey); } catch { /* ignore */ }
+  if (wrongAnswersWrite(state)) {
+    try { localStorage.removeItem(wrongAnswersGuestKey); } catch { /* ignore */ }
+  }
   wrongAnswersNotify();
+}
+
+function earliestMiss(a, b) {
+  if (!a || !b) return a || b || null;
+  return Date.parse(a) <= Date.parse(b) ? a : b;
 }
 
 function wrongAnswersRowFor(key, now) {
@@ -103,7 +113,8 @@ function wrongAnswersRecord({ question, correct, semester, setKey, setName }) {
   const key = questionKey(question);
   const state = wrongAnswersLoad();
   const now = new Date().toISOString();
-  const row = state.rows[key] ?? wrongAnswersRowFor(key, now);
+  // An upload may still hold the previous answer, even in the same millisecond.
+  const row = state.rows[key] ? { ...state.rows[key] } : wrongAnswersRowFor(key, now);
   if (semester) row.semester = semester;
   if (setKey) row.setKey = setKey;
   if (setName) row.setName = setName;
@@ -115,6 +126,9 @@ function wrongAnswersRecord({ question, correct, semester, setKey, setName }) {
     row.correct = false;
     row.masteredAt = null;
     row.wrongCount = (row.wrongCount ?? 0) + 1;
+    if (globalThis.crypto?.randomUUID) {
+      row.missIds = [...(row.missIds ?? []), crypto.randomUUID()];
+    }
     row.firstWrongAt ??= now;
   }
   state.rows[key] = row;
@@ -140,16 +154,30 @@ function wrongAnswersPayload(userId, row) {
   };
 }
 
+function answerFromServer(entry) {
+  return {
+    key: entry.question_key,
+    semester: entry.semester ?? "",
+    setKey: entry.set_key ?? "",
+    setName: entry.set_name ?? "",
+    correct: Boolean(entry.last_correct),
+    wrongCount: entry.wrong_count ?? 0,
+    firstWrongAt: entry.first_wrong_at,
+    lastAnsweredAt: entry.last_answered_at,
+    masteredAt: entry.mastered_at
+  };
+}
+
 // Pending rows go up one at a time and are dropped only when the server took
 // them, so a failed write is retried rather than lost.
 async function wrongAnswersFlush() {
   const userId = wrongAnswersUserId();
-  if (!userId || !supabaseClient || wrongAnswersFlushing) return;
+  if (!userId || !supabaseClient) return;
   const state = wrongAnswersLoad();
-  if (wrongAnswersStateUser !== userId) return;
+  if (wrongAnswersFlushing.has(state)) return;
   const keys = Object.keys(state.pending);
   if (!keys.length) return;
-  wrongAnswersFlushing = true;
+  wrongAnswersFlushing.add(state);
   try {
     for (const key of keys) {
       const row = state.rows[key];
@@ -157,28 +185,47 @@ async function wrongAnswersFlush() {
         delete state.pending[key];
         continue;
       }
-      if (wrongAnswersUserId() !== userId) return;
-      const { error } = await supabaseClient.from(wrongAnswersTable)
-        .upsert(wrongAnswersPayload(userId, row), { onConflict: "user_id,question_key" });
+      if (wrongAnswersUserId() !== userId || state !== wrongAnswersState) return;
+      const { data, error } = await supabaseClient.rpc("merge_mcq_answer", {
+        answer: wrongAnswersPayload(userId, row),
+        miss_ids: row.missIds ?? []
+      }).single();
       if (error) throw error;
-      if (state.pending[key]) delete state.pending[key];
+      if (wrongAnswersUserId() !== userId || state !== wrongAnswersState) return;
+      const current = state.rows[key];
+      if (current === row) {
+        state.rows[key] = answerFromServer(data);
+        delete state.pending[key];
+      } else {
+        // Another click arrived during the request. Retire only acknowledged IDs.
+        const sent = new Set(row.missIds);
+        current.missIds = (current.missIds ?? []).filter(id => !sent.has(id));
+        current.wrongCount = Math.max(current.wrongCount, data.wrong_count + current.missIds.length);
+        current.firstWrongAt = earliestMiss(current.firstWrongAt, data.first_wrong_at);
+      }
       wrongAnswersWrite(state);
+      if (current === row && row.correct !== data.last_correct) wrongAnswersNotify();
     }
   } catch (error) {
     console.warn("Wrong answers not synced yet", error?.message ?? error);
+    return;
   } finally {
-    wrongAnswersFlushing = false;
+    wrongAnswersFlushing.delete(state);
+  }
+  // Drain answers added during this batch. Failed batches wait for a refresh.
+  if (state === wrongAnswersState && wrongAnswersUserId() === userId && Object.keys(state.pending).length) {
+    await wrongAnswersFlush();
   }
 }
 
-// Sign-in and every page load: take the account's rows, keep whichever answer
-// is newer on each side, then push what only this device has.
+// Do not replace edits or acknowledgements made while a snapshot was loading.
 async function wrongAnswersMerge() {
   const userId = wrongAnswersUserId();
   if (!userId || !supabaseClient) return;
   wrongAnswersAdoptGuest();
   const state = wrongAnswersLoad();
   if (wrongAnswersStateUser !== userId) return;
+  const snapshot = { ...state.rows };
   try {
     const server = [];
     const size = 500;
@@ -189,26 +236,19 @@ async function wrongAnswersMerge() {
         .order("question_key")
         .range(offset, offset + size - 1);
       if (error) throw error;
+      if (state !== wrongAnswersState || wrongAnswersUserId() !== userId) return;
       server.push(...data);
       if (data.length < size) break;
     }
     for (const entry of server) {
       const local = state.rows[entry.question_key];
-      if (local && String(local.lastAnsweredAt ?? "") >= String(entry.last_answered_at ?? "")) {
-        state.pending[entry.question_key] = true;
+      if (local !== snapshot[entry.question_key] || state.pending[entry.question_key]) continue;
+      const remoteTime = Date.parse(entry.last_answered_at);
+      if (local && Date.parse(local.lastAnsweredAt) > remoteTime) {
+        // A delayed read must not requeue an already acknowledged answer.
         continue;
       }
-      state.rows[entry.question_key] = {
-        key: entry.question_key,
-        semester: entry.semester ?? "",
-        setKey: entry.set_key ?? "",
-        setName: entry.set_name ?? "",
-        correct: Boolean(entry.last_correct),
-        wrongCount: entry.wrong_count ?? 0,
-        firstWrongAt: entry.first_wrong_at,
-        lastAnsweredAt: entry.last_answered_at,
-        masteredAt: entry.mastered_at
-      };
+      state.rows[entry.question_key] = answerFromServer(entry);
     }
     wrongAnswersWrite(state);
     wrongAnswersNotify();
@@ -225,15 +265,22 @@ function wrongAnswersRefresh() {
   return wrongAnswersReading;
 }
 
-const wrongAnswersReady = Promise.resolve()
+const wrongAnswersAuth = Promise.resolve()
   .then(() => (typeof rxAuthReady === "undefined" ? null : rxAuthReady))
-  .then(() => wrongAnswersRefresh())
   .catch(() => {});
 
-window.addEventListener("online", wrongAnswersRefresh);
-window.addEventListener("pageshow", event => { if (event.persisted) wrongAnswersRefresh(); });
+// Library browsing needs no history download. Still send offline work promptly.
+let wrongAnswersReady;
+function resumeWrongAnswers() {
+  if (wrongAnswersReady) return wrongAnswersRefresh();
+  wrongAnswersAdoptGuest();
+  return wrongAnswersFlush();
+}
+void wrongAnswersAuth.then(resumeWrongAnswers);
+window.addEventListener("online", resumeWrongAnswers);
+window.addEventListener("pageshow", event => { if (event.persisted) resumeWrongAnswers(); });
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible") wrongAnswersRefresh();
+  if (document.visibilityState === "visible") resumeWrongAnswers();
 });
 
 window.rxWrongAnswers = {
@@ -244,5 +291,5 @@ window.rxWrongAnswers = {
     wrongAnswersListeners.add(render);
     return () => wrongAnswersListeners.delete(render);
   },
-  ready: () => wrongAnswersReady
+  ready: () => wrongAnswersReady ??= wrongAnswersAuth.then(wrongAnswersRefresh)
 };

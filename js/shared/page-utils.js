@@ -2,6 +2,12 @@
 function semesterCache(semester, resource) {
   const key = `rxflow:${rxSession.user.id}:${semester}:preview:${resource}`;
   return {
+    hasSnapshot() {
+      try {
+        return performance.getEntriesByType("navigation")[0]?.type !== "reload" &&
+          sessionStorage.getItem(key) !== null;
+      } catch { return false; }
+    },
     read() {
       try {
         if (performance.getEntriesByType("navigation")[0]?.type === "reload") return null;
@@ -17,6 +23,21 @@ function semesterCache(semester, resource) {
       } catch { /* Continue with the live data when storage is full or disabled. */ }
     }
   };
+}
+
+// Start the first content download while the page module is still loading.
+// Leave snapshot validation and script execution to the normal loader.
+const initialResource = globalThis.document?.currentScript?.dataset?.preload;
+if (initialResource === "schedule" || initialResource === "catalog") {
+  whenSignedIn(() => {
+    const semester = getSelectedSemester();
+    if (semesterCache(semester, initialResource).hasSnapshot()) return;
+    const link = document.createElement("link");
+    link.rel = "preload";
+    link.as = "script";
+    link.href = `content/${semester}/${initialResource}.js`;
+    document.head.append(link);
+  });
 }
 
 function showSkeleton(container, label) {

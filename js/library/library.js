@@ -212,7 +212,7 @@ whenSignedIn(async () => {
     row.details.className = "module-outline";
     const summary = row.details.querySelector("summary");
     summary.prepend(row.counter);
-    addCountdown(summary, module.subjects);
+    addCountdown(summary, [module, ...module.subjects]);
     row.topicCount = document.createElement("small");
     row.topicCount.className = "module-topic-count";
     row.heading.parentElement.append(row.topicCount);
@@ -232,8 +232,8 @@ whenSignedIn(async () => {
       { value: "progress", label: "Covered in uni" },
       { value: "news", label: "News" },
       {
-        value: "infographics", title: "Infographics", label: "Images",
-        attributes: { "aria-label": "Infographics" }
+        value: "infographics", title: "مساعدات الدفعه", label: "مساعدات الدفعه",
+        attributes: { "aria-label": "مساعدات الدفعه" }
       },
       { value: "lectures", label: "Lectures" },
       { value: "mcqs", label: "MCQs" }
@@ -275,7 +275,7 @@ whenSignedIn(async () => {
     infographics.then(data => {
       const files = moduleInfographicFiles(module, data);
       tabs.update("infographics", { attributes: {
-        "aria-label": `Infographics, ${files.length} ${files.length === 1 ? "file" : "files"}`
+        "aria-label": `مساعدات الدفعه، عدد الملفات ${files.length}`
       } });
       infographicsPanel.replaceChildren(createInfographicsPanel(files));
     });
@@ -308,6 +308,7 @@ whenSignedIn(async () => {
       if (setupReady) return;
       showSkeleton(practicePanel, "Loading practice…");
       try {
+        void window.rxWrongAnswers?.ready();
         const bank = await loadModuleQuestions();
         if (setupReady) return;
         const { groups, count } = groupModuleQuestions(bank, module, lectureIds);

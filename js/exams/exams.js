@@ -1,5 +1,5 @@
 import { mountTabs, enterView } from "../shared/view-tabs.js";
-import { courseNames, deleteExam, loadExamHalls, loadExams, saveExam, types } from "./exam-data.js";
+import { examCourses, deleteExam, loadExamHalls, loadExams, saveExam, types } from "./exam-data.js";
 import { renderExamList, renderExamHalls } from "./exam-list.js";
 
 export async function mountExamSchedule(host, semester, isActive = () => true) {
@@ -8,8 +8,8 @@ export async function mountExamSchedule(host, semester, isActive = () => true) {
     loadExamHalls().catch(() => {})
   ]);
   if (!isActive()) return;
-  const courses = courseNames(catalog);
-  let entries = await loadExams(semester, courses);
+  const { choices, names } = examCourses(catalog);
+  let entries = await loadExams(semester, names);
   if (!isActive()) return;
 
   host.innerHTML = `
@@ -43,7 +43,7 @@ export async function mountExamSchedule(host, semester, isActive = () => true) {
   async function change(previous, next) {
     try {
       if (next) {
-        const saved = await saveExam(previous, next, courses);
+        const saved = await saveExam(previous, next, names);
         entries = previous ? entries.map(e => e.id === previous.id ? saved : e) : [...entries, saved];
         tabs.select(saved.type);
       } else {
@@ -53,7 +53,7 @@ export async function mountExamSchedule(host, semester, isActive = () => true) {
       }
     } catch (failure) {
       if (failure.stale) {
-        entries = await loadExams(semester, courses).catch(() => entries);
+        entries = await loadExams(semester, names).catch(() => entries);
         render(activeType, 0);
       }
       throw failure;
@@ -63,7 +63,7 @@ export async function mountExamSchedule(host, semester, isActive = () => true) {
   try {
     const { createExamEditor } = await import("./exam-editor.js");
     if (!isActive()) return;
-    actions = createExamEditor(toolbar, semester, courses, types, () => activeType, change);
+    actions = createExamEditor(toolbar, semester, choices, types, () => activeType, change);
     render(activeType, 0);
   } catch {
     toolbar.append("Could not load the exam editor. Refresh to retry.");

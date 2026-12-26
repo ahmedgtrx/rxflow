@@ -5,7 +5,7 @@ export function createExamEditor(toolbar, semester, courses, types, selectedType
   dialog.innerHTML = `
     <h2 id="exam-editor-title"></h2>
     <form>
-      <label>Course<select name="course" required></select></label>
+      <label>Module<select name="course" required></select></label>
       <fieldset><legend>Exam type</legend><div class="exam-options"></div></fieldset>
       <label>Date<input type="date" name="date" required></label>
       <p role="alert"></p>
@@ -18,7 +18,7 @@ export function createExamEditor(toolbar, semester, courses, types, selectedType
   const fields = form.elements;
   const saveButton = form.querySelector("[type=submit]");
   const error = form.querySelector("[role=alert]");
-  fields.course.add(new Option("Select a course", ""));
+  fields.course.add(new Option("Select a module", ""));
   for (const [id, title] of courses) fields.course.add(new Option(title, id));
   for (const [value, label] of Object.entries(types)) {
     const choice = document.createElement("label");
@@ -34,7 +34,7 @@ export function createExamEditor(toolbar, semester, courses, types, selectedType
   function open(exam) {
     editing = exam;
     dialog.querySelector("h2").textContent = exam ? "Edit exam" : "Add exam";
-    fields.course.value = exam?.subjectId ?? "";
+    fields.course.value = courses.has(exam?.subjectId) ? exam.subjectId : "";
     fields.examType.value = exam?.type ?? selectedType();
     fields.date.value = exam?.date ?? "";
     error.textContent = "";

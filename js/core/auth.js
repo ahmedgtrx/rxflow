@@ -124,7 +124,7 @@ async function startSession() {
     if (!rxSession) {
       await reconcileDevicePush();
       cacheNavigationProfile(null);
-      if (!["index.html", "auth-callback.html"].includes(page)) {
+      if (!["index.html", "auth-callback.html", "auth-callback"].includes(page)) {
         const next = page + location.search + location.hash;
         location.replace("index.html?next=" + encodeURIComponent(next));
       }
