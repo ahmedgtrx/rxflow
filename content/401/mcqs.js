@@ -40833,5 +40833,18263 @@ window.practiceQuestions = [
       "size": 25
     },
     "paperNumber": 7
+  },
+  {
+    "id": "kasr401-12q001",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A patient with a short period of amenorrhea, +ve pregnancy test, followed by severe vaginal bleeding then abdominal colics.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Threatened abortion.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Inevitable abortion.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Complete abortion.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Missed abortion.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ectopic pregnancy.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Molar pregnancy.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1,
+    "sharedOptions": {
+      "title": "Questions 1-5 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Threatened abortion.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Inevitable abortion.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Complete abortion.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Missed abortion.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ectopic pregnancy.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Molar pregnancy.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q002",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A patient with a short period of amenorrhea, +ve pregnancy test, followed by stabbing pelvic pain then mild vaginal bleeding.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Threatened abortion.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Inevitable abortion.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Complete abortion.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Missed abortion.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ectopic pregnancy.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Molar pregnancy.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2,
+    "sharedOptions": {
+      "title": "Questions 1-5 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Threatened abortion.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Inevitable abortion.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Complete abortion.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Missed abortion.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ectopic pregnancy.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Molar pregnancy.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q003",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A patient with 8 weeks amenorrhea; +ve pregnancy test presents in a shock state, severe pallor with shoulder pain and minimal vaginal spotting. Abdomen showed diffuse tenderness and rebound tenderness all over abdomen. Ultrasound confirmed massive intraperitoneal fluid with empty uterus showing thick endometrium.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Threatened abortion.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Inevitable abortion.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Complete abortion.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Missed abortion.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ectopic pregnancy.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Molar pregnancy.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3,
+    "sharedOptions": {
+      "title": "Questions 1-5 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Threatened abortion.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Inevitable abortion.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Complete abortion.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Missed abortion.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ectopic pregnancy.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Molar pregnancy.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q004",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A patient with 8 weeks amenorrhea presents with dark altered brownish discharge. US reveals regular normally located gestational sac with large yolk sac and no embryonic pole.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Threatened abortion.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Inevitable abortion.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Complete abortion.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Missed abortion.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ectopic pregnancy.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Molar pregnancy.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4,
+    "sharedOptions": {
+      "title": "Questions 1-5 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Threatened abortion.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Inevitable abortion.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Complete abortion.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Missed abortion.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ectopic pregnancy.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Molar pregnancy.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q005",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 20 weeks pregnant presents with fluid escape from the vagina. Ultrasound confirmed gestational age with +ve fetal heart. Amniotic fluid is drained.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Threatened abortion.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Inevitable abortion.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Complete abortion.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Missed abortion.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ectopic pregnancy.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Molar pregnancy.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5,
+    "sharedOptions": {
+      "title": "Questions 1-5 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Threatened abortion.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Inevitable abortion.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Complete abortion.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Missed abortion.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ectopic pregnancy.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Molar pregnancy.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q006",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Starts by full cervical dilatation and ends by delivery of the fetus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Latent phase of labor.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Active phase of labor.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Second stage of labor.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Third stage of labor.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Forth stage of labor.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "False labor.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6,
+    "sharedOptions": {
+      "title": "Questions 6-10 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Latent phase of labor.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Active phase of labor.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Second stage of labor.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Third stage of labor.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Forth stage of labor.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "False labor.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q007",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Lower abdominal pains associated with 1 cm cervical dilatation, 50% effaced.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Latent phase of labor.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Active phase of labor.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Second stage of labor.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Third stage of labor.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Forth stage of labor.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "False labor.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7,
+    "sharedOptions": {
+      "title": "Questions 6-10 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Latent phase of labor.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Active phase of labor.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Second stage of labor.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Third stage of labor.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Forth stage of labor.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "False labor.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q008",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Infrequent lower abdominal pains not associated with cervical dilatation.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Latent phase of labor.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Active phase of labor.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Second stage of labor.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Third stage of labor.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Forth stage of labor.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "False labor.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8,
+    "sharedOptions": {
+      "title": "Questions 6-10 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Latent phase of labor.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Active phase of labor.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Second stage of labor.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Third stage of labor.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Forth stage of labor.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "False labor.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q009",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Lower abdominal pains associated with 6 cm cervical dilatation.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Latent phase of labor.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Active phase of labor.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Second stage of labor.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Third stage of labor.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Forth stage of labor.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "False labor.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9,
+    "sharedOptions": {
+      "title": "Questions 6-10 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Latent phase of labor.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Active phase of labor.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Second stage of labor.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Third stage of labor.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Forth stage of labor.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "False labor.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q010",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Starts by delivery of the fetus and ends by delivery of the placenta.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Latent phase of labor.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Active phase of labor.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Second stage of labor.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Third stage of labor.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Forth stage of labor.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "False labor.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10,
+    "sharedOptions": {
+      "title": "Questions 6-10 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Latent phase of labor.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Active phase of labor.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Second stage of labor.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Third stage of labor.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Forth stage of labor.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "False labor.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q011",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Commonly followed by postpartum hemorrhage.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypotonic inertia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hypertonic inertia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Constriction ring.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Pathological retraction ring.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cervical dystocia.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11,
+    "sharedOptions": {
+      "title": "Questions 11-15 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypotonic inertia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hypertonic inertia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Constriction ring.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Pathological retraction ring.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Precipitate labor.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cervical dystocia.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q012",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Relieved only by delivery.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypotonic inertia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hypertonic inertia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Constriction ring.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Pathological retraction ring.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cervical dystocia.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12,
+    "sharedOptions": {
+      "title": "Questions 11-15 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypotonic inertia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hypertonic inertia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Constriction ring.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Pathological retraction ring.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Precipitate labor.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cervical dystocia.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q013",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "May lead to lower segment rupture.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypotonic inertia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hypertonic inertia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Constriction ring.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Pathological retraction ring.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cervical dystocia.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13,
+    "sharedOptions": {
+      "title": "Questions 11-15 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypotonic inertia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hypertonic inertia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Constriction ring.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Pathological retraction ring.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Precipitate labor.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cervical dystocia.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q014",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "It could be functional or organic.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypotonic inertia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hypertonic inertia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Constriction ring.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Pathological retraction ring.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cervical dystocia.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14,
+    "sharedOptions": {
+      "title": "Questions 11-15 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypotonic inertia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hypertonic inertia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Constriction ring.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Pathological retraction ring.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Precipitate labor.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cervical dystocia.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q015",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "May cause unexplained arrest of fetal head descent in the 2nd stage.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypotonic inertia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hypertonic inertia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Constriction ring.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Pathological retraction ring.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Precipitate labor.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cervical dystocia.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15,
+    "sharedOptions": {
+      "title": "Questions 11-15 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypotonic inertia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hypertonic inertia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Constriction ring.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Pathological retraction ring.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Precipitate labor.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cervical dystocia.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q016",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term primigravida in first stage of labor, rupture membranes, and a foot is coming out from the cervix.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Labor observation.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Prostaglandins.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Cesarean section.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Forceps delivery.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Artificial rupture of membranes.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16,
+    "sharedOptions": {
+      "title": "Questions 16-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Labor observation.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Oxytocin infusion.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Prostaglandins.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Cesarean section.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Forceps delivery.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Artificial rupture of membranes.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q017",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term P3+1 with persistent 8 cm dilated cervix for 1 hour and intact membranes, cephalic presentation, contractions every 4 minutes, -2 station.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Labor observation.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Prostaglandins.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Cesarean section.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Forceps delivery.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Artificial rupture of membranes.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17,
+    "sharedOptions": {
+      "title": "Questions 16-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Labor observation.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Oxytocin infusion.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Prostaglandins.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Cesarean section.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Forceps delivery.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Artificial rupture of membranes.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q018",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term primigravida, with fully dilated cervix and rupture of membranes for 2 hours, -1 station. Uterine contractions became infrequent. F.H.R: 90/minute.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Labor observation.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Prostaglandins.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Cesarean section.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Forceps delivery.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Artificial rupture of membranes.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18,
+    "sharedOptions": {
+      "title": "Questions 16-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Labor observation.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Oxytocin infusion.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Prostaglandins.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Cesarean section.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Forceps delivery.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Artificial rupture of membranes.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q019",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 3rdG P2, all vaginal deliveries, 42 weeks gestation. Cervix posterior, formed and closed. Head at -1 station with intact membranes. Biophysical profile and Doppler are reassuring.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Labor observation.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Prostaglandins.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Cesarean section.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Forceps delivery.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Artificial rupture of membranes.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19,
+    "sharedOptions": {
+      "title": "Questions 16-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Labor observation.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Oxytocin infusion.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Prostaglandins.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Cesarean section.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Forceps delivery.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Artificial rupture of membranes.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q020",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term primigravida during 2nd stage of labor under epidural anesthesia for 1/2 an hour. She is unable to push down. Fetus is Lt occipito-anterior + 2 station with rupture membranes. Repeated attacks of fetal bradycardia start to occur.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Labor observation.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin infusion.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Prostaglandins.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Cesarean section.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Forceps delivery.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Artificial rupture of membranes.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20,
+    "sharedOptions": {
+      "title": "Questions 16-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Labor observation.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Oxytocin infusion.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Prostaglandins.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Cesarean section.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Forceps delivery.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Artificial rupture of membranes.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q021",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A diabetic full term P5+3 suddenly collapsed during 2nd stage of labor with vaginal spotting.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placenta previa.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Pathologically adherent placenta.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Concealed accidental hemorrhage.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Revealed accidental hemorrhage.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Vasa previa.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Rupture uterus.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21,
+    "sharedOptions": {
+      "title": "Questions 21-25 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Placenta previa.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Pathologically adherent placenta.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Concealed accidental hemorrhage.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Revealed accidental hemorrhage.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Vasa previa.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Rupture uterus.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q022",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term P5+3 suddenly developed severe attack of vaginal bleeding during 1st stage of labor. Previous milder attack occurred to her 1 month ago.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placenta previa.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Pathologically adherent placenta.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Concealed accidental hemorrhage.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Revealed accidental hemorrhage.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Vasa previa.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Rupture uterus.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22,
+    "sharedOptions": {
+      "title": "Questions 21-25 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Placenta previa.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Pathologically adherent placenta.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Concealed accidental hemorrhage.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Revealed accidental hemorrhage.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Vasa previa.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Rupture uterus.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q023",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 36 weeks primigravida presents to ER by severe abdominal pain and collapse. Abdomen is felt hard and tender with absent fetal heart.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placenta previa.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Pathologically adherent placenta.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Concealed accidental hemorrhage.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Revealed accidental hemorrhage.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Vasa previa.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Rupture uterus.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23,
+    "sharedOptions": {
+      "title": "Questions 21-25 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Placenta previa.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Pathologically adherent placenta.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Concealed accidental hemorrhage.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Revealed accidental hemorrhage.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Vasa previa.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Rupture uterus.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q024",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term G2+1 during the 1st stage of labor; has severe fetal bradycardia following spontaneous ROM with very mild vaginal bleeding.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placenta previa.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Pathologically adherent placenta.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Concealed accidental hemorrhage.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Revealed accidental hemorrhage.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Vasa previa.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Rupture uterus.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24,
+    "sharedOptions": {
+      "title": "Questions 21-25 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Placenta previa.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Pathologically adherent placenta.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Concealed accidental hemorrhage.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Revealed accidental hemorrhage.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Vasa previa.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Rupture uterus.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q025",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Following an external trauma, a full term primigravida has moderate vaginal bleeding with normal fetal heart and no retro-placental hematoma on US.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placenta previa.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Pathologically adherent placenta.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Concealed accidental hemorrhage.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Revealed accidental hemorrhage.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Vasa previa.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Rupture uterus.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25,
+    "sharedOptions": {
+      "title": "Questions 21-25 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Placenta previa.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Pathologically adherent placenta.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Concealed accidental hemorrhage.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Revealed accidental hemorrhage.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Vasa previa.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Rupture uterus.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q026",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 30 years old multipara at 16 weeks gestation with a BP 145/95, no edema, no proteinuria.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mild preeclampsia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Severe preeclampsia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Chronic hypertensive disease.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Eclampsia.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Chronic renal disease.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "1ry CNS pathology.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26,
+    "sharedOptions": {
+      "title": "Questions from 26-30 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mild preeclampsia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Severe preeclampsia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Chronic hypertensive disease.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Eclampsia.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Chronic renal disease.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "1ry CNS pathology.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q027",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 19 years old primigravida at 36weeks gestation with BP 150/100, edema, 1+proteinuria with no other symptoms.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mild preeclampsia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Severe preeclampsia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Chronic hypertensive disease.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Eclampsia.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Chronic renal disease.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "1ry CNS pathology.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27,
+    "sharedOptions": {
+      "title": "Questions from 26-30 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mild preeclampsia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Severe preeclampsia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Chronic hypertensive disease.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Eclampsia.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Chronic renal disease.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "1ry CNS pathology.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q028",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 21 years old primipara with BP 140/90 develops generalized clonic convulsions 1 hour after vaginal delivery.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mild preeclampsia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Severe preeclampsia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Chronic hypertensive disease.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Eclampsia.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Chronic renal disease.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "1ry CNS pathology.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28,
+    "sharedOptions": {
+      "title": "Questions from 26-30 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mild preeclampsia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Severe preeclampsia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Chronic hypertensive disease.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Eclampsia.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Chronic renal disease.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "1ry CNS pathology.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q029",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 16 years old PG at 37 weeks GA with a BP 150/90, 4+ proteinuria and thrombocytopenia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mild preeclampsia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Severe preeclampsia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Chronic hypertensive disease.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Eclampsia.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Chronic renal disease.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "1ry CNS pathology.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29,
+    "sharedOptions": {
+      "title": "Questions from 26-30 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mild preeclampsia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Severe preeclampsia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Chronic hypertensive disease.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Eclampsia.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Chronic renal disease.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "1ry CNS pathology.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q030",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 35 years old woman (G5P4), pregnant 32 weeks with BP 120/80 with heavy proteinuria from early pregnancy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mild preeclampsia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Severe preeclampsia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Chronic hypertensive disease.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Eclampsia.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Chronic renal disease.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "1ry CNS pathology.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30,
+    "sharedOptions": {
+      "title": "Questions from 26-30 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mild preeclampsia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Severe preeclampsia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Chronic hypertensive disease.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Eclampsia.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Chronic renal disease.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "1ry CNS pathology.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q031",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term primigravida during labor; cervix was 4 cm dilated, 70% effaced, cephalic Lt OA, 0 station with intact membranes. After 2 hours; cervix becomes 7cm, 90% effaced with ruptured membranes and head is felt at +1 station.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe progress.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin augmentation.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Sedatives.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Tocolytic.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Misoprostol.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cesarean section.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31,
+    "sharedOptions": {
+      "title": "Questions from 31-35 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Observe progress.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Oxytocin augmentation.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Sedatives.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Tocolytic.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Misoprostol.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cesarean section.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q032",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term primigravida presents with frequent painful uterine contractions. Pains persist after end of contractions with increased basal uterine tone. Cervical dilatation is arrested on 5 cm for 1 hour with maternal exhaustion.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe progress.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin augmentation.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Sedatives.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Tocolytic.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Misoprostol.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cesarean section.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32,
+    "sharedOptions": {
+      "title": "Questions from 31-35 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Observe progress.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Oxytocin augmentation.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Sedatives.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Tocolytic.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Misoprostol.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cesarean section.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q033",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 35 years old 2ndG P1 pregnant 32 weeks with accidently discovered unexplained intrauterine fetal death was advised to wait for spontaneous onset of contractions. After 4 weeks still no pains; cervix is closed, formed and posterior.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe progress.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin augmentation.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Sedatives.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Tocolytic.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Misoprostol.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cesarean section.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 33,
+    "sharedOptions": {
+      "title": "Questions from 31-35 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Observe progress.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Oxytocin augmentation.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Sedatives.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Tocolytic.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Misoprostol.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cesarean section.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q034",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 28 weeks primigravida presents with frequent abdominal pains of short duration associated with pelvic heaviness and increased vaginal discharge for 2 days. Cervix is felt posterior, soft admitting tip of finger.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe progress.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin augmentation.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Sedatives.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Tocolytic.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Misoprostol.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cesarean section.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34,
+    "sharedOptions": {
+      "title": "Questions from 31-35 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Observe progress.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Oxytocin augmentation.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Sedatives.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Tocolytic.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Misoprostol.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cesarean section.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q035",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 30 years old, 2ndG P1, full term gestation with previous C.S due to failed progress of labor presents with rhythmic uterine contractions. Cervix is 6 cm dilated with intact membranes, Lt OA -1 station.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observe progress.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Oxytocin augmentation.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Sedatives.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Tocolytic.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Misoprostol.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cesarean section.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35,
+    "sharedOptions": {
+      "title": "Questions from 31-35 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Observe progress.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Oxytocin augmentation.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Sedatives.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Tocolytic.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Misoprostol.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cesarean section.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q036",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 20 years old full term primigravida with estimated fetal weight of 3.7 kg in early labor. PV reveals unengaged fetal head with diagonal conjugate of 12 cm. Slight downward push of fetal head; it flushes with posterior border of the symphysis pubis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trial of labor.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Cesarean section.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Forceps application.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Oxytocin augmentation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Tocolytic.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36,
+    "sharedOptions": {
+      "title": "Questions from 36-40 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trial of labor.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Cesarean section.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vacuum extraction.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Forceps application.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Oxytocin augmentation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Tocolytic.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q037",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term primigravida at 2nd stage of labor for 1 hour with subpubic angle about 60 degrees. Fetal occiput in anterior position shows marked flexion and excessive moulding at the outlet.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trial of labor.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Cesarean section.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Forceps application.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Oxytocin augmentation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Tocolytic.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37,
+    "sharedOptions": {
+      "title": "Questions from 36-40 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trial of labor.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Cesarean section.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vacuum extraction.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Forceps application.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Oxytocin augmentation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Tocolytic.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q038",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term P2+1 with EFW 4.5 kg at 2nd stage of labor for 1 hour; head is unengaged and overriding the symphysis pubis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trial of labor.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Cesarean section.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Forceps application.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Oxytocin augmentation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Tocolytic.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38,
+    "sharedOptions": {
+      "title": "Questions from 36-40 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trial of labor.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Cesarean section.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vacuum extraction.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Forceps application.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Oxytocin augmentation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Tocolytic.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q039",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 30 years old full term primigravida with a fully dilated cervix for 1 hour. Occiput is arrested in transverse pelvic diameter at +1 station.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trial of labor.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Cesarean section.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Forceps application.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Oxytocin augmentation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Tocolytic.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39,
+    "sharedOptions": {
+      "title": "Questions from 36-40 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trial of labor.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Cesarean section.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vacuum extraction.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Forceps application.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Oxytocin augmentation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Tocolytic.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q040",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A full term primigravida with estimated fetal weight of 3.5 kg presents at 1st stage of labor. PV reveals -2 fetal head; Lt OA position. Sacral promontory is easily reached with projecting ischial spines and acute subpubic angle.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trial of labor.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Cesarean section.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Forceps application.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Oxytocin augmentation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Tocolytic.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40,
+    "sharedOptions": {
+      "title": "Questions from 36-40 are preceded by a list of options; select the one letter which is most closely associated with the condition. Each letter can be used once, multiple or not at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trial of labor.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Cesarean section.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vacuum extraction.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Forceps application.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Oxytocin augmentation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Tocolytic.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q041",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 22 years primigravida delivered vaginally with no complications 1 hour ago. Now, uterus is lax with passage of blood clots. What are the immediate measures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resuscitation, massage, ecbolics.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Vaginal exploration of the genital tract.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Subtotal hysterectomy.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Bilateral internal iliac arteries ligation.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Intrauterine balloon (Bakry balloon).",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41,
+    "sharedOptions": {
+      "title": "Questions 41-45 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resuscitation, massage, ecbolics.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Vaginal exploration of the genital tract.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Subtotal hysterectomy.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Bilateral internal iliac arteries ligation.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Intrauterine balloon (Bakry balloon).",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q042",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "In the previous case, if the previous measures failed to control bleeding and vaginal explorations showed no lacerations, what will be your next step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resuscitation, massage, ecbolics.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Vaginal exploration of the genital tract.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Subtotal hysterectomy.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Bilateral internal iliac arteries ligation.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Intrauterine balloon (Bakry balloon).",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42,
+    "sharedOptions": {
+      "title": "Questions 41-45 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resuscitation, massage, ecbolics.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Vaginal exploration of the genital tract.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Subtotal hysterectomy.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Bilateral internal iliac arteries ligation.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Intrauterine balloon (Bakry balloon).",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q043",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "On performing a cesarean section for a 25-year-old 2nd G P1 with placenta previa, marked bleeding from the placental site occurred despite well contracted uterus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resuscitation, massage, ecbolics.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Vaginal exploration of the genital tract.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Subtotal hysterectomy.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Bilateral internal iliac arteries ligation.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Intrauterine balloon (Bakry balloon).",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43,
+    "sharedOptions": {
+      "title": "Questions 41-45 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resuscitation, massage, ecbolics.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Vaginal exploration of the genital tract.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Subtotal hysterectomy.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Bilateral internal iliac arteries ligation.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Intrauterine balloon (Bakry balloon).",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q044",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "After instrumental delivery for a 30 years old multiparous woman severe fresh continuous vaginal bleeding occurred despite a well contracted uterus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resuscitation, massage, ecbolics.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Vaginal exploration of the genital tract.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Subtotal hysterectomy.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Bilateral internal iliac arteries ligation.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Intrauterine balloon (Bakry balloon).",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44,
+    "sharedOptions": {
+      "title": "Questions 41-45 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resuscitation, massage, ecbolics.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Vaginal exploration of the genital tract.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Subtotal hysterectomy.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Bilateral internal iliac arteries ligation.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Intrauterine balloon (Bakry balloon).",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q045",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 40 years old P5+5 who just delivered a living baby at full term by CS. The uterus failed to contract despite conservative measures and her condition started to deteriorate.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resuscitation, massage, ecbolics.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Vaginal exploration of the genital tract.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Subtotal hysterectomy.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Bilateral internal iliac arteries ligation.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Intrauterine balloon (Bakry balloon).",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45,
+    "sharedOptions": {
+      "title": "Questions 41-45 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resuscitation, massage, ecbolics.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Vaginal exploration of the genital tract.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Subtotal hysterectomy.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Bilateral internal iliac arteries ligation.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Intrauterine balloon (Bakry balloon).",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q046",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Thick greenish meconium stained liquor in a cephalic presentation.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Head compression.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Cord compression.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Acute fetal distress.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Chronic fetal distress.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Fetal congenital anomalies.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Normal finding.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46,
+    "sharedOptions": {
+      "title": "Questions 46-50 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Head compression.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Cord compression.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Acute fetal distress.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Chronic fetal distress.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Fetal congenital anomalies.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Normal finding.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q047",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Acceleration of fetal heart by 15 beats/minute in response to fetal movements on CTG tracing.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Head compression.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Cord compression.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Acute fetal distress.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Chronic fetal distress.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Fetal congenital anomalies.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Normal finding.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47,
+    "sharedOptions": {
+      "title": "Questions 46-50 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Head compression.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Cord compression.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Acute fetal distress.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Chronic fetal distress.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Fetal congenital anomalies.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Normal finding.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q048",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Prolonged repeated late deceleration on CTG tracing.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Head compression.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Cord compression.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Acute fetal distress.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Chronic fetal distress.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Fetal congenital anomalies.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Normal finding.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48,
+    "sharedOptions": {
+      "title": "Questions 46-50 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Head compression.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Cord compression.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Acute fetal distress.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Chronic fetal distress.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Fetal congenital anomalies.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Normal finding.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q049",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Scalp ph of 7.25.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Head compression.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Cord compression.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Acute fetal distress.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Chronic fetal distress.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Fetal congenital anomalies.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Normal finding.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49,
+    "sharedOptions": {
+      "title": "Questions 46-50 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Head compression.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Cord compression.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Acute fetal distress.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Chronic fetal distress.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Fetal congenital anomalies.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Normal finding.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q050",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Asymmetric fetal growth restriction with oligohydramnios.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Head compression.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Cord compression.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Acute fetal distress.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Chronic fetal distress.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Fetal congenital anomalies.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Normal finding.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50,
+    "sharedOptions": {
+      "title": "Questions 46-50 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Head compression.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Cord compression.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Acute fetal distress.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Chronic fetal distress.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Fetal congenital anomalies.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Normal finding.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q051",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Missed abortion of 15 weeks.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oxytocin.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ergometrine.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Mifepristone (RU 486).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Prostaglandins.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Terbutaline.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Indomethacin.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51,
+    "sharedOptions": {
+      "title": "Questions 51-55 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oxytocin.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ergometrine.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Mifepristone (RU 486).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Prostaglandins.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Terbutaline.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Indomethacin.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q052",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Augmentation of labor with hypotonic inertia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oxytocin.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ergometrine.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Mifepristone (RU 486).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Prostaglandins.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Terbutaline.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Indomethacin.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52,
+    "sharedOptions": {
+      "title": "Questions 51-55 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oxytocin.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ergometrine.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Mifepristone (RU 486).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Prostaglandins.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Terbutaline.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Indomethacin.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q053",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Induction of labor with Bishop score of 7.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oxytocin.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ergometrine.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Mifepristone (RU 486).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Prostaglandins.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Terbutaline.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Indomethacin.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53,
+    "sharedOptions": {
+      "title": "Questions 51-55 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oxytocin.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ergometrine.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Mifepristone (RU 486).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Prostaglandins.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Terbutaline.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Indomethacin.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q054",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Induction of labor with Bishop score of 2.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oxytocin.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ergometrine.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Mifepristone (RU 486).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Prostaglandins.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Terbutaline.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Indomethacin.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 54,
+    "sharedOptions": {
+      "title": "Questions 51-55 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oxytocin.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ergometrine.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Mifepristone (RU 486).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Prostaglandins.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Terbutaline.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Indomethacin.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q055",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Active management of 3rd stage of labor in a hypertensive patient.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oxytocin.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ergometrine.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Mifepristone (RU 486).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Prostaglandins.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Terbutaline.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Indomethacin.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 55,
+    "sharedOptions": {
+      "title": "Questions 51-55 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oxytocin.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ergometrine.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Mifepristone (RU 486).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Prostaglandins.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Terbutaline.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Indomethacin.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q056",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Shorten 2nd stage in a cardiac patient during 2nd stage of labor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fundal pressure.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Suprapubic pressure.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Outlet forceps.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Cesarean section.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Close fetal monitoring",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 56,
+    "sharedOptions": {
+      "title": "Questions 56-60 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fundal pressure.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Suprapubic pressure.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vacuum extraction.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Outlet forceps.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Cesarean section.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Close fetal monitoring",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q057",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Thin meconium stained liquor in cephalic presentation after ROM.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fundal pressure.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Suprapubic pressure.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Outlet forceps.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Cesarean section.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Close fetal monitoring",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 57,
+    "sharedOptions": {
+      "title": "Questions 56-60 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fundal pressure.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Suprapubic pressure.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vacuum extraction.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Outlet forceps.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Cesarean section.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Close fetal monitoring",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q058",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Occipito transverse fetal head, 0 station, fully dilated cervix with no cephalo-pelvic disproportion.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fundal pressure.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Suprapubic pressure.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Outlet forceps.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Cesarean section.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Close fetal monitoring",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 58,
+    "sharedOptions": {
+      "title": "Questions 56-60 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fundal pressure.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Suprapubic pressure.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vacuum extraction.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Outlet forceps.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Cesarean section.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Close fetal monitoring",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q059",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Used to promote flexion of aftercoming head in assisted breech delivery.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fundal pressure.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Suprapubic pressure.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Outlet forceps.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Cesarean section.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Close fetal monitoring",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 59,
+    "sharedOptions": {
+      "title": "Questions 56-60 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fundal pressure.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Suprapubic pressure.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vacuum extraction.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Outlet forceps.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Cesarean section.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Close fetal monitoring",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q060",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Delivery of fetal head with difficulty in shoulder delivery.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fundal pressure.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Suprapubic pressure.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vacuum extraction.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Outlet forceps.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Cesarean section.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Close fetal monitoring",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 60,
+    "sharedOptions": {
+      "title": "Questions 56-60 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fundal pressure.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Suprapubic pressure.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vacuum extraction.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Outlet forceps.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Cesarean section.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Close fetal monitoring",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q061",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Intravenous ergometrine in 3rd stage of labor in hypertensive cases.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertensive crisis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hypotension and arrhythmia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Heart failure.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Water intoxication.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Bone marrow suppression.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Fetal anomalies.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 61,
+    "sharedOptions": {
+      "title": "Questions 61-65 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypertensive crisis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hypotension and arrhythmia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Heart failure.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Water intoxication.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Bone marrow suppression.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Fetal anomalies.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q062",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Intravenous oxytocin shots.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertensive crisis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hypotension and arrhythmia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Heart failure.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Water intoxication.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Bone marrow suppression.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Fetal anomalies.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 62,
+    "sharedOptions": {
+      "title": "Questions 61-65 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypertensive crisis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hypotension and arrhythmia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Heart failure.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Water intoxication.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Bone marrow suppression.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Fetal anomalies.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q063",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Prolonged oxytocin infusion for induction of labor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertensive crisis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hypotension and arrhythmia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Heart failure.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Water intoxication.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Bone marrow suppression.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Fetal anomalies.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 63,
+    "sharedOptions": {
+      "title": "Questions 61-65 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypertensive crisis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hypotension and arrhythmia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Heart failure.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Water intoxication.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Bone marrow suppression.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Fetal anomalies.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q064",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Side effect of methotrexate treatment in ectopic pregnancy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertensive crisis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hypotension and arrhythmia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Heart failure.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Water intoxication.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Bone marrow suppression.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Fetal anomalies.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 64,
+    "sharedOptions": {
+      "title": "Questions 61-65 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypertensive crisis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hypotension and arrhythmia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Heart failure.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Water intoxication.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Bone marrow suppression.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Fetal anomalies.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q065",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Ergometrine in 3rd stage of labor in cases with rheumatic heart disease.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypertensive crisis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hypotension and arrhythmia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Heart failure.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Water intoxication.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Bone marrow suppression.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Fetal anomalies.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 65,
+    "sharedOptions": {
+      "title": "Questions 61-65 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypertensive crisis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hypotension and arrhythmia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Heart failure.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Water intoxication.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Bone marrow suppression.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Fetal anomalies.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q066",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Uncontrolled diabetes in 1st trimester.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caudal regression syndrome.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Down syndrome.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Deafness and major organ affection",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Neural tube defects.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Teeth discoloration.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Phocomelia.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 66,
+    "sharedOptions": {
+      "title": "Questions 66-70 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caudal regression syndrome.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Down syndrome.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Deafness and major organ affection",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Neural tube defects.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Teeth discoloration.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Phocomelia.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q067",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Maternal age above 40 years.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caudal regression syndrome.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Down syndrome.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Deafness and major organ affection",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Neural tube defects.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Teeth discoloration.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Phocomelia.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 67,
+    "sharedOptions": {
+      "title": "Questions 66-70 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caudal regression syndrome.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Down syndrome.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Deafness and major organ affection",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Neural tube defects.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Teeth discoloration.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Phocomelia.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q068",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Rubella infection in 1st trimester .",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caudal regression syndrome.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Down syndrome.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Deafness and major organ affection",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Neural tube defects.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Teeth discoloration.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Phocomelia.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 68,
+    "sharedOptions": {
+      "title": "Questions 66-70 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caudal regression syndrome.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Down syndrome.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Deafness and major organ affection",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Neural tube defects.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Teeth discoloration.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Phocomelia.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q069",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Use of valproic acid for control of epilepsy during 1st trimester.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caudal regression syndrome.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Down syndrome.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Deafness and major organ affection",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Neural tube defects.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Teeth discoloration.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Phocomelia.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 69,
+    "sharedOptions": {
+      "title": "Questions 66-70 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caudal regression syndrome.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Down syndrome.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Deafness and major organ affection",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Neural tube defects.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Teeth discoloration.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Phocomelia.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q070",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Tetracycline use during 2nd half of pregnancy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Caudal regression syndrome.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Down syndrome.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Deafness and major organ affection",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Neural tube defects.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Teeth discoloration.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Phocomelia.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 70,
+    "sharedOptions": {
+      "title": "Questions 66-70 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Caudal regression syndrome.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Down syndrome.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Deafness and major organ affection",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Neural tube defects.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Teeth discoloration.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Phocomelia.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q071",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Oxytocin in a transverse lie.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongly agree.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Agree.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Controversial (Debatable).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Disagree (Unproven value).",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Strongly disagree (Contraindicated).",
+        "letter": "E"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 71,
+    "sharedOptions": {
+      "title": "Questions 71-80 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strongly agree.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Agree.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Controversial (Debatable).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Disagree (Unproven value).",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Strongly disagree (Contraindicated).",
+          "letter": "E"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q072",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Oxytocin in breech presentation.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongly agree.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Agree.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Controversial (Debatable).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Disagree (Unproven value).",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Strongly disagree (Contraindicated).",
+        "letter": "E"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 72,
+    "sharedOptions": {
+      "title": "Questions 71-80 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strongly agree.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Agree.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Controversial (Debatable).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Disagree (Unproven value).",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Strongly disagree (Contraindicated).",
+          "letter": "E"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q073",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Cesarean section in primipara with breech presentation.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongly agree.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Agree.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Controversial (Debatable).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Disagree (Unproven value).",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Strongly disagree (Contraindicated).",
+        "letter": "E"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 73,
+    "sharedOptions": {
+      "title": "Questions 71-80 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strongly agree.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Agree.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Controversial (Debatable).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Disagree (Unproven value).",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Strongly disagree (Contraindicated).",
+          "letter": "E"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q074",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Oxytocin in Occipito-posterior.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongly agree.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Agree.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Controversial (Debatable).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Disagree (Unproven value).",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Strongly disagree (Contraindicated).",
+        "letter": "E"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 74,
+    "sharedOptions": {
+      "title": "Questions 71-80 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strongly agree.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Agree.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Controversial (Debatable).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Disagree (Unproven value).",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Strongly disagree (Contraindicated).",
+          "letter": "E"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q075",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Routine cerclage for twin pregnancy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongly agree.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Agree.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Controversial (Debatable).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Disagree (Unproven value).",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Strongly disagree (Contraindicated).",
+        "letter": "E"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 75,
+    "sharedOptions": {
+      "title": "Questions 71-80 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strongly agree.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Agree.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Controversial (Debatable).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Disagree (Unproven value).",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Strongly disagree (Contraindicated).",
+          "letter": "E"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q076",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Suprapubic pressure in shoulder dystocia",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongly agree.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Agree.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Controversial (Debatable).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Disagree (Unproven value).",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Strongly disagree (Contraindicated).",
+        "letter": "E"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 76,
+    "sharedOptions": {
+      "title": "Questions 71-80 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strongly agree.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Agree.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Controversial (Debatable).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Disagree (Unproven value).",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Strongly disagree (Contraindicated).",
+          "letter": "E"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q077",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Vaccum extraction in a 9 cm dilated cervix.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongly agree.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Agree.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Controversial (Debatable).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Disagree (Unproven value).",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Strongly disagree (Contraindicated).",
+        "letter": "E"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 77,
+    "sharedOptions": {
+      "title": "Questions 71-80 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strongly agree.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Agree.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Controversial (Debatable).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Disagree (Unproven value).",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Strongly disagree (Contraindicated).",
+          "letter": "E"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q078",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Vaccum extraction in preterm baby.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongly agree.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Agree.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Controversial (Debatable).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Disagree (Unproven value).",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Strongly disagree (Contraindicated).",
+        "letter": "E"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 78,
+    "sharedOptions": {
+      "title": "Questions 71-80 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strongly agree.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Agree.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Controversial (Debatable).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Disagree (Unproven value).",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Strongly disagree (Contraindicated).",
+          "letter": "E"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q079",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Therapeutic abortion in Down syndrome.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongly agree.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Agree.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Controversial (Debatable).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Disagree (Unproven value).",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Strongly disagree (Contraindicated).",
+        "letter": "E"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 79,
+    "sharedOptions": {
+      "title": "Questions 71-80 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strongly agree.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Agree.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Controversial (Debatable).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Disagree (Unproven value).",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Strongly disagree (Contraindicated).",
+          "letter": "E"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q080",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Corticosteroids in preterm delivery.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongly agree.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Agree.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Controversial (Debatable).",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Disagree (Unproven value).",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Strongly disagree (Contraindicated).",
+        "letter": "E"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 80,
+    "sharedOptions": {
+      "title": "Questions 71-80 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strongly agree.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Agree.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Controversial (Debatable).",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Disagree (Unproven value).",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Strongly disagree (Contraindicated).",
+          "letter": "E"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q081",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "An 18 weeks pregnancy with gush of fluid escape and drained liquor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy termination.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Corticosteroids.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Clinical and laboratory follow up.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "CTG.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Doppler studies.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Tocolytics.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 81,
+    "sharedOptions": {
+      "title": "Questions 81-85 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pregnancy termination.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Corticosteroids.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Clinical and laboratory follow up.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "CTG.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Doppler studies.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Tocolytics.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q082",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "An 18 weeks pregnancy with fluid leak from the vagina and average liquor by US.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy termination.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Corticosteroids.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Clinical and laboratory follow up.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "CTG.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Doppler studies.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Tocolytics.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 82,
+    "sharedOptions": {
+      "title": "Questions 81-85 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pregnancy termination.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Corticosteroids.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Clinical and laboratory follow up.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "CTG.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Doppler studies.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Tocolytics.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q083",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 38 weeks pregnancy with gush of fluid escape from vagina.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy termination.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Corticosteroids.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Clinical and laboratory follow up.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "CTG.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Doppler studies.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Tocolytics.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 83,
+    "sharedOptions": {
+      "title": "Questions 81-85 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pregnancy termination.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Corticosteroids.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Clinical and laboratory follow up.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "CTG.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Doppler studies.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Tocolytics.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q084",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 32 weeks pregnancy with vague infrequent abdominal pains for 3 hours.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy termination.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Corticosteroids.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Clinical and laboratory follow up.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "CTG.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Doppler studies.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Tocolytics.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 84,
+    "sharedOptions": {
+      "title": "Questions 81-85 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pregnancy termination.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Corticosteroids.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Clinical and laboratory follow up.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "CTG.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Doppler studies.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Tocolytics.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q085",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 32 weeks pregnancy with repeated abdominal pains with effaced cervix.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pregnancy termination.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Corticosteroids.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Clinical and laboratory follow up.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "CTG.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Doppler studies.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Tocolytics.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 85,
+    "sharedOptions": {
+      "title": "Questions 81-85 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pregnancy termination.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Corticosteroids.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Clinical and laboratory follow up.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "CTG.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Doppler studies.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Tocolytics.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q086",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Decreases the incidence of fetal distress in 1st stage.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Left lateral position.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Lithotomy position.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Semi sitting position.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Trendelenburg position.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Fowler's position.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Sim's position.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 86,
+    "sharedOptions": {
+      "title": "Questions 86-90 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Left lateral position.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Lithotomy position.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Semi sitting position.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Trendelenburg position.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Fowler's position.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Sim's position.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q087",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Preferable position in cardiac cases during labor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Left lateral position.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Lithotomy position.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Semi sitting position.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Trendelenburg position.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Fowler's position.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Sim's position.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 87,
+    "sharedOptions": {
+      "title": "Questions 86-90 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Left lateral position.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Lithotomy position.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Semi sitting position.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Trendelenburg position.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Fowler's position.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Sim's position.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q088",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Improves drainage of infected endometritis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Left lateral position.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Lithotomy position.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Semi sitting position.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Trendelenburg position.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Fowler's position.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Sim's position.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 88,
+    "sharedOptions": {
+      "title": "Questions 86-90 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Left lateral position.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Lithotomy position.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Semi sitting position.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Trendelenburg position.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Fowler's position.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Sim's position.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q089",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Preferable position during 2nd stage of labor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Left lateral position.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Lithotomy position.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Semi sitting position.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Trendelenburg position.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Fowler's position.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Sim's position.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 89,
+    "sharedOptions": {
+      "title": "Questions 86-90 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Left lateral position.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Lithotomy position.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Semi sitting position.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Trendelenburg position.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Fowler's position.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Sim's position.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q090",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Emergency position in prolapsed pulsating cord.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Left lateral position.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Lithotomy position.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Semi sitting position.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Trendelenburg position.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Fowler's position.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Sim's position.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 90,
+    "sharedOptions": {
+      "title": "Questions 86-90 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Left lateral position.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Lithotomy position.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Semi sitting position.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Trendelenburg position.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Fowler's position.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Sim's position.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q091",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 32 weeks pregnancy with absent fetal kick for 24 hours.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal variation.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Acute fetal distress.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Chronic fetal distress.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "CTG.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Biophysical profile.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Fetal scalp pH.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 91,
+    "sharedOptions": {
+      "title": "Questions 91-95 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Normal variation.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Acute fetal distress.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Chronic fetal distress.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "CTG.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Biophysical profile.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Fetal scalp pH.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q092",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 32 weeks pregnancy with increased fetal movements for 1 week.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal variation.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Acute fetal distress.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Chronic fetal distress.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "CTG.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Biophysical profile.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Fetal scalp pH.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 92,
+    "sharedOptions": {
+      "title": "Questions 91-95 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Normal variation.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Acute fetal distress.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Chronic fetal distress.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "CTG.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Biophysical profile.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Fetal scalp pH.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q093",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 36 weeks pregnant with decreased intensity of fetal movements.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal variation.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Acute fetal distress.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Chronic fetal distress.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "CTG.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Biophysical profile.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Fetal scalp pH.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 93,
+    "sharedOptions": {
+      "title": "Questions 91-95 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Normal variation.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Acute fetal distress.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Chronic fetal distress.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "CTG.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Biophysical profile.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Fetal scalp pH.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q094",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 36 weeks pregnant with absent active fetal limb movements and respiratory movements in 20 minutes scan.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal variation.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Acute fetal distress.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Chronic fetal distress.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "CTG.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Biophysical profile.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Fetal scalp pH.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 94,
+    "sharedOptions": {
+      "title": "Questions 91-95 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Normal variation.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Acute fetal distress.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Chronic fetal distress.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "CTG.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Biophysical profile.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Fetal scalp pH.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q095",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "A 32 weeks primigravida with small for date fetus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal variation.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Acute fetal distress.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Chronic fetal distress.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "CTG.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Biophysical profile.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Fetal scalp pH.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 95,
+    "sharedOptions": {
+      "title": "Questions 91-95 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Normal variation.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Acute fetal distress.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Chronic fetal distress.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "CTG.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Biophysical profile.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Fetal scalp pH.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q096",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Smoking during pregnancy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chromosomal anomalies.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine growth restriction.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Virilization of female fetus.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Neuro-behavioral disorders.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ventricular septal defect.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cerebral palsy.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 96,
+    "sharedOptions": {
+      "title": "Questions 96-100 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chromosomal anomalies.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Intrauterine growth restriction.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Virilization of female fetus.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Neuro-behavioral disorders.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ventricular septal defect.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cerebral palsy.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-12q097",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Increased maternal age during pregnancy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chromosomal anomalies.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine growth restriction.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Virilization of female fetus.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Neuro-behavioral disorders.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ventricular septal defect.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cerebral palsy.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 97,
+    "sharedOptions": {
+      "title": "Questions 96-100 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chromosomal anomalies.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Intrauterine growth restriction.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Virilization of female fetus.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Neuro-behavioral disorders.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ventricular septal defect.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cerebral palsy.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q098",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Pregnancy with congenital adrenal hyperplasia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chromosomal anomalies.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine growth restriction.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Virilization of female fetus.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Neuro-behavioral disorders.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ventricular septal defect.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cerebral palsy.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 98,
+    "sharedOptions": {
+      "title": "Questions 96-100 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chromosomal anomalies.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Intrauterine growth restriction.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Virilization of female fetus.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Neuro-behavioral disorders.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ventricular septal defect.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cerebral palsy.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q099",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Uncontrolled maternal hypothyroidism.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chromosomal anomalies.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine growth restriction.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Virilization of female fetus.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Neuro-behavioral disorders.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ventricular septal defect.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cerebral palsy.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 99,
+    "sharedOptions": {
+      "title": "Questions 96-100 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chromosomal anomalies.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Intrauterine growth restriction.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Virilization of female fetus.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Neuro-behavioral disorders.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ventricular septal defect.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cerebral palsy.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-12q100",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Obstetrics EMQs",
+    "subtopic": "Obstetrics EMQs",
+    "question": "Uncontrolled diabetes with pregnancy",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chromosomal anomalies.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Intrauterine growth restriction.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Virilization of female fetus.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Neuro-behavioral disorders.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ventricular septal defect.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Cerebral palsy.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Obstetrics EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 100,
+    "sharedOptions": {
+      "title": "Questions 96-100 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chromosomal anomalies.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Intrauterine growth restriction.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Virilization of female fetus.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Neuro-behavioral disorders.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ventricular septal defect.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Cerebral palsy.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q001",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Lymphatic drainage of the ovary.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Internal iliac vein",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Renal vein",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vena cava",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Superficial inguinal & femoral nodes",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Obturator, internal & external iliac nodes",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Paraaortic nodes",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "External iliac vein",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 1,
+    "sharedOptions": {
+      "title": "Questions 1-5 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Internal iliac vein",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Renal vein",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vena cava",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Superficial inguinal & femoral nodes",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Obturator, internal & external iliac nodes",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Paraaortic nodes",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "External iliac vein",
+          "letter": "G"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q002",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Lymphatic drainage of the lower vagina and vulva.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Internal iliac vein",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Renal vein",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vena cava",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Superficial inguinal & femoral nodes",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Obturator, internal & external iliac nodes",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Paraaortic nodes",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "External iliac vein",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 2,
+    "sharedOptions": {
+      "title": "Questions 1-5 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Internal iliac vein",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Renal vein",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vena cava",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Superficial inguinal & femoral nodes",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Obturator, internal & external iliac nodes",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Paraaortic nodes",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "External iliac vein",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q003",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Lymphatic drainage of the upper vagina and cervix.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Internal iliac vein",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Renal vein",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vena cava",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Superficial inguinal & femoral nodes",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Obturator, internal & external iliac nodes",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Paraaortic nodes",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "External iliac vein",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 3,
+    "sharedOptions": {
+      "title": "Questions 1-5 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Internal iliac vein",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Renal vein",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vena cava",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Superficial inguinal & femoral nodes",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Obturator, internal & external iliac nodes",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Paraaortic nodes",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "External iliac vein",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q004",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Venous drainage from the left ovarian vein.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Internal iliac vein",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Renal vein",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vena cava",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Superficial inguinal & femoral nodes",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Obturator, internal & external iliac nodes",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Paraaortic nodes",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "External iliac vein",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 4,
+    "sharedOptions": {
+      "title": "Questions 1-5 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Internal iliac vein",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Renal vein",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vena cava",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Superficial inguinal & femoral nodes",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Obturator, internal & external iliac nodes",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Paraaortic nodes",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "External iliac vein",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q005",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Venous drainage from the right ovarian vein.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Internal iliac vein",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Renal vein",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vena cava",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Superficial inguinal & femoral nodes",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Obturator, internal & external iliac nodes",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Paraaortic nodes",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "External iliac vein",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 5,
+    "sharedOptions": {
+      "title": "Questions 1-5 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Internal iliac vein",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Renal vein",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vena cava",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Superficial inguinal & femoral nodes",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Obturator, internal & external iliac nodes",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Paraaortic nodes",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "External iliac vein",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q006",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Most common type of vaginitis with a high Ph in the sexually active mature patient.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candidiasis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Bacterial vaginosis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Atrophic vaginitis.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Mucopurulent cervicitis.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Foreign body.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 6,
+    "sharedOptions": {
+      "title": "Questions 6-11 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Candidiasis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Trichomonas.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Bacterial vaginosis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Atrophic vaginitis.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Mucopurulent cervicitis.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Foreign body.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q007",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "In cases of treatment failure, partner treatment and oral metronidazole may be indicated.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candidiasis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Bacterial vaginosis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Atrophic vaginitis.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Mucopurulent cervicitis.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Foreign body.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 7,
+    "sharedOptions": {
+      "title": "Questions 6-11 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Candidiasis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Trichomonas.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Bacterial vaginosis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Atrophic vaginitis.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Mucopurulent cervicitis.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Foreign body.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q008",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "The patient complains of white, curdy discharge and vaginal burning and itching; on examination, the copious discharge confirmed. Ph is 3.0.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candidiasis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Bacterial vaginosis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Atrophic vaginitis.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Mucopurulent cervicitis.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Foreign body.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 8,
+    "sharedOptions": {
+      "title": "Questions 6-11 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Candidiasis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Trichomonas.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Bacterial vaginosis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Atrophic vaginitis.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Mucopurulent cervicitis.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Foreign body.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q009",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Diagnosis may require vaginoscopy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candidiasis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Bacterial vaginosis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Atrophic vaginitis.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Mucopurulent cervicitis.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Foreign body.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 9,
+    "sharedOptions": {
+      "title": "Questions 6-11 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Candidiasis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Trichomonas.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Bacterial vaginosis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Atrophic vaginitis.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Mucopurulent cervicitis.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Foreign body.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q010",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "The treatment should include intravaginal estrogen therapy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candidiasis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Bacterial vaginosis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Atrophic vaginitis.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Mucopurulent cervicitis.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Foreign body.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 10,
+    "sharedOptions": {
+      "title": "Questions 6-11 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Candidiasis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Trichomonas.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Bacterial vaginosis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Atrophic vaginitis.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Mucopurulent cervicitis.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Foreign body.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q011",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "The most likely causative organism also has a highly associated incidence of upper genital tract infection.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candidiasis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Bacterial vaginosis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Atrophic vaginitis.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Mucopurulent cervicitis.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Foreign body.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 11,
+    "sharedOptions": {
+      "title": "Questions 6-11 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Candidiasis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Trichomonas.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Bacterial vaginosis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Atrophic vaginitis.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Mucopurulent cervicitis.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Foreign body.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q012",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Develop into the lower portion of the vagina.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesonephric ducts",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Mullerian system",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Urogenital sinus",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Genital tubercle",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Genital folds",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Genital swellings",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Genital ridge",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 12,
+    "sharedOptions": {
+      "title": "Questions 12-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mesonephric ducts",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Mullerian system",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Urogenital sinus",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Genital tubercle",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Genital folds",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Genital swellings",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Genital ridge",
+          "letter": "G"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q013",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Form the ovary.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesonephric ducts",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Mullerian system",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Urogenital sinus",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Genital tubercle",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Genital folds",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Genital swellings",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Genital ridge",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 13,
+    "sharedOptions": {
+      "title": "Questions 12-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mesonephric ducts",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Mullerian system",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Urogenital sinus",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Genital tubercle",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Genital folds",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Genital swellings",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Genital ridge",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q014",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Develop into labia minora.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesonephric ducts",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Mullerian system",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Urogenital sinus",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Genital tubercle",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Genital folds",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Genital swellings",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Genital ridge",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 14,
+    "sharedOptions": {
+      "title": "Questions 12-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mesonephric ducts",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Mullerian system",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Urogenital sinus",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Genital tubercle",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Genital folds",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Genital swellings",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Genital ridge",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q015",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Develop into clitoris.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesonephric ducts",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Mullerian system",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Urogenital sinus",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Genital tubercle",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Genital folds",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Genital swellings",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Genital ridge",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 15,
+    "sharedOptions": {
+      "title": "Questions 12-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mesonephric ducts",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Mullerian system",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Urogenital sinus",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Genital tubercle",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Genital folds",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Genital swellings",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Genital ridge",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q016",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Develop into scrotum.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesonephric ducts",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Mullerian system",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Urogenital sinus",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Genital tubercle",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Genital folds",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Genital swellings",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Genital ridge",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 16,
+    "sharedOptions": {
+      "title": "Questions 12-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mesonephric ducts",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Mullerian system",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Urogenital sinus",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Genital tubercle",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Genital folds",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Genital swellings",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Genital ridge",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q017",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Develop into labia majora.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesonephric ducts",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Mullerian system",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Urogenital sinus",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Genital tubercle",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Genital folds",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Genital swellings",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Genital ridge",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 17,
+    "sharedOptions": {
+      "title": "Questions 12-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mesonephric ducts",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Mullerian system",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Urogenital sinus",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Genital tubercle",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Genital folds",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Genital swellings",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Genital ridge",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q018",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Develop into penis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesonephric ducts",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Mullerian system",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Urogenital sinus",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Genital tubercle",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Genital folds",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Genital swellings",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Genital ridge",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 18,
+    "sharedOptions": {
+      "title": "Questions 12-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mesonephric ducts",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Mullerian system",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Urogenital sinus",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Genital tubercle",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Genital folds",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Genital swellings",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Genital ridge",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q019",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Form the uterus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesonephric ducts",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Mullerian system",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Urogenital sinus",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Genital tubercle",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Genital folds",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Genital swellings",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Genital ridge",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 19,
+    "sharedOptions": {
+      "title": "Questions 12-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mesonephric ducts",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Mullerian system",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Urogenital sinus",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Genital tubercle",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Genital folds",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Genital swellings",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Genital ridge",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q020",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Form the kidney.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesonephric ducts",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Mullerian system",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Urogenital sinus",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Genital tubercle",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Genital folds",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Genital swellings",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Genital ridge",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 20,
+    "sharedOptions": {
+      "title": "Questions 12-20 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mesonephric ducts",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Mullerian system",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Urogenital sinus",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Genital tubercle",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Genital folds",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Genital swellings",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Genital ridge",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q021",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Diagnosis of Turner syndrome.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterosalpingography.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hysteroscopy.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopy.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Colposcopy.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Dilatation and curettage.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Karyotyping.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 21,
+    "sharedOptions": {
+      "title": "Questions 21-25 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hysterosalpingography.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hysteroscopy.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Laparoscopy.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Colposcopy.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Dilatation and curettage.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Karyotyping.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q022",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Diagnosis of pelvic endometriosis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterosalpingography.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hysteroscopy.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopy.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Colposcopy.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Dilatation and curettage.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Karyotyping.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 22,
+    "sharedOptions": {
+      "title": "Questions 21-25 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hysterosalpingography.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hysteroscopy.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Laparoscopy.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Colposcopy.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Dilatation and curettage.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Karyotyping.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q023",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Diagnosis of submucus fibroid polyp.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterosalpingography.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hysteroscopy.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopy.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Colposcopy.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Dilatation and curettage.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Karyotyping.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 23,
+    "sharedOptions": {
+      "title": "Questions 21-25 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hysterosalpingography.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hysteroscopy.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Laparoscopy.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Colposcopy.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Dilatation and curettage.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Karyotyping.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q024",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Diagnosis of Asherman syndrome.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterosalpingography.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hysteroscopy.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopy.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Colposcopy.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Dilatation and curettage.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Karyotyping.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 24,
+    "sharedOptions": {
+      "title": "Questions 21-25 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hysterosalpingography.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hysteroscopy.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Laparoscopy.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Colposcopy.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Dilatation and curettage.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Karyotyping.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q025",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Diagnosis of postmenopausal bleeding.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hysterosalpingography.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Hysteroscopy.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Laparoscopy.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Colposcopy.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Dilatation and curettage.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Karyotyping.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 1,
+      "size": 25
+    },
+    "paperNumber": 25,
+    "sharedOptions": {
+      "title": "Questions 21-25 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hysterosalpingography.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Hysteroscopy.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Laparoscopy.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Colposcopy.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Dilatation and curettage.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Karyotyping.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q026",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Pain in the loin.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute salpingitis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Chronic salpingitis.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Acute appendicitis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Twisted ovarian cyst.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ruptured ectopic.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Pyelonephritis.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 26,
+    "sharedOptions": {
+      "title": "Questions 26-30 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acute salpingitis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Chronic salpingitis.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Acute appendicitis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Twisted ovarian cyst.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ruptured ectopic.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Pyelonephritis.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q027",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Pain starts at umbilicus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute salpingitis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Chronic salpingitis.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Acute appendicitis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Twisted ovarian cyst.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ruptured ectopic.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Pyelonephritis.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 27,
+    "sharedOptions": {
+      "title": "Questions 26-30 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acute salpingitis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Chronic salpingitis.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Acute appendicitis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Twisted ovarian cyst.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ruptured ectopic.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Pyelonephritis.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q028",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Pain is acute and felt bilaterally.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute salpingitis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Chronic salpingitis.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Acute appendicitis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Twisted ovarian cyst.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ruptured ectopic.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Pyelonephritis.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 28,
+    "sharedOptions": {
+      "title": "Questions 26-30 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acute salpingitis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Chronic salpingitis.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Acute appendicitis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Twisted ovarian cyst.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ruptured ectopic.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Pyelonephritis.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q029",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Pain and infertility.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute salpingitis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Chronic salpingitis.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Acute appendicitis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Twisted ovarian cyst.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ruptured ectopic.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Pyelonephritis.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 29,
+    "sharedOptions": {
+      "title": "Questions 26-30 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acute salpingitis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Chronic salpingitis.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Acute appendicitis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Twisted ovarian cyst.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ruptured ectopic.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Pyelonephritis.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q030",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Pain followed by vaginal bleeding.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute salpingitis.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Chronic salpingitis.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Acute appendicitis.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Twisted ovarian cyst.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ruptured ectopic.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Pyelonephritis.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 30,
+    "sharedOptions": {
+      "title": "Questions 26-30 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acute salpingitis.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Chronic salpingitis.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Acute appendicitis.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Twisted ovarian cyst.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ruptured ectopic.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Pyelonephritis.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q031",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Occurs after menopause.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atrophy.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Necrosis.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Hyaline degeneration.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Cystic degeneration.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Calcification.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Red degeneration",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 31,
+    "sharedOptions": {
+      "title": "Questions 31-35 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atrophy.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Necrosis.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Hyaline degeneration.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Cystic degeneration.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Calcification.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Red degeneration",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q032",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "May follow hyaline degeneration.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atrophy.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Necrosis.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Hyaline degeneration.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Cystic degeneration.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Calcification.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Red degeneration",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 32,
+    "sharedOptions": {
+      "title": "Questions 31-35 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atrophy.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Necrosis.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Hyaline degeneration.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Cystic degeneration.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Calcification.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Red degeneration",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q033",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Commonly occurs during pregnancy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atrophy.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Necrosis.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Hyaline degeneration.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Cystic degeneration.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Calcification.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Red degeneration",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 33,
+    "sharedOptions": {
+      "title": "Questions 31-35 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atrophy.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Necrosis.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Hyaline degeneration.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Cystic degeneration.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Calcification.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Red degeneration",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q034",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Occurs in the periphery of the fibroid.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atrophy.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Necrosis.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Hyaline degeneration.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Cystic degeneration.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Calcification.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Red degeneration",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 34,
+    "sharedOptions": {
+      "title": "Questions 31-35 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atrophy.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Necrosis.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Hyaline degeneration.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Cystic degeneration.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Calcification.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Red degeneration",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q035",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "The commonest type of degeneration.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atrophy.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Necrosis.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Hyaline degeneration.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Cystic degeneration.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Calcification.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Red degeneration",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 35,
+    "sharedOptions": {
+      "title": "Questions 31-35 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atrophy.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Necrosis.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Hyaline degeneration.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Cystic degeneration.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Calcification.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Red degeneration",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q036",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Serum prolactin.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Day 1.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Day 3.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Day 14.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Day 21.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Day 26.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Any day.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 36,
+    "sharedOptions": {
+      "title": "Questions 36-40 are preceded by a list of lettered options. In an infertile patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Day 1.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Day 3.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Day 14.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Day 21.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Day 26.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Any day.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "",
+          "letter": "G"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q037",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "FSH and LH levels.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Day 1.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Day 3.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Day 14.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Day 21.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Day 26.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Any day.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 37,
+    "sharedOptions": {
+      "title": "Questions 36-40 are preceded by a list of lettered options. In an infertile patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Day 1.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Day 3.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Day 14.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Day 21.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Day 26.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Any day.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q038",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Serum progesterone.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Day 1.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Day 3.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Day 14.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Day 21.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Day 26.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Any day.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 38,
+    "sharedOptions": {
+      "title": "Questions 36-40 are preceded by a list of lettered options. In an infertile patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Day 1.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Day 3.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Day 14.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Day 21.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Day 26.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Any day.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q039",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Ultrasound folliculometry.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Day 1.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Day 3.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Day 14.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Day 21.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Day 26.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Any day.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 39,
+    "sharedOptions": {
+      "title": "Questions 36-40 are preceded by a list of lettered options. In an infertile patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Day 1.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Day 3.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Day 14.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Day 21.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Day 26.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Any day.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q040",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Thyroid functions.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Day 1.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Day 3.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Day 14.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Day 21.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Day 26.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Any day.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 40,
+    "sharedOptions": {
+      "title": "Questions 36-40 are preceded by a list of lettered options. In an infertile patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Day 1.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Day 3.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Day 14.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Day 21.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Day 26.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Any day.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q041",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Contact bleeding is the main presenting symptom.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cancer cervix.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Endometrial carcinoma.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Primary ovarian carcinoma.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Choriocarcinoma.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Uterine sarcoma.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Uterine fibroid.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 41,
+    "sharedOptions": {
+      "title": "Questions 41-45 are preceded by a list of lettered options. Select the one letter that is most closely associated with the tumor. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cancer cervix.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Endometrial carcinoma.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Primary ovarian carcinoma.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Choriocarcinoma.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Uterine sarcoma.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Uterine fibroid.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q042",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Has the worst prognosis due to late clinical presentation.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cancer cervix.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Endometrial carcinoma.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Primary ovarian carcinoma.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Choriocarcinoma.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Uterine sarcoma.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Uterine fibroid.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 42,
+    "sharedOptions": {
+      "title": "Questions 41-45 are preceded by a list of lettered options. Select the one letter that is most closely associated with the tumor. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cancer cervix.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Endometrial carcinoma.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Primary ovarian carcinoma.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Choriocarcinoma.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Uterine sarcoma.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Uterine fibroid.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q043",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "The risk increases with increases parity.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cancer cervix.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Endometrial carcinoma.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Primary ovarian carcinoma.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Choriocarcinoma.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Uterine sarcoma.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Uterine fibroid.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 43,
+    "sharedOptions": {
+      "title": "Questions 41-45 are preceded by a list of lettered options. Select the one letter that is most closely associated with the tumor. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cancer cervix.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Endometrial carcinoma.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Primary ovarian carcinoma.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Choriocarcinoma.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Uterine sarcoma.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Uterine fibroid.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q044",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Fractional curettage is an essential part of the diagnosis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cancer cervix.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Endometrial carcinoma.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Primary ovarian carcinoma.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Choriocarcinoma.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Uterine sarcoma.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Uterine fibroid.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 44,
+    "sharedOptions": {
+      "title": "Questions 41-45 are preceded by a list of lettered options. Select the one letter that is most closely associated with the tumor. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cancer cervix.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Endometrial carcinoma.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Primary ovarian carcinoma.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Choriocarcinoma.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Uterine sarcoma.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Uterine fibroid.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q045",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Most responsive to chemotherapy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cancer cervix.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Endometrial carcinoma.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Primary ovarian carcinoma.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Choriocarcinoma.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Uterine sarcoma.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Uterine fibroid.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 45,
+    "sharedOptions": {
+      "title": "Questions 41-45 are preceded by a list of lettered options. Select the one letter that is most closely associated with the tumor. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cancer cervix.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Endometrial carcinoma.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Primary ovarian carcinoma.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Choriocarcinoma.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Uterine sarcoma.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Uterine fibroid.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q046",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Adenomyosis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Menorrhagia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Metrorrhagia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Contact bleeding.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Normal menses.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Hypomenorrhea/ amenorrhea.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Postmenopausal bleeding.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 46,
+    "sharedOptions": {
+      "title": "Questions 46-50 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Menorrhagia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Metrorrhagia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Contact bleeding.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Normal menses.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Hypomenorrhea/ amenorrhea.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Postmenopausal bleeding.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q047",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Cervical erosion.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Menorrhagia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Metrorrhagia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Contact bleeding.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Normal menses.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Hypomenorrhea/ amenorrhea.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Postmenopausal bleeding.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 47,
+    "sharedOptions": {
+      "title": "Questions 46-50 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Menorrhagia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Metrorrhagia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Contact bleeding.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Normal menses.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Hypomenorrhea/ amenorrhea.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Postmenopausal bleeding.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q048",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Submucous myoma.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Menorrhagia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Metrorrhagia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Contact bleeding.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Normal menses.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Hypomenorrhea/ amenorrhea.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Postmenopausal bleeding.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 48,
+    "sharedOptions": {
+      "title": "Questions 46-50 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Menorrhagia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Metrorrhagia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Contact bleeding.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Normal menses.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Hypomenorrhea/ amenorrhea.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Postmenopausal bleeding.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q049",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Subserous fibroid.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Menorrhagia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Metrorrhagia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Contact bleeding.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Normal menses.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Hypomenorrhea/ amenorrhea.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Postmenopausal bleeding.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 49,
+    "sharedOptions": {
+      "title": "Questions 46-50 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Menorrhagia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Metrorrhagia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Contact bleeding.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Normal menses.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Hypomenorrhea/ amenorrhea.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Postmenopausal bleeding.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q050",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Androgen producing ovarian tumor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Menorrhagia.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Metrorrhagia.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Contact bleeding.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Normal menses.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Hypomenorrhea/ amenorrhea.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Postmenopausal bleeding.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 2,
+      "size": 25
+    },
+    "paperNumber": 50,
+    "sharedOptions": {
+      "title": "Questions 46-50 are preceded by a list of lettered options. Select the one letter that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Menorrhagia.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Metrorrhagia.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Contact bleeding.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Normal menses.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Hypomenorrhea/ amenorrhea.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Postmenopausal bleeding.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q051",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 24 years old lady just delivered, without complications, 2 months ago. She is bottle feeding and seeking contraception. She gives history of irregular menses. Her medical, surgical and family histories are irrelevant.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "POPs.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Copper IUD",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "LNG- IUS.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Safe period.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Vaginal diaphragm.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 51,
+    "sharedOptions": {
+      "title": "Questions 51-55 are preceded by a list of lettered options. They refer to women seeking contraception in particular situation. Each letter can be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "POPs.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Copper IUD",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "LNG- IUS.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Safe period.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Vaginal diaphragm.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q052",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 43 years old lady, with heavy menstrual bleeding, is seeking contraception. Her medical, surgical and family histories are irrelevant. She is not compliant for regular forms of contraception.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "POPs.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Copper IUD",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "LNG- IUS.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Safe period.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Vaginal diaphragm.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 52,
+    "sharedOptions": {
+      "title": "Questions 51-55 are preceded by a list of lettered options. They refer to women seeking contraception in particular situation. Each letter can be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "POPs.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Copper IUD",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "LNG- IUS.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Safe period.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Vaginal diaphragm.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q053",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 35 years old lady, just delivered her first baby 6 weeks ago, is requesting contraception for short term duration. She is breast feeding, with irrelevant medical, surgical and family histories.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "POPs.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Copper IUD",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "LNG- IUS.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Safe period.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Vaginal diaphragm.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 53,
+    "sharedOptions": {
+      "title": "Questions 51-55 are preceded by a list of lettered options. They refer to women seeking contraception in particular situation. Each letter can be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "POPs.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Copper IUD",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "LNG- IUS.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Safe period.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Vaginal diaphragm.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q054",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 40 years old hypertensive multiparous lady is requesting contraception. She has regular menses with irrelevant surgical and family histories.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "POPs.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Copper IUD",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "LNG- IUS.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Safe period.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Vaginal diaphragm.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 54,
+    "sharedOptions": {
+      "title": "Questions 51-55 are preceded by a list of lettered options. They refer to women seeking contraception in particular situation. Each letter can be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "POPs.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Copper IUD",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "LNG- IUS.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Safe period.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Vaginal diaphragm.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q055",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 30 years old woman with history of prolonged menstruation developed DVT on COCPs. She came asking about another method of contraception to be used for just one-year duration.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "POPs.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Copper IUD",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "LNG- IUS.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Safe period.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Vaginal diaphragm.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 55,
+    "sharedOptions": {
+      "title": "Questions 51-55 are preceded by a list of lettered options. They refer to women seeking contraception in particular situation. Each letter can be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "POPs.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Copper IUD",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "LNG- IUS.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Safe period.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Vaginal diaphragm.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q056",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 26 years old married woman, complains of contact bleeding for 1 month duration.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pap smear.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Colposcopy/ biopsy.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Cauterization.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Total hysterectomy.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "LEEP.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Colposcopy and curettage.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 56,
+    "sharedOptions": {
+      "title": "Questions 56-60 are preceded by a list of lettered options. Select the one letter with the most appropriate management plan. Each letter can be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pap smear.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Colposcopy/ biopsy.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Cauterization.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Total hysterectomy.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "LEEP.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Colposcopy and curettage.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q057",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 33 years old woman has persistent CIN 2 after medical treatment for 6 months duration.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pap smear.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Colposcopy/ biopsy.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Cauterization.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Total hysterectomy.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "LEEP.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Colposcopy and curettage.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 57,
+    "sharedOptions": {
+      "title": "Questions 56-60 are preceded by a list of lettered options. Select the one letter with the most appropriate management plan. Each letter can be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pap smear.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Colposcopy/ biopsy.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Cauterization.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Total hysterectomy.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "LEEP.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Colposcopy and curettage.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q058",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 38 years old woman has a Pap smear result showing HSIL.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pap smear.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Colposcopy/ biopsy.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Cauterization.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Total hysterectomy.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "LEEP.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Colposcopy and curettage.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 58,
+    "sharedOptions": {
+      "title": "Questions 56-60 are preceded by a list of lettered options. Select the one letter with the most appropriate management plan. Each letter can be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pap smear.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Colposcopy/ biopsy.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Cauterization.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Total hysterectomy.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "LEEP.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Colposcopy and curettage.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q059",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 35 years old woman complains of contact bleeding. Her Pap smear showed ASCUS, her HPV test is positive.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pap smear.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Colposcopy/ biopsy.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Cauterization.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Total hysterectomy.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "LEEP.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Colposcopy and curettage.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 59,
+    "sharedOptions": {
+      "title": "Questions 56-60 are preceded by a list of lettered options. Select the one letter with the most appropriate management plan. Each letter can be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pap smear.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Colposcopy/ biopsy.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Cauterization.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Total hysterectomy.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "LEEP.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Colposcopy and curettage.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q060",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 55 years old woman complains of contact and postmenopausal bleeding.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pap smear.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Colposcopy/ biopsy.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Cauterization.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Total hysterectomy.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "LEEP.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Colposcopy and curettage.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 60,
+    "sharedOptions": {
+      "title": "Questions 56-60 are preceded by a list of lettered options. Select the one letter with the most appropriate management plan. Each letter can be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pap smear.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Colposcopy/ biopsy.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Cauterization.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Total hysterectomy.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "LEEP.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Colposcopy and curettage.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q061",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Struma ovarii.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estrogen.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "B- HCG.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Alpha fetoprotein.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Lactate dehydrogenase.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Androgen.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Thyroxine.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 61,
+    "sharedOptions": {
+      "title": "Questions 61-65 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor and is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estrogen.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "B- HCG.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Alpha fetoprotein.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Lactate dehydrogenase.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Androgen.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Thyroxine.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q062",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Sertoli- Leydig cell tumor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estrogen.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "B- HCG.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Alpha fetoprotein.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Lactate dehydrogenase.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Androgen.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Thyroxine.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 62,
+    "sharedOptions": {
+      "title": "Questions 61-65 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor and is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estrogen.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "B- HCG.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Alpha fetoprotein.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Lactate dehydrogenase.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Androgen.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Thyroxine.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q063",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Granulosa cell tumor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estrogen.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "B- HCG.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Alpha fetoprotein.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Lactate dehydrogenase.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Androgen.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Thyroxine.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 63,
+    "sharedOptions": {
+      "title": "Questions 61-65 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor and is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estrogen.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "B- HCG.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Alpha fetoprotein.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Lactate dehydrogenase.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Androgen.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Thyroxine.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q064",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Dysgerminoma.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estrogen.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "B- HCG.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Alpha fetoprotein.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Lactate dehydrogenase.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Androgen.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Thyroxine.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 64,
+    "sharedOptions": {
+      "title": "Questions 61-65 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor and is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estrogen.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "B- HCG.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Alpha fetoprotein.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Lactate dehydrogenase.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Androgen.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Thyroxine.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q065",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Yolk sac tumor.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estrogen.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "B- HCG.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Alpha fetoprotein.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Lactate dehydrogenase.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Androgen.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Thyroxine.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 65,
+    "sharedOptions": {
+      "title": "Questions 61-65 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor and is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Estrogen.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "B- HCG.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Alpha fetoprotein.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Lactate dehydrogenase.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Androgen.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Thyroxine.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q066",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Treatment for minimal endometriosis to improve chances in patients with infertility.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transcervical resection of the endometrium.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Laser ablation of endometrial deposits.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "GnRH agonist.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "TAH+ BSO.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "COCPs.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Conservative management.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 66,
+    "sharedOptions": {
+      "title": "Questions 66-70 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor which is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transcervical resection of the endometrium.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Laser ablation of endometrial deposits.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "GnRH agonist.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "TAH+ BSO.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "COCPs.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Conservative management.",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q067",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Definitive treatment for severe chronic pain in 46 years old with severe endometriosis, obliterated rectovaginal septum and bilateral endometriomas.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transcervical resection of the endometrium.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Laser ablation of endometrial deposits.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "GnRH agonist.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "TAH+ BSO.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "COCPs.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Conservative management.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 67,
+    "sharedOptions": {
+      "title": "Questions 66-70 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor which is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transcervical resection of the endometrium.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Laser ablation of endometrial deposits.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "GnRH agonist.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "TAH+ BSO.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "COCPs.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Conservative management.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q068",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Treatment for asymptomatic endometriosis found on laparoscopy for tubal ligation.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transcervical resection of the endometrium.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Laser ablation of endometrial deposits.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "GnRH agonist.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "TAH+ BSO.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "COCPs.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Conservative management.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 68,
+    "sharedOptions": {
+      "title": "Questions 66-70 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor which is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transcervical resection of the endometrium.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Laser ablation of endometrial deposits.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "GnRH agonist.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "TAH+ BSO.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "COCPs.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Conservative management.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q069",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Treatment of symptomatic endometriosis in a 23yrs old woman who wants children but is currently not wanting pregnancy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transcervical resection of the endometrium.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Laser ablation of endometrial deposits.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "GnRH agonist.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "TAH+ BSO.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "COCPs.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Conservative management.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 69,
+    "sharedOptions": {
+      "title": "Questions 66-70 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor which is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transcervical resection of the endometrium.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Laser ablation of endometrial deposits.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "GnRH agonist.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "TAH+ BSO.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "COCPs.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Conservative management.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q070",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Treatment that helps in regressing the size of a myoma before doing myomectomy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transcervical resection of the endometrium.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Laser ablation of endometrial deposits.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "GnRH agonist.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "TAH+ BSO.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "COCPs.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Conservative management.",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 70,
+    "sharedOptions": {
+      "title": "Questions 66-70 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor which is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Transcervical resection of the endometrium.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Laser ablation of endometrial deposits.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "GnRH agonist.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "TAH+ BSO.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "COCPs.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Conservative management.",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q071",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Detrusor pressure rises of more than 15cm water during filling associated with urgency.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urodynamic incontinence.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Detrusor overactivity.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Anterior repair.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Shelf pessary.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Sacrospinous fixation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Posterior repair.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Vaginal hysterectomy.",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Manchester operation.",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 71,
+    "sharedOptions": {
+      "title": "Questions 71-76 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urodynamic incontinence.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Detrusor overactivity.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Anterior repair.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Shelf pessary.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Sacrospinous fixation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Posterior repair.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Vaginal hysterectomy.",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Manchester operation.",
+          "letter": "H"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q072",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Leakage on coughing in the absence of detrusor contraction.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urodynamic incontinence.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Detrusor overactivity.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Anterior repair.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Shelf pessary.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Sacrospinous fixation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Posterior repair.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Vaginal hysterectomy.",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Manchester operation.",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 72,
+    "sharedOptions": {
+      "title": "Questions 71-76 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urodynamic incontinence.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Detrusor overactivity.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Anterior repair.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Shelf pessary.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Sacrospinous fixation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Posterior repair.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Vaginal hysterectomy.",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Manchester operation.",
+          "letter": "H"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q073",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "The treatment for vault prolapse in a frail elderly woman who would not be suitable for surgery.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urodynamic incontinence.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Detrusor overactivity.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Anterior repair.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Shelf pessary.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Sacrospinous fixation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Posterior repair.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Vaginal hysterectomy.",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Manchester operation.",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 73,
+    "sharedOptions": {
+      "title": "Questions 71-76 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urodynamic incontinence.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Detrusor overactivity.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Anterior repair.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Shelf pessary.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Sacrospinous fixation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Posterior repair.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Vaginal hysterectomy.",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Manchester operation.",
+          "letter": "H"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q074",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "The treatment of choice for a symptomatic cystocele with no history of incontinence in a 50yrs old sexually active woman.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urodynamic incontinence.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Detrusor overactivity.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Anterior repair.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Shelf pessary.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Sacrospinous fixation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Posterior repair.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Vaginal hysterectomy.",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Manchester operation.",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 74,
+    "sharedOptions": {
+      "title": "Questions 71-76 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urodynamic incontinence.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Detrusor overactivity.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Anterior repair.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Shelf pessary.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Sacrospinous fixation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Posterior repair.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Vaginal hysterectomy.",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Manchester operation.",
+          "letter": "H"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q075",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Amputation of the cervical stump and placation of the uterosacral and cardinal ligaments.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urodynamic incontinence.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Detrusor overactivity.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Anterior repair.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Shelf pessary.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Sacrospinous fixation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Posterior repair.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Vaginal hysterectomy.",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Manchester operation.",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "h",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 3,
+      "size": 25
+    },
+    "paperNumber": 75,
+    "sharedOptions": {
+      "title": "Questions 71-76 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urodynamic incontinence.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Detrusor overactivity.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Anterior repair.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Shelf pessary.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Sacrospinous fixation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Posterior repair.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Vaginal hysterectomy.",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Manchester operation.",
+          "letter": "H"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q076",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "Treatment of vault prolapse in a sexually active woman with multiple previous abdominal surgery.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Urodynamic incontinence.",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Detrusor overactivity.",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Anterior repair.",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Shelf pessary.",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Sacrospinous fixation.",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Posterior repair.",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Vaginal hysterectomy.",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Manchester operation.",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 76,
+    "sharedOptions": {
+      "title": "Questions 71-76 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urodynamic incontinence.",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Detrusor overactivity.",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Anterior repair.",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Shelf pessary.",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Sacrospinous fixation.",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Posterior repair.",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Vaginal hysterectomy.",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Manchester operation.",
+          "letter": "H"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q077",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 28 years old G2P2 diabetic, hypertensive, with average regular cycles.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Transdermal patches",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vaginal ring",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Copper IUD",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Progesterone only implants",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Hysteroscopic sterilization",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Laparoscopic sterilization",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Depot- provera injection",
+        "letter": "H"
+      },
+      {
+        "id": "i",
+        "text": "LNG- IUS (Mirena)",
+        "letter": "I"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 77,
+    "sharedOptions": {
+      "title": "Questions 77- 83 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Transdermal patches",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vaginal ring",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Copper IUD",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Progesterone only implants",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Hysteroscopic sterilization",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Laparoscopic sterilization",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Depot- provera injection",
+          "letter": "H"
+        },
+        {
+          "id": "i",
+          "text": "LNG- IUS (Mirena)",
+          "letter": "I"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q078",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 30yrs old, always forgetful with contraception, wishes the longest possible interval between needing to renew contraception. In a stable relationship, nulliparous and not keen on having things inserted in her vagina or uterus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Transdermal patches",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vaginal ring",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Copper IUD",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Progesterone only implants",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Hysteroscopic sterilization",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Laparoscopic sterilization",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Depot- provera injection",
+        "letter": "H"
+      },
+      {
+        "id": "i",
+        "text": "LNG- IUS (Mirena)",
+        "letter": "I"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 78,
+    "sharedOptions": {
+      "title": "Questions 77- 83 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Transdermal patches",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vaginal ring",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Copper IUD",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Progesterone only implants",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Hysteroscopic sterilization",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Laparoscopic sterilization",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Depot- provera injection",
+          "letter": "H"
+        },
+        {
+          "id": "i",
+          "text": "LNG- IUS (Mirena)",
+          "letter": "I"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q079",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 48yrs old, heavy menstrual bleeding. Fed up with heavy periods and current contraception of POP. Completed her family.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Transdermal patches",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vaginal ring",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Copper IUD",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Progesterone only implants",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Hysteroscopic sterilization",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Laparoscopic sterilization",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Depot- provera injection",
+        "letter": "H"
+      },
+      {
+        "id": "i",
+        "text": "LNG- IUS (Mirena)",
+        "letter": "I"
+      }
+    ],
+    "correctOptionId": "i",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 79,
+    "sharedOptions": {
+      "title": "Questions 77- 83 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Transdermal patches",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vaginal ring",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Copper IUD",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Progesterone only implants",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Hysteroscopic sterilization",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Laparoscopic sterilization",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Depot- provera injection",
+          "letter": "H"
+        },
+        {
+          "id": "i",
+          "text": "LNG- IUS (Mirena)",
+          "letter": "I"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q080",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 35 years old G3P3, who is on Marevan due to valve replacement 2 years ago, she was admitted could of times to hospital for her cardiac condition and she is controlled  on digitalis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Transdermal patches",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vaginal ring",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Copper IUD",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Progesterone only implants",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Hysteroscopic sterilization",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Laparoscopic sterilization",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Depot- provera injection",
+        "letter": "H"
+      },
+      {
+        "id": "i",
+        "text": "LNG- IUS (Mirena)",
+        "letter": "I"
+      }
+    ],
+    "correctOptionId": "g",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 80,
+    "sharedOptions": {
+      "title": "Questions 77- 83 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Transdermal patches",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vaginal ring",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Copper IUD",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Progesterone only implants",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Hysteroscopic sterilization",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Laparoscopic sterilization",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Depot- provera injection",
+          "letter": "H"
+        },
+        {
+          "id": "i",
+          "text": "LNG- IUS (Mirena)",
+          "letter": "I"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q081",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "An 18yrs old painful periods, irregular menstrual cycles, wishes contraception then can help normalize her periods.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Transdermal patches",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vaginal ring",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Copper IUD",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Progesterone only implants",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Hysteroscopic sterilization",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Laparoscopic sterilization",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Depot- provera injection",
+        "letter": "H"
+      },
+      {
+        "id": "i",
+        "text": "LNG- IUS (Mirena)",
+        "letter": "I"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 81,
+    "sharedOptions": {
+      "title": "Questions 77- 83 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Transdermal patches",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vaginal ring",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Copper IUD",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Progesterone only implants",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Hysteroscopic sterilization",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Laparoscopic sterilization",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Depot- provera injection",
+          "letter": "H"
+        },
+        {
+          "id": "i",
+          "text": "LNG- IUS (Mirena)",
+          "letter": "I"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q082",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 26yrs old, infrequent periods, mild hirsutism, mild acne and PCO by US, wishes effective contraception that may also reduce her hirsutism and acne.",
+    "options": [
+      {
+        "id": "a",
+        "text": "COCPs",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Transdermal patches",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Vaginal ring",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Copper IUD",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Progesterone only implants",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Hysteroscopic sterilization",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Laparoscopic sterilization",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "Depot- provera injection",
+        "letter": "H"
+      },
+      {
+        "id": "i",
+        "text": "LNG- IUS (Mirena)",
+        "letter": "I"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 82,
+    "sharedOptions": {
+      "title": "Questions 77- 83 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "COCPs",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Transdermal patches",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Vaginal ring",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Copper IUD",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Progesterone only implants",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Hysteroscopic sterilization",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Laparoscopic sterilization",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "Depot- provera injection",
+          "letter": "H"
+        },
+        {
+          "id": "i",
+          "text": "LNG- IUS (Mirena)",
+          "letter": "I"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q083",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 35yrs old woman complains of constant deep pelvic pain that worsens during menstruation and sexual intercourse. Her vital signs are normal. Abdominal examination revealed tenderness with no rebound. Her PV revealed a tender 6cm left adnexal mass fixed to the uterus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adnexal torsion",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Benign cystic teratoma",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Submucous myoma",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Endometrioma",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ovarian fibroma",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Theca lutein cysts",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Distended bladder",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 83,
+    "sharedOptions": {
+      "title": "Questions 83- 87 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adnexal torsion",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Benign cystic teratoma",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Submucous myoma",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Endometrioma",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ovarian fibroma",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Theca lutein cysts",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Distended bladder",
+          "letter": "G"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q084",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 25yrs old woman has an intense right lower abdominal pain, nausea and vomiting. Her vital signs are normal. Abdominal examination shows right lower quadrant tenderness. PV shows a tender 5cm right adnexal mass. Uterus and left adnexa are normal. Pregnancy test is negative.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adnexal torsion",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Benign cystic teratoma",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Submucous myoma",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Endometrioma",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ovarian fibroma",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Theca lutein cysts",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Distended bladder",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 84,
+    "sharedOptions": {
+      "title": "Questions 83- 87 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adnexal torsion",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Benign cystic teratoma",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Submucous myoma",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Endometrioma",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ovarian fibroma",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Theca lutein cysts",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Distended bladder",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q085",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 35yrs old woman is seen for her annual examination. Her menses are heavier now, but regular. She experienced 3 spontaneous abortions in the last 5yrs. PV showed enlarged firm uterus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adnexal torsion",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Benign cystic teratoma",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Submucous myoma",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Endometrioma",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ovarian fibroma",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Theca lutein cysts",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Distended bladder",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 85,
+    "sharedOptions": {
+      "title": "Questions 83- 87 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adnexal torsion",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Benign cystic teratoma",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Submucous myoma",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Endometrioma",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ovarian fibroma",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Theca lutein cysts",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Distended bladder",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q086",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 30yrs old woman with twin gestation is found to have bilateral adnexal masses at 26wks GA.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adnexal torsion",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Benign cystic teratoma",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Submucous myoma",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Endometrioma",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ovarian fibroma",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Theca lutein cysts",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Distended bladder",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 86,
+    "sharedOptions": {
+      "title": "Questions 83- 87 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adnexal torsion",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Benign cystic teratoma",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Submucous myoma",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Endometrioma",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ovarian fibroma",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Theca lutein cysts",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Distended bladder",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q087",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 45yrs old woman is found to have a 4cm adnexal mass, ascites and right pleural effusion.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adnexal torsion",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Benign cystic teratoma",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Submucous myoma",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Endometrioma",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ovarian fibroma",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Theca lutein cysts",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Distended bladder",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 87,
+    "sharedOptions": {
+      "title": "Questions 83- 87 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adnexal torsion",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Benign cystic teratoma",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Submucous myoma",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Endometrioma",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ovarian fibroma",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Theca lutein cysts",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Distended bladder",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q088",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 17 years old girl, with accidently discovered adnexal mass on appendectomy. Upon dissection and exploration, the mass opened showing hair and abnormal contents.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adnexal torsion",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Benign cystic teratoma",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Submucous myoma",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Endometrioma",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Ovarian fibroma",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Theca lutein cysts",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "Distended bladder",
+        "letter": "G"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 88,
+    "sharedOptions": {
+      "title": "Questions 83- 87 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adnexal torsion",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Benign cystic teratoma",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Submucous myoma",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Endometrioma",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Ovarian fibroma",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Theca lutein cysts",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "Distended bladder",
+          "letter": "G"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q089",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 55yrs old woman presents with postmenopausal bleeding. US shows a normal uterus and ovaries with ET: 6mm.",
+    "options": [
+      {
+        "id": "a",
+        "text": "CA 125",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "cervical smear",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "diagnostic laparoscopy",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "endometrial biopsy",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "FSH, LH, estradiol",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "CBC",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "hysteroscopy",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "MRI",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 89,
+    "sharedOptions": {
+      "title": "Questions 89-94 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "CA 125",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "cervical smear",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "diagnostic laparoscopy",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "endometrial biopsy",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "FSH, LH, estradiol",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "CBC",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "hysteroscopy",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "MRI",
+          "letter": "H"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q090",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 42yrs old woman presents with an irregular cycle. Her last cervical smear 1year ago was normal, she has no menorrhagia, her US is normal, and she wishes fertility.",
+    "options": [
+      {
+        "id": "a",
+        "text": "CA 125",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "cervical smear",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "diagnostic laparoscopy",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "endometrial biopsy",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "FSH, LH, estradiol",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "CBC",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "hysteroscopy",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "MRI",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 90,
+    "sharedOptions": {
+      "title": "Questions 89-94 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "CA 125",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "cervical smear",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "diagnostic laparoscopy",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "endometrial biopsy",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "FSH, LH, estradiol",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "CBC",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "hysteroscopy",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "MRI",
+          "letter": "H"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q091",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 45yrs old woman with HIV infection presents with intermenstrual bleeding and occasional contact bleeding.",
+    "options": [
+      {
+        "id": "a",
+        "text": "CA 125",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "cervical smear",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "diagnostic laparoscopy",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "endometrial biopsy",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "FSH, LH, estradiol",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "CBC",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "hysteroscopy",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "MRI",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 91,
+    "sharedOptions": {
+      "title": "Questions 89-94 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "CA 125",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "cervical smear",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "diagnostic laparoscopy",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "endometrial biopsy",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "FSH, LH, estradiol",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "CBC",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "hysteroscopy",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "MRI",
+          "letter": "H"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q092",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 27 years old recently married nulligravida, presents with severe dyspareunia, and chronic pelvic pain that increases with menstruation. Her ultrasound appears normal.",
+    "options": [
+      {
+        "id": "a",
+        "text": "CA 125",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "cervical smear",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "diagnostic laparoscopy",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "endometrial biopsy",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "FSH, LH, estradiol",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "CBC",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "hysteroscopy",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "MRI",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 92,
+    "sharedOptions": {
+      "title": "Questions 89-94 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "CA 125",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "cervical smear",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "diagnostic laparoscopy",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "endometrial biopsy",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "FSH, LH, estradiol",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "CBC",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "hysteroscopy",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "MRI",
+          "letter": "H"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q093",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 62 years old woman presents with postmenopausal bleeding. Endometrial biopsy done revealing complex hyperplasia with atypia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "CA 125",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "cervical smear",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "diagnostic laparoscopy",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "endometrial biopsy",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "FSH, LH, estradiol",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "CBC",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "hysteroscopy",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "MRI",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "h",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 93,
+    "sharedOptions": {
+      "title": "Questions 89-94 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "CA 125",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "cervical smear",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "diagnostic laparoscopy",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "endometrial biopsy",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "FSH, LH, estradiol",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "CBC",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "hysteroscopy",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "MRI",
+          "letter": "H"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q094",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 35 years old nulligravida came for follow up as she was treated by continuous gestagens due to small endometrioma.",
+    "options": [
+      {
+        "id": "a",
+        "text": "CA 125",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "cervical smear",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "diagnostic laparoscopy",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "endometrial biopsy",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "FSH, LH, estradiol",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "CBC",
+        "letter": "F"
+      },
+      {
+        "id": "g",
+        "text": "hysteroscopy",
+        "letter": "G"
+      },
+      {
+        "id": "h",
+        "text": "MRI",
+        "letter": "H"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 94,
+    "sharedOptions": {
+      "title": "Questions 89-94 are preceded by a list of lettered options. Select the one letter that corresponds to the marker of the mentioned tumor that is most closely associated with it. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "CA 125",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "cervical smear",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "diagnostic laparoscopy",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "endometrial biopsy",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "FSH, LH, estradiol",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "CBC",
+          "letter": "F"
+        },
+        {
+          "id": "g",
+          "text": "hysteroscopy",
+          "letter": "G"
+        },
+        {
+          "id": "h",
+          "text": "MRI",
+          "letter": "H"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q095",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 17 years old girl with 1ry amenorrhea, she has well developed secondary sexual characters, and normal BMI and stature. There is negative withdrawal on hormonal injection.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turner syndrome",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ashermann syndrome",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Kallman syndrome",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Sheehan syndrome",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Rokitansky syndrome",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Empty sella syndrome",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 95,
+    "sharedOptions": {
+      "title": "Questions 95-101 are preceded by a list of lettered options. In an amenorrheic patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turner syndrome",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ashermann syndrome",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Kallman syndrome",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Sheehan syndrome",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Rokitansky syndrome",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Empty sella syndrome",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
+  },
+  {
+    "id": "kasr401-19q096",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 14 years old girl with primary amenorrhea, has non-developed 2ry sexual characters, her BMI is high, and she is of short stature. She is following up with pediatric cardiologist due to some cardiac problems.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turner syndrome",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ashermann syndrome",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Kallman syndrome",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Sheehan syndrome",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Rokitansky syndrome",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Empty sella syndrome",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 96,
+    "sharedOptions": {
+      "title": "Questions 95-101 are preceded by a list of lettered options. In an amenorrheic patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turner syndrome",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ashermann syndrome",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Kallman syndrome",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Sheehan syndrome",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Rokitansky syndrome",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Empty sella syndrome",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q097",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 32 years old woman presents with secondary amenorrhea of 6 months duration following her last abortion and curettage. Her medical history is irrelevant. She has no other complaint.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turner syndrome",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ashermann syndrome",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Kallman syndrome",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Sheehan syndrome",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Rokitansky syndrome",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Empty sella syndrome",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 97,
+    "sharedOptions": {
+      "title": "Questions 95-101 are preceded by a list of lettered options. In an amenorrheic patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turner syndrome",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ashermann syndrome",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Kallman syndrome",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Sheehan syndrome",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Rokitansky syndrome",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Empty sella syndrome",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q098",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 24years old woman presents with failure of lactation after her last delivery, which was complicated by severe postpartum hemorrhage that required blood transfusion, this was 2 months ago. She also still feels easy fatigability and asthenia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turner syndrome",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ashermann syndrome",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Kallman syndrome",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Sheehan syndrome",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Rokitansky syndrome",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Empty sella syndrome",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 98,
+    "sharedOptions": {
+      "title": "Questions 95-101 are preceded by a list of lettered options. In an amenorrheic patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turner syndrome",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ashermann syndrome",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Kallman syndrome",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Sheehan syndrome",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Rokitansky syndrome",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Empty sella syndrome",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q099",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "An 18 years old girl presents to ENT clinic with inability to differentiate between different odors. She also reported that she still hasn't got her menses. On examination, there is absent secondary sexual characters.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turner syndrome",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ashermann syndrome",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Kallman syndrome",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Sheehan syndrome",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Rokitansky syndrome",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Empty sella syndrome",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 99,
+    "sharedOptions": {
+      "title": "Questions 95-101 are preceded by a list of lettered options. In an amenorrheic patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turner syndrome",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ashermann syndrome",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Kallman syndrome",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Sheehan syndrome",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Rokitansky syndrome",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Empty sella syndrome",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q100",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 24 years old newly married, presents with dyspareunia. She gives history of 1ry amenorrhea, but have well developed secondary sexual characters.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turner syndrome",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ashermann syndrome",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Kallman syndrome",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Sheehan syndrome",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Rokitansky syndrome",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Empty sella syndrome",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "e",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 4,
+      "size": 25
+    },
+    "paperNumber": 100,
+    "sharedOptions": {
+      "title": "Questions 95-101 are preceded by a list of lettered options. In an amenorrheic patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turner syndrome",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ashermann syndrome",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Kallman syndrome",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Sheehan syndrome",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Rokitansky syndrome",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Empty sella syndrome",
+          "letter": "F"
+        }
+      ],
+      "showOn": false
+    }
+  },
+  {
+    "id": "kasr401-19q101",
+    "moduleId": "obg401",
+    "lectureIds": [],
+    "topic": "Gynecology EMQs",
+    "subtopic": "Gynecology EMQs",
+    "question": "A 27 years old 2ndG P0, presents with 2ry infertility. Her HSG shows multiple filling defects, and she gives history of hypomenorrhea since her last abortion following surgical evacuation.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turner syndrome",
+        "letter": "A"
+      },
+      {
+        "id": "b",
+        "text": "Ashermann syndrome",
+        "letter": "B"
+      },
+      {
+        "id": "c",
+        "text": "Kallman syndrome",
+        "letter": "C"
+      },
+      {
+        "id": "d",
+        "text": "Sheehan syndrome",
+        "letter": "D"
+      },
+      {
+        "id": "e",
+        "text": "Rokitansky syndrome",
+        "letter": "E"
+      },
+      {
+        "id": "f",
+        "text": "Empty sella syndrome",
+        "letter": "F"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "",
+    "showInExamPractice": true,
+    "importance": 0,
+    "setName": "Gynecology EMQs",
+    "setKind": "bank",
+    "setSubject": "Kasr El-Aini",
+    "setPart": {
+      "index": 5,
+      "size": 25
+    },
+    "paperNumber": 101,
+    "sharedOptions": {
+      "title": "Questions 95-101 are preceded by a list of lettered options. In an amenorrheic patient, for each evaluation below, select the one letter that is most appropriate day to be done in a 28-days menstrual cycle. Each letter may be used once, more than once, or not at all:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turner syndrome",
+          "letter": "A"
+        },
+        {
+          "id": "b",
+          "text": "Ashermann syndrome",
+          "letter": "B"
+        },
+        {
+          "id": "c",
+          "text": "Kallman syndrome",
+          "letter": "C"
+        },
+        {
+          "id": "d",
+          "text": "Sheehan syndrome",
+          "letter": "D"
+        },
+        {
+          "id": "e",
+          "text": "Rokitansky syndrome",
+          "letter": "E"
+        },
+        {
+          "id": "f",
+          "text": "Empty sella syndrome",
+          "letter": "F"
+        }
+      ],
+      "showOn": true
+    }
   }
 ];
